@@ -115,14 +115,18 @@
   var bar = document.getElementById('stickyCta');
   var src = $('.aff-box a[data-aff], .infeed a[data-aff], .stay-card[data-aff]');
   if (bar && src && window.matchMedia('(max-width:767px)').matches) {
-    var head = ($('.aff-box h2') || $('.infeed h3') || $('.stay-card strong') || {}).textContent || '숙소 남은 객실 확인';
-    bar.innerHTML = '<p><b></b>할인가·무료취소 여부 바로 보기<small>제휴 링크: 예약 시 수수료를 받을 수 있어요(이용자 부담 없음)</small></p><a class="btn btn-aff" target="_blank" rel="noopener noreferrer sponsored nofollow" data-aff data-pos="mobile_sticky_bottom">예약 확인</a>';
+    var head = ($('.aff-box h2') || $('.infeed h3') || $('.stay-card strong') || {}).textContent || '근처 숙소 가격 확인';
+    bar.innerHTML = '<p><b></b>가격·취소 조건 바로 보기<small>제휴 링크: 예약 시 수수료를 받을 수 있어요(이용자 부담 없음)</small></p><a class="btn btn-aff" target="_blank" rel="noopener noreferrer sponsored nofollow" data-aff data-pos="mobile_sticky_bottom">예약 확인</a>';
     bar.querySelector('b').textContent = head.trim().slice(0, 26);
     var a2 = bar.querySelector('a'); a2.href = src.href; a2.dataset.region = src.dataset.region || ctx.region_slug;
     bar.hidden = false; b.classList.add('has-sticky');
     var onScroll = function () { var h = document.documentElement; var r = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight); bar.classList.toggle('show', r > 0.25); };
     window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
   }
+
+  // ---- 서버에서 만든 .mbar(상세·파트너): 스크롤 25% 이후 노출 (mbarScroll) ----
+  var mbx = document.querySelector('.mbar');
+  if (mbx) { var mbarScroll = function () { var h = document.documentElement; var r = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight); mbx.classList.toggle('show', r > 0.25); }; window.addEventListener('scroll', mbarScroll, { passive: true }); mbarScroll(); }
 
   // ---- 입점 문의 폼 ----
   var f = document.getElementById('partnerForm');

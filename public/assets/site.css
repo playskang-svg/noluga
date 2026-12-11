@@ -373,3 +373,13 @@ main [id]{scroll-margin-top:170px}
 @media (max-width:768px){.gallery{scrollbar-width:none}.gallery::-webkit-scrollbar{display:none}}
 .aff-top{background:#FFF4E0;border-bottom:1px solid #F3D6A4}.aff-top .wrap{padding:9px 20px;font-size:14px;font-weight:700;color:#6B4400;line-height:1.5}
 @media (max-width:768px){.aff-top .wrap{font-size:13px;padding:8px 16px}}
+
+/* PRD: 상세 요약 카드 직후 CTA (aside가 아래로 내려가는 폭에서만) */
+.book-inline{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.book-inline .bi-t{font-weight:700;font-size:16px;margin:4px 0 10px}
+.book-inline .disc{font-size:12px;color:#6b7280;margin:8px 0 0}
+@media (max-width:1135px){.book-inline{display:block}}
+.lp-intro h1 .h1-sub{font-weight:700}
+/* PRD: 모바일 하단 바는 스크롤 25% 이후 노출 */
+.has-mbar .mbar{transform:translateY(120%);transition:transform .25s ease}
+.has-mbar .mbar.show{transform:none}

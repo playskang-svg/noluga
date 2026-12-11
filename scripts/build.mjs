@@ -243,6 +243,9 @@ for (const pg of PAGES) {
   const title = `${kw} 추천 ${n}곳 - 주차·예약 팁 정리 | 놀러가`;
   const h1 = `${kw}`;
   const intro = cut(`${r.name}에서 ${c.name} 조건에 맞는 곳 ${n}곳을 골랐어요. ${c.lead}`, 120);
+  const ro = w => { const ch = w.charCodeAt(w.length - 1); if (ch < 0xAC00 || ch > 0xD7A3) return '로'; const j = (ch - 0xAC00) % 28; return (j === 0 || j === 8) ? '로' : '으로'; };
+  const introL1 = [3, 2, 1].map(k => `${kw}${ro(kw)} ${places.slice(0, k).map(p => p.name).join(', ')} 등 ${n}곳을 골랐어요.`).find(s => s.length <= 85) || `${kw}${ro(kw)} ${n}곳을 골랐어요.`;
+  const introHtml = `${esc(introL1)}<br>${esc('주소·운영시간·주차는 한국관광공사 공공데이터로 확인했어요.')}`;
   const desc = cut(`${kw} ${n}곳 비교. ${top3} 등 주차·휴무·예약 정보를 한눈에 정리했어요.`, 155);
   const faqs = c.faq.map(([q, a]) => [fill(q, r), fill(a, r, top3)]);
   const crumbs = [['홈', '/'], [r.name, `/${r.slug}`], [c.name, url]];
@@ -250,7 +253,7 @@ for (const pg of PAGES) {
   const cnt = k => places.filter(p => feats(p).includes(k)).length;
   const featsHere = Object.keys(FEAT_LABEL).filter(k => cnt(k) > 0 && cnt(k) < n || (cnt(k) > 0 && ['parking', 'freepark'].includes(k)));
   const summary = [`주차 정보 있는 곳 ${places.filter(p => p.parking_info).length}곳`, cnt('freepark') ? `무료주차 ${cnt('freepark')}곳` : '', cnt('kids') ? `아이 동반 ${cnt('kids')}곳` : '', cnt('indoor') ? `실내 ${cnt('indoor')}곳` : '', cnt('pet') ? `반려동물 ${cnt('pet')}곳` : ''].filter(Boolean).join(', ');
-  const table = `<div class="tbl-wrap"><table class="cmp"><caption>${esc(kw)} 상위 ${Math.min(5, n)}곳 비교</caption><thead><tr><th>장소</th><th>유형</th><th>주차</th><th>휴무</th><th>사전예약</th></tr></thead><tbody>${places.slice(0, 5).map(p => `<tr><th scope="row"><a href="${placeUrl(p)}">${esc(p.name)}</a></th><td>${typeKo(p)}</td><td>${esc(cut(p.parking_info || '정보 없음', 18))}</td><td>${esc(cut(p.rest_day || '정보 없음', 14))}</td><td>${reserveNeed(p)}</td></tr>`).join('')}</tbody></table></div>`;
+  const table = `<div class="tbl-wrap"><table class="cmp"><caption>${esc(kw)} 상위 ${Math.min(5, n)}곳 비교</caption><thead><tr><th>장소</th><th>핵심 특징</th><th>주차</th><th>휴무</th><th>사전예약</th></tr></thead><tbody>${places.slice(0, 5).map(p => `<tr><th scope="row"><a href="${placeUrl(p)}">${esc(p.name)}</a></th><td>${esc(cut((p.ai && p.ai.one_liner) || typeKo(p), 30))}</td><td>${esc(cut(p.parking_info || '정보 없음', 18))}</td><td>${esc(cut(p.rest_day || '정보 없음', 14))}</td><td>${reserveNeed(p)}</td></tr>`).join('')}</tbody></table></div>`;
   let listHtml = '';
   if (courses) {
     listHtml = courses.map((co, k) => `<section class="course"><h3>코스 ${k + 1}. ${co.stops.map(s => esc(s.name)).join(' → ')}</h3><p class="course-meta">직선거리 합계 약 ${co.km}km · 3~4시간</p><div class="course-steps">${co.stops.map((s, j) => listCard(s, j, r)).join('')}</div></section>${k === 0 ? infeedCard(r, 'list_infeed') : ''}`).join('');
@@ -263,8 +266,8 @@ for (const pg of PAGES) {
   const { generic } = lodgingFor(r.slug, 0);
   const body = `<section class="lp-hero" style="--hero:url('${esc(heroImg)}')"><div class="wrap"><p class="tags"><span>#${esc(r.name)}</span><span>#${esc(c.name.replace(/\s/g, ''))}</span></p><p class="lp-hero-copy">${esc(c.icon)} ${esc(r.name)}, ${esc(c.name)}<br>고민될 때 펼쳐 보세요</p></div></section>
 <div class="wrap">
-<section class="lp-intro"><span class="q" aria-hidden="true">“</span><h1>${esc(h1)}</h1>
-<p>${esc(`${r.name} 여행 중 ${c.name} 조건으로 갈 곳을 찾고 있다면 이 목록부터 보세요.`)}<br>${esc(`${top3} 등 ${n}곳을 한 페이지에 모았어요.`)}<br>${esc('주소·운영시간·주차는 한국관광공사 공공데이터로 확인했어요.')}</p>
+<section class="lp-intro"><span class="q" aria-hidden="true">“</span><h1>${esc(h1)},<br><span class="h1-sub">실패 없는 선택 가이드</span></h1>
+<p>${introHtml}</p>
 <p class="upd">${ymDot} 기준 · ${n}곳 · ${esc(c.lead)}</p></section>
 <div class="h1bar"><strong>${esc(kw)} <b>${n}</b>곳</strong><button class="pill share" type="button">공유</button></div>
 <div class="sumbox">${esc(summary)}. 휴무와 운영시간은 바뀔 수 있으니 출발 전에 한 번 더 확인하세요.</div>
@@ -318,10 +321,11 @@ for (const p of ALL) {
   if (p.rest_day) faqs.push([`${p.name} 쉬는 날은 언제인가요?`, cut(p.rest_day, 140)]);
   if (p.fee && faqs.length < 3) faqs.push([`${p.name} 이용요금은 얼마인가요?`, cut(p.fee, 140)]);
   const sameCat = mainCat ? mainCat.places.filter(x => x !== p).slice(0, 8) : [];
-  const box = `<div class="book-box"><p class="eyebrow">${esc(p.name)} 방문 준비</p>${affMain ? `<h2>${matchStay ? '날짜별 가격·객실 확인' : `${esc(r.name)} 근처 숙소 찾기`}</h2><p class="bb-sub">${matchStay ? '예약처에서 날짜별 가격과 취소 조건을 확인할 수 있어요.' : '예약처에서 여행 날짜를 넣으면 가격과 취소 조건을 볼 수 있어요.'}</p><p class="proof">장소 정보 기준일 ${fmtDate(p.modified) || BUILD_DATE} (공공데이터)</p><a class="btn btn-aff btn-l" ${affLink(affMain.affiliate_url, 'detail_side_box', { region: r.slug, place: p.short_id })}>${matchStay ? '예약 가능 날짜 보기' : '근처 숙소 가격 보기'}</a>` : `<h2>가기 전에 확인하세요</h2><p class="proof">공공데이터 기준 정보 · ${fmtDate(p.modified) || BUILD_DATE} 갱신</p>`}
+  const box = `<div class="book-box"><p class="eyebrow">${esc(p.name)} 방문 준비</p>${affMain ? `<h2>${matchStay ? '날짜별 가격·객실 확인' : `${esc(r.name)} 근처 숙소 찾기`}</h2><p class="bb-sub">${matchStay ? '예약처에서 날짜별 가격과 취소 조건을 확인할 수 있어요.' : '예약처에서 여행 날짜를 넣으면 가격과 취소 조건을 볼 수 있어요.'}</p><p class="proof">장소 정보 기준일 ${fmtDate(p.modified) || BUILD_DATE} (공공데이터)</p><a class="btn btn-aff btn-l" ${affLink(affMain.affiliate_url, 'detail_top_box', { region: r.slug, place: p.short_id })}>${matchStay ? '예약 가능 날짜 보기' : '근처 숙소 가격 보기'}</a>` : `<h2>가기 전에 확인하세요</h2><p class="proof">공공데이터 기준 정보 · ${fmtDate(p.modified) || BUILD_DATE} 갱신</p>`}
 <a class="btn btn-line" href="${kakaoTo}" target="_blank" rel="noopener">길찾기</a>${p.phone ? `<a class="btn btn-line" href="tel:${esc(p.phone.replace(/[^\d-]/g, ''))}">전화 문의</a>` : ''}${affMain ? `<p class="disc">예약은 제휴 예약처에서 진행돼요. ${DISCLOSURE}</p>` : ''}</div>
 <div class="side-box"><h2>한눈에</h2><dl class="kv"><dt>운영</dt><dd>${esc(cut(p.opening_hours || '정보 없음', 60))}</dd><dt>휴무</dt><dd>${esc(cut(p.rest_day || '정보 없음', 40))}</dd><dt>주차</dt><dd>${esc(cut(p.parking_info || '정보 없음', 40))}</dd></dl></div>
 <div class="side-box"><h2>${esc(r.name)} 다른 상황</h2><div class="chips">${pagesOf(r.slug).filter(x => x.indexable).slice(0, 6).map(x => tagChip(r, x.cat.slug)).join('')}</div></div>`;
+  const inlineBox = affMain ? `<div class="book-inline"><p class="eyebrow">${esc(p.name)} 방문 준비</p><p class="bi-t">${matchStay ? '날짜별 가격·객실 확인' : `${esc(r.name)} 근처 숙소 찾기`}</p><a class="btn btn-aff btn-l" ${affLink(affMain.affiliate_url, 'detail_top_box', { region: r.slug, place: p.short_id })}>${matchStay ? '예약 가능 날짜 보기' : '근처 숙소 가격 보기'}</a><p class="disc">${DISCLOSURE}</p></div>` : '';
   const third = matchStay ? `<a class="mb-main" ${affLink(matchStay.affiliate_url, 'mobile_sticky_bottom', { region: r.slug, place: p.short_id })}>예약하기</a>` : p.phone ? `<a class="mb-main" href="tel:${esc(p.phone.replace(/[^\d-]/g, ''))}">전화하기</a>` : generic ? `<a class="mb-main" ${affLink(generic.affiliate_url, 'mobile_sticky_bottom', { region: r.slug, place: p.short_id })}>근처 숙소</a>` : '';
   const mbar = `<div class="mbar"><p class="mb-proof">공공데이터 기준 정보 · ${fmtDate(p.modified) || BUILD_DATE} 갱신${third.includes('data-aff') ? ' · 숙소 버튼은 제휴 링크' : ''}</p><div class="mb-row"><button class="mb-save save" type="button" data-save="${p.short_id}" aria-label="저장">♡</button><a class="mb-line" href="${kakaoTo}" target="_blank" rel="noopener">길찾기</a>${third}</div></div>`;
   const desc = cut(`${p.name}(${r.name} ${typeKo(p)}) ${ai.one_liner || ''} 운영시간·휴무·주차 정보와 장단점, 근처 가볼만한곳까지 정리했어요.`, 155);
@@ -332,7 +336,7 @@ for (const p of ALL) {
 ${gallery}
 <nav class="dtabs" aria-label="섹션"><a href="#ov">개요</a><a href="#info">이용 정보</a><a href="#tips">방문 팁</a><a href="#loc">위치</a>${near.length ? '<a href="#near">근처</a>' : ''}</nav>
 <div class="detail-grid"><div class="detail-main">
-<section class="card" id="ov">${ai.one_liner ? `<p class="d-one">${esc(ai.one_liner)}</p>` : ''}<ul class="info-rows">${infoRows.map(([ic, v]) => `<li><i>${ic}</i><span>${v}</span></li>`).join('')}</ul>${pros ? `<h2 class="h-s">이래서 좋아요</h2>${pros}` : ''}</section>
+<section class="card" id="ov">${ai.one_liner ? `<p class="d-one">${esc(ai.one_liner)}</p>` : ''}<ul class="info-rows">${infoRows.map(([ic, v]) => `<li><i>${ic}</i><span>${v}</span></li>`).join('')}</ul>${pros ? `<h2 class="h-s">이래서 좋아요</h2>${pros}` : ''}</section>${inlineBox}
 <section class="card" id="info"><h2>이용 정보</h2><table class="spec">${rows.map(([k, v]) => `<tr><th>${k}</th><td>${k === '홈페이지' ? v : esc(tidyVal(v))}</td></tr>`).join('')}</table><p class="note">정보 기준: 한국관광공사 TourAPI. 현장 사정으로 바뀔 수 있어요.</p></section>
 <section class="card" id="tips"><h2>방문 팁</h2>${tips}</section>
 ${p.overview ? `<section class="card"><h2>${esc(p.name)} 소개</h2><p class="ov">${esc(p.overview)}</p></section>` : ''}
