@@ -11,6 +11,8 @@
     { "pattern": "noluga.com", "custom_domain": true },
     { "pattern": "www.noluga.com", "custom_domain": true }
   ],
+  "send_email": [{ "name": "NOTIFY_EMAIL", "destination_address": "cosmos0302@kakao.com" }],
+  "vars": { "NOTIFY_TO": "cosmos0302@kakao.com" },
   "workers_dev": true,
   "observability": { "enabled": true }
 }

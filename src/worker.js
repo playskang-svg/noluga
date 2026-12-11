@@ -1,10 +1,32 @@
 // 놀러가 Worker: 정적 자산 + 입점 문의(D1) + 이벤트 로그 + 예전 티스토리 주소/장소 슬러그 리다이렉트
 import placeMap from './place-map.json';
+import { EmailMessage } from 'cloudflare:email';
 
 const TISTORY = 'https://noluga.tistory.com';
 const LEGACY = [/^\/\d+\/?$/, /^\/entry\//, /^\/category(\/|$)/, /^\/tag(\/|$)/, /^\/pages?\//, /^\/notice(\/|$)/, /^\/guestbook\/?$/, /^\/m\//, /^\/archive(\/|$)/, /^\/rss\/?$/];
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const clean = (v, n) => String(v ?? '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
+
+// 입점 문의 메일 알림 (Cloudflare Email Routing send_email 바인딩, 받는 주소는 인증된 주소만 가능)
+const b64 = s => { const u = new TextEncoder().encode(String(s)); let bin = ''; for (const x of u) bin += String.fromCharCode(x); return btoa(bin); };
+async function mailNotify(env, subject, text) {
+  if (!env.NOTIFY_EMAIL || !env.NOTIFY_TO) return 'skip';
+  const from = 'noreply@noluga.com';
+  const raw = [
+    `From: =?UTF-8?B?${b64('놀러가 알림')}?= <${from}>`,
+    `To: <${env.NOTIFY_TO}>`,
+    `Subject: =?UTF-8?B?${b64(subject)}?=`,
+    `Message-ID: <${crypto.randomUUID()}@noluga.com>`,
+    `Date: ${new Date().toUTCString()}`,
+    'MIME-Version: 1.0',
+    'Content-Type: text/plain; charset=UTF-8',
+    'Content-Transfer-Encoding: base64',
+    '',
+    b64(text).replace(/.{1,76}/g, '$&\r\n').trim(),
+  ].join('\r\n');
+  await env.NOTIFY_EMAIL.send(new EmailMessage(from, env.NOTIFY_TO, raw));
+  return 'sent';
+}
 
 async function partner(req, env) {
   let d; try { d = await req.json(); } catch { return json({ error: '잘못된 요청이에요.' }, 400); }
@@ -20,8 +42,9 @@ async function partner(req, env) {
   if (recent && recent.n >= 5) return json({ error: '잠시 후 다시 시도해 주세요.' }, 429);
   await env.DB.prepare('INSERT INTO partner_inquiries (business_name, region_name, category_name, contact, inquiry_types, reference_url, message, source_url, ip) VALUES (?,?,?,?,?,?,?,?,?)')
     .bind(row.business_name, row.region_name, row.category_name, row.contact, row.inquiry_types, row.reference_url, row.message, row.source_url, ip).run();
+  const text = `[놀러가 입점 문의] ${row.business_name} (${row.region_name}/${row.category_name})\n연락처: ${row.contact}\n형태: ${JSON.parse(row.inquiry_types).join(', ')}\n참고: ${row.reference_url}\n내용: ${row.message}\n유입: ${row.source_url}`;
+  try { console.log('notify_email', await mailNotify(env, `[놀러가 입점 문의] ${row.business_name} (${row.region_name})`, text)); } catch (e) { console.error('notify_email_fail', String(e && e.message || e)); }
   if (env.NOTIFY_WEBHOOK) {
-    const text = `[놀러가 입점 문의] ${row.business_name} (${row.region_name}/${row.category_name})\n연락처: ${row.contact}\n형태: ${JSON.parse(row.inquiry_types).join(', ')}\n참고: ${row.reference_url}\n내용: ${row.message}\n유입: ${row.source_url}`;
     try { await fetch(env.NOTIFY_WEBHOOK, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text, content: text }) }); } catch {}
   }
   return json({ ok: true });
