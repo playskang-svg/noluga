@@ -1,0 +1,28 @@
+{
+  "regions": [
+    { "slug": "gangneung", "name": "강릉", "province": "강원", "wave": 1, "active": true, "priority": 1,
+      "tagline": "바다, 커피, 솔숲이 한 도시에",
+      "intro": "경포·안목 해변과 커피거리, 오죽헌 같은 역사 명소가 가까이 모여 있어요. 비 오는 날 실내 코스와 주차 편한 곳만 골라 정리했어요.",
+      "lodging_query": "강릉 숙소" },
+    { "slug": "sokcho", "name": "속초", "province": "강원", "wave": 1, "active": true, "priority": 2,
+      "tagline": "설악산과 동해, 항구 먹거리",
+      "intro": "설악산 국립공원과 속초해변, 중앙시장이 차로 20분 안에 모여 있어요. 아이와 가기 좋은 곳, 주차 쉬운 곳 위주로 정리했어요.",
+      "lodging_query": "속초 숙소" },
+    { "slug": "cheonan", "name": "천안", "province": "충남", "wave": 1, "active": true, "priority": 3,
+      "tagline": "KTX 30분, 가까운 주말 나들이",
+      "intro": "독립기념관, 각원사, 신불당 맛집거리까지 KTX·전철로 닿는 근교 여행지예요. 실내 코스와 무료 주차 장소를 따로 모았어요.",
+      "lodging_query": "천안 숙소",
+      "local_site": { "name": "천안 놀러가", "url": "https://cheonan.noluga.com/" } },
+    { "slug": "jeju", "name": "제주", "wave": 2, "active": false },
+    { "slug": "gyeongju", "name": "경주", "wave": 2, "active": false },
+    { "slug": "yeosu", "name": "여수", "wave": 2, "active": false },
+    { "slug": "gapyeong", "name": "가평", "wave": 3, "active": false },
+    { "slug": "yangyang", "name": "양양", "wave": 3, "active": false },
+    { "slug": "gongju", "name": "공주", "wave": 3, "active": false },
+    { "slug": "asan", "name": "아산", "wave": 3, "active": false },
+    { "slug": "jeonju", "name": "전주", "wave": 3, "active": false },
+    { "slug": "busan", "name": "부산", "wave": 4, "active": false },
+    { "slug": "daejeon", "name": "대전", "wave": 4, "active": false },
+    { "slug": "suwon", "name": "수원", "wave": 4, "active": false }
+  ]
+}

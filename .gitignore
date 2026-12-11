@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+data/raw/
+.dev.vars
+*.log
+design/benchmark/*.jpg
+design/benchmark/*.png

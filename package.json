@@ -1,0 +1,12 @@
+{
+  "name": "noluga",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "node scripts/collect-tourapi.mjs && node scripts/fill-details.mjs && node scripts/normalize.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && wrangler dev",
+    "deploy": "node scripts/build.mjs && wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "^4.40.0" }
+}

@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-11",
+ "places": 511,
+ "pages": [
+  {
+   "url": "/gangneung/rainy-day",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/indoor-date",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/kids",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/pet",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/free-parking",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/easy-parking-cafe",
+   "n": 7,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/breakfast",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/food",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/cafe",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/free-admission",
+   "n": 8,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/nature-walk",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/activity",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/night-view",
+   "n": 11,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/shopping",
+   "n": 10,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/stay",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/gangneung/half-day-course",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/rainy-day",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/indoor-date",
+   "n": 10,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/kids",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/pet",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/free-parking",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/easy-parking-cafe",
+   "n": 3,
+   "indexable": false
+  },
+  {
+   "url": "/sokcho/breakfast",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/food",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/cafe",
+   "n": 4,
+   "indexable": false
+  },
+  {
+   "url": "/sokcho/free-admission",
+   "n": 6,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/nature-walk",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/activity",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/night-view",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/shopping",
+   "n": 10,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/stay",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/sokcho/half-day-course",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/rainy-day",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/indoor-date",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/kids",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/pet",
+   "n": 5,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/free-parking",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/easy-parking-cafe",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/breakfast",
+   "n": 14,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/food",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/cafe",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/free-admission",
+   "n": 10,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/nature-walk",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/activity",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/night-view",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/shopping",
+   "n": 10,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/stay",
+   "n": 14,
+   "indexable": true
+  },
+  {
+   "url": "/cheonan/half-day-course",
+   "n": 9,
+   "indexable": true
+  }
+ ]
+}

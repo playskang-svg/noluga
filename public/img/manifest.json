@@ -1,0 +1,275 @@
+[
+ {
+  "file": "hero/home.jpg",
+  "kind": "hero",
+  "source": "monogpt",
+  "prompt_or_url": "Wide panoramic photo capturing a Korean domestic trip mood: emerald East Sea coastline with white sand beach on one side, a modern Korean small city with low buildings, and a sunny cafe terrace with coffee cups in the foreground, collage-like layered composition blended naturally into one photograph. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "바다와 도시, 카페가 어우러진 국내 여행 분위기"
+ },
+ {
+  "file": "hero/gangneung.jpg",
+  "kind": "hero",
+  "source": "gemini",
+  "prompt_or_url": "Wide 16:9 landscape photo of Gangneung, Korea: Anmok coffee street beachfront with small modern cafes facing the sea, Gyeongpo beach with turquoise East Sea waves and soft white sand, pine trees, sunny morning, a few people strolling. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "강릉 안목 커피거리와 경포 바다 풍경"
+ },
+ {
+  "file": "stay/cheonan-shilla-stay.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/7496",
+  "image_url": "https://image.withstatic.com/391/188/124/9ab719cc5d204d9095fedc1239bdf2a7.jpg",
+  "alt": "신라스테이 천안 숙소 사진"
+ },
+ {
+  "file": "situ/rainy-day.jpg",
+  "kind": "situ",
+  "source": "monogpt",
+  "prompt_or_url": "Photo looking through a rain-streaked large window of a quiet Korean museum lobby on a rainy day, soft gray light, a visitor viewing exhibits indoors, cozy calm mood. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "비 오는 날 실내 박물관 창가"
+ },
+ {
+  "file": "hero/sokcho.jpg",
+  "kind": "hero",
+  "source": "gemini",
+  "prompt_or_url": "Wide 16:9 landscape photo of Sokcho, Korea: rugged granite peaks of Seoraksan mountain in the background, the deep blue East Sea and a small fishing harbor with colorful fishing boats in the foreground, clear autumn day. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "설악산과 동해, 속초항 풍경"
+ },
+ {
+  "file": "stay/cheonan-sonobelle.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/68374",
+  "image_url": "https://image.withstatic.com/322/460/345/3db0b652252049188ec594fdf59ad66f.jpg",
+  "alt": "소노벨 천안 EAST동 숙소 사진"
+ },
+ {
+  "file": "hero/cheonan.jpg",
+  "kind": "hero",
+  "source": "gemini",
+  "prompt_or_url": "Wide 16:9 landscape photo of Cheonan, Korea: a modern city park with walking paths and a lake, autumn maple trees in red and orange (like near the Independence Hall of Korea grounds), modern apartment and city skyline glowing with warm city lights at dusk. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "단풍 든 천안 도심 공원과 야경"
+ },
+ {
+  "file": "stay/sokcho-lotte-resort.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/47406",
+  "image_url": "https://image.withstatic.com/389/409/401/1e1fa75536b94f6eadf2ed202baad48e.jpg",
+  "alt": "롯데리조트 속초 숙소 사진"
+ },
+ {
+  "file": "situ/indoor-date.jpg",
+  "kind": "situ",
+  "source": "monogpt",
+  "prompt_or_url": "Photo of a young Korean couple enjoying an indoor date at a bright modern art exhibition hall, looking at large colorful artworks, relaxed and happy, candid moment. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "실내 전시관 데이트"
+ },
+ {
+  "file": "hero/partner.jpg",
+  "kind": "hero",
+  "source": "gemini",
+  "prompt_or_url": "Wide 16:9 photo of a friendly Korean small cafe owner in her 40s smiling behind a wooden cafe counter with an espresso machine, pastries in a glass case, warm cozy lighting, plants, welcoming atmosphere. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "카페 카운터의 소상공인 사장님"
+ },
+ {
+  "file": "stay/sokcho-kasia.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/79662",
+  "image_url": "https://image.withstatic.com/95/40/361/9785b6e360d946409b7524d5ceb591ab.jpg",
+  "alt": "카시아 속초 숙소 사진"
+ },
+ {
+  "file": "og/default.jpg",
+  "kind": "og",
+  "source": "gemini",
+  "prompt_or_url": "Wide brand mood photo for a Korean domestic travel guide: a bright road trip view along the East Sea coast road with ocean, green hills and a small town, cheerful sunny day, plenty of clean sky space. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "동해안 해안도로 여행 분위기"
+ },
+ {
+  "file": "stay/gangneung-skybay.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/49688",
+  "image_url": "https://image.withstatic.com/194/357/461/ccf578228d59481187d11fff79e5af2f.jpg",
+  "alt": "스카이베이호텔 경포 숙소 사진"
+ },
+ {
+  "file": "situ/free-admission.jpg",
+  "kind": "situ",
+  "source": "gemini",
+  "prompt_or_url": "Photo of the wide welcoming entrance plaza of a public museum in a Korean city park, people walking in, trees and blue sky. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "무료 입장 공공 박물관 입구"
+ },
+ {
+  "file": "situ/kids.jpg",
+  "kind": "situ",
+  "source": "monogpt",
+  "prompt_or_url": "Photo of a Korean family with a toddler playing at a bright indoor kids play area inside a children museum, soft colors, joyful candid moment. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "아이와 실내 놀이 공간"
+ },
+ {
+  "file": "situ/nature-walk.jpg",
+  "kind": "situ",
+  "source": "gemini",
+  "prompt_or_url": "Photo of a wooden coastal forest trail along the East Sea in Korea with pine trees and ocean view, a hiker walking, fresh morning light. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "바다 옆 숲 산책로"
+ },
+ {
+  "file": "stay/cheonan-lodge-hotel.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/88807",
+  "image_url": "https://image.withstatic.com/giant/2026/01/05/10/10ee0de48d5240bd867d6c0e3f15cbc4.jpg",
+  "alt": "천안 아산 로지호텔 숙소 사진"
+ },
+ {
+  "file": "situ/kids-chair.jpg",
+  "kind": "situ",
+  "source": "monogpt",
+  "prompt_or_url": "Photo of a clean Korean family restaurant table with a wooden baby high chair beside it, side dishes and a kid-friendly plate, warm bright interior. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "아기 의자가 있는 식당 테이블"
+ },
+ {
+  "file": "situ/activity.jpg",
+  "kind": "situ",
+  "source": "gemini",
+  "prompt_or_url": "Photo of people enjoying a leisure activity in Korea: paddle boarding and kayaking on a calm clear bay with mountains, cheerful summer day. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "카약·패들보드 체험"
+ },
+ {
+  "file": "stay/cheonan-hound-buldang.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/12014",
+  "image_url": "https://image.withstatic.com/457/440/390/6e6d5c1a7a0040e8848a93684b0674bc.jpg",
+  "alt": "광안리 하운드 호텔 숙소 사진"
+ },
+ {
+  "file": "situ/pet.jpg",
+  "kind": "situ",
+  "source": "monogpt",
+  "prompt_or_url": "Photo of a happy small dog (a white Maltese) sitting on a pet-friendly cafe outdoor terrace in Korea next to its owner with coffee, greenery and sunshine. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "반려견과 함께하는 카페 테라스"
+ },
+ {
+  "file": "situ/stay.jpg",
+  "kind": "situ",
+  "source": "gemini",
+  "prompt_or_url": "Photo of a cozy modern hotel room with a large window showing an ocean view in Korea, white bedding, warm wood tones, morning light. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "바다 전망 호텔 객실"
+ },
+ {
+  "file": "situ/free-parking.jpg",
+  "kind": "situ",
+  "source": "monogpt",
+  "prompt_or_url": "Photo of a spacious, uncrowded outdoor parking lot next to a scenic Korean coastal viewpoint with sea and pine trees, a few cars parked, sunny day. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "경치 좋은 곳 근처 넓은 주차장"
+ },
+ {
+  "file": "stay/cheonan-urbant.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/3788",
+  "image_url": "https://image.withstatic.com/451/154/21/1c9d0c67526542568f63384c5d09c15c.jpg",
+  "alt": "유성 스테이어반트 감성호텔 숙소 사진"
+ },
+ {
+  "file": "situ/easy-parking-cafe.jpg",
+  "kind": "situ",
+  "source": "monogpt",
+  "prompt_or_url": "Photo of a large modern Korean roadside bakery cafe building with a wide spacious parking lot in front, cars parked, mountains behind, sunny afternoon. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "주차 편한 대형 베이커리 카페"
+ },
+ {
+  "file": "situ/food.jpg",
+  "kind": "situ",
+  "source": "gemini",
+  "prompt_or_url": "Photo of a local Korean restaurant table with a seafood stew, grilled fish, rice and many side dishes, friendly homey restaurant interior. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "현지 한식당 상차림"
+ },
+ {
+  "file": "stay/sokcho-solbeach-yangyang.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6578",
+  "image_url": "https://image.withstatic.com/177/389/139/88834bfe149a4e19940e0fce6ba78049.jpg",
+  "alt": "쏠비치 양양 리조트 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-jtop.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/5648",
+  "image_url": "https://image.withstatic.com/241/257/5/8e9e30dad18c4f21b1ab0d656cd96b31.jpg",
+  "alt": "천안 제이탑호텔 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-view-hotel.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/51045",
+  "image_url": "https://image.withstatic.com/257/388/497/a548e9c906564c70b10de65115e9458d.jpg",
+  "alt": "천안 뷰 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-nox.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/1052",
+  "image_url": "https://image.withstatic.com/property/2026/03/23/63/63cb83ff615e4b00a7dc02a4eeeeddc8.jpeg",
+  "alt": "천안 녹스호텔 숙소 사진"
+ },
+ {
+  "file": "situ/breakfast.jpg",
+  "kind": "situ",
+  "source": "monogpt",
+  "prompt_or_url": "Photo of a Korean breakfast table early morning by a window: rice, warm soup, grilled fish, small side dishes, soft morning sunlight, steam rising. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "아침 한식 밥상"
+ },
+ {
+  "file": "situ/cafe.jpg",
+  "kind": "situ",
+  "source": "gemini",
+  "prompt_or_url": "Photo of a large airy Korean bakery cafe interior with high ceilings, many breads on wooden display tables, big windows, plants, customers relaxing. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "대형 베이커리 카페 내부"
+ },
+ {
+  "file": "stay/cheonan-hotelium.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/69222",
+  "image_url": "https://image.withstatic.com/360/32/101/1935c19df8424290923d950e02f9c430.jpg",
+  "alt": "천안 호텔리움 숙소 사진"
+ },
+ {
+  "file": "situ/half-day-course.jpg",
+  "kind": "situ",
+  "source": "monogpt",
+  "prompt_or_url": "Photo of people strolling along a pleasant walking route in a Korean old town street with low traditional and modern buildings, afternoon light, sense of a leisurely half-day itinerary. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "반나절 산책 코스"
+ },
+ {
+  "file": "situ/night-view.jpg",
+  "kind": "situ",
+  "source": "gemini",
+  "prompt_or_url": "Photo of a Korean harbor city at night with glowing city lights reflecting on the calm sea, a lit bridge, blue hour. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "항구 도시 야경"
+ },
+ {
+  "file": "stay/cheonan-nu-hotel.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/67001",
+  "image_url": "https://image.withstatic.com/property/2026/09/17/37/37cf9dfdeafb4b4980b506a881238b20.jpg",
+  "alt": "천안 NU HOTEL 숙소 사진"
+ },
+ {
+  "file": "situ/shopping.jpg",
+  "kind": "situ",
+  "source": "gemini",
+  "prompt_or_url": "Photo of a lively Korean traditional market alley with food stalls, fresh produce, seafood and street snacks, shoppers walking, warm lights. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
+  "alt": "전통시장 골목"
+ }
+]
