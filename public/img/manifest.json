@@ -255,5 +255,53 @@
   "source": "gemini",
   "prompt_or_url": "Photo of a lively Korean traditional market alley with food stalls, fresh produce, seafood and street snacks, shoppers walking, warm lights. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
   "alt": "전통시장 골목"
+ },
+ {
+  "file": "stay/gangneung-saint-johns.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/48951",
+  "image_url": "https://image.withstatic.com/295/32/102/6f52bd9340b54ae8bc413e18ec7259e0.png",
+  "alt": "세인트존스 호텔 강릉 숙소 사진"
+ },
+ {
+  "file": "stay/gangneung-shilla-monogram.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/87614",
+  "image_url": "https://image.withstatic.com/property/2025/09/01/c4/c4fe2a50d36b4f67bc0b8783331a2cbf.png",
+  "alt": "신라모노그램 강릉 숙소 사진"
+ },
+ {
+  "file": "stay/gangneung-hotel-juno.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/15",
+  "image_url": "https://image.withstatic.com/87/377/151/2d516a2c5ef2456aaab3f57341b311ac.jpg",
+  "alt": "경포 호텔 주노 숙소 사진"
+ },
+ {
+  "file": "stay/gangneung-labelle.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/80069",
+  "image_url": "https://image.withstatic.com/39/282/461/0e403e933bcf4de69ee4052120ae2ea7.jpg",
+  "alt": "경포대 라벨르 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/sokcho-marinabay.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/81715",
+  "image_url": "https://image.withstatic.com/314/375/322/c743579fa9d54b93bf4cfc9b4be22a34.jpg",
+  "alt": "마리나베이호텔 속초 숙소 사진"
+ },
+ {
+  "file": "stay/sokcho-the-hotel.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/81738",
+  "image_url": "https://image.withstatic.com/124/224/398/da8abfa4fc5445988d6344d20746ab1e.png",
+  "alt": "더 호텔 속초 숙소 사진"
  }
 ]

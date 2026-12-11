@@ -1,15 +1,60 @@
 {
   "_note": "제휴 숙소 사진(public/img/stay) ↔ data/affiliate/3ha-lodging.json 제목 키워드 매칭. 사진 출처는 manifest.json 의 prompt_or_url(여기어때 숙소 페이지)",
-  "stay/cheonan-shilla-stay.jpg": ["신라스테이"],
-  "stay/cheonan-sonobelle.jpg": ["소노벨"],
-  "stay/sokcho-lotte-resort.jpg": ["롯데리조트"],
-  "stay/sokcho-kasia.jpg": ["카시아"],
-  "stay/gangneung-skybay.jpg": ["스카이베이"],
-  "stay/cheonan-lodge-hotel.jpg": ["로지호텔"],
-  "stay/sokcho-solbeach-yangyang.jpg": ["쏠비치"],
-  "stay/cheonan-jtop.jpg": ["제이탑"],
-  "stay/cheonan-view-hotel.jpg": ["뷰 호텔", "뷰호텔"],
-  "stay/cheonan-nox.jpg": ["녹스호텔"],
-  "stay/cheonan-hotelium.jpg": ["호텔리움"],
-  "stay/cheonan-nu-hotel.jpg": ["NU(엔유)", "NU 호텔", "NU HOTEL"]
+  "stay/cheonan-shilla-stay.jpg": [
+    "신라스테이"
+  ],
+  "stay/cheonan-sonobelle.jpg": [
+    "소노벨"
+  ],
+  "stay/sokcho-lotte-resort.jpg": [
+    "롯데리조트"
+  ],
+  "stay/sokcho-kasia.jpg": [
+    "카시아"
+  ],
+  "stay/gangneung-skybay.jpg": [
+    "스카이베이"
+  ],
+  "stay/cheonan-lodge-hotel.jpg": [
+    "로지호텔"
+  ],
+  "stay/sokcho-solbeach-yangyang.jpg": [
+    "쏠비치"
+  ],
+  "stay/cheonan-jtop.jpg": [
+    "제이탑"
+  ],
+  "stay/cheonan-view-hotel.jpg": [
+    "뷰 호텔",
+    "뷰호텔"
+  ],
+  "stay/cheonan-nox.jpg": [
+    "녹스호텔"
+  ],
+  "stay/cheonan-hotelium.jpg": [
+    "호텔리움"
+  ],
+  "stay/cheonan-nu-hotel.jpg": [
+    "NU(엔유)",
+    "NU 호텔",
+    "NU HOTEL"
+  ],
+  "stay/gangneung-saint-johns.jpg": [
+    "세인트존스"
+  ],
+  "stay/gangneung-shilla-monogram.jpg": [
+    "신라모노그램"
+  ],
+  "stay/gangneung-hotel-juno.jpg": [
+    "호텔 주노"
+  ],
+  "stay/gangneung-labelle.jpg": [
+    "라벨르"
+  ],
+  "stay/sokcho-marinabay.jpg": [
+    "마리나베이"
+  ],
+  "stay/sokcho-the-hotel.jpg": [
+    "더 호텔 속초"
+  ]
 }

@@ -250,5 +250,47 @@
   "title": "천안 어반스테이",
   "provider": "yeogi",
   "affiliate_url": "https://3ha.in/r/686503"
+ },
+ {
+  "id": 1060793,
+  "region": "gangneung",
+  "title": "세인트존스 호텔 강릉",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1060793"
+ },
+ {
+  "id": 1060799,
+  "region": "gangneung",
+  "title": "신라모노그램 강릉",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1060799"
+ },
+ {
+  "id": 1060800,
+  "region": "gangneung",
+  "title": "경포 호텔 주노",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1060800"
+ },
+ {
+  "id": 1060801,
+  "region": "gangneung",
+  "title": "경포대 라벨르 호텔",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1060801"
+ },
+ {
+  "id": 1060803,
+  "region": "sokcho",
+  "title": "마리나베이호텔 속초",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1060803"
+ },
+ {
+  "id": 1060805,
+  "region": "sokcho",
+  "title": "더 호텔 속초",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1060805"
  }
 ]
