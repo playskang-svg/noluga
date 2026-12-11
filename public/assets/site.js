@@ -152,3 +152,23 @@
     });
   }
 })();
+
+// 가로 스크롤 캐러셀 화살표(PC)
+(function () {
+  document.querySelectorAll('.hscroll').forEach(function (sc) {
+    if (sc.scrollWidth <= sc.clientWidth + 4) return;
+    var wrap = document.createElement('div'); wrap.className = 'hs-wrap';
+    sc.parentNode.insertBefore(wrap, sc); wrap.appendChild(sc);
+    function mk(dir) {
+      var b = document.createElement('button'); b.type = 'button';
+      b.className = 'hs-btn ' + (dir < 0 ? 'hs-prev' : 'hs-next');
+      b.setAttribute('aria-label', dir < 0 ? '이전' : '다음');
+      b.textContent = dir < 0 ? '‹' : '›';
+      b.addEventListener('click', function () { sc.scrollBy({ left: dir * sc.clientWidth * 0.9, behavior: 'smooth' }); });
+      wrap.appendChild(b); return b;
+    }
+    var p = mk(-1), n = mk(1);
+    function upd() { p.hidden = sc.scrollLeft < 8; n.hidden = sc.scrollLeft + sc.clientWidth >= sc.scrollWidth - 8; }
+    sc.addEventListener('scroll', upd, { passive: true }); upd();
+  });
+})();

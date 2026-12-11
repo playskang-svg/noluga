@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "places": 511,
+ "places": 498,
  "pages": [
   {
    "url": "/gangneung/rainy-day",
@@ -99,7 +99,7 @@
   },
   {
    "url": "/sokcho/pet",
-   "n": 15,
+   "n": 14,
    "indexable": true
   },
   {
@@ -149,8 +149,8 @@
   },
   {
    "url": "/sokcho/shopping",
-   "n": 10,
-   "indexable": true
+   "n": 4,
+   "indexable": false
   },
   {
    "url": "/sokcho/stay",
@@ -175,11 +175,6 @@
   {
    "url": "/cheonan/kids",
    "n": 15,
-   "indexable": true
-  },
-  {
-   "url": "/cheonan/pet",
-   "n": 5,
    "indexable": true
   },
   {
@@ -229,8 +224,8 @@
   },
   {
    "url": "/cheonan/shopping",
-   "n": 10,
-   "indexable": true
+   "n": 3,
+   "indexable": false
   },
   {
    "url": "/cheonan/stay",

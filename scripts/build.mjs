@@ -29,8 +29,10 @@ const EXCLUDE = new Set((exists('config/exclude.json') ? read('config/exclude.js
 const esc = s => String(s ?? '').replace(/\u00a0/g, ' ').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const cut = (s, n) => { s = String(s || ''); return s.length > n ? s.slice(0, n - 1).trim() + '…' : s; };
 const imgOr = (p, fb) => (exists(path.join(OUT, p)) ? '/' + p.replace(/\\/g, '/') : fb);
+const WRITTEN = new Set();
 const write = (url, html) => {
   const p = url === '/' ? path.join(OUT, 'index.html') : path.join(OUT, url.replace(/^\//, '') + '.html');
+  WRITTEN.add(path.resolve(p));
   fs.mkdirSync(path.dirname(p), { recursive: true });
   fs.writeFileSync(p, html);
 };
@@ -42,12 +44,13 @@ const PLACES = {}; const ALL = [];
 for (const r of active) {
   const f = `data/places/${r.slug}.json`; if (!exists(f)) { PLACES[r.slug] = []; continue; }
   const ai = exists(`data/ai/${r.slug}.json`) ? read(`data/ai/${r.slug}.json`) : {};
-  const list = read(f).map(p => ({ ...p, ai: ai[p.external_id] || null, region_name: r.name }))
+  const list = read(f).map(p => ({ ...p, ai: ai[p.external_id] || null, region_name: r.name, region_slug: r.slug }))
     .filter(p => p.images.length && p.name && !EXCLUDE.has(String(p.external_id)) && (!p.address || p.address.includes(r.name)));
   // 같은 이름 중복 제거
   const seen = new Set(); PLACES[r.slug] = list.filter(p => (seen.has(p.name) ? false : seen.add(p.name)));
   ALL.push(...PLACES[r.slug]);
 }
+const tidyVal = v => String(v).replace(/\s*·\s*-\s*/g, ' · ').replace(/^\s*-\s*/, '').replace(/\s{2,}/g, ' ').trim();
 const placeUrl = p => `/place/${p.slug}-${p.short_id}`;
 const TYPE_KO = { attraction: '관광지', culture: '문화시설', leisure: '레포츠', stay: '숙박', shopping: '쇼핑', restaurant: '음식점' };
 const typeKo = p => (p.is_cafe ? '카페' : TYPE_KO[p.type] || '장소');
@@ -55,7 +58,9 @@ const catBy = Object.fromEntries(CATS.map(c => [c.slug, c]));
 const HALF = { slug: 'half-day-course', type: 'SITUATION', name: '반나절 코스', icon: '🗺️', kw: '{city} 반나절 코스 가볼만한곳', subs: ['{city} 당일치기 코스', '{city} 반나절 여행'], lead: '가까운 명소 2곳과 식사·카페 1곳을 묶어 3~4시간 안에 도는 코스로 만들었어요. 이동 거리는 직선거리 기준이에요.', faq: [['{city} 반나절 코스는 차로 다니나요?', '코스 안 장소들은 직선거리 수 km 안에 있어 차로 10~20분이면 이동할 수 있어요.'], ['코스 순서를 바꿔도 되나요?', '네. 식사 시간에 맞춰 식당을 중간에 넣어도 좋아요.']] };
 
 // 상황별 장소 목록(관련도: 정보 완성도 + 이미지 수)
-function score(p) { return (p.ai ? 30 : 0) + Math.min(p.images.length, 5) * 4 + (p.parking_info ? 6 : 0) + (p.opening_hours ? 6 : 0) + (p.overview.length > 150 ? 6 : 0); }
+const FEATURED = exists('config/featured.json') ? read('config/featured.json') : {};
+const fameOf = p => { const l = FEATURED[p.region_slug] || []; const i = l.indexOf(p.name); return i < 0 ? 0 : 100 - i * 3; };
+function score(p) { return fameOf(p) + (p.ai ? 30 : 0) + Math.min(p.images.length, 5) * 4 + (p.parking_info ? 6 : 0) + (p.opening_hours ? 6 : 0) + (p.overview.length > 150 ? 6 : 0); }
 function placesFor(region, slug) {
   return (PLACES[region] || []).filter(p => p.tags.includes(slug)).sort((a, b) => score(b) - score(a));
 }
@@ -325,7 +330,7 @@ ${gallery}
 <nav class="dtabs" aria-label="섹션"><a href="#ov">개요</a><a href="#info">이용 정보</a><a href="#tips">방문 팁</a><a href="#loc">위치</a>${near.length ? '<a href="#near">근처</a>' : ''}</nav>
 <div class="detail-grid"><div class="detail-main">
 <section class="card" id="ov">${ai.one_liner ? `<p class="d-one">${esc(ai.one_liner)}</p>` : ''}<ul class="info-rows">${infoRows.map(([ic, v]) => `<li><i>${ic}</i><span>${v}</span></li>`).join('')}</ul>${pros ? `<h2 class="h-s">이래서 좋아요</h2>${pros}` : ''}</section>
-<section class="card" id="info"><h2>이용 정보</h2><table class="spec">${rows.map(([k, v]) => `<tr><th>${k}</th><td>${k === '홈페이지' ? v : esc(v)}</td></tr>`).join('')}</table><p class="note">정보 기준: 한국관광공사 TourAPI. 현장 사정으로 바뀔 수 있어요.</p></section>
+<section class="card" id="info"><h2>이용 정보</h2><table class="spec">${rows.map(([k, v]) => `<tr><th>${k}</th><td>${k === '홈페이지' ? v : esc(tidyVal(v))}</td></tr>`).join('')}</table><p class="note">정보 기준: 한국관광공사 TourAPI. 현장 사정으로 바뀔 수 있어요.</p></section>
 <section class="card" id="tips"><h2>방문 팁</h2>${tips}</section>
 ${p.overview ? `<section class="card"><h2>${esc(p.name)} 소개</h2><p class="ov">${esc(p.overview)}</p></section>` : ''}
 ${tagPages.length ? `<section class="card"><h2>이 장소가 어울리는 상황</h2><div class="chips">${tagPages.map(x => tagChip(r, x.cat.slug)).join('')}</div></section>` : ''}
@@ -457,6 +462,13 @@ fs.writeFileSync(path.join(OUT, 'search-index.json'), JSON.stringify([
 const urls = [['/', BUILD_DATE], ...active.map(r => [`/${r.slug}`, BUILD_DATE]), ...PAGES.filter(p => p.indexable).map(p => [`/${p.region.slug}/${p.cat.slug}`, BUILD_DATE]), ...ALL.map(p => [placeUrl(p), String(p.modified || '').slice(0, 8).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3') || BUILD_DATE]), ['/partner', BUILD_DATE], ['/about', BUILD_DATE]];
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${SITE}${encodeURI(u)}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+// 오래된 페이지 정리: 지역 폴더와 place 폴더에서 이번에 만들지 않은 html 삭제
+let removed = 0;
+for (const dir of [...active.map(r => path.join(OUT, r.slug)), path.join(OUT, 'place')]) {
+  if (!exists(dir)) continue;
+  for (const f of fs.readdirSync(dir)) { const fp = path.resolve(dir, f); if (f.endsWith('.html') && !WRITTEN.has(fp)) { fs.unlinkSync(fp); removed++; } }
+}
+if (removed) console.log('stale pages removed', removed);
 fs.writeFileSync('data/build-report.json', JSON.stringify({ date: BUILD_DATE, places: ALL.length, pages: PAGES.map(p => ({ url: `/${p.region.slug}/${p.cat.slug}`, n: p.places.length, indexable: p.indexable })) }, null, 1));
 console.log('places', ALL.length, 'pages', PAGES.length, 'indexable', PAGES.filter(p => p.indexable).length, 'sitemap', urls.length);
 for (const r of active) console.log(r.slug, pagesOf(r.slug).map(p => `${p.cat.slug}:${p.places.length}`).join(' '));

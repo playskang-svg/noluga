@@ -55,6 +55,9 @@ export default {
     // 장소 상호·슬러그가 바뀌어도 short_id 로 찾아 이동
     const m = p.match(/^\/place\/.*-([0-9a-z]{6})$/);
     if (m && placeMap[m[1]] && placeMap[m[1]] !== p) return Response.redirect(url.origin + placeMap[m[1]], 301);
+    // 없어진 상황 페이지(/지역/상황)는 지역 허브로 이동
+    const rg = p.match(/^\/([a-z]+)\/[a-z0-9-]+$/);
+    if (rg && rg[1] !== 'place') { const hub = await env.ASSETS.fetch(new Request(url.origin + '/' + rg[1])); if (hub.status === 200) return Response.redirect(url.origin + '/' + rg[1], 301); }
     const nf = await env.ASSETS.fetch(new Request(url.origin + '/404'));
     return new Response(nf.body, { status: 404, headers: nf.headers });
   },
