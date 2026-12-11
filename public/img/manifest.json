@@ -139,14 +139,6 @@
   "alt": "카약·패들보드 체험"
  },
  {
-  "file": "stay/cheonan-hound-buldang.jpg",
-  "kind": "stay",
-  "source": "yeogi",
-  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/12014",
-  "image_url": "https://image.withstatic.com/457/440/390/6e6d5c1a7a0040e8848a93684b0674bc.jpg",
-  "alt": "광안리 하운드 호텔 숙소 사진"
- },
- {
   "file": "situ/pet.jpg",
   "kind": "situ",
   "source": "monogpt",
@@ -166,14 +158,6 @@
   "source": "monogpt",
   "prompt_or_url": "Photo of a spacious, uncrowded outdoor parking lot next to a scenic Korean coastal viewpoint with sea and pine trees, a few cars parked, sunny day. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
   "alt": "경치 좋은 곳 근처 넓은 주차장"
- },
- {
-  "file": "stay/cheonan-urbant.jpg",
-  "kind": "stay",
-  "source": "yeogi",
-  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/3788",
-  "image_url": "https://image.withstatic.com/451/154/21/1c9d0c67526542568f63384c5d09c15c.jpg",
-  "alt": "유성 스테이어반트 감성호텔 숙소 사진"
  },
  {
   "file": "situ/easy-parking-cafe.jpg",

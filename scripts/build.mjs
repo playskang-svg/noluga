@@ -15,6 +15,12 @@ const REL = exists('config/related-links.json') ? read('config/related-links.jso
 const LODGING = exists('data/affiliate/3ha-lodging.json') ? read('data/affiliate/3ha-lodging.json') : [];
 const IMG_MANIFEST = exists('public/img/manifest.json') ? read('public/img/manifest.json') : [];
 const MIN_INDEX = 5;
+// 분석 도구: 티스토리 시절 noluga.com 에 쓰던 GA4·Clarity 속성을 그대로 이어 씁니다(dashboard/data/*-ids-tistory.json)
+const GA4_ID = 'G-7D52B9T8N0';
+const CLARITY_ID = 'zcb57vwxol';
+// 검색엔진 소유확인 태그(티스토리 스킨에 있던 값 그대로): 구글 서치콘솔·네이버 서치어드바이저·빙, 애드센스 계정
+const VERIFY = '<meta name="google-site-verification" content="anmxm8zNdfuFuegpE1ROSffkKu05F-dv56Xlw6hpqQ8"><meta name="naver-site-verification" content="a5288b0ca88589f16be54d8f46568b171b6d7a38"><meta name="msvalidate.01" content="86415BFFA0E8468FBD1D2BF2EEAB94C2"><meta name="google-adsense-account" content="ca-pub-4030620718116834">';
+const ANALYTICS = VERIFY + `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA4_ID}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA4_ID}');</script><script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","${CLARITY_ID}");</script>`;
 // 원본 데이터끼리 모순이 있어 공개하지 않는 장소(external_id). 사유는 config/exclude.json 참고
 const EXCLUDE = new Set((exists('config/exclude.json') ? read('config/exclude.json').ids : []).map(x => String(x.id || x)));
 
@@ -138,6 +144,7 @@ ${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robot
 <meta property="og:type" content="website"><meta property="og:site_name" content="놀러가"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${canonical}"><meta property="og:image" content="${esc(ogImg)}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="/assets/site.css?v=${CSS_VER}">
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('')}
+${ANALYTICS}
 </head><body class="${bodyClass}${mbar ? ' has-mbar' : ''}" data-region="${esc(regionSlug)}" data-cat="${esc(catSlug)}" data-place="${esc(placeId)}">
 <header class="hd"><div class="wrap hd-in"><a class="logo" href="/" aria-label="놀러가 홈"><span class="logo-mark">놀</span><span class="logo-t">놀러가</span></a>
 <form class="hsearch" role="search" onsubmit="return false"><label class="sr" for="hq">검색</label><input id="hq" type="search" placeholder="지역, 상황, 장소명으로 찾기" autocomplete="off"><div class="hs-pop" hidden></div></form>
