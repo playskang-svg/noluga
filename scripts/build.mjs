@@ -270,7 +270,7 @@ for (const pg of PAGES) {
 <div class="sumbox">${esc(summary)}. 휴무와 운영시간은 바뀔 수 있으니 출발 전에 한 번 더 확인하세요.</div>
 <div class="lp-grid"><div class="lp-main">
 ${courses ? '' : `<div class="fbar" id="fbar"><div class="chips-f"><button type="button" class="on" data-f="">전체</button>${featsHere.map(k => `<button type="button" data-f="${k}">${FEAT_LABEL[k]} <em>${cnt(k)}</em></button>`).join('')}</div>
-<div class="sortbar"><span class="cnt"><b id="fcount">${n}</b>곳</span><div class="sorts"><button type="button" class="on" data-sort="rec">추천순</button><button type="button" data-sort="near">가까운순</button><button type="button" data-sort="name">이름순</button></div><details class="sortinfo"><summary>정렬 기준 ⓘ</summary><p>추천순은 공공데이터 항목(운영시간·주차·사진·소개)이 얼마나 채워졌는지와 상황 적합도로 정해요. 광고·제휴 여부는 순서에 반영하지 않아요. 가까운순은 브라우저 위치 권한이 필요해요.</p></details></div></div>`}
+<div class="sortbar"><span class="cnt"><b id="fcount">${n}</b>곳</span><div class="sorts"><button type="button" class="on" data-sort="rec">추천순</button><button type="button" data-sort="near">가까운순</button><button type="button" data-sort="name">이름순</button></div><details class="sortinfo"><summary>정렬 기준 ⓘ</summary><p>추천순은 지역 대표 명소를 먼저 두고, 나머지는 공공데이터 항목(운영시간·주차·사진·소개)이 얼마나 채워졌는지와 상황 적합도로 정해요. 광고·제휴 여부는 순서에 반영하지 않아요. 가까운순은 브라우저 위치 권한이 필요해요.</p></details></div></div>`}
 ${table}
 <section class="sec"><h2 class="sr">${esc(kw)} ${n}곳 목록</h2><div class="plist" id="plist">${listHtml}</div></section>
 ${relatedPosts(r.slug, c.slug)}
@@ -381,7 +381,7 @@ for (const r of active) {
 <div class="wrap">
 <p class="stat">장소 ${total}곳 · 상황 가이드 ${pgs.length}개 · 최근 업데이트 ${BUILD_DATE}</p>
 <section class="sec" id="situ">${secHd(`${esc(r.name)} 상황별 바로가기`)}<div class="situ-tiles">${pgs.map(x => `<a href="/${r.slug}/${x.cat.slug}"><i>${x.cat.icon}</i><span><strong>${esc(x.cat.name)}</strong><small>${x.places.length}곳</small></span></a>`).join('')}</div></section>
-${top3.length ? `<section class="sec" id="top">${secHd(`${esc(r.name)} 대표 명소 TOP 3`)}<div class="grid3">${top3.map((p, i) => pcCard(p, { rank: i + 1, square: true })).join('')}</div><p class="note">순위는 공공데이터 정보 충실도 기준이에요. 광고와 무관해요.</p></section>` : ''}
+${top3.length ? `<section class="sec" id="top">${secHd(`${esc(r.name)} 대표 명소 TOP 3`)}<div class="grid3">${top3.map((p, i) => pcCard(p, { rank: i + 1, square: true })).join('')}</div><p class="note">지역 대표 명소 중 공공데이터 정보가 충실한 곳 순이에요. 광고와 무관해요.</p></section>` : ''}
 ${featured.map((pg, k) => `<section class="sec">${secHd(`${pg.cat.icon} ${esc(fill(pg.cat.kw, r))}`, `/${r.slug}/${pg.cat.slug}`, `전체 ${pg.places.length}곳 보기`)}<div class="hscroll">${pg.places.slice(0, 8).map(p => pcCard(p, { square: true })).join('')}</div></section>${k === 1 ? lodgingRow(r, 'hub_lodging', 4, 'stay') : ''}`).join('')}
 ${featured.length < 2 ? lodgingRow(r, 'hub_lodging', 4, 'stay') : ''}
 ${sights.length ? `<section class="sec" id="sights">${secHd(`${esc(r.name)} 볼거리`)}<div class="grid4">${sights.map(p => pcCard(p)).join('')}</div></section>` : ''}
