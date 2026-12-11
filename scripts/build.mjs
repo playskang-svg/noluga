@@ -1,3 +1,4 @@
+import crypto from 'crypto';
 // 놀러가(noluga.com) 정적 사이트 빌더: node scripts/build.mjs
 // 입력: config/*.json, data/places/*.json, data/ai/*.json, data/affiliate/*.json
 // 출력: public/ (Cloudflare Worker Assets), src/place-map.json (예전 슬러그 리다이렉트용)
@@ -109,6 +110,8 @@ function lodgingFor(region, n = 2, near = '') {
   const picked = uniq.slice(0, n).map(l => ({ ...l, img: img(l) }));
   return { picked, generic };
 }
+// 세시간전 규정: 제휴 링크가 있는 페이지는 본문 최상단에 정해진 문구를 본문과 다른 글씨로 고지(하단·중간 고지만으로는 위반)
+const AFF_TOP = '<div class="aff-top" role="note"><div class="wrap">세시간전 크리에이터 활동을 통해 수익이 발생하는 링크가 포함되어 있습니다. 해당 링크를 통해 상품을 구매할 경우 수수료가 지급됩니다.</div></div>';
 const DISCLOSURE = '이 영역의 예약 링크는 제휴 링크로, 예약 시 놀러가가 수수료를 받을 수 있어요. 이용자가 내는 금액은 같아요.';
 function affLink(url, pos, extra = {}) {
   const data = Object.entries({ pos, ...extra }).map(([k, v]) => `data-${k}="${esc(v)}"`).join(' ');
@@ -145,7 +148,7 @@ function matchStayFor(p, r) { return p.type === 'stay' ? LODGING.find(l => l.reg
 const pageOf = (rs, cs) => PAGES.find(p => p.region.slug === rs && p.cat.slug === cs);
 
 // ---------- 공통 레이아웃 ----------
-const CSS_VER = Date.now().toString(36);
+const CSS_VER = crypto.createHash('md5').update(fs.readFileSync('public/assets/site.css')).update(fs.readFileSync('public/assets/site.js')).digest('hex').slice(0, 8);
 function layout({ title, desc, canonical, body, jsonld = [], noindex = false, og = '/img/og/default.jpg', crumbs = null, back = null, regionSlug = '', catSlug = '', placeId = '', mbar = '', bodyClass = '' }) {
   const ogImg = og.startsWith('http') ? og : SITE + og;
   const reg = active.find(r => r.slug === regionSlug);
@@ -161,7 +164,7 @@ ${ANALYTICS}
 <header class="hd"><div class="wrap hd-in"><a class="logo" href="/" aria-label="놀러가 홈"><span class="logo-mark">놀</span><span class="logo-t">놀러가</span></a>
 <form class="hsearch" role="search" onsubmit="return false"><label class="sr" for="hq">검색</label><input id="hq" type="search" placeholder="지역, 상황, 장소명으로 찾기" autocomplete="off"><div class="hs-pop" hidden></div></form>
 <nav class="gnb" aria-label="지역">${active.map(r => `<a href="/${r.slug}"${r.slug === regionSlug ? ' aria-current="page"' : ''}>${r.name}</a>`).join('')}<a href="https://japan.noluga.com/">일본</a></nav>
-<a class="hd-cta" href="/partner">입점·광고 문의</a></div>${tabbar}</header>
+<a class="hd-cta" href="/partner">입점·광고 문의</a></div>${tabbar}</header>${body.includes('3ha.in') ? AFF_TOP : ''}
 ${crumbs ? `<nav class="crumbs wrap" aria-label="경로">${crumbs.map((c, i) => i < crumbs.length - 1 ? `<a href="${c[1]}">${esc(c[0])}</a><span>›</span>` : `<span aria-current="page">${esc(c[0])}</span>`).join('')}${back ? `<a class="back" href="${back[1]}">‹ ${esc(back[0])}</a>` : ''}</nav>` : ''}
 <main>${body}</main>
 <footer class="ft"><div class="wrap ft-in">
@@ -445,7 +448,7 @@ ${faqBlock(pfaq)}<p class="muted center">더 궁금한 점은 contact@noluga.com
   write(url, layout({ title: '입점·광고 문의 | 놀러가', desc: '놀러가 입점·광고 문의. 상황별 목록 추천 노출, 상세 사진·소개 공식 등록, 할인·예약 링크 연동을 신청하세요.', canonical: url, body, crumbs: [['홈', '/'], ['입점·광고 문의', url]], mbar, bodyClass: 'pg-partner', jsonld: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: pfaq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] }));
 }
 simple('/about', '놀러가 소개', '놀러가 소개', `<p>놀러가는 "비 올 때 어디 가지?", "아기의자 있는 식당 있나?"처럼 여행 중 실제로 막히는 조건을 기준으로 장소를 골라 주는 국내 여행 가이드예요.</p><h2>정보는 이렇게 모아요</h2><p>장소 기본 정보(주소·운영시간·휴무·주차)와 사진은 한국관광공사 TourAPI 공개 데이터를 쓰고, 장점·주의점·주차 팁은 이 공개 정보를 바탕으로 정리해요. 직접 다녀오지 않은 곳을 다녀온 것처럼 쓰지 않아요.</p><h2>정보 충실도란?</h2><p>목록과 상세에 보이는 "정보 충실도"는 운영시간·주차·사진·소개 같은 공공데이터 항목이 얼마나 채워졌는지 보여 주는 놀러가 자체 지수예요. 맛이나 만족도 평점이 아니에요.</p><h2>지역 확장</h2><p>강릉·속초·천안을 시작으로 제주·경주·여수, 이어서 가평·양양·공주·아산·전주로 넓혀 갈 예정이에요.</p><h2>함께 운영하는 사이트</h2><ul><li><a href="https://cheonan.noluga.com/">천안 놀러가</a>: 천안 동네별 맛집·숙소·가볼만한곳</li><li><a href="https://japan.noluga.com/">일본 여행 놀러가</a>: 일본 도시별 여행 준비</li></ul><p>문의: contact@noluga.com</p>`, '놀러가는 상황별 국내 여행지 가이드예요. 정보 수집 원칙과 운영 사이트를 소개해요.');
-simple('/affiliate-policy', '제휴·광고 정책', '제휴·광고 정책', `<p>놀러가의 일부 예약 버튼과 숙소 카드는 제휴 링크예요. 이용자가 이 링크로 예약하면 놀러가가 판매처로부터 수수료를 받을 수 있지만, 이용자가 내는 금액은 같아요.</p><p>제휴 영역에는 '제휴' 표시와 안내 문구를 함께 붙여요. 유료 입점 업체는 '추천' 또는 '광고' 표시를 붙이고, 목록 순서와 장점·주의점 정리는 광고 여부와 관계없이 같은 기준으로 써요.</p>`, '놀러가의 제휴 링크와 유료 입점 표시 원칙이에요.');
+simple('/affiliate-policy', '제휴·광고 정책', '제휴·광고 정책', `<p>숙소 예약 버튼과 숙소 카드의 링크는 세시간전 크리에이터 활동을 통해 제공돼요. 이 링크로 예약하면 세시간전에서 놀러가에 수수료가 지급돼요.</p><p>놀러가의 일부 예약 버튼과 숙소 카드는 제휴 링크예요. 이용자가 이 링크로 예약하면 놀러가가 판매처로부터 수수료를 받을 수 있지만, 이용자가 내는 금액은 같아요.</p><p>제휴 영역에는 '제휴' 표시와 안내 문구를 함께 붙여요. 유료 입점 업체는 '추천' 또는 '광고' 표시를 붙이고, 목록 순서와 장점·주의점 정리는 광고 여부와 관계없이 같은 기준으로 써요.</p>`, '놀러가의 제휴 링크와 유료 입점 표시 원칙이에요.');
 simple('/privacy', '개인정보처리방침', '개인정보처리방침', `<p>놀러가(noluga.com)는 입점·광고 문의 처리에 필요한 최소한의 정보만 받아요.</p><h2>수집 항목과 목적</h2><p>업체명, 지역·업종, 연락처, 참고 URL, 문의 내용. 입점·광고 상담 회신에만 써요.</p><h2>보관 기간</h2><p>상담 종료 후 1년 보관 뒤 지워요. 법령상 보관 의무가 있으면 그 기간을 따라요.</p><h2>쿠키와 분석 도구</h2><p>방문 통계와 제휴 링크 클릭 집계를 위해 쿠키 또는 비슷한 기술을 쓸 수 있어요. 저장 버튼으로 고른 장소는 이 기기 브라우저에만 저장돼요.</p><h2>문의</h2><p>contact@noluga.com</p>`, '놀러가 개인정보처리방침.');
 
 // 404

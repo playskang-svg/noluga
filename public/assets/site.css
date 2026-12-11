@@ -371,3 +371,5 @@ main [id]{scroll-margin-top:170px}
 .hs-prev{left:-16px}.hs-next{right:-16px}
 @media (hover:none),(max-width:768px){.hs-btn{display:none}.hscroll{scrollbar-width:none}}
 @media (max-width:768px){.gallery{scrollbar-width:none}.gallery::-webkit-scrollbar{display:none}}
+.aff-top{background:#FFF4E0;border-bottom:1px solid #F3D6A4}.aff-top .wrap{padding:9px 20px;font-size:14px;font-weight:700;color:#6B4400;line-height:1.5}
+@media (max-width:768px){.aff-top .wrap{font-size:13px;padding:8px 16px}}
