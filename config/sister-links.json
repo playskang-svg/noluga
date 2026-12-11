@@ -1,0 +1,49 @@
+{
+  "_note": "자매 사이트(핀다여행쿠폰 trip.pinda.kr) 본문 문맥 링크. 페이지당 1~2개, 사이트 전체 공통 위치(헤더·푸터)에는 넣지 않는다. 제휴 링크가 아니므로 nofollow 없이 일반 링크. 문장 안 {a} 자리에 a 텍스트로 링크가 들어간다. 대상 주소는 2026-12-11 200 응답 확인.",
+  "gangneung": {
+    "_hub": [
+      {"text": "숙소를 정했다면 객실 할인 쿠폰과 호텔별 조건은 {a}에 따로 모아 두었어요.", "a": "핀다여행쿠폰의 강릉 숙소 할인 모음", "href": "https://trip.pinda.kr/destinations/gangneung"}
+    ],
+    "stay": [
+      {"text": "해돋이를 객실에서 보려면 경포, 주문진, 정동진 중 어디서 묵을지부터 정하는 게 빨라요. 지역마다 장단점은 {a}에 정리돼 있어요.", "a": "강릉 숙소 지역별 고르는 법", "href": "https://trip.pinda.kr/posts/gangneung-stay-area-sunrise"},
+      {"text": "예약 전에는 {a}에서 지금 받을 수 있는 쿠폰이 있는지 한 번 보세요.", "a": "강릉 호텔 할인 쿠폰 모음", "href": "https://trip.pinda.kr/destinations/gangneung"}
+    ],
+    "food": [
+      {"text": "초당, 중앙시장, 주문진처럼 동네마다 잘하는 메뉴가 달라요. 동선에 맞춰 고르려면 {a}을 같이 보세요.", "a": "강릉 맛집을 지역별로 나눠 본 글", "href": "https://trip.pinda.kr/posts/gangneung-food-by-area"}
+    ],
+    "half-day-course": [
+      {"text": "부모님과 함께라 많이 걷기 어렵다면 {a}도 참고할 만해요.", "a": "겨울 강릉 덜 걷는 1박 2일 코스", "href": "https://trip.pinda.kr/posts/gangneung-winter-places-parents"}
+    ]
+  },
+  "sokcho": {
+    "_hub": [
+      {"text": "숙소 할인 쿠폰과 호텔별 조건은 {a}에서 따로 확인할 수 있어요.", "a": "핀다여행쿠폰 속초 숙소 할인 모음", "href": "https://trip.pinda.kr/destinations/sokcho"}
+    ],
+    "stay": [
+      {"text": "객실에서 일출을 보고 싶다면 바다 방향과 층수를 먼저 따져야 해요. {a}에 예약 전에 볼 점을 정리해 두었어요.", "a": "속초 해돋이 객실 고르는 법", "href": "https://trip.pinda.kr/posts/sokcho-stay-sunrise-room"},
+      {"text": "날짜를 정했다면 {a}에서 쓸 수 있는 쿠폰이 있는지도 보세요.", "a": "속초 호텔 할인 모음", "href": "https://trip.pinda.kr/destinations/sokcho"}
+    ],
+    "food": [
+      {"text": "겨울 대게를 먹을 계획이라면 시장에서 사서 먹는 방법과 식당 이용의 차이를 {a}에서 비교해 보세요.", "a": "속초 대게 맛집 고르는 법", "href": "https://trip.pinda.kr/posts/sokcho-snow-crab-guide"}
+    ],
+    "rainy-day": [
+      {"text": "겨울에 눈이 오면 일정 자체를 바꿔야 할 때도 있어요. 옷차림과 대체 일정은 {a}에 따로 정리돼 있어요.", "a": "속초 1월 날씨와 눈 올 때 일정 바꾸는 법", "href": "https://trip.pinda.kr/posts/sokcho-january-weather-outfit"}
+    ],
+    "half-day-course": [
+      {"text": "2박 3일로 넉넉히 머문다면 케이블카 날과 실내 위주 날을 나눈 {a}도 함께 보세요.", "a": "겨울 속초 2박 3일 코스", "href": "https://trip.pinda.kr/posts/sokcho-winter-places-2n3d"}
+    ]
+  },
+  "cheonan": {
+    "_hub": [
+      {"text": "하룻밤 묵어 간다면 {a}에서 호텔별 할인 쿠폰을 먼저 확인해 보세요.", "a": "천안 숙소 할인 모음", "href": "https://trip.pinda.kr/destinations/cheonan"}
+    ],
+    "stay": [
+      {"text": "예약 전에 {a}에서 받을 수 있는 쿠폰이 있는지 한 번 보세요.", "a": "핀다여행쿠폰의 천안 호텔 할인 정리", "href": "https://trip.pinda.kr/destinations/cheonan"}
+    ]
+  },
+  "place": {
+    "sz50rt": [
+      {"text": "수영장 운영 방식과 객실 전망을 자세히 따져 본 글은 {a}에 있어요.", "a": "스카이베이호텔 경포 수영장·객실 리뷰", "href": "https://trip.pinda.kr/posts/skybay-gyeongpo-review"}
+    ]
+  }
+}

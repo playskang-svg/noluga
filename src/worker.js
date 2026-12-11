@@ -74,7 +74,16 @@ export default {
     // 끝 슬래시 정리(/cheonan/ → /cheonan)
     if (p.length > 1 && p.endsWith('/')) { url.pathname = p.replace(/\/+$/, ''); return Response.redirect(url.toString(), 301); }
     const res = await env.ASSETS.fetch(req);
-    if (res.status !== 404) return res;
+    if (res.status !== 404) {
+      // RSS·검색 색인: 형식 헤더와 1시간 캐시(/assets/*, /img/* 는 Worker 를 거치지 않고 public/_headers 를 따름)
+      if (p === '/feed.xml' || p === '/search-index.json') {
+        const h = new Headers(res.headers);
+        if (p === '/feed.xml') h.set('content-type', 'application/rss+xml; charset=utf-8');
+        h.set('cache-control', 'public, max-age=3600');
+        return new Response(res.body, { status: res.status, headers: h });
+      }
+      return res;
+    }
     // 장소 상호·슬러그가 바뀌어도 short_id 로 찾아 이동
     const m = p.match(/^\/place\/.*-([0-9a-z]{6})$/);
     if (m && placeMap[m[1]] && placeMap[m[1]] !== p) return Response.redirect(url.origin + placeMap[m[1]], 301);

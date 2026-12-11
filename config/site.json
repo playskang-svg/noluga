@@ -1,0 +1,5 @@
+{
+  "_note": "카카오맵 JavaScript 키(공개용). 카카오디벨로퍼스 앱 '놀러가'(ID 1690450, cosmos0302@kakao.com). JavaScript SDK 도메인: noluga.com, www.noluga.com, localhost:8787, 127.0.0.1:8787. 이 앱이 계정의 카카오맵 일간 무료 쿼터를 받음(다른 사이트도 도메인만 추가해 같은 키 사용 가능).",
+  "kakao_app_id": 1690450,
+  "kakao_js_key": "8c84d71f5087d29e9739145e1663ba31"
+}

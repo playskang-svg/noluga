@@ -176,3 +176,104 @@
     sc.addEventListener('scroll', upd, { passive: true }); upd();
   });
 })();
+
+// 가로 스크롤 안쪽 지연 이미지: 스크롤 영역이 화면 근처에 오면, 그 안에서 보이는(또는 곧 보일) 사진만 불러옴
+(function () {
+  var list = document.querySelectorAll('img[data-src]');
+  if (!list.length) return;
+  function show(img) { if (!img.dataset.src) return; if (img.dataset.srcset) { img.srcset = img.dataset.srcset; img.removeAttribute('data-srcset'); } img.src = img.dataset.src; img.removeAttribute('data-src'); }
+  if (!('IntersectionObserver' in window)) { list.forEach(show); return; }
+  var outer = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      outer.unobserve(e.target);
+      var sc = e.target;
+      var inner = new IntersectionObserver(function (xs) { xs.forEach(function (x) { if (x.isIntersecting) { show(x.target); inner.unobserve(x.target); } }); }, { root: sc, rootMargin: '0px 60% 0px 60%' });
+      sc.querySelectorAll('img[data-src]').forEach(function (i) { inner.observe(i); });
+    });
+  }, { rootMargin: '400px 0px' });
+  var seen = [];
+  list.forEach(function (img) { var sc = img.closest('.hscroll'); if (!sc) { show(img); return; } if (seen.indexOf(sc) < 0) { seen.push(sc); outer.observe(sc); } });
+})();
+
+// 카카오맵: 지도 영역이 화면 근처에 오거나 '지도 펼치기'를 누를 때만 SDK 를 불러옴
+// data-pts: [위도, 경도, 이름, 링크, 번호, 그룹] 목록. list=목록 번호 핀(#p-id 로 이동), course=코스별 선, detail=이 장소+근처 번호, hub=명소/맛집 점
+(function () {
+  var boxes = document.querySelectorAll('[data-kmap]');
+  if (!boxes.length) return;
+  var key = document.body.getAttribute('data-kakao') || '';
+  var coarse = window.matchMedia && window.matchMedia('(pointer:coarse)').matches;
+  var COLORS = ['#0E7C66', '#2563EB', '#7C3AED'];
+  var sdk = null;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function load() {
+    if (sdk) return sdk;
+    sdk = new Promise(function (ok, no) {
+      if (!key) { no(new Error('no key')); return; }
+      var s = document.createElement('script');
+      s.src = 'https://dapi.kakao.com/v2/maps/sdk.js?appkey=' + encodeURIComponent(key) + '&autoload=false';
+      s.async = true;
+      s.onload = function () { try { window.kakao.maps.load(ok); } catch (e) { no(e); } };
+      s.onerror = function () { no(new Error('sdk')); };
+      document.head.appendChild(s);
+    });
+    return sdk;
+  }
+  function fail(box) {
+    var c = box.querySelector('.kmap-canvas');
+    if (c && !c.getAttribute('data-done')) c.innerHTML = '<p class="kmap-fail">지도를 불러오지 못했어요. 아래 지도 앱 버튼으로 위치를 확인해 주세요.</p>';
+    var on = box.querySelector('.kmap-on'); if (on) on.hidden = true;
+  }
+  function hidden(box) { var b = box.querySelector('.kmap-body') || box; return b.offsetParent === null && getComputedStyle(b).display === 'none'; }
+  function draw(box) {
+    if (box.getAttribute('data-ready')) { if (box._map) { box._map.relayout(); if (box._fit) box._fit(); } return; }
+    if (hidden(box)) return;
+    box.setAttribute('data-ready', '1');
+    var el = box.querySelector('.kmap-canvas');
+    var pts = []; try { pts = JSON.parse(box.getAttribute('data-pts') || '[]'); } catch (e) {}
+    if (!el || !pts.length) return;
+    var mode = box.getAttribute('data-kmap');
+    load().then(function () {
+      var K = window.kakao.maps; el.setAttribute('data-done', '1');
+      var map = new K.Map(el, { center: new K.LatLng(pts[0][0], pts[0][1]), level: 5, draggable: !coarse, scrollwheel: false });
+      map.addControl(new K.ZoomControl(), K.ControlPosition.RIGHT);
+      var bounds = new K.LatLngBounds(), lines = {};
+      pts.forEach(function (p, i) {
+        var pos = new K.LatLng(p[0], p[1]); bounds.extend(pos);
+        var main = mode === 'detail' && i === 0;
+        var a = document.createElement(p[3] ? 'a' : 'span');
+        if (p[3]) a.href = p[3];
+        a.title = p[2];
+        a.className = 'kpin' + (main ? ' main' : '') + (mode === 'hub' ? ' dot g' + (p[5] || 0) : '') + (mode === 'course' ? ' c' + (p[5] || 0) : '');
+        a.innerHTML = main ? esc(p[2]) : mode === 'hub' ? '<b>' + esc(p[2]) + '</b>' : esc(p[4] || '');
+        a.setAttribute('aria-label', (p[4] ? p[4] + '. ' : '') + p[2]);
+        if (p[3] && p[3].charAt(0) === '#') a.addEventListener('click', function (e) {
+          var t = document.querySelector(p[3]); if (!t) return;
+          e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          t.classList.add('flash'); setTimeout(function () { t.classList.remove('flash'); }, 1800);
+        });
+        new K.CustomOverlay({ position: pos, content: a, yAnchor: 0.5, xAnchor: 0.5, zIndex: main ? 4 : 3 }).setMap(map);
+        if (mode === 'course') { var g = p[5] || 0; (lines[g] = lines[g] || []).push(pos); }
+      });
+      Object.keys(lines).forEach(function (g) { new K.Polyline({ map: map, path: lines[g], strokeWeight: 3, strokeColor: COLORS[g % COLORS.length], strokeOpacity: 0.85, strokeStyle: 'shortdash' }); });
+      box._fit = function () { if (pts.length > 1) map.setBounds(bounds, 36, 36, 36, 36); else { map.setLevel(4); map.setCenter(new K.LatLng(pts[0][0], pts[0][1])); } };
+      box._fit(); box._map = map;
+      var on = box.querySelector('.kmap-on');
+      if (on) {
+        if (!coarse) on.hidden = true;
+        on.addEventListener('click', function () { var v = on.getAttribute('aria-pressed') !== 'true'; on.setAttribute('aria-pressed', String(v)); on.textContent = v ? '지도 고정' : '지도 움직이기'; map.setDraggable(v); map.setZoomable(v); });
+      }
+    }).catch(function () { fail(box); });
+  }
+  boxes.forEach(function (box) {
+    var bt = box.querySelector('.kmap-open');
+    if (bt) bt.addEventListener('click', function () {
+      var open = !box.classList.contains('open'); box.classList.toggle('open', open);
+      bt.setAttribute('aria-expanded', String(open)); bt.textContent = open ? '지도 접기' : '지도 펼치기';
+      if (open) draw(box);
+    });
+  });
+  if (!('IntersectionObserver' in window)) { boxes.forEach(draw); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !hidden(e.target)) { io.unobserve(e.target); draw(e.target); } }); }, { rootMargin: '300px 0px' });
+  boxes.forEach(function (b) { io.observe(b); });
+})();

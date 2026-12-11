@@ -17,11 +17,11 @@
   "homepage": "https://www.sokcho.go.kr/ct/tour",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
-  "reservation": "",
+  "reservation": "예약 없음",
   "pet": "",
   "menu": "",
   "menu_more": "",
@@ -49,7 +49,25 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261204103305"
+  "modified": "20261204103305",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "예약 안내",
+    "없음"
+   ],
+   [
+    "한국어 안내 서비스",
+    "있음"
+   ],
+   [
+    "외국어 안내 서비스",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -69,7 +87,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "있음",
   "stroller": "",
   "kids_facility": false,
@@ -99,7 +117,17 @@
   ],
   "image_license": "Type3",
   "tags": [],
-  "modified": "20261203184404"
+  "modified": "20261203184404",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -119,7 +147,7 @@
   "homepage": "http://sokcho-port.co.kr",
   "opening_hours": "상시 개방",
   "rest_day": "연중 무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -151,7 +179,22 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261204144514"
+  "modified": "20261204144514",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -171,7 +214,7 @@
   "homepage": "https://www.sokchotour.com/tour",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -204,7 +247,18 @@
    "kids",
    "nature-walk"
   ],
-  "modified": "20261204105918"
+  "modified": "20261204105918",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -224,7 +278,7 @@
   "homepage": "https://www.sokcho.go.kr/ct/tour",
   "opening_hours": "- 하절기(3월~10월) 06:00~22:00- 동절기(11월~2월) 07:00~21:00",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "설악동 B·C지구 주차장 이용 가능",
   "stroller": "",
   "kids_facility": false,
@@ -256,7 +310,13 @@
   "tags": [
    "night-view"
   ],
-  "modified": "20261210110111"
+  "modified": "20261210110111",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -276,7 +336,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -305,7 +365,13 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261210090633"
+  "modified": "20261210090633",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -325,7 +391,7 @@
   "homepage": "https://www.hanwharesort.co.kr/",
   "opening_hours": "시즌별 상이※ 홈페이지 '워터피아 이용팁스' 참조",
   "rest_day": "연중무휴 (시즌별 홈페이지 참조)",
-  "fee": "",
+  "fee": "시즌별 상이 / ※ 홈페이지 '워터피아 이용팁스' 참조",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -357,7 +423,22 @@
   "tags": [
    "kids"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "시설 이용료",
+    "시즌별 상이 / ※ 홈페이지 '워터피아 이용팁스' 참조"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -377,7 +458,7 @@
   "homepage": "https://www.sokcho.go.kr",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -409,7 +490,22 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261203160235"
+  "modified": "20261203160235",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "1시간 1,500원 / 이후 10분당 300원 씩 추가 요금 발생"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "1시간 1,500원 / 이후 10분당 300원 씩 추가 요금 발생"
  },
  {
   "external_source": "tourapi",
@@ -460,7 +556,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261112155325"
+  "modified": "20261112155325",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -480,7 +582,7 @@
   "homepage": "https://www.sokcho.go.kr",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -513,7 +615,17 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20261111162829"
+  "modified": "20261111162829",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -533,7 +645,7 @@
   "homepage": "https://www.sokcho.go.kr/ct/tour",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -565,7 +677,17 @@
    "kids",
    "nature-walk"
   ],
-  "modified": "20261112091242"
+  "modified": "20261112091242",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -585,7 +707,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -614,7 +736,13 @@
   ],
   "image_license": "Type3",
   "tags": [],
-  "modified": "20261111162349"
+  "modified": "20261111162349",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -634,7 +762,7 @@
   "homepage": "https://www.sokcho.go.kr",
   "opening_hours": "09:00~18:00",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "- 오징어 맨손잡기 체험 15,000원 / - 바다 캔버스 만들기 체험 13,000원 / - 바다 키링 만들기 체험 7,000원 / ※ 자세한 사항은 홈페이지 참조 및 전화 문의 요망",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -667,7 +795,17 @@
    "kids",
    "night-view"
   ],
-  "modified": "20261111162111"
+  "modified": "20261111162111",
+  "extra_info": [
+   [
+    "입장료",
+    "- 오징어 맨손잡기 체험 15,000원 / - 바다 캔버스 만들기 체험 13,000원 / - 바다 키링 만들기 체험 7,000원 / ※ 자세한 사항은 홈페이지 참조 및 전화 문의 요망"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -687,7 +825,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -717,7 +855,13 @@
   ],
   "image_license": "Type3",
   "tags": [],
-  "modified": "20261111162240"
+  "modified": "20261111162240",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -737,7 +881,7 @@
   "homepage": "https://www.sokchotour.com/tour",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -770,7 +914,13 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20261111161912"
+  "modified": "20261111161912",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -790,7 +940,7 @@
   "homepage": "https://www.sokcho.go.kr/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -823,7 +973,17 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20261111161532"
+  "modified": "20261111161532",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -843,7 +1003,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "불가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -875,7 +1035,13 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20261111160756"
+  "modified": "20261111160756",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -948,7 +1114,7 @@
   "homepage": "http://chungchoho.co.kr/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -981,7 +1147,17 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1001,7 +1177,7 @@
   "homepage": "http://yeonggeumjeong.co.kr/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1034,7 +1210,18 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "30분 1,000원 (초과 시 10분당 300원)"
+   ]
+  ],
+  "parking_fee": "30분 1,000원 (초과 시 10분당 300원)"
  },
  {
   "external_source": "tourapi",
@@ -1084,7 +1271,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1104,7 +1297,7 @@
   "homepage": "https://www.sokcho.go.kr/ct/tour",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1134,7 +1327,17 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1154,7 +1357,7 @@
   "homepage": "https://www.sokcho.go.kr/ct/tour",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1183,7 +1386,13 @@
   ],
   "image_license": "Type1",
   "tags": [],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1203,7 +1412,7 @@
   "homepage": "https://www.sokcho.go.kr",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1235,7 +1444,22 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -1255,7 +1479,7 @@
   "homepage": "https://www.sokcho.go.kr/ct/tour",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능요금 (무료)",
   "stroller": "없음",
   "kids_facility": false,
@@ -1287,7 +1511,17 @@
    "free-parking",
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1307,7 +1541,7 @@
   "homepage": "",
   "opening_hours": "상세한 시간은 운행 1일 전 홈페이지 공지",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "- 대인(중학생 이상) 16,000원 / - 소인(37개월~초등학생) 12,000원 / ※ 무료 / - 유아(36개월 이하)",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1340,7 +1574,17 @@
    "nature-walk",
    "activity"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "시설 이용료",
+    "- 대인(중학생 이상) 16,000원 / - 소인(37개월~초등학생) 12,000원 / ※ 무료 / - 유아(36개월 이하)"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1360,7 +1604,7 @@
   "homepage": "",
   "opening_hours": "05:00~21:00",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "사우나 11,000원",
   "parking_info": "가능(무료)",
   "stroller": "",
   "kids_facility": false,
@@ -1394,7 +1638,17 @@
    "free-parking",
    "activity"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "사우나 11,000원"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1414,11 +1668,11 @@
   "homepage": "https://www.sokcho.go.kr/",
   "opening_hours": "09:00~17:30",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능 (소형 약 20대)",
   "stroller": "가능",
   "kids_facility": false,
-  "reservation": "",
+  "reservation": "예약 없음",
   "pet": "",
   "menu": "",
   "menu_more": "",
@@ -1447,7 +1701,38 @@
    "kids",
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "예약 안내",
+    "없음"
+   ],
+   [
+    "시설 이용료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ],
+   [
+    "한국어 안내 서비스",
+    "있음"
+   ],
+   [
+    "외국어 안내 서비스",
+    "없음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -1467,7 +1752,7 @@
   "homepage": "https://www.sokcho.go.kr/ct/tour",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -1499,7 +1784,25 @@
   "tags": [
    "activity"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ],
+   [
+    "한국어 안내 서비스",
+    "없음"
+   ],
+   [
+    "외국어 안내 서비스",
+    "없음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1519,7 +1822,7 @@
   "homepage": "https://www.sokcho.go.kr/ct/tour/attraction/nature",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1553,7 +1856,13 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1573,7 +1882,7 @@
   "homepage": "https://cafe.daum.net/ccdongmyungdong",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -1602,7 +1911,18 @@
   ],
   "image_license": "Type1",
   "tags": [],
-  "modified": "20261029095943"
+  "modified": "20261029095943",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -1622,7 +1942,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "불가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -1652,7 +1972,17 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1672,7 +2002,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능(소형 약 100대 / 대형 20대)",
   "stroller": "없음",
   "kids_facility": false,
@@ -1702,7 +2032,13 @@
   ],
   "image_license": "Type3",
   "tags": [],
-  "modified": "20261028174840"
+  "modified": "20261028174840",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1722,7 +2058,7 @@
   "homepage": "https://www.sokcho.go.kr/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1754,7 +2090,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261024013000"
+  "modified": "20261024013000",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1774,7 +2116,7 @@
   "homepage": "https://www.sokcho.go.kr/ct/tour/",
   "opening_hours": "09:00~22:00 (입장 마감 21:30)",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "[개인] / - 어른 2,500원 / - 청소년·군경 2,000원 / - 어린이 1,500원 / [단체(20인 이상)] / - 어른 2,300원 / - 청소년·군경 1,800원 / - 어린이 1,300원 / ※ 무료(신분증 등 서류 지참 필수)- 만 6세 이하 / 장애인 / 국가유공자 / 독립유공자 / 5.18민주유공자(유가족)",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1808,7 +2150,13 @@
    "pet",
    "night-view"
   ],
-  "modified": "20261020113823"
+  "modified": "20261020113823",
+  "extra_info": [
+   [
+    "입장료",
+    "[개인] / - 어른 2,500원 / - 청소년·군경 2,000원 / - 어린이 1,500원 / [단체(20인 이상)] / - 어른 2,300원 / - 청소년·군경 1,800원 / - 어린이 1,300원 / ※ 무료(신분증 등 서류 지참 필수)- 만 6세 이하 / 장애인 / 국가유공자 / 독립유공자 / 5.18민주유공자(유가족)"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1828,7 +2176,7 @@
   "homepage": "https://www.knps.or.kr/",
   "opening_hours": "코스별 입산통제시간 상이하므로 홈페이지 참조",
   "rest_day": "연중무휴※ 기상 악화 시 입산통제될 수 있으므로 홈페이지 참조",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -1860,7 +2208,18 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261027093846"
+  "modified": "20261027093846",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "전화문의"
+   ]
+  ],
+  "parking_fee": "전화문의"
  },
  {
   "external_source": "tourapi",
@@ -1880,7 +2239,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -1911,7 +2270,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261019161101"
+  "modified": "20261019161101",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1959,7 +2324,13 @@
   ],
   "image_license": "Type1",
   "tags": [],
-  "modified": "20261012151210"
+  "modified": "20261012151210",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1979,7 +2350,7 @@
   "homepage": "https://www.instagram.com/sokchoeye",
   "opening_hours": "10:00~20:00 (매표 마감 19:30)",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "[개인] / - 일반 12,000원 / - 소인/속초시민 6,000원 / - 경로 9,000원 / [단체(20인 이상)] / - 9,000원 / ※ 무료 : 영유아(36개월) / ※ 자세한 사항은 홈페이지 참조 및 전화 문의 요망",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2010,7 +2381,13 @@
    "kids",
    "activity"
   ],
-  "modified": "20261001094928"
+  "modified": "20261001094928",
+  "extra_info": [
+   [
+    "시설 이용료",
+    "[개인] / - 일반 12,000원 / - 소인/속초시민 6,000원 / - 경로 9,000원 / [단체(20인 이상)] / - 9,000원 / ※ 무료 : 영유아(36개월) / ※ 자세한 사항은 홈페이지 참조 및 전화 문의 요망"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2030,7 +2407,7 @@
   "homepage": "http://하도문쌈채마을.kr/",
   "opening_hours": "09:00~18:00※ 체험 시간은 프로그램 별로 시간 상이하므로 홈페이지 참조 및 전화 문의 요망",
   "rest_day": "매주 토요일~일요일",
-  "fee": "",
+  "fee": "[방울토마토 수확 체험] / - 10,000원 / [쌈채류 모종심기 체험] / - 성인 5,000원 / - 어린이 3,000원 / ※ 자세한 사항은 홈페이지 참조 및 전화 문의 요망",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -2062,7 +2439,13 @@
    "kids",
    "activity"
   ],
-  "modified": "20260828093354"
+  "modified": "20260828093354",
+  "extra_info": [
+   [
+    "시설 이용료",
+    "[방울토마토 수확 체험] / - 10,000원 / [쌈채류 모종심기 체험] / - 성인 5,000원 / - 어린이 3,000원 / ※ 자세한 사항은 홈페이지 참조 및 전화 문의 요망"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2082,7 +2465,7 @@
   "homepage": "https://www.knps.or.kr/",
   "opening_hours": "상시 개방※ 기상 정보 등에 의해 입산 통제될 수 있으므로 홈페이지 참조 및 전화 문의 요망",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2114,7 +2497,17 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20260915153742"
+  "modified": "20260915153742",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2134,7 +2527,7 @@
   "homepage": "http://www.sokchotour.com",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2166,7 +2559,22 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20260804172835"
+  "modified": "20260804172835",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -2186,11 +2594,11 @@
   "homepage": "https://www.instagram.com/yoga_by_sun_/",
   "opening_hours": "- 속초해변 일출해변요가 05:15- 선셋 잔디 야외 요가 17:00",
   "rest_day": "",
-  "fee": "",
+  "fee": "바다요가 명상 35,000원",
   "parking_info": "가능 (50대)",
   "stroller": "없음",
   "kids_facility": false,
-  "reservation": "",
+  "reservation": "네이버 예약",
   "pet": "",
   "menu": "",
   "menu_more": "",
@@ -2218,7 +2626,17 @@
    "kids",
    "activity"
   ],
-  "modified": "20260805154933"
+  "modified": "20260805154933",
+  "extra_info": [
+   [
+    "예약 안내",
+    "네이버 예약"
+   ],
+   [
+    "시설 이용료",
+    "바다요가 명상 35,000원"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2271,7 +2689,18 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20260710142841"
+  "modified": "20260710142841",
+  "extra_info": [
+   [
+    "주차요금",
+    "- 30분까지 1,000원 - 1일 주차요금 15,000원"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "- 30분까지 1,000원 - 1일 주차요금 15,000원"
  },
  {
   "external_source": "tourapi",
@@ -2321,7 +2750,13 @@
   ],
   "image_license": "Type3",
   "tags": [],
-  "modified": "20260710175901"
+  "modified": "20260710175901",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2373,7 +2808,13 @@
   "tags": [
    "free-parking"
   ],
-  "modified": "20260709172245"
+  "modified": "20260709172245",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2423,7 +2864,13 @@
   ],
   "image_license": "Type3",
   "tags": [],
-  "modified": "20260709163523"
+  "modified": "20260709163523",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2492,7 +2939,7 @@
   "homepage": "https://www.sokcho.go.kr/ct/tour",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -2522,7 +2969,13 @@
   ],
   "image_license": "Type1",
   "tags": [],
-  "modified": "20260611144150"
+  "modified": "20260611144150",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2542,7 +2995,7 @@
   "homepage": "http://www.abai.co.kr/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2572,7 +3025,17 @@
   "tags": [
    "pet"
   ],
-  "modified": "20260706094716"
+  "modified": "20260706094716",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2592,7 +3055,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2622,7 +3085,18 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20260605104231"
+  "modified": "20260605104231",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -2642,7 +3116,7 @@
   "homepage": "https://www.knps.or.kr/",
   "opening_hours": "시기별로 상이함",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2674,7 +3148,17 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20260522155421"
+  "modified": "20260522155421",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2694,7 +3178,7 @@
   "homepage": "http://www.abai.co.kr속초",
   "opening_hours": "[5월~10월]- 5:00~23:00[11월~4월]- 5:30~22:30※ 기상상황에 따라 변경될 수 있음",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "[편도] / - 소인 (초등학생) 300원 / - 대인 500원 / - 손수레 500원 / - 자전거 500원 / ※ 무료 : 속초시민 (신분증 지참)",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2726,7 +3210,22 @@
    "kids",
    "pet"
   ],
-  "modified": "20260528133919"
+  "modified": "20260528133919",
+  "extra_info": [
+   [
+    "입장료",
+    "[편도] / - 소인 (초등학생) 300원 / - 대인 500원 / - 손수레 500원 / - 자전거 500원 / ※ 무료 : 속초시민 (신분증 지참)"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -2746,7 +3245,7 @@
   "homepage": "https://www.sokcho.go.kr/ct/tour",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "불가능",
   "stroller": "",
   "kids_facility": false,
@@ -2776,7 +3275,17 @@
   "tags": [
    "night-view"
   ],
-  "modified": "20260528111330"
+  "modified": "20260528111330",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2796,7 +3305,7 @@
   "homepage": "http://deungdaebeach.co.kr/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2830,7 +3339,13 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20260406094239"
+  "modified": "20260406094239",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2850,7 +3365,7 @@
   "homepage": "http://www.abai.co.kr",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "불가능",
   "stroller": "",
   "kids_facility": false,
@@ -2880,7 +3395,13 @@
   ],
   "image_license": "Type1",
   "tags": [],
-  "modified": "20260408174013"
+  "modified": "20260408174013",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2900,7 +3421,7 @@
   "homepage": "https://www.knps.or.kr/",
   "opening_hours": "※ 코스별 입산 통제 시간이 상이하므로 홈페이지 참조",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -2931,7 +3452,18 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20260407113136"
+  "modified": "20260407113136",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "※ 주차장별로 상이하므로 전화 문의 요망"
+   ]
+  ],
+  "parking_fee": "※ 주차장별로 상이하므로 전화 문의 요망"
  },
  {
   "external_source": "tourapi",
@@ -2951,7 +3483,7 @@
   "homepage": "",
   "opening_hours": "- 전망대 09:00~17:00- 야외공간 09:00~18:00",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -2984,7 +3516,13 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20260330103034"
+  "modified": "20260330103034",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3035,7 +3573,17 @@
    "indoor-date",
    "free-parking"
   ],
-  "modified": "20261204155128"
+  "modified": "20261204155128",
+  "extra_info": [
+   [
+    "대관 안내",
+    "대극장 / 전시실 / 소강당 가능(문의 033-639-2560)"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3055,7 +3603,7 @@
   "homepage": "http://www.cookie14.co.kr/공식",
   "opening_hours": "10:00~18:00",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -3088,7 +3636,22 @@
    "kids",
    "activity"
   ],
-  "modified": "20260319112323"
+  "modified": "20260319112323",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -3112,7 +3675,7 @@
   "parking_info": "요금: 무료",
   "stroller": "없음",
   "kids_facility": false,
-  "reservation": "",
+  "reservation": "예약 안내: 033-638-7712",
   "pet": "",
   "menu": "",
   "menu_more": "",
@@ -3144,7 +3707,17 @@
    "free-parking",
    "free-admission"
   ],
-  "modified": "20261210090633"
+  "modified": "20261210090633",
+  "extra_info": [
+   [
+    "예약 안내",
+    "033-638-7712"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3164,7 +3737,7 @@
   "homepage": "https://nextlevel.sports.or.kr/",
   "opening_hours": "10:00~18:00※ 1시간당 10명씩 총 7회 운영",
   "rest_day": "매주 수요일, 목요일 / 1월 1일 / 설날·추석 당일",
-  "fee": "",
+  "fee": "- 성인 5,000원 / - 학생(7~19세) 3,000원 / - 미취학아동(4~6세) 2,000원",
   "parking_info": "있음 (약 소형 100대)",
   "stroller": "",
   "kids_facility": false,
@@ -3198,7 +3771,22 @@
    "kids",
    "activity"
   ],
-  "modified": "20260506142937"
+  "modified": "20260506142937",
+  "extra_info": [
+   [
+    "입장료",
+    "- 성인 5,000원 / - 학생(7~19세) 3,000원 / - 미취학아동(4~6세) 2,000원"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -3306,7 +3894,17 @@
    "free-parking",
    "free-admission"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "체험 프로그램",
+    "고산체험실(저산소실) 체험 / 산악체험실 / 산악교실 등"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3359,7 +3957,13 @@
    "free-parking",
    "free-admission"
   ],
-  "modified": "20261111084803"
+  "modified": "20261111084803",
+  "extra_info": [
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3383,7 +3987,7 @@
   "parking_info": "요금: 무료",
   "stroller": "가능",
   "kids_facility": false,
-  "reservation": "",
+  "reservation": "예약 안내: www.sokchomuse.go.kr",
   "pet": "",
   "menu": "",
   "menu_more": "",
@@ -3414,7 +4018,25 @@
    "kids",
    "free-parking"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "한국어 안내 서비스",
+    "없음"
+   ],
+   [
+    "외국어 안내 서비스",
+    "없음"
+   ],
+   [
+    "예약 안내",
+    "www.sokchomuse.go.kr"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3626,7 +4248,13 @@
    "kids",
    "free-parking"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3678,7 +4306,13 @@
    "rainy-day",
    "free-parking"
   ],
-  "modified": "20260916091139"
+  "modified": "20260916091139",
+  "extra_info": [
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -4723,7 +5357,98 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "rooms_info": [
+   {
+    "title": "디럭스 트윈",
+    "size": "33.98㎡",
+    "base": 2,
+    "max": 3,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 326700,
+     "offseason_weekend": 326700,
+     "peak_weekday": 326700,
+     "peak_weekend": 326700
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "스탠다드 더블",
+    "size": "31.57㎡",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 278300,
+     "offseason_weekend": 278300,
+     "peak_weekday": 278300,
+     "peak_weekend": 278300
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "슈페리어 스위트",
+    "size": "67.89㎡",
+    "base": 2,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 484000,
+     "offseason_weekend": 484000,
+     "peak_weekday": 484000,
+     "peak_weekend": 484000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 디럭스 트윈",
+    "33.98㎡ · 기준 2인 / 최대 3인 · 시설: 욕실, 욕조, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 스탠다드 더블",
+    "31.57㎡ · 기준 2인 / 최대 2인 · 시설: 욕실, 욕조, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 슈페리어 스위트",
+    "67.89㎡ · 기준 2인 / 최대 4인 · 시설: 욕실, 욕조, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 소파, 테이블, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -4980,7 +5705,134 @@
    "stay",
    "night-view"
   ],
-  "modified": "20261111165427"
+  "modified": "20261111165427",
+  "rooms_info": [
+   {
+    "title": "스탠다드A",
+    "size": "59.4㎡",
+    "base": 4,
+    "max": 4,
+    "count": 56,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "스탠다드B",
+    "size": "66㎡",
+    "base": 4,
+    "count": 132,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "갤러리하우스",
+    "size": "142㎡",
+    "base": 7,
+    "max": 7,
+    "count": 19,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "키즈객실",
+    "size": "66㎡",
+    "base": 4,
+    "max": 4,
+    "count": 12,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "타워스위트",
+    "size": "125㎡",
+    "base": 6,
+    "max": 6,
+    "count": 12,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 스탠다드A",
+    "59.4㎡ · 기준 4인 / 최대 4인 · 56실 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 스탠다드B",
+    "66㎡ · 기준 4인 / 최대 -인 · 132실 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 갤러리하우스",
+    "142㎡ · 기준 7인 / 최대 7인 · 19실 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 키즈객실",
+    "66㎡ · 기준 4인 / 최대 4인 · 12실 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 타워스위트",
+    "125㎡ · 기준 6인 / 최대 6인 · 12실 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -5234,7 +6086,123 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "rooms_info": [
+   {
+    "title": "스탠다드",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 09월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "디럭스",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 09월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "트윈A",
+    "amenities": [
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 09월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "트윈B",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 09월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "트윈3인",
+    "base": 3,
+    "max": 3,
+    "amenities": [
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 09월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "트리플",
+    "base": 3,
+    "max": 3,
+    "amenities": [
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 09월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 스탠다드",
+    "기준 2인 / 최대 2인 · 시설: 에어컨, TV, 케이블TV, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 디럭스",
+    "기준 2인 / 최대 2인 · 시설: 에어컨, TV, 케이블TV, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 트윈A",
+    "시설: 에어컨, TV, 케이블TV, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 트윈B",
+    "기준 2인 / 최대 2인 · 시설: 에어컨, TV, 케이블TV, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 트윈3인",
+    "기준 3인 / 최대 3인 · 시설: 에어컨, TV, 케이블TV, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 트리플",
+    "기준 3인 / 최대 3인 · 시설: 에어컨, TV, 케이블TV, 냉장고, 세면도구, 테이블, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -5390,7 +6358,261 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "rooms_info": [
+   {
+    "title": "디럭스 온돌",
+    "size": "23㎡",
+    "base": 2,
+    "max": 2,
+    "count": 11,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 99900,
+     "offseason_weekend": 159900
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "프리미어 트윈",
+    "size": "30㎡",
+    "base": 3,
+    "max": 3,
+    "count": 12,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 149900,
+     "offseason_weekend": 229900
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "프리미어 패밀리 트윈",
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 159900,
+     "offseason_weekend": 249900
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "이그제큐티브",
+    "size": "30㎡",
+    "base": 3,
+    "max": 3,
+    "count": 17,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 179900,
+     "offseason_weekend": 269900
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "이그제큐티브 패밀리",
+    "size": "36㎡",
+    "base": 4,
+    "max": 4,
+    "count": 3,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 199900,
+     "offseason_weekend": 289900
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "코리안 / 웨스턴 스위트",
+    "size": "60㎡",
+    "base": 4,
+    "max": 6,
+    "count": 1,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 239900
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "다이애나 / 엘리자베스 스위트",
+    "size": "60㎡",
+    "base": 4,
+    "max": 4,
+    "count": 1,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 259900,
+     "offseason_weekend": 349900
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "로라 애슐리 스위트",
+    "size": "60㎡",
+    "base": 4,
+    "max": 4,
+    "count": 1,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekend": 279900
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "프레지덴셜 스위트",
+    "size": "181㎡",
+    "base": 2,
+    "max": 4,
+    "count": 1,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 299900
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 디럭스 온돌",
+    "23㎡ · 기준 2인 / 최대 2인 · 11실 · 시설: 욕실, 욕조, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 프리미어 트윈",
+    "30㎡ · 기준 3인 / 최대 3인 · 12실 · 시설: 욕실, 욕조, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 프리미어 패밀리 트윈",
+    "시설: 욕실, 욕조, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 이그제큐티브",
+    "30㎡ · 기준 3인 / 최대 3인 · 17실 · 시설: 욕실, 욕조, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 이그제큐티브 패밀리",
+    "36㎡ · 기준 4인 / 최대 4인 · 3실 · 시설: 욕실, 욕조, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 코리안 / 웨스턴 스위트",
+    "60㎡ · 기준 4인 / 최대 6인 · 1실 · 시설: 욕실, 욕조, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 다이애나 / 엘리자베스 스위트",
+    "60㎡ · 기준 4인 / 최대 4인 · 1실 · 시설: 욕실, 욕조, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 로라 애슐리 스위트",
+    "60㎡ · 기준 4인 / 최대 4인 · 1실 · 시설: 욕실, 욕조, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -5441,7 +6663,91 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "rooms_info": [
+   {
+    "title": "양실",
+    "base": 2,
+    "max": 2,
+    "count": 10,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 65000,
+     "offseason_weekend": 75000,
+     "peak_weekday": 180000,
+     "peak_weekend": 180000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "한실(기본)",
+    "base": 4,
+    "max": 4,
+    "count": 11,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 90000,
+     "offseason_weekend": 110000,
+     "peak_weekday": 220000,
+     "peak_weekend": 220000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "특대패밀리룸",
+    "base": 9,
+    "max": 10,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 150000,
+     "offseason_weekend": 150000,
+     "peak_weekday": 250000,
+     "peak_weekend": 250000
+    },
+    "note": "※ 위 정보는 2020년 11월에 수정된 정보로(정상요금), 해당 숙박시설 이용요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 양실",
+    "기준 2인 / 최대 2인 · 10실 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 한실(기본)",
+    "기준 4인 / 최대 4인 · 11실 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 특대패밀리룸",
+    "기준 9인 / 최대 10인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -5587,7 +6893,184 @@
   "tags": [
    "stay"
   ],
-  "modified": "20260706102022"
+  "modified": "20260706102022",
+  "rooms_info": [
+   {
+    "title": "스탠다드",
+    "size": "51㎡",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "PC",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 267000,
+     "offseason_weekend": 317000
+    },
+    "note": "※ 위 정보는 2026년 7월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "골드클래스 A",
+    "size": "83㎡",
+    "base": 4,
+    "max": 5,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "PC",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 366000,
+     "offseason_weekend": 416000
+    },
+    "note": "※ 위 정보는 2026년 7월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "골드클래스 B",
+    "size": "96㎡",
+    "base": 5,
+    "max": 6,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "PC",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 386000,
+     "offseason_weekend": 486000
+    },
+    "note": "※ 위 정보는 2026년 7월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "골드클래스 C",
+    "size": "109㎡",
+    "base": 6,
+    "max": 8,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "PC",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 563000,
+     "offseason_weekend": 613000
+    },
+    "note": "※ 위 정보는 2026년 7월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "슈퍼 클래스",
+    "size": "165㎡",
+    "base": 8,
+    "max": 10,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "PC",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 853000,
+     "offseason_weekend": 928000
+    },
+    "note": "※ 위 정보는 2026년 7월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "로얄클래스 A",
+    "size": "101㎡",
+    "base": 6,
+    "max": 8,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "PC",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 583000,
+     "offseason_weekend": 633000
+    },
+    "note": "※ 위 정보는 2026년 7월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 스탠다드",
+    "51㎡ · 기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, PC, 케이블TV, 인터넷, 냉장고, 세면도구, 취사도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 골드클래스 A",
+    "83㎡ · 기준 4인 / 최대 5인 · 시설: 욕실, 에어컨, TV, PC, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 골드클래스 B",
+    "96㎡ · 기준 5인 / 최대 6인 · 시설: 욕실, 에어컨, TV, PC, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 골드클래스 C",
+    "109㎡ · 기준 6인 / 최대 8인 · 시설: 욕실, 에어컨, TV, PC, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 슈퍼 클래스",
+    "165㎡ · 기준 8인 / 최대 10인 · 시설: 욕실, 에어컨, TV, PC, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 로얄클래스 A",
+    "101㎡ · 기준 6인 / 최대 8인 · 시설: 욕실, 에어컨, TV, PC, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -5640,7 +7123,212 @@
    "stay",
    "night-view"
   ],
-  "modified": "20260623111156"
+  "modified": "20260623111156",
+  "rooms_info": [
+   {
+    "title": "스탠다드 트윈",
+    "size": "23.34㎡",
+    "base": 2,
+    "max": 2,
+    "count": 1,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "스탠다드 트리플",
+    "size": "23.34㎡",
+    "base": 3,
+    "max": 3,
+    "count": 1,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "디럭스 더블",
+    "size": "23.34㎡",
+    "base": 3,
+    "max": 3,
+    "count": 1,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "디럭스 더블",
+    "size": "23.34㎡",
+    "base": 2,
+    "max": 2,
+    "count": 1,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "디럭스 오션 패밀리 트윈",
+    "size": "23.34㎡",
+    "base": 3,
+    "max": 3,
+    "count": 1,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "디럭스 테라스 패밀리 트윈",
+    "size": "23.34㎡",
+    "base": 3,
+    "max": 3,
+    "count": 1,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "주니어 코너 패밀리 스위트",
+    "size": "36.27㎡",
+    "base": 2,
+    "max": 3,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "쿼드 패밀리 트윈 스위트",
+    "size": "36.27㎡",
+    "base": 2,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "주니어 코너 스위트",
+    "size": "36.27㎡",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "프리미어 패밀리 트윈 스위트",
+    "size": "36.59㎡",
+    "base": 4,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 스탠다드 트윈",
+    "23.34㎡ · 기준 2인 / 최대 2인 · 1실 · 시설: 욕실, 에어컨, TV, 인터넷, 냉장고, 테이블, 드라이기"
+   ],
+   [
+    "객실: 스탠다드 트리플",
+    "23.34㎡ · 기준 3인 / 최대 3인 · 1실 · 시설: 욕실, 에어컨, TV, 인터넷, 냉장고, 테이블, 드라이기"
+   ],
+   [
+    "객실: 디럭스 더블",
+    "23.34㎡ · 기준 3인 / 최대 3인 · 1실 · 시설: 욕실, 에어컨, TV, 인터넷, 냉장고, 테이블, 드라이기"
+   ],
+   [
+    "객실: 디럭스 더블",
+    "23.34㎡ · 기준 2인 / 최대 2인 · 1실 · 시설: 욕실, 에어컨, TV, 인터넷, 냉장고, 테이블, 드라이기"
+   ],
+   [
+    "객실: 디럭스 오션 패밀리 트윈",
+    "23.34㎡ · 기준 3인 / 최대 3인 · 1실 · 시설: 욕실, 에어컨, TV, 인터넷, 냉장고, 테이블, 드라이기"
+   ],
+   [
+    "객실: 디럭스 테라스 패밀리 트윈",
+    "23.34㎡ · 기준 3인 / 최대 3인 · 1실 · 시설: 욕실, 에어컨, TV, 인터넷, 냉장고, 테이블, 드라이기"
+   ],
+   [
+    "객실: 주니어 코너 패밀리 스위트",
+    "36.27㎡ · 기준 2인 / 최대 3인 · 시설: 욕실, 에어컨, TV, 인터넷, 냉장고, 테이블, 드라이기"
+   ],
+   [
+    "객실: 쿼드 패밀리 트윈 스위트",
+    "36.27㎡ · 기준 2인 / 최대 4인 · 시설: 욕실, 에어컨, TV, 인터넷, 냉장고, 테이블, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",

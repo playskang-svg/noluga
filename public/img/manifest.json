@@ -24,9 +24,11 @@
  {
   "file": "situ/rainy-day.jpg",
   "kind": "situ",
-  "source": "monogpt",
-  "prompt_or_url": "Photo looking through a rain-streaked large window of a quiet Korean museum lobby on a rainy day, soft gray light, a visitor viewing exhibits indoors, cozy calm mood. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "비 오는 날 실내 박물관 창가"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph from inside a quiet, modern Korean museum lobby during steady rain: in the foreground a huge floor-to-ceiling glass window covered with clearly visible raindrops and running rain streaks; outside, falling rain over a wet stone courtyard with shallow puddles and ripples, green trees and a low traditional Korean tiled roof softened by light mist; inside, warm interior lights reflect on a polished floor, and one visitor seen from behind stands near the window looking out. Cozy, calm rainy-day mood with a clear contrast between the cool gray-blue outside and the warm inside. Fictional person, face not visible. Keep the main subject across the middle horizontal band of the frame, with simple calm areas at the top and bottom, so the photo still works when cropped to a very wide banner (about 4.5:1) and to a centered square thumbnail. High detail, true-to-life Korean setting, realistic photography. No text, no letters, no signs or signboards, no logos, no watermarks.",
+  "alt": "비 오는 날 실내 박물관 창가",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "hero/sokcho.jpg",
@@ -61,16 +63,19 @@
  {
   "file": "situ/indoor-date.jpg",
   "kind": "situ",
-  "source": "monogpt",
-  "prompt_or_url": "Photo of a young Korean couple enjoying an indoor date at a bright modern art exhibition hall, looking at large colorful artworks, relaxed and happy, candid moment. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "실내 전시관 데이트"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of a young Korean couple on an indoor date in a bright, modern art exhibition hall, seen from behind at a moderate distance as they look at large colorful abstract paintings on white walls, relaxed candid moment, polished concrete floor, soft gallery lighting. Fictional people, faces not visible. Keep the main subject across the middle horizontal band of the frame, with simple calm areas at the top and bottom, so the photo still works when cropped to a very wide banner (about 4.5:1) and to a centered square thumbnail. Natural daylight, soft airy colors, high detail, true-to-life Korean setting, realistic photography. No text, no letters, no signs or signboards, no logos, no watermarks. No wall labels or captions.",
+  "alt": "실내 전시관 데이트",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "hero/partner.jpg",
   "kind": "hero",
-  "source": "gemini",
-  "prompt_or_url": "Wide 16:9 photo of a friendly Korean small cafe owner in her 40s smiling behind a wooden cafe counter with an espresso machine, pastries in a glass case, warm cozy lighting, plants, welcoming atmosphere. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "카페 카운터의 소상공인 사장님"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Wide 16:9 realistic photograph inside a small, warm independent cafe in a Korean seaside town: a friendly Korean woman cafe owner in her 40s, wearing a simple linen apron, smiles naturally while preparing a pour-over coffee behind a wooden counter with an espresso machine, a glass case of pastries, potted plants and warm pendant lights. She stands on the right third of the frame; the left side shows the softly blurred cafe interior and window light, calm enough for headline text. Natural window light, soft airy colors, high detail, 50mm lens, shallow depth of field. A fictional person who does not resemble any real person. No text, no letters, no menu boards, no signs, no logos, no watermarks.",
+  "alt": "카페 카운터의 소상공인 사장님",
+  "generated": "2026-12-11"
  },
  {
   "file": "stay/sokcho-kasia.jpg",
@@ -83,9 +88,10 @@
  {
   "file": "og/default.jpg",
   "kind": "og",
-  "source": "gemini",
-  "prompt_or_url": "Wide brand mood photo for a Korean domestic travel guide: a bright road trip view along the East Sea coast road with ocean, green hills and a small town, cheerful sunny day, plenty of clean sky space. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "동해안 해안도로 여행 분위기"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Wide realistic travel photograph for a Korean domestic travel guide brand: a sunny road-trip view along the East Sea coastal road in Korea, the two-lane road curving along turquoise ocean and a rocky shore, green hills and a small seaside town in the distance, clean blue sky filling the upper third. Cheerful, bright, airy, natural daylight, soft colors, high detail, true-to-life Korean scenery, composition still works when the top and bottom edges are trimmed slightly. No cars with readable plates, no text, no letters, no road signs, no logos, no watermarks.",
+  "alt": "동해안 해안도로 여행 분위기",
+  "generated": "2026-12-11"
  },
  {
   "file": "stay/gangneung-skybay.jpg",
@@ -98,23 +104,29 @@
  {
   "file": "situ/free-admission.jpg",
   "kind": "situ",
-  "source": "gemini",
-  "prompt_or_url": "Photo of the wide welcoming entrance plaza of a public museum in a Korean city park, people walking in, trees and blue sky. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "무료 입장 공공 박물관 입구"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of the wide, welcoming entrance plaza of a modern public museum in a Korean city park on a sunny day: clean contemporary low-rise architecture with a large glass entrance in the center, a paved plaza lined with trees, a few families and visitors walking toward the entrance seen from behind at a distance, blue sky. The main subject is centered so it still reads well when cropped to a small square thumbnail. Natural daylight, soft airy colors, high detail, true-to-life Korea. No text, no letters, no signs, no banners, no logos, no watermarks.",
+  "alt": "무료 입장 공공 박물관 입구",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "situ/kids.jpg",
   "kind": "situ",
-  "source": "monogpt",
-  "prompt_or_url": "Photo of a Korean family with a toddler playing at a bright indoor kids play area inside a children museum, soft colors, joyful candid moment. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "아이와 실내 놀이 공간"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of a bright indoor play area inside a Korean children's museum: soft pastel foam climbing blocks, a small slide and a ball corner, a parent and a toddler playing together seen from the side and behind at a distance so their faces are not shown clearly, joyful candid mood, big windows with soft daylight. Fictional people. Keep the main subject across the middle horizontal band of the frame, with simple calm areas at the top and bottom, so the photo still works when cropped to a very wide banner (about 4.5:1) and to a centered square thumbnail. Natural daylight, soft airy colors, high detail, true-to-life Korean setting, realistic photography. No text, no letters, no signs or signboards, no logos, no watermarks.",
+  "alt": "아이와 실내 놀이 공간",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "situ/nature-walk.jpg",
   "kind": "situ",
-  "source": "gemini",
-  "prompt_or_url": "Photo of a wooden coastal forest trail along the East Sea in Korea with pine trees and ocean view, a hiker walking, fresh morning light. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "바다 옆 숲 산책로"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of a wooden deck trail through a pine forest along the East Sea coast in Korea in fresh morning light: the boardwalk leads from the foreground toward the center between tall red-barked Korean pine trees, the blue sea and a rocky shore visible on the right, one hiker walking away in the mid-distance. Centered composition that reads well as a small square thumbnail. Natural daylight, soft airy colors, high detail, true-to-life Korea. No text, no letters, no signs, no logos, no watermarks.",
+  "alt": "바다 옆 숲 산책로",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "stay/cheonan-lodge-hotel.jpg",
@@ -127,51 +139,65 @@
  {
   "file": "situ/kids-chair.jpg",
   "kind": "situ",
-  "source": "monogpt",
-  "prompt_or_url": "Photo of a clean Korean family restaurant table with a wooden baby high chair beside it, side dishes and a kid-friendly plate, warm bright interior. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "아기 의자가 있는 식당 테이블"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of a clean, bright Korean family restaurant table: a natural wood baby high chair pulled up beside the table, a small kid-friendly plate with rice and mild side dishes, a few banchan bowls, water cups and spoons, warm bright interior softly blurred behind. No people. Keep the main subject across the middle horizontal band of the frame, with simple calm areas at the top and bottom, so the photo still works when cropped to a very wide banner (about 4.5:1) and to a centered square thumbnail. Natural daylight, soft airy colors, high detail, true-to-life Korean setting, realistic photography. No text, no letters, no signs or signboards, no logos, no watermarks. No menus.",
+  "alt": "아기 의자가 있는 식당 테이블",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "situ/activity.jpg",
   "kind": "situ",
-  "source": "gemini",
-  "prompt_or_url": "Photo of people enjoying a leisure activity in Korea: paddle boarding and kayaking on a calm clear bay with mountains, cheerful summer day. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "카약·패들보드 체험"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of people enjoying paddle boarding and kayaking on a calm, clear turquoise bay on the Korean east coast on a cheerful summer day, green mountains and a small beach behind them; two or three small figures in life vests near the center of the frame, seen from a moderate distance, faces not detailed. Centered composition that reads well as a small square thumbnail. Natural daylight, soft airy colors, high detail, true-to-life. No text, no letters, no logos, no watermarks.",
+  "alt": "카약·패들보드 체험",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "situ/pet.jpg",
   "kind": "situ",
-  "source": "monogpt",
-  "prompt_or_url": "Photo of a happy small dog (a white Maltese) sitting on a pet-friendly cafe outdoor terrace in Korea next to its owner with coffee, greenery and sunshine. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "반려견과 함께하는 카페 테라스"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of a happy small white Maltese dog sitting on a chair at a pet-friendly cafe's outdoor wooden terrace in Korea on a sunny day, beside a small table with a cup of coffee and the owner's arm resting nearby (owner mostly out of frame, face not shown), green plants and soft sunshine. Natural, anatomically correct hands and paws. Keep the main subject across the middle horizontal band of the frame, with simple calm areas at the top and bottom, so the photo still works when cropped to a very wide banner (about 4.5:1) and to a centered square thumbnail. Natural daylight, soft airy colors, high detail, true-to-life Korean setting, realistic photography. No text, no letters, no signs or signboards, no logos, no watermarks.",
+  "alt": "반려견과 함께하는 카페 테라스",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "situ/stay.jpg",
   "kind": "situ",
-  "source": "gemini",
-  "prompt_or_url": "Photo of a cozy modern hotel room with a large window showing an ocean view in Korea, white bedding, warm wood tones, morning light. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "바다 전망 호텔 객실"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 interior photograph of a cozy modern hotel room in a Korean seaside city in soft morning light: a neatly made bed with crisp white bedding and a warm wood headboard, a large floor-to-ceiling window in the center showing the blue East Sea and the horizon, a small armchair and side table. Centered composition that reads well as a small square thumbnail. Natural daylight, soft airy colors, high detail, architectural interior photography. No text, no letters, no logos, no artwork with writing, no watermarks.",
+  "alt": "바다 전망 호텔 객실",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "situ/free-parking.jpg",
   "kind": "situ",
-  "source": "monogpt",
-  "prompt_or_url": "Photo of a spacious, uncrowded outdoor parking lot next to a scenic Korean coastal viewpoint with sea and pine trees, a few cars parked, sunny day. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "경치 좋은 곳 근처 넓은 주차장"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of a spacious, uncrowded outdoor parking area beside a scenic coastal viewpoint on the Korean east coast on a sunny day: a few cars parked in neat rows with lots of empty spaces, tall pine trees, and the blue East Sea and a rocky shore beyond. Keep the main subject across the middle horizontal band of the frame, with simple calm areas at the top and bottom, so the photo still works when cropped to a very wide banner (about 4.5:1) and to a centered square thumbnail. Cars seen from a distance with no readable license plates, no painted words on the pavement. Natural daylight, soft airy colors, high detail, true-to-life Korean setting, realistic photography. No text, no letters, no signs or signboards, no logos, no watermarks.",
+  "alt": "경치 좋은 곳 근처 넓은 주차장",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "situ/easy-parking-cafe.jpg",
   "kind": "situ",
-  "source": "monogpt",
-  "prompt_or_url": "Photo of a large modern Korean roadside bakery cafe building with a wide spacious parking lot in front, cars parked, mountains behind, sunny afternoon. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "주차 편한 대형 베이커리 카페"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of an inviting modern roadside bakery cafe in the Korean countryside in warm late-afternoon light: a two-story contemporary building with large glass walls, a warmly lit interior, wooden accents and a few outdoor tables on a small terrace, standing behind a wide, spacious paved parking lot with clearly painted empty spaces and a few cars parked far apart; low green mountains behind under a soft blue sky with a few light clouds. The building is clearly visible in the middle of the frame, seen from the edge of the lot at eye level, filling at least a third of the width. Cars seen from a distance with no readable license plates. Keep the main subject across the middle horizontal band of the frame, with simple calm areas at the top and bottom, so the photo still works when cropped to a very wide banner (about 4.5:1) and to a centered square thumbnail. High detail, true-to-life Korean setting, realistic photography. No text, no letters, no signs or signboards, no logos, no watermarks.",
+  "alt": "주차 편한 대형 베이커리 카페",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "situ/food.jpg",
   "kind": "situ",
-  "source": "gemini",
-  "prompt_or_url": "Photo of a local Korean restaurant table with a seafood stew, grilled fish, rice and many side dishes, friendly homey restaurant interior. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "현지 한식당 상차림"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 three-quarter overhead photograph of a Korean home-style restaurant table: a bubbling spicy seafood stew in a pot at the center, a grilled mackerel, a bowl of white rice and many small banchan side dishes (kimchi, seasoned greens, fish cake, egg roll) on a wooden table, the warm homey restaurant interior softly blurred behind. The stew is centered so it reads well as a small square thumbnail. Natural daylight, appetizing, soft airy colors, high detail. No text, no letters, no menus, no logos, no watermarks.",
+  "alt": "현지 한식당 상차림",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "stay/sokcho-solbeach-yangyang.jpg",
@@ -208,16 +234,20 @@
  {
   "file": "situ/breakfast.jpg",
   "kind": "situ",
-  "source": "monogpt",
-  "prompt_or_url": "Photo of a Korean breakfast table early morning by a window: rice, warm soup, grilled fish, small side dishes, soft morning sunlight, steam rising. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "아침 한식 밥상"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of a Korean home-style breakfast table by a large window in early morning: a bowl of white rice, steaming doenjang soup, a grilled mackerel, a rolled egg omelet and several small banchan side dishes on a light wood table, soft morning sunlight streaming in, gentle steam rising. Keep the main subject across the middle horizontal band of the frame, with simple calm areas at the top and bottom, so the photo still works when cropped to a very wide banner (about 4.5:1) and to a centered square thumbnail. No people. Natural daylight, soft airy colors, high detail, true-to-life Korean setting, realistic photography. No text, no letters, no signs or signboards, no logos, no watermarks. No menus.",
+  "alt": "아침 한식 밥상",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "situ/cafe.jpg",
   "kind": "situ",
-  "source": "gemini",
-  "prompt_or_url": "Photo of a large airy Korean bakery cafe interior with high ceilings, many breads on wooden display tables, big windows, plants, customers relaxing. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "대형 베이커리 카페 내부"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 interior photograph of a large, airy Korean bakery cafe with high ceilings and big windows: many freshly baked breads arranged on long wooden display tables in the center foreground, green plants, a few customers relaxing at tables in the soft background. Centered composition that reads well as a small square thumbnail. Natural daylight, soft airy colors, high detail, true-to-life. No text, no letters, no price tags, no signs, no logos, no watermarks.",
+  "alt": "대형 베이커리 카페 내부",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "stay/cheonan-hotelium.jpg",
@@ -230,9 +260,11 @@
  {
   "file": "situ/half-day-course.jpg",
   "kind": "situ",
-  "source": "monogpt",
-  "prompt_or_url": "Photo of people strolling along a pleasant walking route in a Korean old town street with low traditional and modern buildings, afternoon light, sense of a leisurely half-day itinerary. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "반나절 산책 코스"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of a pleasant walking lane in a Korean old town in soft afternoon light: low traditional hanok houses with curved tiled roofs and stone walls mixed with a few small modern cafes without any signs, a stone-paved lane leading into the distance, a few people strolling away from the camera at a distance, a relaxed half-day-trip mood. Keep the main subject across the middle horizontal band of the frame, with simple calm areas at the top and bottom, so the photo still works when cropped to a very wide banner (about 4.5:1) and to a centered square thumbnail. Natural daylight, soft airy colors, high detail, true-to-life Korean setting, realistic photography. No text, no letters, no signs or signboards, no logos, no watermarks.",
+  "alt": "반나절 산책 코스",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "situ/night-view.jpg",
@@ -252,9 +284,11 @@
  {
   "file": "situ/shopping.jpg",
   "kind": "situ",
-  "source": "gemini",
-  "prompt_or_url": "Photo of a lively Korean traditional market alley with food stalls, fresh produce, seafood and street snacks, shoppers walking, warm lights. Bright, airy, realistic travel photography, natural daylight, soft colors, high detail, Korean scenery. No text, no letters, no logos, no watermarks, no brand signage.",
-  "alt": "전통시장 골목"
+  "source": "nano-banana-3",
+  "prompt_or_url": "Realistic 4:3 photograph of a lively Korean traditional market alley under a covered arcade roof: stalls with fresh fruit and vegetables, fresh and dried seafood, rice cakes and fried street snacks along both sides, shoppers walking down the center aisle, warm stall lights. Centered one-point perspective that reads well as a small square thumbnail. Natural light mixed with warm lights, high detail, true-to-life. No readable text, no signboards, no letters, no logos, no watermarks.",
+  "alt": "전통시장 골목",
+  "generated": "2026-12-11",
+  "size": "1600x1200"
  },
  {
   "file": "stay/gangneung-saint-johns.jpg",
@@ -303,5 +337,85 @@
   "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/81738",
   "image_url": "https://image.withstatic.com/124/224/398/da8abfa4fc5445988d6344d20746ab1e.png",
   "alt": "더 호텔 속초 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-hound-buldang.jpg",
+  "kind": "stay",
+  "source": "yanolja",
+  "prompt_or_url": "https://nol.yanolja.com/stay/domestic/10063982",
+  "image_url": "https://yaimg.yanolja.com/v5/2025/05/21/03/682d48eb9c7737.94802432.jpg",
+  "alt": "천안 하운드호텔 불당점 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-urbant.jpg",
+  "kind": "stay",
+  "source": "yanolja",
+  "prompt_or_url": "https://nol.yanolja.com/stay/domestic/3011766",
+  "image_url": "https://yaimg.yanolja.com/v5/2023/01/20/14/63caa79bc25953.57491748.jpg",
+  "alt": "천안 어반트 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-onhwa-urbant-design.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/3234",
+  "image_url": "https://image.withstatic.com/477/79/434/d5cd6e815ca74db7907e831de5ff1453.jpg",
+  "alt": "천안 온화 비지니스 호텔 어반트디자인 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-h-avenue.jpg",
+  "kind": "stay",
+  "source": "yanolja",
+  "prompt_or_url": "https://nol.yanolja.com/stay/domestic/10060635",
+  "image_url": "https://yaimg.yanolja.com/v5/2025/01/26/13/1280/67963aaf214d01.84257954.jpg",
+  "alt": "천안 H Avenue 천안불당점 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-yosuriguri.jpg",
+  "kind": "stay",
+  "source": "yanolja",
+  "prompt_or_url": "https://nol.yanolja.com/stay/domestic/10055123",
+  "image_url": "https://yaimg.yanolja.com/v5/2024/08/21/15/66c60b84484746.21253387.jpg",
+  "alt": "요수리구리 아늑료칸 천안점 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-fognan.jpg",
+  "kind": "stay",
+  "source": "yanolja",
+  "prompt_or_url": "https://nol.yanolja.com/stay/domestic/1018896",
+  "image_url": "https://yaimg.yanolja.com/v5/2024/12/16/09/675fecbeeaeb16.25743169.jpg",
+  "alt": "천안 호텔포그난 천안점 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-mansion-bridge.jpg",
+  "kind": "stay",
+  "source": "yanolja",
+  "prompt_or_url": "https://nol.yanolja.com/stay/domestic/10067305",
+  "image_url": "https://yaimg.yanolja.com/v5/2026/02/26/01/699fa7180a88b4.24325774.png",
+  "alt": "천안 맨션브릿지 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-dongbaek.jpg",
+  "kind": "stay",
+  "source": "yanolja",
+  "prompt_or_url": "https://nol.yanolja.com/stay/domestic/10059907",
+  "image_url": "https://yaimg.yanolja.com/v5/2026/03/18/09/69ba71a91cd595.46266032.jpg",
+  "alt": "프롬에이치 동백호텔 By Kwon 천안 성정 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-oncity.jpg",
+  "kind": "stay",
+  "source": "yanolja",
+  "prompt_or_url": "https://nol.yanolja.com/stay/domestic/3001634",
+  "image_url": "https://yaimg.yanolja.com/v5/2022/07/21/17/62d991f222d5f1.49752957.jpg",
+  "alt": "천안 오엔시티 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/cheonan-urbanstay.jpg",
+  "kind": "stay",
+  "source": "yanolja",
+  "prompt_or_url": "https://nol.yanolja.com/stay/domestic/1000101428",
+  "image_url": "https://yaimg.yanolja.com/v5/2022/01/24/15/1280/61eeca8a934829.64878160.jpg",
+  "alt": "천안 어반스테이 숙소 사진"
  }
 ]

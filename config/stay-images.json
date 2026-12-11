@@ -1,5 +1,5 @@
 {
-  "_note": "제휴 숙소 사진(public/img/stay) ↔ data/affiliate/3ha-lodging.json 제목 키워드 매칭. 사진 출처는 manifest.json 의 prompt_or_url(여기어때 숙소 페이지)",
+  "_note": "제휴 숙소 사진(public/img/stay) ↔ data/affiliate/3ha-lodging.json 제목 키워드 매칭. 사진 출처는 manifest.json 의 prompt_or_url(여기어때·야놀자 숙소 페이지)",
   "stay/cheonan-shilla-stay.jpg": [
     "신라스테이"
   ],
@@ -56,5 +56,39 @@
   ],
   "stay/sokcho-the-hotel.jpg": [
     "더 호텔 속초"
+  ],
+  "stay/cheonan-hound-buldang.jpg": [
+    "하운드호텔 불당"
+  ],
+  "stay/cheonan-urbant.jpg": [
+    "어반트 모텔"
+  ],
+  "stay/cheonan-onhwa-urbant-design.jpg": [
+    "어반트디자인",
+    "온화 비지니스"
+  ],
+  "stay/cheonan-h-avenue.jpg": [
+    "H 에비뉴",
+    "H에비뉴",
+    "H Avenue"
+  ],
+  "stay/cheonan-yosuriguri.jpg": [
+    "요수리구리",
+    "요수구리"
+  ],
+  "stay/cheonan-fognan.jpg": [
+    "포그난"
+  ],
+  "stay/cheonan-mansion-bridge.jpg": [
+    "맨션브릿지"
+  ],
+  "stay/cheonan-dongbaek.jpg": [
+    "동백호텔"
+  ],
+  "stay/cheonan-oncity.jpg": [
+    "오엔시티"
+  ],
+  "stay/cheonan-urbanstay.jpg": [
+    "어반스테이"
   ]
 }

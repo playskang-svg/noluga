@@ -383,3 +383,76 @@ main [id]{scroll-margin-top:170px}
 /* PRD: 모바일 하단 바는 스크롤 25% 이후 노출 */
 .has-mbar .mbar{transform:translateY(120%);transition:transform .25s ease}
 .has-mbar .mbar.show{transform:none}
+
+/* 2026-12-11 품질 개선: 글자 대비, 히어로 <img>, AI 이미지 표시, 편집 가이드, 지도, 객실표, 신뢰 페이지 */
+:root{--sub:#5F6672;--accent:#C84B0C;--accent-d:#B93E0A}
+.home-hero,.hub-hero,.lp-hero{background:#2b3a36}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;z-index:0}
+.home-hero:before,.hub-hero:before,.lp-hero:before{z-index:1}
+.home-hero .wrap,.hub-hero .wrap,.lp-hero .wrap{z-index:2}
+.ai-badge{position:absolute;top:10px;right:10px;z-index:3;padding:5px 8px;border-radius:var(--r-pill);background:rgba(0,0,0,.55);color:#fff;font-size:11px;font-weight:600;line-height:1}
+.hub-intro{max-width:860px;margin:10px 0 0;font-size:15px;line-height:1.75;color:var(--body)}
+/* 상황 가이드(편집 원고) */
+.guide{margin:0 0 14px;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+.g-lead{margin:0;font-size:15px;line-height:1.75;color:var(--body)}
+.g-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+.guide h3{margin:0 0 8px;font-size:15px;font-weight:700;color:var(--ink)}
+.g-how ul{margin:0;padding-left:18px}
+.g-how li{margin:5px 0;font-size:14px;line-height:1.6}
+.g-picks ul{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.g-picks a{display:flex;align-items:center;gap:10px;padding:8px;border:1px solid var(--line);border-radius:10px;color:inherit}
+.g-picks a:hover{border-color:var(--brand)}
+.g-picks img{flex:none;width:64px;height:64px;border-radius:8px;object-fit:cover;background:var(--soft)}
+.g-picks strong{display:block;font-size:14px;color:var(--ink)}
+.g-picks small{display:block;margin-top:2px;font-size:13px;line-height:1.5;color:var(--sub)}
+/* 카카오맵 */
+.kmap{margin:0 0 14px;padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+.kmap-hd{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.kmap-hd h2{margin:0;font-size:17px}
+.kmap-hd small{margin-left:4px;font-size:13px;font-weight:500;color:var(--sub)}
+.kmap-open{display:none;height:34px;padding:0 14px;border:1px solid var(--line);border-radius:var(--r-pill);background:#fff;color:var(--ink);font-size:13px;font-weight:600}
+.kmap-body{position:relative;margin-top:10px}
+.kmap-canvas{height:340px;border-radius:10px;background:#E8EEEC;overflow:hidden}
+.kmap-on{position:absolute;left:10px;top:10px;z-index:5;height:32px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-pill);background:#fff;color:var(--ink);font-size:12px;font-weight:700;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.kmap-on[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.kmap-note{margin:8px 0 0;font-size:12px;color:var(--sub)}
+.kmap-fail{margin:0;padding:120px 16px 0;text-align:center;font-size:13px;color:var(--sub)}
+.kmap-detail{position:relative;margin:12px 0 0;padding:0;border:0}
+.kmap-detail .kmap-canvas{height:280px}
+.kmap-detail .kmap-on{top:10px}
+.kl{display:inline-block;width:9px;height:9px;margin:0 4px 0 2px;border-radius:50%}
+.kl0{background:var(--brand)}.kl1{background:var(--accent);margin-left:8px}
+.kpin{display:flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 7px;border:2px solid #fff;border-radius:13px;background:var(--brand);color:#fff;font-size:12px;font-weight:700;line-height:1;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.35);cursor:pointer}
+.kpin:hover{color:#fff;transform:scale(1.08)}
+.kpin.main{height:30px;padding:0 11px;border-radius:15px;background:var(--accent);font-size:13px}
+.kpin.c1{background:#2563EB}.kpin.c2{background:#7C3AED}
+.kpin.dot{position:relative;width:16px;min-width:16px;height:16px;padding:0;border-radius:50%}
+.kpin.dot.g1{background:var(--accent)}
+.kpin.dot b{display:none;position:absolute;left:50%;bottom:20px;padding:4px 8px;border-radius:6px;background:#1F2328;color:#fff;font-size:12px;font-weight:600;transform:translateX(-50%)}
+.kpin.dot:hover b,.kpin.dot:focus b{display:block}
+.lcard.flash{box-shadow:0 0 0 3px var(--brand);transition:box-shadow .3s}
+.near a{position:relative}
+.nn{position:absolute;left:4px;top:4px;z-index:1;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--brand);color:#fff;font-size:11px;font-weight:700;line-height:20px;text-align:center}
+/* 객실 안내 */
+.cmp.rooms th,.cmp.rooms td{white-space:nowrap}
+/* 신뢰 페이지 */
+.contact-mail a{display:inline-block;margin:4px 0 8px;font-size:20px;font-weight:700;color:var(--brand)}
+.prose ul{padding-left:20px}
+.prose li{margin:6px 0;line-height:1.7}
+@media (max-width:767px){
+  .guide{padding:16px}
+  .g-cols{grid-template-columns:1fr;gap:14px}
+  .kmap{padding:12px}
+  .kmap-list .kmap-open,.kmap-course .kmap-open,.kmap-hub .kmap-open{display:inline-flex;align-items:center}
+  .kmap-list:not(.open) .kmap-body,.kmap-course:not(.open) .kmap-body,.kmap-hub:not(.open) .kmap-body{display:none}
+  .kmap-canvas{height:300px}
+  .kmap-detail .kmap-canvas{height:240px}
+  .ai-badge{top:8px;right:8px;font-size:10px}
+}
+
+/* 자매 사이트 본문 링크(핀다여행쿠폰) */
+.sib{margin:12px 0 0;font-size:14px;line-height:1.7;color:var(--body)}
+.sib a{color:var(--brand-d);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.g-sib{padding-top:12px;border-top:1px dashed var(--line)}
+.hub-sib{max-width:860px;margin-top:6px}
+.tips+.sib{margin-top:14px}

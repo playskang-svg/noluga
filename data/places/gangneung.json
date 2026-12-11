@@ -17,7 +17,7 @@
   "homepage": "https://www.instagram.com/budnamu_brewery/",
   "opening_hours": "12:00~23:00※ 자세한 사항은 전화문의 요망",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -47,7 +47,17 @@
   "tags": [
    "activity"
   ],
-  "modified": "20261210090633"
+  "modified": "20261210090633",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -97,7 +107,13 @@
   "tags": [
    "activity"
   ],
-  "modified": "20261209091417"
+  "modified": "20261209091417",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -117,7 +133,7 @@
   "homepage": "http://www.playhanul.com",
   "opening_hours": "체험 일정별 상이",
   "rest_day": "체험 일정별 상이",
-  "fee": "",
+  "fee": "체험 일정별 상이",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -150,7 +166,17 @@
    "kids",
    "activity"
   ],
-  "modified": "20261210090633"
+  "modified": "20261210090633",
+  "extra_info": [
+   [
+    "시설 이용료",
+    "체험 일정별 상이"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -170,7 +196,7 @@
   "homepage": "https://www.foresttrip.go.kr",
   "opening_hours": "시설별로 상이함",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능 (약 소형 42대)",
   "stroller": "불가",
   "kids_facility": false,
@@ -201,7 +227,21 @@
    "kids",
    "nature-walk"
   ],
-  "modified": "20261207143018"
+  "modified": "20261207143018",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "시설 이용료",
+    "시설별로 상이함"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -221,7 +261,7 @@
   "homepage": "https://blog.naver.com/dngusxmr",
   "opening_hours": "09:00~16:00 (휴게시간 12:30~13:30)",
   "rest_day": "매주 화요일※ 자세한 사항은 전화 문의 요망",
-  "fee": "",
+  "fee": "- 일반 통합권 19,000원 / - 강원특별자치도민 할인 17,000원 / ※ 자세한 사항은 홈페이지 참조",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -254,7 +294,13 @@
    "kids",
    "activity"
   ],
-  "modified": "20261209091417"
+  "modified": "20261209091417",
+  "extra_info": [
+   [
+    "입장료",
+    "- 일반 통합권 19,000원 / - 강원특별자치도민 할인 17,000원 / ※ 자세한 사항은 홈페이지 참조"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -274,7 +320,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "09:00~18:00",
   "rest_day": "매주 월요일",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -307,7 +353,13 @@
    "kids",
    "nature-walk"
   ],
-  "modified": "20261210090633"
+  "modified": "20261210090633",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -327,7 +379,7 @@
   "homepage": "https://www.gn.go.kr/",
   "opening_hours": "상시 개방",
   "rest_day": "",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "불가능",
   "stroller": "",
   "kids_facility": false,
@@ -358,7 +410,13 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261205013001"
+  "modified": "20261205013001",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -378,7 +436,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "- 야외공간 개방시간 09:00~18:00 - 실내시설 개방시간 09:00~17:00 ※ 야간출입 금지",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -410,7 +468,18 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20261204135308"
+  "modified": "20261204135308",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -430,7 +499,7 @@
   "homepage": "https://www.instagram.com/dwittteuru/공식",
   "opening_hours": "[하절기(4~10월)]- 10:00~18:00- 입장 마감 17:00[동절기(11~3월)]- 10:00~17:00- 입장 마감 16:00",
   "rest_day": "매주 목요일(단, 법정공휴일 제외)",
-  "fee": "",
+  "fee": "- 성인(14세 이상) 7,000원 / - 아동(12개월~만 12세) 5,000원",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -463,7 +532,17 @@
    "activity",
    "night-view"
   ],
-  "modified": "20261204095647"
+  "modified": "20261204095647",
+  "extra_info": [
+   [
+    "입장료",
+    "- 성인(14세 이상) 7,000원 / - 아동(12개월~만 12세) 5,000원"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -483,7 +562,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -515,7 +594,22 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261202105626"
+  "modified": "20261202105626",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -535,7 +629,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -567,7 +661,17 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261204085350"
+  "modified": "20261204085350",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -587,7 +691,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -618,7 +722,18 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20261201161245"
+  "modified": "20261201161245",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -638,7 +753,7 @@
   "homepage": "https://visitgangneung.net/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "불가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -670,7 +785,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261201180821"
+  "modified": "20261201180821",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -690,7 +811,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "없음",
   "kids_facility": false,
@@ -722,7 +843,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261127171234"
+  "modified": "20261127171234",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -772,7 +899,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261130112630"
+  "modified": "20261130112630",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -792,7 +925,7 @@
   "homepage": "http://www.knsgj.net",
   "opening_hours": "09:00~18:00",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "[개인] / - 성인 5,000원 / - 청소년 3,000원 / - 어린이 2,000원 / [단체(30명 이상)] / - 성인 4,000원 / - 청소년 2,500원 / - 어린이 1,500원",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -820,7 +953,17 @@
   ],
   "image_license": "Type3",
   "tags": [],
-  "modified": "20261126143255"
+  "modified": "20261126143255",
+  "extra_info": [
+   [
+    "입장료",
+    "[개인] / - 성인 5,000원 / - 청소년 3,000원 / - 어린이 2,000원 / [단체(30명 이상)] / - 성인 4,000원 / - 청소년 2,500원 / - 어린이 1,500원"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -840,7 +983,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -870,7 +1013,17 @@
   ],
   "image_license": "Type1",
   "tags": [],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -890,7 +1043,7 @@
   "homepage": "https://visitgangneung.net/",
   "opening_hours": "09:00~18:00",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -922,7 +1075,22 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -972,7 +1140,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -992,7 +1166,7 @@
   "homepage": "https://www.gn.go.kr/tour/index.do",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1023,7 +1197,17 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "한국어 안내 서비스",
+    "없음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1043,7 +1227,7 @@
   "homepage": "https://www.gn.go.kr/tour/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1074,7 +1258,17 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1094,7 +1288,7 @@
   "homepage": "http://opentour.gtdc.or.kr",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1126,7 +1320,22 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -1146,7 +1355,7 @@
   "homepage": "https://www.gn.go.kr/solhyang",
   "opening_hours": "[주간 관람]- 09:00~18:00 (입장 마감 17시)[야간 관람]- 하절기(3월~10월) 18:00~23:00 (입장 마감 22시)- 동절기(11월~2월) 18:00~22:00 (입장 마감 21시)",
   "rest_day": "매주 월요일 (단, 월요일이 공휴일인 경우 그 다음날 휴원)",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1178,7 +1387,21 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "시설 이용료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1198,7 +1421,7 @@
   "homepage": "https://www.sooperang.go.kr/main.do",
   "opening_hours": "09:00~18:00",
   "rest_day": "매주 토요일, 일요일",
-  "fee": "",
+  "fee": "- 개인 2,000원 / - 단체 4,000원",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1231,7 +1454,17 @@
    "nature-walk",
    "activity"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "시설 이용료",
+    "- 개인 2,000원 / - 단체 4,000원"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1283,7 +1516,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1303,7 +1542,7 @@
   "homepage": "https://www.gn.go.kr/tour/index.do",
   "opening_hours": "- 기념공원 상시개방- 기념관 및 다구체험관 09:00~18:00 (휴게시간 12:00~13:00)- 전통차체험관 12:00~17:00",
   "rest_day": "매주 월요일 / 1월 1일 / 설·추석 당일",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능요금(무료)",
   "stroller": "",
   "kids_facility": false,
@@ -1332,7 +1571,17 @@
   "tags": [
    "free-parking"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1404,7 +1653,7 @@
   "homepage": "https://visitgangneung.net/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1436,7 +1685,13 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1456,7 +1711,7 @@
   "homepage": "https://www.gn.go.kr/gaf/sub02_03_01.do",
   "opening_hours": "하계(3월 ~ 10월) : 05:00 ~ 22:00, 동계(11월 ~ 다음해 2월) : 06:00 ~ 22:00",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "축구경기(인조잔디)평일 1일 - 70,000원, 오전- 50,000원, 오후- 50,000원, 조기/야간 - 105,000원 / 휴일 1일 - 100,000원, 오전 - 75,000원, 오후 - 75,000원, 조기/야간 - 150,000원 / 체육활동평일 1일 - 100,000원, 오전- 35,000원, 오후 - 35,000원, 조기/야간 - 70,000원 / 휴일 1일 - 150,000원, 오전 - 50,000원, 오후- 50,000원, 조기/야간 - 86,000원 / 일반행사평일 1일 - 150,000원, 오전 - 75,00…",
   "parking_info": "",
   "stroller": "",
   "kids_facility": false,
@@ -1488,7 +1743,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261124171000"
+  "modified": "20261124171000",
+  "extra_info": [
+   [
+    "시설 이용료",
+    "축구경기(인조잔디)평일 1일 - 70,000원, 오전- 50,000원, 오후- 50,000원, 조기/야간 - 105,000원 / 휴일 1일 - 100,000원, 오전 - 75,000원, 오후 - 75,000원, 조기/야간 - 150,000원 / 체육활동평일 1일 - 100,000원, 오전- 35,000원, 오후 - 35,000원, 조기/야간 - 70,000원 / 휴일 1일 - 150,000원, 오전 - 50,000원, 오후- 50,000원, 조기/야간 - 86,000원 / 일반행사평일 1일 - 150,000원, 오전 - 75,000원, 오후 -75,000원, 조기/야간 - 225,000원 / 휴일1일 - 200,000원, 오전 - 100,000원, 오후 -100,000원, 조기/야간 - 300,000원 / 축구경기(천연잔디)평일1일 - 200,000, 조기/야간 - 300,000휴일1일 - 300,000원, 조기/야간 - 450,000원 / ※ 이용요금은 변동될 수 있으므로 홈페이…"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1508,7 +1769,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "",
   "stroller": "",
   "kids_facility": false,
@@ -1538,7 +1799,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261123111003"
+  "modified": "20261123111003",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1558,7 +1825,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1591,7 +1858,17 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20261119150543"
+  "modified": "20261119150543",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1611,7 +1888,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "불가능",
   "stroller": "",
   "kids_facility": false,
@@ -1641,7 +1918,13 @@
   ],
   "image_license": "Type1",
   "tags": [],
-  "modified": "20261119151113"
+  "modified": "20261119151113",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1661,7 +1944,7 @@
   "homepage": "https://visitgangneung.net/",
   "opening_hours": "09:00~18:00",
   "rest_day": "매주 월요일",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1691,7 +1974,13 @@
   ],
   "image_license": "Type1",
   "tags": [],
-  "modified": "20261119151439"
+  "modified": "20261119151439",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1741,7 +2030,18 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261117095717"
+  "modified": "20261117095717",
+  "extra_info": [
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -1761,7 +2061,7 @@
   "homepage": "https://visitgangneung.net/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1791,7 +2091,22 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261117100929"
+  "modified": "20261117100929",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -1811,7 +2126,7 @@
   "homepage": "",
   "opening_hours": "시기별 상이",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1842,7 +2157,17 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261111155624"
+  "modified": "20261111155624",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1862,7 +2187,7 @@
   "homepage": "http://gangmunbeach.co.kr/비짓강릉",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -1896,7 +2221,17 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261111084803"
+  "modified": "20261111084803",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1947,7 +2282,13 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261111084803"
+  "modified": "20261111084803",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -1967,7 +2308,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2001,7 +2342,25 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261111084803"
+  "modified": "20261111084803",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ],
+   [
+    "한국어 안내 서비스",
+    "없음"
+   ],
+   [
+    "외국어 안내 서비스",
+    "없음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2021,7 +2380,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2053,7 +2412,17 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261111084803"
+  "modified": "20261111084803",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2073,7 +2442,7 @@
   "homepage": "https://visitgangneung.net/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2106,7 +2475,17 @@
    "kids",
    "nature-walk"
   ],
-  "modified": "20261111084803"
+  "modified": "20261111084803",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2156,7 +2535,17 @@
    "kids",
    "nature-walk"
   ],
-  "modified": "20261111084803"
+  "modified": "20261111084803",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ],
+   [
+    "이용 가능 시설",
+    "샤워장 / 탈의실 / 야영장 등"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2176,11 +2565,11 @@
   "homepage": "http://www.hyundeoksa.or.kr",
   "opening_hours": "09:00~18:00※ 자세한 사항은 전화문의 요망",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
-  "reservation": "",
+  "reservation": "템플스테이 홈페이지에서 예약 가능",
   "pet": "",
   "menu": "",
   "menu_more": "",
@@ -2207,7 +2596,21 @@
   "tags": [
    "kids"
   ],
-  "modified": "20261111084803"
+  "modified": "20261111084803",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "예약 안내",
+    "템플스테이 홈페이지에서 예약 가능"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2279,7 +2682,7 @@
   "homepage": "https://www.foresttrip.go.kr",
   "opening_hours": "[일일개장]- 09:00~18:00 [숙박시설]- 15:00~익일 11:00",
   "rest_day": "매주 화요일",
-  "fee": "",
+  "fee": "[개인] / - 어른 1,000원 / - 청소년 600원 / - 어린이 300원 / [단체] / - 어른 800원 / - 청소년 500원 / - 어린이 200원",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2313,7 +2716,17 @@
    "nature-walk",
    "night-view"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "[개인] / - 어른 1,000원 / - 청소년 600원 / - 어린이 300원 / [단체] / - 어른 800원 / - 청소년 500원 / - 어린이 200원"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2333,7 +2746,7 @@
   "homepage": "",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2365,7 +2778,17 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2385,7 +2808,7 @@
   "homepage": "https://www.museumhaslla.com/",
   "opening_hours": "09:00~18:00",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "- 성인 17,000원 - 청소년 13,000원 - 어린이 11,000원 - 36개월 미만 무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2420,7 +2843,22 @@
    "pet",
    "night-view"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "- 성인 17,000원 - 청소년 13,000원 - 어린이 11,000원 - 36개월 미만 무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -2440,7 +2878,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2470,7 +2908,18 @@
   "tags": [
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -2490,7 +2939,7 @@
   "homepage": "https://www.welchon.com",
   "opening_hours": "상시 개방※ 자세한 사항은 전화문의 요망",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2523,7 +2972,17 @@
    "nature-walk",
    "activity"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2574,7 +3033,18 @@
    "kids",
    "activity"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -2594,7 +3064,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "불가능",
   "stroller": "",
   "kids_facility": false,
@@ -2626,7 +3096,17 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2679,7 +3159,13 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2699,7 +3185,7 @@
   "homepage": "https://visitgangneung.net/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2732,7 +3218,17 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2752,7 +3248,7 @@
   "homepage": "https://visitgangneung.net",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2784,7 +3280,17 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2804,7 +3310,7 @@
   "homepage": "",
   "opening_hours": "상시개방",
   "rest_day": "연중 개방",
-  "fee": "",
+  "fee": "유선문의",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2836,7 +3342,17 @@
   "tags": [
    "kids"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "시설 이용료",
+    "※ 유선문의"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2856,7 +3372,7 @@
   "homepage": "https://visitgangneung.net/",
   "opening_hours": "상시 개방",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -2887,7 +3403,22 @@
    "pet",
    "nature-walk"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ],
+   [
+    "화장실",
+    "있음"
+   ]
+  ],
+  "parking_fee": "무료"
  },
  {
   "external_source": "tourapi",
@@ -2941,7 +3472,13 @@
    "easy-parking-cafe",
    "cafe"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -2993,7 +3530,13 @@
    "kids",
    "night-view"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "화장실",
+    "있음"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3013,7 +3556,7 @@
   "homepage": "https://www.gn.go.kr/greencity/index.do",
   "opening_hours": "09:00~18:00",
   "rest_day": "연중무휴",
-  "fee": "",
+  "fee": "무료",
   "parking_info": "가능",
   "stroller": "",
   "kids_facility": false,
@@ -3047,7 +3590,13 @@
    "kids",
    "activity"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "입장료",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3100,7 +3649,17 @@
    "free-parking",
    "free-admission"
   ],
-  "modified": "20261209091417"
+  "modified": "20261209091417",
+  "extra_info": [
+   [
+    "한국어 안내 서비스",
+    "가능"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3257,7 +3816,13 @@
    "kids",
    "free-parking"
   ],
-  "modified": "20261112103555"
+  "modified": "20261112103555",
+  "extra_info": [
+   [
+    "주차요금",
+    "- 이용객 2시간 무료 / - 이후 10분당 1,000원"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3281,7 +3846,7 @@
   "parking_info": "요금: 무료",
   "stroller": "",
   "kids_facility": false,
-  "reservation": "",
+  "reservation": "예약 가능",
   "pet": "",
   "menu": "",
   "menu_more": "",
@@ -3311,7 +3876,17 @@
    "indoor-date",
    "free-parking"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "예약 안내",
+    "가능"
+   ],
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3581,7 +4156,13 @@
    "free-parking",
    "cafe"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3659,7 +4240,7 @@
   "parking_info": "",
   "stroller": "불가",
   "kids_facility": false,
-  "reservation": "",
+  "reservation": "전화 예약 가능(관람 당일 30분 전 접수 가능)",
   "pet": "",
   "menu": "",
   "menu_more": "",
@@ -3689,7 +4270,13 @@
    "indoor-date",
    "free-admission"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "예약 안내",
+    "전화 예약 가능(관람 당일 30분 전 접수 가능)"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3713,7 +4300,7 @@
   "parking_info": "",
   "stroller": "",
   "kids_facility": false,
-  "reservation": "",
+  "reservation": "단체관람시 전화로 사전예약",
   "pet": "",
   "menu": "",
   "menu_more": "",
@@ -3742,7 +4329,13 @@
    "rainy-day",
    "indoor-date"
   ],
-  "modified": "20261124131218"
+  "modified": "20261124131218",
+  "extra_info": [
+   [
+    "예약 안내",
+    "단체관람시 전화로 사전예약"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3851,7 +4444,13 @@
    "free-parking",
    "free-admission"
   ],
-  "modified": "20261111084802"
+  "modified": "20261111084802",
+  "extra_info": [
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -3983,7 +4582,7 @@
   "parking_info": "",
   "stroller": "",
   "kids_facility": false,
-  "reservation": "",
+  "reservation": "단체 방문시 사전예약",
   "pet": "",
   "menu": "",
   "menu_more": "",
@@ -4013,7 +4612,21 @@
    "kids",
    "free-admission"
   ],
-  "modified": "20261103100231"
+  "modified": "20261103100231",
+  "extra_info": [
+   [
+    "한국어 안내 서비스",
+    "단체예약시 전시안내 가능(사전예약/전화신청)"
+   ],
+   [
+    "예약 안내",
+    "단체 방문시 사전예약"
+   ],
+   [
+    "대관 안내",
+    "공연장 대관 가능(문의 033-660-3940~4)https: / www.gn.go.kr"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -4228,7 +4841,13 @@
    "kids",
    "free-parking"
   ],
-  "modified": "20260325093432"
+  "modified": "20260325093432",
+  "extra_info": [
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -4280,7 +4899,13 @@
    "rainy-day",
    "free-parking"
   ],
-  "modified": "20260922153727"
+  "modified": "20260922153727",
+  "extra_info": [
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -4484,7 +5109,13 @@
    "rainy-day",
    "free-parking"
   ],
-  "modified": "20260804144612"
+  "modified": "20260804144612",
+  "extra_info": [
+   [
+    "주차요금",
+    "무료"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -4590,7 +5221,13 @@
    "rainy-day",
    "indoor-date"
   ],
-  "modified": "20260406094239"
+  "modified": "20260406094239",
+  "extra_info": [
+   [
+    "주차요금",
+    "- 최초 30분 600원 / - 추가 요금 10분당 300원 / - 최대 10,000원"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -5365,7 +6002,254 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261204152142"
+  "modified": "20261204152142",
+  "rooms_info": [
+   {
+    "title": "스탠다드 더블",
+    "size": "8평",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 60000,
+     "offseason_weekend": 120000,
+     "peak_weekday": 60000,
+     "peak_weekend": 120000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "스탠다드 트윈",
+    "size": "8평",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 70000,
+     "offseason_weekend": 120000,
+     "peak_weekday": 70000,
+     "peak_weekend": 120000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "스탠다드 온돌",
+    "size": "10평",
+    "base": 2,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 70000,
+     "offseason_weekend": 120000,
+     "peak_weekday": 70000,
+     "peak_weekend": 120000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "디럭스 더블",
+    "size": "8평",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 80000,
+     "offseason_weekend": 140000,
+     "peak_weekday": 80000,
+     "peak_weekend": 140000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "디럭스 트윈",
+    "size": "10평",
+    "base": 2,
+    "max": 3,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 100000,
+     "offseason_weekend": 160000,
+     "peak_weekday": 100000,
+     "peak_weekend": 160000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "디럭스 온돌",
+    "size": "20평",
+    "base": 4,
+    "max": 8,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 150000,
+     "offseason_weekend": 250000,
+     "peak_weekday": 150000,
+     "peak_weekend": 250000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "주니어 스위트",
+    "size": "10평",
+    "base": 2,
+    "max": 3,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 150000,
+     "offseason_weekend": 250000,
+     "peak_weekday": 150000,
+     "peak_weekend": 250000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "프레지덴샬 스위트",
+    "size": "20평",
+    "base": 2,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 250000,
+     "offseason_weekend": 350000,
+     "peak_weekday": 250000,
+     "peak_weekend": 350000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "로얄 스위트",
+    "size": "15평",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 200000,
+     "offseason_weekend": 300000,
+     "peak_weekday": 200000,
+     "peak_weekend": 300000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 스탠다드 더블",
+    "8평 · 기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 스탠다드 트윈",
+    "8평 · 기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 스탠다드 온돌",
+    "10평 · 기준 2인 / 최대 4인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 디럭스 더블",
+    "8평 · 기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 디럭스 트윈",
+    "10평 · 기준 2인 / 최대 3인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 디럭스 온돌",
+    "20평 · 기준 4인 / 최대 8인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 주니어 스위트",
+    "10평 · 기준 2인 / 최대 3인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 프레지덴샬 스위트",
+    "20평 · 기준 2인 / 최대 4인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -5573,7 +6457,86 @@
    "stay",
    "night-view"
   ],
-  "modified": "20261204133538"
+  "modified": "20261204133538",
+  "rooms_info": [
+   {
+    "title": "디럭스 더블",
+    "size": "27㎡",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 104500,
+     "offseason_weekend": 264000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "디럭스 트윈",
+    "size": "27㎡",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 121000,
+     "offseason_weekend": 286000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "디럭스 패밀리 트윈",
+    "size": "27㎡",
+    "base": 4,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "욕조",
+     "에어컨",
+     "TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "fees": {
+     "offseason_weekday": 132000
+    },
+    "note": "※ 위 정보는 2026년 10월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망 / ※ 객실 가격 전화 문의 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 디럭스 더블",
+    "27㎡ · 기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 디럭스 트윈",
+    "27㎡ · 기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 디럭스 패밀리 트윈",
+    "27㎡ · 기준 4인 / 최대 4인 · 시설: 욕실, 욕조, 에어컨, TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -5728,7 +6691,121 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261204143446"
+  "modified": "20261204143446",
+  "rooms_info": [
+   {
+    "title": "스탠다드 더블",
+    "size": "34㎡",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "디럭스 더블 오션",
+    "size": "34㎡",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "디럭스 트윈 오션",
+    "size": "34㎡",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "디럭스 패밀리 트윈",
+    "size": "39㎡",
+    "base": 4,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "로얄 스위트",
+    "size": "89㎡",
+    "base": 4,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 스탠다드 더블",
+    "34㎡ · 기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 디럭스 더블 오션",
+    "34㎡ · 기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 디럭스 트윈 오션",
+    "34㎡ · 기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 디럭스 패밀리 트윈",
+    "39㎡ · 기준 4인 / 최대 4인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 로얄 스위트",
+    "89㎡ · 기준 4인 / 최대 4인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -6133,7 +7210,167 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261120150214"
+  "modified": "20261120150214",
+  "rooms_info": [
+   {
+    "title": "2인룸(호텔형)",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "3인룸(호텔형)",
+    "base": 3,
+    "max": 3,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "4인룸(펜션형,하늘창)",
+    "base": 4,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "2인룸(펜션형)",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "4인룸(펜션형)",
+    "base": 4,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "4인룸(호텔형,하늘창)",
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   },
+   {
+    "title": "4인룸(패밀리룸 펜션형)",
+    "base": 4,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "소파",
+     "취사도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 객실 가격 전화 문의 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 2인룸(호텔형)",
+    "기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 3인룸(호텔형)",
+    "기준 3인 / 최대 3인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 4인룸(펜션형,하늘창)",
+    "기준 4인 / 최대 4인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 테이블, 드라이기"
+   ],
+   [
+    "객실: 2인룸(펜션형)",
+    "기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 4인룸(펜션형)",
+    "기준 4인 / 최대 4인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 4인룸(호텔형,하늘창)",
+    "시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 4인룸(패밀리룸 펜션형)",
+    "기준 4인 / 최대 4인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 소파, 취사도구, 테이블, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -6284,7 +7521,31 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261119121823"
+  "modified": "20261119121823",
+  "rooms_info": [
+   {
+    "title": "지소림 가동",
+    "base": 4,
+    "max": 6,
+    "count": 2
+   },
+   {
+    "title": "지소림 가동",
+    "base": 4,
+    "max": 6,
+    "count": 2
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 지소림 가동",
+    "기준 4인 / 최대 6인 · 2실"
+   ],
+   [
+    "객실: 지소림 가동",
+    "기준 4인 / 최대 6인 · 2실"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -6386,7 +7647,74 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261114035718"
+  "modified": "20261114035718",
+  "rooms_info": [
+   {
+    "title": "행복1호",
+    "base": 2,
+    "max": 2
+   },
+   {
+    "title": "행복2호(복층)",
+    "base": 4,
+    "max": 4
+   },
+   {
+    "title": "행복4호",
+    "base": 2,
+    "max": 2
+   },
+   {
+    "title": "행복3호",
+    "base": 4,
+    "max": 4
+   },
+   {
+    "title": "행복5호",
+    "base": 4,
+    "max": 4
+   },
+   {
+    "title": "행복6호",
+    "base": 4,
+    "max": 4
+   },
+   {
+    "title": "행복7호",
+    "base": 6,
+    "max": 6
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 행복1호",
+    "기준 2인 / 최대 2인"
+   ],
+   [
+    "객실: 행복2호(복층)",
+    "기준 4인 / 최대 4인"
+   ],
+   [
+    "객실: 행복4호",
+    "기준 2인 / 최대 2인"
+   ],
+   [
+    "객실: 행복3호",
+    "기준 4인 / 최대 4인"
+   ],
+   [
+    "객실: 행복5호",
+    "기준 4인 / 최대 4인"
+   ],
+   [
+    "객실: 행복6호",
+    "기준 4인 / 최대 4인"
+   ],
+   [
+    "객실: 행복7호",
+    "기준 6인 / 최대 6인"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -6438,7 +7766,158 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261112180237"
+  "modified": "20261112180237",
+  "rooms_info": [
+   {
+    "title": "스탠다드 스위트룸",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "스마일 스위트룸(아비지동)",
+    "base": 2,
+    "max": 2,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "스마일 스위트룸(솔거동)",
+    "base": 2,
+    "max": 3,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "디럭스 스위트룸",
+    "base": 2,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "이그제큐티브 스위트룸",
+    "base": 2,
+    "max": 4,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "슈페리어 스위트룸",
+    "base": 2,
+    "max": 5,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "프레지덴셜 스위트룸",
+    "base": 2,
+    "max": 6,
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "테이블",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 스탠다드 스위트룸",
+    "기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 스마일 스위트룸(아비지동)",
+    "기준 2인 / 최대 2인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 스마일 스위트룸(솔거동)",
+    "기준 2인 / 최대 3인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 디럭스 스위트룸",
+    "기준 2인 / 최대 4인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 이그제큐티브 스위트룸",
+    "기준 2인 / 최대 4인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 슈페리어 스위트룸",
+    "기준 2인 / 최대 5인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ],
+   [
+    "객실: 프레지덴셜 스위트룸",
+    "기준 2인 / 최대 6인 · 시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 테이블, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -6488,7 +7967,21 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261113223403"
+  "modified": "20261113223403",
+  "rooms_info": [
+   {
+    "title": "도화",
+    "base": 6,
+    "max": 10,
+    "count": 3
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 도화",
+    "기준 6인 / 최대 10인 · 3실"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",
@@ -6539,7 +8032,155 @@
   "tags": [
    "stay"
   ],
-  "modified": "20261111110158"
+  "modified": "20261111110158",
+  "rooms_info": [
+   {
+    "title": "슈페리어 더블 A",
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "슈페리어 더블 B",
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "슈페리어 트윈 A",
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "디럭스 패밀리 A",
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망\\n"
+   },
+   {
+    "title": "디럭스 패밀리 B",
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "디럭스 더블 A",
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "스위트 B",
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   },
+   {
+    "title": "주니어 스위트",
+    "amenities": [
+     "욕실",
+     "에어컨",
+     "TV",
+     "케이블TV",
+     "인터넷",
+     "냉장고",
+     "세면도구",
+     "드라이기"
+    ],
+    "note": "※ 위 정보는 2026년 11월에 작성된 정보로 해당 숙박시설 이용 요금이 수시로 변동됨에 따라 이용요금 및 기타 자세한 사항은 홈페이지 참조 요망"
+   }
+  ],
+  "extra_info": [
+   [
+    "객실: 슈페리어 더블 A",
+    "시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 슈페리어 더블 B",
+    "시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 슈페리어 트윈 A",
+    "시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 디럭스 패밀리 A",
+    "시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 디럭스 패밀리 B",
+    "시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 디럭스 더블 A",
+    "시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 스위트 B",
+    "시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ],
+   [
+    "객실: 주니어 스위트",
+    "시설: 욕실, 에어컨, TV, 케이블TV, 인터넷, 냉장고, 세면도구, 드라이기"
+   ]
+  ]
  },
  {
   "external_source": "tourapi",

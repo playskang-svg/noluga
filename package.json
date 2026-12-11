@@ -8,5 +8,8 @@
     "dev": "node scripts/build.mjs && wrangler dev",
     "deploy": "node scripts/build.mjs && wrangler deploy"
   },
-  "devDependencies": { "wrangler": "^4.40.0" }
+  "devDependencies": {
+    "sharp": "^0.34.5",
+    "wrangler": "^4.40.0"
+  }
 }

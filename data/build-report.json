@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "places": 498,
+ "places": 496,
  "pages": [
   {
    "url": "/gangneung/rainy-day",
@@ -49,7 +49,7 @@
   },
   {
    "url": "/gangneung/free-admission",
-   "n": 8,
+   "n": 18,
    "indexable": true
   },
   {
@@ -64,7 +64,7 @@
   },
   {
    "url": "/gangneung/night-view",
-   "n": 11,
+   "n": 5,
    "indexable": true
   },
   {
@@ -129,7 +129,7 @@
   },
   {
    "url": "/sokcho/free-admission",
-   "n": 6,
+   "n": 16,
    "indexable": true
   },
   {
@@ -144,7 +144,7 @@
   },
   {
    "url": "/sokcho/night-view",
-   "n": 15,
+   "n": 8,
    "indexable": true
   },
   {
@@ -204,7 +204,7 @@
   },
   {
    "url": "/cheonan/free-admission",
-   "n": 10,
+   "n": 19,
    "indexable": true
   },
   {
@@ -215,11 +215,6 @@
   {
    "url": "/cheonan/activity",
    "n": 15,
-   "indexable": true
-  },
-  {
-   "url": "/cheonan/night-view",
-   "n": 9,
    "indexable": true
   },
   {
