@@ -17,7 +17,10 @@ async function call(op, params) {
   }
   return { ok: false, items: [] };
 }
-for (const slug of ['cheonan', 'gangneung', 'sokcho']) {
+// 대상 지역: NOLUGA_REGIONS=jeju,busan (없으면 config/regions.json 에서 파일이 있는 지역 전부)
+const REGION_CFG = JSON.parse(fs.readFileSync('config/regions.json', 'utf8')).regions;
+const PICK = (process.env.NOLUGA_REGIONS || '').split(',').map(s => s.trim()).filter(Boolean);
+for (const slug of REGION_CFG.map(r => r.slug).filter(s => (PICK.length ? PICK.includes(s) : true) && fs.existsSync(`data/raw/${s}.json`))) {
   const f = `data/raw/${slug}.json`; const raw = JSON.parse(fs.readFileSync(f, 'utf8'));
   let n = 0;
   for (const x of raw.detail) {
@@ -26,7 +29,7 @@ for (const slug of ['cheonan', 'gangneung', 'sokcho']) {
     const intro = await call('detailIntro2', { contentId: x.contentid, contentTypeId: x.contenttypeid });
     const pet = await call('detailPetTour2', { contentId: x.contentid });
     const imgs = await call('detailImage2', { contentId: x.contentid, imageYN: 'Y', numOfRows: 6 });
-    if (!(c.ok && intro.ok)) { console.log('fail', slug, x.title); continue; }
+    if (!(c.ok && intro.ok && c.items.length)) { console.log('fail', slug, x.title); continue; }
     x.common = c.items[0] || {}; x.intro = intro.items[0] || {}; x.pet = pet.items[0] || null;
     x.images = imgs.items.map(m => ({ url: m.originimgurl, small: m.smallimageurl, cpyrht: m.cpyrhtDivCd }));
     x._done = true; n++;

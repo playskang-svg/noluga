@@ -1,0 +1,749 @@
+{
+ "slug": "singapore",
+ "name": "싱가포르",
+ "country": "싱가포르",
+ "checked": "2026-12-12",
+ "tagline": "정원과 박물관, 호커센터가 한 도시에",
+ "intro": "싱가포르는 지하철이 촘촘해 마리나베이의 전망대와 정원, 시빅 지구 박물관, 차이나타운과 리틀 인디아를 하루에 여러 곳 이어 보기 좋은 도시예요. 덥고 비가 잦아 실내 박물관과 전시관을 일정에 섞기 쉽고, 저녁에는 나이트 사파리나 호커센터에서 시간을 보내기 좋아요. 공항에서 시내도 지하철로 이어져요.",
+ "facts": {
+  "flight": "인천에서 창이공항까지 직항편이 있어요. 비행시간은 항공편마다 달라 예약할 때 확인해요",
+  "time_diff": "한국보다 1시간 느려요",
+  "currency": "싱가포르 달러(SGD)",
+  "visa": "대한민국 여권 무비자 90일 (2026-12 주한 싱가포르 대사관 기준, 출국 전 재확인). 입국 전 SG 도착카드 온라인 제출 필요",
+  "best_season": "연중 덥고 습해요(25~33도). 소나기가 잦아 우산을 챙겨요",
+  "power": "220~240V, 50Hz. 콘센트는 사각 3핀이라 변환 어댑터가 필요해요",
+  "airport_to_center": "창이공항역(2·3터미널 지하)에서 지하철로 타나메라역(평균 7분)까지 간 뒤 동서선으로 갈아타 시내로 가요",
+  "sources": [
+   "https://seoul.mfa.gov.sg/consular-services/visa-information",
+   "https://www.ica.gov.sg/about-ica/news-and-publications/public-advisories/visiting-singapore",
+   "https://www.visitsingapore.com/travel-tips/essential-travel-information/",
+   "https://www.smrt.com.sg/public-transport/getting-around/visiting-singapore/getting-around-singapore/"
+  ]
+ },
+ "areas": [
+  {
+   "name": "마리나베이",
+   "good_for": "첫 방문·야경",
+   "pros": "스카이파크, 가든스 바이 더 베이, 아트사이언스 뮤지엄, 멀라이언 공원이 걸어서 이어져요",
+   "cons": "만다이의 동물원·나이트 사파리까지는 차로 이동해야 해요",
+   "yeogi_keyword": "싱가포르 마리나베이"
+  },
+  {
+   "name": "차이나타운",
+   "good_for": "음식·가성비",
+   "pros": "맥스웰 푸드센터, 불아사, 거리 시장이 모여 있고 지하철역이 가까워요",
+   "cons": "저녁에는 거리가 붐벼요",
+   "yeogi_keyword": "싱가포르 차이나타운"
+  },
+  {
+   "name": "시빅 지구·클라크키",
+   "good_for": "박물관·강변 산책",
+   "pros": "국립박물관과 내셔널 갤러리가 가깝고 마리나베이까지 걸어갈 수 있어요",
+   "cons": "강변 술집 거리라 밤늦게까지 시끄러울 수 있어요",
+   "yeogi_keyword": "싱가포르 클라크키"
+  },
+  {
+   "name": "부기스·캄퐁글람",
+   "good_for": "골목 산책·쇼핑",
+   "pros": "술탄 모스크, 하지 레인, 리틀 인디아와 가까워요",
+   "cons": "마리나베이 야경 명소까지는 지하철로 이동해요",
+   "yeogi_keyword": "싱가포르 부기스"
+  }
+ ],
+ "places": [
+  {
+   "name": "가든스 바이 더 베이",
+   "name_local": "Gardens by the Bay",
+   "type": "nature",
+   "area": "마리나베이",
+   "tags": [
+    "nature-walk",
+    "rainy-day"
+   ],
+   "one_liner": "인공 나무와 대형 온실이 있는 정원",
+   "pros": [
+    "슈퍼트리 그로브",
+    "실내 온실 두 곳",
+    "마리나베이샌즈와 가까움"
+   ],
+   "con": "연말 행사 기간에는 저녁 슈퍼트리 구역 이용이 제한돼요",
+   "tip": "11월 27일~1월 3일 17:30~23:00에는 슈퍼트리 그로브가 크리스마스 행사장이 돼요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.gardensbythebay.com.sg/en/plan-your-visit/opening-hours.html",
+   "sources": [
+    "https://www.gardensbythebay.com.sg/en/plan-your-visit/opening-hours.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore1.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore1.jpg",
+    "author": "Mustang Joe",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "마리나베이샌즈 스카이파크 전망대",
+   "name_local": "Marina Bay Sands SkyPark Observation Deck",
+   "type": "attraction",
+   "area": "마리나베이",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "마리나베이를 내려다보는 호텔 위 전망대",
+   "pros": [
+    "도심과 항만 전경",
+    "밤 10시까지 운영",
+    "가든스 바이 더 베이와 이웃"
+   ],
+   "con": "저녁 시간대는 요금이 더 비싸요",
+   "tip": "오후 5시 이후는 피크 요금이라, 낮 풍경 위주라면 오후 4시 30분 전에 올라가요",
+   "hours": "09:30~22:00 (마지막 입장 21:30), 2027년 1월 1일부터 09:00~23:00 예정",
+   "fee": "성인 S$35(09:30~16:30), S$39(17:00~22:00)",
+   "official_url": "https://www.marinabaysands.com/attractions/skypark-observation-deck.html",
+   "sources": [
+    "https://www.marinabaysands.com/attractions/skypark-observation-deck.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Singapore_%28SG%29%2C_View_from_Marina_Bay_Sands%2C_ArtScience_Museum_--_2019_--_4714.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_View_from_Marina_Bay_Sands,_ArtScience_Museum_--_2019_--_4714.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "아트사이언스 뮤지엄",
+   "name_local": "ArtScience Museum",
+   "type": "culture",
+   "area": "마리나베이",
+   "tags": [
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "연꽃 모양 건물의 예술·과학 전시관",
+   "pros": [
+    "몰입형 디지털 전시",
+    "금·토 밤 9시까지",
+    "건물 진입은 무료"
+   ],
+   "con": "전시마다 요금이 따로 있어요",
+   "tip": "주말에는 매표소 줄이 길어 온라인으로 미리 사 두면 편해요",
+   "hours": "일~목 10:00~19:00, 금·토 10:00~21:00",
+   "fee": "입장 무료, 전시 관람권 일반(관광객) S$33",
+   "official_url": "https://www.marinabaysands.com/museum/plan-your-visit.html?id=artscience-museum",
+   "sources": [
+    "https://www.marinabaysands.com/museum/plan-your-visit.html?id=artscience-museum",
+    "https://www.marinabaysands.com/museum/ticket/search.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ArtScience_Museum,_Marina_Bay_Sands,_Singapore.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "멀라이언 공원",
+   "name_local": "Merlion Park",
+   "type": "attraction",
+   "area": "마리나베이",
+   "tags": [],
+   "one_liner": "싱가포르를 상징하는 사자 머리 물고기 동상",
+   "pros": [
+    "높이 8.6m 동상",
+    "마리나베이 전망",
+    "풀러턴 호텔 앞"
+   ],
+   "con": "사진 찍는 사람이 많아 자리 잡기가 어려워요",
+   "tip": "이른 아침에 가면 비교적 한산하게 사진을 찍을 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/marina-bay/merlion-park/",
+   "sources": [
+    "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/marina-bay/merlion-park/",
+    "https://www.roots.gov.sg/places/places-landing/places/landmarks/jubilee-walk/merlion-park"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Singapore_%28SG%29%2C_Merlion_--_2019_--_4496.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Merlion_--_2019_--_4496.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "싱가포르 국립박물관",
+   "name_local": "National Museum of Singapore",
+   "type": "culture",
+   "area": "시빅 지구",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "싱가포르의 역사를 담은 가장 오래된 박물관",
+   "pros": [
+    "몰입형 역사 전시",
+    "6세 이하 무료",
+    "시빅 지구 산책과 연결"
+   ],
+   "con": "결제 방식 변경 안내가 있어 방문 전 공식 페이지를 확인해요",
+   "tip": "저녁 7시까지 열어 오후 늦게 가도 여유 있게 볼 수 있어요",
+   "hours": "10:00~19:00",
+   "fee": "성인 S$18, 6세 이하 무료",
+   "official_url": "https://www.nhb.gov.sg/plan-your-visit/visitor-information/admissions",
+   "sources": [
+    "https://www.nhb.gov.sg/plan-your-visit/visitor-information/admissions"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Type_95_Ha-Go_light_tank_%28replica%29%2C_Singapore_History_Gallery%2C_National_Museum_of_Singapore_%28133842%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Type_95_Ha-Go_light_tank_(replica),_Singapore_History_Gallery,_National_Museum_of_Singapore_(133842).jpg",
+    "author": "Moheen Reeyad",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "내셔널 갤러리 싱가포르",
+   "name_local": "National Gallery Singapore",
+   "type": "culture",
+   "area": "시빅 지구",
+   "tags": [
+    "rainy-day",
+    "kids",
+    "indoor-date"
+   ],
+   "one_liner": "시빅 지구의 대형 미술관",
+   "pros": [
+    "싱가포르 미술 상설전",
+    "6세 이하 무료",
+    "입장권에 가이드 투어 포함"
+   ],
+   "con": "규모가 커서 다 보려면 반나절이 걸려요",
+   "tip": "관람객 평균 3시간 머문다고 하니 오후 3시 전에는 입장해요",
+   "hours": "매일 10:00~19:00 (마지막 입장 18:30)",
+   "fee": "일반 입장권(외국인) S$20, 6세 이하 무료",
+   "official_url": "https://www.nationalgallery.sg/sg/en/visit/visitor-information.html",
+   "sources": [
+    "https://www.nationalgallery.sg/sg/en/visit/visitor-information.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Interior_of_the_National_Gallery_Singapore.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Gallery_Singapore.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "싱가포르 과학관",
+   "name_local": "Science Centre Singapore",
+   "type": "culture",
+   "area": "주롱 이스트",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "아이와 체험하는 과학 전시관",
+   "pros": [
+    "체험형 전시",
+    "어린이 전용 공간",
+    "하루 실내 일정"
+   ],
+   "con": "월요일은 문을 닫아요(공휴일·방학 제외)",
+   "tip": "오후 4시 15분이 마지막 입장이라 점심 전후에 가요",
+   "hours": "화~일 10:00~17:00 (마지막 입장 16:15)",
+   "fee": "일반 요금 성인 S$12, 어린이(3~12세) S$8",
+   "official_url": "https://www.science.edu.sg/visit-us/opening-hours",
+   "sources": [
+    "https://www.science.edu.sg/visit-us/opening-hours",
+    "https://www.science.edu.sg/visit-us/ticket-prices"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Waterworks%2C_Science_Centre_Singapore%2C_2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Waterworks,_Science_Centre_Singapore,_2025.jpg",
+    "author": "Actuall7",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "불아사",
+   "name_local": "Buddha Tooth Relic Temple",
+   "type": "culture",
+   "area": "차이나타운",
+   "tags": [],
+   "one_liner": "차이나타운의 불교 사원과 박물관",
+   "pros": [
+    "사원과 박물관",
+    "맥스웰역에서 가까움",
+    "맥스웰 푸드센터 맞은편"
+   ],
+   "con": "짧은 바지나 민소매 차림은 들어갈 수 없어요",
+   "tip": "어깨와 무릎을 가리는 옷을 입고 가요",
+   "hours": "사원 07:00~17:00, 박물관 09:00~17:00",
+   "fee": "",
+   "official_url": "https://buddhatoothrelictemple.org.sg/",
+   "sources": [
+    "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/buddha-tooth-relic-temple"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Praying_monks_and_nuns_in_the_Buddha_Tooth_Relic_Temple_of_Singapore.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "스리 비라마칼리암만 사원",
+   "name_local": "Sri Veeramakaliamman Temple",
+   "type": "culture",
+   "area": "리틀 인디아",
+   "tags": [
+    "free-admission",
+    "night-view"
+   ],
+   "one_liner": "리틀 인디아의 오래된 힌두 사원",
+   "pros": [
+    "입장 무료",
+    "밤 9시까지 개방",
+    "리틀 인디아역 가까이"
+   ],
+   "con": "사원 안에서는 신발을 벗어야 해요",
+   "tip": "입구에서 가릴 옷을 빌려주지만 노출이 적은 옷을 입고 가요",
+   "hours": "매일 05:30~21:00",
+   "fee": "무료",
+   "official_url": "https://srivkt.org/",
+   "sources": [
+    "https://www.visitsingapore.com/see-do-singapore/culture-heritage/places-of-worship/sri-veeramakaliamman-temple"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Templo_Sri_Veeramakaliamman%2C_Singapur%2C_2023-08-17%2C_DD_01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Templo_Sri_Veeramakaliamman,_Singapur,_2023-08-17,_DD_01.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "술탄 모스크",
+   "name_local": "Masjid Sultan",
+   "type": "culture",
+   "area": "캄퐁글람",
+   "tags": [
+    "free-admission"
+   ],
+   "one_liner": "황금 돔이 있는 캄퐁글람의 이슬람 사원",
+   "pros": [
+    "입장 무료",
+    "하지 레인과 이웃",
+    "금빛 돔 외관"
+   ],
+   "con": "금요일과 예배 시간에는 관광객이 들어갈 수 없어요",
+   "tip": "오전 10~12시나 오후 2~4시에 맞춰 가요",
+   "hours": "토~목 10:00~12:00, 14:00~16:00, 금요일 관람 불가",
+   "fee": "무료",
+   "official_url": "https://www.sultanmosque.sg/visitors-info",
+   "sources": [
+    "https://www.sultanmosque.sg/visitors-info"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Masjid_Sultan%2C_Singapore_%282023_June%29_-_img_06.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Masjid_Sultan,_Singapore_(2023_June)_-_img_06.jpg",
+    "author": "Chainwit.",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "싱가포르 보타닉 가든",
+   "name_local": "Singapore Botanic Gardens",
+   "type": "nature",
+   "area": "탕린",
+   "tags": [
+    "free-admission",
+    "nature-walk",
+    "kids"
+   ],
+   "one_liner": "유네스코 세계유산에 오른 열대 식물원",
+   "pros": [
+    "입장 무료",
+    "새벽 5시부터 자정까지",
+    "어린이 정원 무료"
+   ],
+   "con": "국립 난초 정원만 따로 입장료를 받아요",
+   "tip": "어린이 정원은 월요일에 쉬니 아이와 간다면 다른 요일로 잡아요",
+   "hours": "정원 05:00~24:00, 국립 난초 정원 08:30~19:00",
+   "fee": "무료 (국립 난초 정원 유료)",
+   "official_url": "https://sbg.nparks.gov.sg/visit/general-info",
+   "sources": [
+    "https://sbg.nparks.gov.sg/visit/general-info",
+    "https://www.nparks.gov.sg/sbg/visit-us"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Branches_of_a_Ficus_kurzii_reflecting_in_the_water_at_Singapore_Botanic_Gardens.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Branches_of_a_Ficus_kurzii_reflecting_in_the_water_at_Singapore_Botanic_Gardens.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "주얼 창이 레인 보텍스",
+   "name_local": "Jewel Changi Airport Rain Vortex",
+   "type": "attraction",
+   "area": "창이공항",
+   "tags": [
+    "rainy-day",
+    "night-view"
+   ],
+   "one_liner": "공항 건물 안에 떨어지는 실내 폭포",
+   "pros": [
+    "공항과 바로 연결",
+    "실내 정원과 상점",
+    "밤 10시까지 운영"
+   ],
+   "con": "폭포 운영 시간과 조명 쇼 시간이 달라요",
+   "tip": "출국 전에 짐을 맡기고 들르면 시간 활용이 좋아요",
+   "hours": "10:00~22:00 (조명 쇼 시간 별도)",
+   "fee": "",
+   "official_url": "https://www.jewelchangiairport.com/en/attractions/rain-vortex.html",
+   "sources": [
+    "https://www.jewelchangiairport.com/en/attractions/rain-vortex.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/At_Jewel_Changi%2C_Singapore_2023_36.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:At_Jewel_Changi,_Singapore_2023_36.jpg",
+    "author": "Photograph by Mike Peel (www.mikepeel.net).",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "맥리치 트리톱 워크",
+   "name_local": "MacRitchie TreeTop Walk",
+   "type": "leisure",
+   "area": "맥리치 저수지 공원",
+   "tags": [
+    "nature-walk",
+    "activity"
+   ],
+   "one_liner": "숲 위를 건너는 출렁다리 산책로",
+   "pros": [
+    "숲 위 출렁다리",
+    "저수지 둘레길",
+    "도심 속 열대우림"
+   ],
+   "con": "다리까지 걸어가는 길이 길고 월요일은 닫아요",
+   "tip": "물과 모자를 챙기고 오후 늦게 가지 않게 해요",
+   "hours": "화~금 09:00~17:00, 토·일·공휴일 08:30~17:00, 월요일 휴무",
+   "fee": "",
+   "official_url": "https://www.nparks.gov.sg/publications-resources/articles/hello-macritchie",
+   "sources": [
+    "https://www.nparks.gov.sg/publications-resources/articles/hello-macritchie"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Treetop_Walk_in_MacRitchie_Nature_Trail%2C_Singapore.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Treetop_Walk_in_MacRitchie_Nature_Trail,_Singapore.jpg",
+    "author": "Drew Tarvin",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "나이트 사파리",
+   "name_local": "Night Safari",
+   "type": "leisure",
+   "area": "만다이",
+   "tags": [
+    "kids",
+    "night-view",
+    "activity"
+   ],
+   "one_liner": "밤에 동물을 보는 야간 동물원",
+   "pros": [
+    "트램으로 둘러보기",
+    "야행성 동물 관찰",
+    "만다이 동물원과 이웃"
+   ],
+   "con": "시내에서 멀어 오가는 시간이 길어요",
+   "tip": "외국인 요금은 날짜와 상관없이 같아요. 돌아오는 교통편을 미리 확인해요",
+   "hours": "",
+   "fee": "외국인 성인 S$58, 어린이(3~12세) S$41",
+   "official_url": "https://www.mandai.com/en/tickets-and-passes/single-attractions/night-safari.html",
+   "sources": [
+    "https://www.mandai.com/en/tickets-and-passes/single-attractions/night-safari.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Night_Safari_entrance_2016.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Night_Safari_entrance_2016.jpg",
+    "author": "Orderinchaos",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "싱가포르 동물원",
+   "name_local": "Singapore Zoo",
+   "type": "leisure",
+   "area": "만다이",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "만다이 숲에 자리한 동물원",
+   "pros": [
+    "트램·셔틀 포함",
+    "아이와 하루 일정",
+    "나이트 사파리와 같은 지역"
+   ],
+   "con": "한낮에는 무더워 많이 걸으면 지쳐요",
+   "tip": "오전 일찍 입장해 더운 시간 전에 주요 동물을 먼저 봐요",
+   "hours": "",
+   "fee": "외국인 성인 S$49, 어린이(3~12세) S$34",
+   "official_url": "https://www.mandai.com/en/tickets-and-passes/single-attractions/singapore-zoo.html",
+   "sources": [
+    "https://www.mandai.com/en/tickets-and-passes/single-attractions/singapore-zoo.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/White_tiger_at_Singapore_Zoo%2C_20240206_0831_6134.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:White_tiger_at_Singapore_Zoo,_20240206_0831_6134.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "차이나타운 스트리트 마켓",
+   "name_local": "Chinatown Street Market",
+   "type": "shopping",
+   "area": "차이나타운",
+   "tags": [
+    "shopping",
+    "free-admission"
+   ],
+   "one_liner": "기념품 노점이 이어진 차이나타운 거리",
+   "pros": [
+    "부채·서예 기념품",
+    "주변 노포 식당",
+    "차이나타운역 바로 앞"
+   ],
+   "con": "비슷한 기념품이 많아 고르기가 어려워요",
+   "tip": "명절 시즌에는 장식이 화려해져 저녁에 걷기 좋아요",
+   "hours": "매일 09:30~22:00",
+   "fee": "무료",
+   "official_url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/chinatown-street-market",
+   "sources": [
+    "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/chinatown-street-market"
+   ]
+  },
+  {
+   "name": "무스타파 센터",
+   "name_local": "Mustafa Centre",
+   "type": "shopping",
+   "area": "리틀 인디아",
+   "tags": [
+    "shopping",
+    "night-view"
+   ],
+   "one_liner": "24시간 문을 여는 대형 잡화점",
+   "pros": [
+    "24시간 영업",
+    "식품·생활용품·기념품",
+    "1971년부터 이어진 가게"
+   ],
+   "con": "매장이 미로처럼 넓어 길을 잃기 쉬워요",
+   "tip": "찾는 물건 층을 공식 사이트 층별 안내에서 먼저 확인해요",
+   "hours": "24시간",
+   "fee": "",
+   "official_url": "https://www.mustafa.com.sg/",
+   "sources": [
+    "https://www.mustafa.com.sg/"
+   ]
+  },
+  {
+   "name": "하지 레인",
+   "name_local": "Haji Lane",
+   "type": "shopping",
+   "area": "캄퐁글람",
+   "tags": [
+    "shopping"
+   ],
+   "one_liner": "벽화와 작은 가게가 모인 골목",
+   "pros": [
+    "독립 상점과 카페",
+    "벽화 골목",
+    "술탄 모스크와 가까움"
+   ],
+   "con": "골목이 좁아 주말에는 붐벼요",
+   "tip": "술탄 모스크 관람 시간에 맞춰 함께 둘러봐요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/kampong-gelam",
+   "sources": [
+    "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/kampong-gelam",
+    "https://www.visitsingapore.com/travel-tips/travelling-to-singapore/itineraries/singapore-shopping-guide"
+   ]
+  },
+  {
+   "name": "맥스웰 푸드센터",
+   "name_local": "Maxwell Food Centre",
+   "type": "restaurant",
+   "area": "차이나타운",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "차이나타운의 대표 호커센터",
+   "pros": [
+    "치킨라이스 노점",
+    "불아사 맞은편",
+    "차이나타운 관광과 묶기 좋음"
+   ],
+   "con": "인기 노점은 점심시간 대기가 길어요",
+   "tip": "점심시간을 피해 오전 늦게나 오후에 가면 덜 기다려요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://chinatown.sg/dine/maxwell-hawker-centre/",
+   "sources": [
+    "https://www.visitsingapore.com/things-to-do/dining/local-food-and-drinks/experience-local-delights/",
+    "https://chinatown.sg/dine/maxwell-hawker-centre/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Maxwell_Food_Centre.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Maxwell_Food_Centre.jpg",
+    "author": "Aaaatu",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "라우파삿",
+   "name_local": "Lau Pa Sat",
+   "type": "restaurant",
+   "area": "다운타운 래플스키",
+   "tags": [
+    "food",
+    "night-view"
+   ],
+   "one_liner": "철골 지붕 옛 시장 건물의 호커센터",
+   "pros": [
+    "사테 스트리트",
+    "국가 기념물 건물",
+    "80곳 넘는 노점"
+   ],
+   "con": "관광객이 많아 다른 호커센터보다 값이 높은 편이에요",
+   "tip": "사테 스트리트는 평일 저녁 7시, 주말 오후 3시부터 열려요",
+   "hours": "사테 스트리트 평일 19:00~03:00, 주말 15:00~03:00",
+   "fee": "",
+   "official_url": "https://www.laupasat.sg/",
+   "sources": [
+    "https://www.laupasat.sg/",
+    "https://www.laupasat.sg/sataystreet"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Lau_Pa_Sat%2C_October_2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lau_Pa_Sat,_October_2024.jpg",
+    "author": "GoAheadFan95",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "티옹바루 마켓",
+   "name_local": "Tiong Bahru Market",
+   "type": "restaurant",
+   "area": "티옹바루",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "티옹바루 동네의 호커센터",
+   "pros": [
+    "관광청 소개 호커센터",
+    "티옹바루 동네 산책",
+    "여러 노점을 한곳에서"
+   ],
+   "con": "호커센터라 자리를 직접 잡고 먹어야 해요",
+   "tip": "노점마다 쉬는 날이 달라 가고 싶은 노점이 있으면 미리 확인해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.visitsingapore.com/things-to-do/dining/local-food-and-drinks/experience-local-delights/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Tiong_Bahru_Market%2C_food_centre.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tiong_Bahru_Market,_food_centre.jpg",
+    "author": "Kbseah",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "뉴턴 푸드센터",
+   "name_local": "Newton Food Centre",
+   "type": "restaurant",
+   "area": "뉴턴",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "저녁 해산물로 알려진 호커센터",
+   "pros": [
+    "사테와 해산물",
+    "뉴턴역 바로 옆",
+    "저녁 분위기"
+   ],
+   "con": "무게로 파는 해산물은 값을 확인하지 않으면 비싸게 나와요",
+   "tip": "주문 전에 무게당 가격과 총액을 꼭 물어보고 시켜요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://newtonfoodcentre.com/",
+   "sources": [
+    "https://www.visitsingapore.com/things-to-do/dining/local-food-and-drinks/experience-local-delights/",
+    "https://newtonfoodcentre.com/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Temporary_Newton_Food_Centre%2C_Singapore_-_20060305.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Temporary_Newton_Food_Centre,_Singapore_-_20060305.jpg",
+    "author": "Terence (Terence Ong).",
+    "license": "CC BY 2.5"
+   }
+  }
+ ],
+ "courses": [
+  {
+   "title": "반나절: 마리나베이 야경 코스",
+   "stops": [
+    "아트사이언스 뮤지엄",
+    "가든스 바이 더 베이",
+    "마리나베이샌즈 스카이파크 전망대"
+   ],
+   "note": "오후 전시를 보고 정원을 걸은 뒤 해 질 무렵 전망대에 올라요"
+  },
+  {
+   "title": "하루: 비 오는 날 시빅 지구",
+   "stops": [
+    "싱가포르 국립박물관",
+    "내셔널 갤러리 싱가포르",
+    "라우파삿"
+   ],
+   "note": "박물관 두 곳을 본 뒤 저녁에 라우파삿 사테 스트리트로 가요"
+  }
+ ],
+ "faq": [
+  [
+   "싱가포르 여행에 비자가 필요한가요?",
+   "대한민국 여권으로 관광 목적이면 90일까지 무비자로 머물 수 있어요 (2026-12 주한 싱가포르 대사관 기준, 출국 전 재확인)."
+  ],
+  [
+   "SG 도착카드는 언제 내나요?",
+   "싱가포르 이민국 공식 사이트나 앱에서 입국 전 3일 안에 온라인으로 내요. 수수료는 없어요. 다른 사이트에서 돈을 받는 경우가 있으니 공식 경로로 내요."
+  ],
+  [
+   "공항에서 시내까지 어떻게 가나요?",
+   "창이공항역(2·3터미널 지하)에서 지하철을 타고 타나메라역에서 동서선으로 갈아타요. 창이공항역에서 타나메라역까지는 평균 7분 걸려요."
+  ],
+  [
+   "한국 충전기를 쓸 수 있나요?",
+   "싱가포르는 220~240V, 50Hz이고 콘센트가 사각 3핀이에요. 전압은 맞지만 플러그 모양이 달라 변환 어댑터가 필요해요."
+  ],
+  [
+   "사원에 갈 때 복장 규정이 있나요?",
+   "불아사와 스리 비라마칼리암만 사원은 등·어깨가 드러나는 옷, 짧은 바지, 짧은 치마를 피하라고 안내해요. 힌두 사원은 신발을 벗고 들어가요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Singapore_Marina_Bay_Dusk_2018-02-27.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Singapore_Marina_Bay_Dusk_2018-02-27.jpg",
+  "author": "Benh LIEU SONG (Flickr)",
+  "license": "CC BY-SA 4.0"
+ },
+ "sources": [
+  "https://www.visitsingapore.com/travel-tips/essential-travel-information/",
+  "https://seoul.mfa.gov.sg/consular-services/visa-information",
+  "https://www.ica.gov.sg/about-ica/news-and-publications/public-advisories/visiting-singapore"
+ ]
+}

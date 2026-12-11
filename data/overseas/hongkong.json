@@ -1,0 +1,858 @@
+{
+ "slug": "hongkong",
+ "name": "홍콩",
+ "country": "홍콩",
+ "checked": "2026-12-12",
+ "tagline": "항구를 사이에 둔 야경과 박물관",
+ "intro": "홍콩은 빅토리아 항구를 사이에 두고 홍콩섬과 구룡반도가 마주 보는 도시예요. 지하철과 배로 박물관, 사원, 야시장, 바닷가 산길을 짧은 시간에 오갈 수 있어요. 비 오는 날은 침사추이와 서구룡의 박물관, 맑은 날은 피크 전망대와 해안 산책로, 저녁에는 야시장이 잘 맞아요.",
+ "facts": {
+  "flight": "인천에서 홍콩 국제공항까지 직항편이 있어요. 비행시간은 항공편마다 달라 예약할 때 확인해요",
+  "time_diff": "한국보다 1시간 느려요",
+  "currency": "홍콩 달러(HKD)",
+  "visa": "대한민국 여권 무비자 90일 (2026-12 홍콩 이민국 기준, 출국 전 재확인). 2024년 10월 16일부터 입·출국카드 작성 없음",
+  "best_season": "",
+  "power": "220V, 50Hz. 콘센트는 사각 3핀이라 변환 어댑터가 필요해요",
+  "airport_to_center": "공항철도 에어포트 익스프레스로 홍콩역까지 약 24분, 구룡역까지 약 22분",
+  "sources": [
+   "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "https://www.gov.hk/en/residents/immigration/control/clearance.htm",
+   "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials.html",
+   "https://www.mtr.com.hk/en/customer/services/timetable_index.html"
+  ]
+ },
+ "areas": [
+  {
+   "name": "침사추이",
+   "good_for": "첫 방문·야경",
+   "pros": "해변 산책로, 과학관·우주박물관·예술관이 걸어서 모여 있어요. 스타페리로 센트럴까지 약 9분이에요",
+   "cons": "란타우섬의 디즈니랜드·천단대불까지는 지하철을 갈아타야 해요",
+   "yeogi_keyword": "홍콩 침사추이"
+  },
+  {
+   "name": "센트럴·성완",
+   "good_for": "맛집·골목 산책",
+   "pros": "피크 트램, 타이쿤, 만모사원, 노포 식당이 가까워요. 공항철도 홍콩역이 있어요",
+   "cons": "언덕이 많아 걷는 길이 가팔라요",
+   "yeogi_keyword": "홍콩 센트럴"
+  },
+  {
+   "name": "몽콕·야우마테이",
+   "good_for": "시장·야시장",
+   "pros": "레이디스 마켓과 템플 스트리트 야시장이 가까워요",
+   "cons": "밤늦게까지 거리가 붐비고 시끄러울 수 있어요",
+   "yeogi_keyword": "홍콩 몽콕"
+  },
+  {
+   "name": "코즈웨이베이",
+   "good_for": "쇼핑",
+   "pros": "쇼핑몰이 모여 있고 홍콩섬 동쪽으로 가기 편해요",
+   "cons": "구룡 쪽 박물관까지는 지하철로 이동해야 해요",
+   "yeogi_keyword": "홍콩 코즈웨이베이"
+  }
+ ],
+ "places": [
+  {
+   "name": "스카이 테라스 428",
+   "name_local": "Sky Terrace 428",
+   "type": "attraction",
+   "area": "빅토리아 피크",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "피크 꼭대기 해발 428m 전망대",
+   "pros": [
+    "항구와 고층 빌딩 전경",
+    "밤 10시까지 운영",
+    "피크 트램과 묶음표"
+   ],
+   "con": "흐리거나 안개가 끼면 시야가 거의 없어요",
+   "tip": "저녁 7시 이후 트램 왕복과 전망대를 묶은 표가 있어 야경 보기 좋아요",
+   "hours": "08:30~22:00",
+   "fee": "성인 HK$80, 어린이·노인 HK$50",
+   "official_url": "https://www.thepeak.com.hk/en/the-peak-experience/the-peak-tram",
+   "sources": [
+    "https://www.thepeak.com.hk/en/the-peak-experience/the-peak-tram",
+    "https://webstore.thepeak.com.hk/home?lang=en_us"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Panorama_of_Hong_Kong_Harbour_from_The_Peak_dllu.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Hong_Kong_Harbour_from_The_Peak_dllu.jpg",
+    "author": "Dllu",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "피크 트램",
+   "name_local": "山頂纜車",
+   "type": "leisure",
+   "area": "센트럴 가든로드 ~ 빅토리아 피크",
+   "tags": [
+    "activity",
+    "night-view"
+   ],
+   "one_liner": "가파른 산비탈을 오르는 오래된 궤도 열차",
+   "pros": [
+    "130년 넘은 산악 궤도",
+    "창밖 건물이 기울어 보임",
+    "밤 11시까지 운행"
+   ],
+   "con": "주말과 해 질 무렵에는 대기 줄이 길어요",
+   "tip": "표는 날짜 지정이고 환불이 안 되니 날씨를 보고 사요",
+   "hours": "07:30~23:00 (마지막 열차 23:00)",
+   "fee": "왕복 성인 HK$116, 어린이(3~11세)·65세 이상 HK$75",
+   "official_url": "https://www.thepeak.com.hk/en/the-peak-experience/the-peak-tram",
+   "sources": [
+    "https://www.thepeak.com.hk/en/the-peak-experience/the-peak-tram",
+    "https://webstore.thepeak.com.hk/ticket-detail?id=783&lang=en_us"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/The_Peak_Tram%2C_Hong_Kong_%28Ank_Kumar%29_01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Peak_Tram,_Hong_Kong_(Ank_Kumar)_01.jpg",
+    "author": "Ank Kumar",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "침사추이 해변 산책로",
+   "name_local": "尖沙咀海濱長廊",
+   "type": "attraction",
+   "area": "침사추이",
+   "tags": [
+    "night-view",
+    "nature-walk"
+   ],
+   "one_liner": "빅토리아 항구를 마주한 바닷가 산책길",
+   "pros": [
+    "스타페리 부두에서 시작",
+    "홍콩섬 빌딩 숲 전망",
+    "예술관·우주박물관과 가까움"
+   ],
+   "con": "저녁에는 사진 찍는 사람이 많아 붐벼요",
+   "tip": "해 질 무렵 걷기 시작하면 낮 풍경과 야경을 함께 볼 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Tsim%20Sha%20Tsui%20Promenade",
+   "sources": [
+    "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Tsim%20Sha%20Tsui%20Promenade"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Tsim_Sha_Tsui_Promenade_201508.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Promenade_201508.jpg",
+    "author": "Wing1990hk",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "name": "홍콩 과학관",
+   "name_local": "香港科學館",
+   "type": "culture",
+   "area": "침사추이 동쪽",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "직접 만지고 움직여 보는 과학 전시관",
+   "pros": [
+    "체험형 상설 전시",
+    "수요일 상설전 무료",
+    "4세 미만 무료"
+   ],
+   "con": "목요일은 문을 닫아요",
+   "tip": "주말·공휴일은 밤 9시까지 열어 저녁 일정에 넣기 좋아요",
+   "hours": "월·화·수·금 10:00~19:00, 토·일·공휴일 10:00~21:00, 목요일 휴관",
+   "fee": "상설전 일반 HK$20, 할인 HK$10, 수요일 상설전 무료",
+   "official_url": "https://hk.science.museum/en/web/scm/visit.html",
+   "sources": [
+    "https://hk.science.museum/en/web/scm/visit.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Hong_Kong_Museum_of_History_and_Hong_Kong_Science_Museum.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Museum_of_History_and_Hong_Kong_Science_Museum.JPG",
+    "author": "Mk2010",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "홍콩 우주박물관",
+   "name_local": "香港太空館",
+   "type": "culture",
+   "area": "침사추이",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "달걀 모양 돔 안의 우주 전시관",
+   "pros": [
+    "전시관 요금 HK$10",
+    "수요일 전시관 무료",
+    "항구 산책로 바로 앞"
+   ],
+   "con": "평일은 오후 1시에 문을 열어요",
+   "tip": "돔 영상관은 따로 표를 사야 하니 상영 시간을 먼저 확인해요",
+   "hours": "월·수~금 13:00~21:00, 토·일·공휴일 10:00~21:00, 화요일 휴관",
+   "fee": "전시관 일반 HK$10, 할인 HK$5, 수요일 무료",
+   "official_url": "https://hk.space.museum/en/web/spm/visit-and-facilities.html",
+   "sources": [
+    "https://hk.space.museum/en/web/spm/visit-and-facilities.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Hong_Kong_Space_Museum_20191222_04.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Space_Museum_20191222_04.jpg",
+    "author": "Ahmed",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "홍콩 예술관",
+   "name_local": "香港藝術館",
+   "type": "culture",
+   "area": "침사추이",
+   "tags": [
+    "rainy-day",
+    "free-admission",
+    "indoor-date"
+   ],
+   "one_liner": "항구 앞에 선 무료 입장 미술관",
+   "pros": [
+    "상설 전시 무료",
+    "창 너머 항구 전망",
+    "주말 밤 9시까지 개관"
+   ],
+   "con": "특별 전시는 따로 요금을 받아요",
+   "tip": "주말 저녁에 관람하고 바로 앞 산책로에서 야경을 보면 동선이 짧아요",
+   "hours": "월~수·금 10:00~18:00, 토·일·공휴일 10:00~21:00, 목요일 휴관",
+   "fee": "무료 (특별 전시 제외)",
+   "official_url": "https://hk.art.museum/en/web/ma/visit/opening-hours-and-admission.html",
+   "sources": [
+    "https://hk.art.museum/en/web/ma/visit/opening-hours-and-admission.html"
+   ]
+  },
+  {
+   "name": "홍콩 고궁박물관",
+   "name_local": "香港故宮文化博物館",
+   "type": "culture",
+   "area": "서구룡 문화지구",
+   "tags": [
+    "rainy-day",
+    "kids",
+    "indoor-date"
+   ],
+   "one_liner": "베이징 고궁 소장품을 소개하는 박물관",
+   "pros": [
+    "6세 이하 무료 입장",
+    "금·토 밤 8시까지 개관",
+    "M+와 걸어서 이동"
+   ],
+   "con": "화요일은 문을 닫아요",
+   "tip": "표가 매진될 수 있어 미리 온라인으로 사 두는 편이 안전해요",
+   "hours": "월·수·목·일 10:00~18:00, 금·토·공휴일 10:00~20:00, 화요일 휴관",
+   "fee": "6세 이하 무료",
+   "official_url": "https://www.hkpm.org.hk/en/visit/plan-your-visit",
+   "sources": [
+    "https://www.hkpm.org.hk/en/visit/plan-your-visit"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Hong_Kong_Palace_Museum_2022.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_2022.jpg",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "M+",
+   "name_local": "M+",
+   "type": "culture",
+   "area": "서구룡 문화지구",
+   "tags": [
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "아시아 시각문화를 다루는 대형 미술관",
+   "pros": [
+    "디자인·건축·영상 전시",
+    "옥상 정원은 무료 공간",
+    "항구가 보이는 건물"
+   ],
+   "con": "월요일은 문을 닫아요",
+   "tip": "유료 전시를 보지 않아도 옥상 정원과 일부 공간은 무료로 둘러볼 수 있어요",
+   "hours": "화~일 개관, 월요일 휴관",
+   "fee": "일반 HK$190, 할인 HK$100, 6세 이하 무료",
+   "official_url": "https://www.mplus.org.hk/en/plan-your-visit",
+   "sources": [
+    "https://www.mplus.org.hk/en/plan-your-visit"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/HK_Kln_West_Museum_Drive_West_Kowloon_Cultural_District_M%2B_Plus_Art_Museum_restaurant_March_2025_R12S.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:HK_Kln_West_Museum_Drive_West_Kowloon_Cultural_District_M%2B_Plus_Art_Museum_restaurant_March_2025_R12S.jpg",
+    "author": "BAMAA Nai Kamiao",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "타이쿤",
+   "name_local": "大館",
+   "type": "culture",
+   "area": "센트럴 할리우드로드",
+   "tags": [
+    "free-admission",
+    "night-view",
+    "indoor-date"
+   ],
+   "one_liner": "옛 경찰서를 바꾼 문화 공간",
+   "pros": [
+    "입장 무료",
+    "밤 11시까지 개방",
+    "에스컬레이터로 바로 연결"
+   ],
+   "con": "일부 전시와 공연은 따로 요금을 받아요",
+   "tip": "유료 전시는 프로그램 페이지에서 시간을 먼저 확인해요",
+   "hours": "08:00~23:00 (전시 공간은 시간 별도)",
+   "fee": "무료 (일부 전시 유료)",
+   "official_url": "https://www.taikwun.hk/en/visit/visiting-information",
+   "sources": [
+    "https://www.taikwun.hk/en/visit/visiting-information"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/HK_%E4%B8%AD%E7%92%B0_Central_%E8%88%8A%E4%B8%AD%E5%8D%80%E8%AD%A6%E7%BD%B2_Ex-Central_Police_Station_%E5%A4%A7%E9%A4%A8_Tai_Kwun_March_2021_SS2_05.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E7%92%B0_Central_%E8%88%8A%E4%B8%AD%E5%8D%80%E8%AD%A6%E7%BD%B2_Ex-Central_Police_Station_%E5%A4%A7%E9%A4%A8_Tai_Kwun_March_2021_SS2_05.jpg",
+    "author": "Guoa Yinmsho Hooatd",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "천단대불",
+   "name_local": "天壇大佛",
+   "type": "culture",
+   "area": "란타우섬 옹핑",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "산 위에 앉은 대형 청동 불상",
+   "pros": [
+    "포린사와 한 동선",
+    "대불 앞 계단 위 전망",
+    "옹핑 360과 연결"
+   ],
+   "con": "계단이 많아 더운 날엔 힘들어요",
+   "tip": "대불은 오후 5시 30분에 닫으니 늦어도 4시 전에는 도착해요",
+   "hours": "대불 10:00~17:30, 포린사 09:00~18:00",
+   "fee": "",
+   "official_url": "https://www.plm.org.hk/eng/visitors.php",
+   "sources": [
+    "https://www.plm.org.hk/eng/visitors.php",
+    "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Po+Lin+Monastery+and+The+Big+Buddha"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Tian_Tan_Buddha_by_Beria.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tian_Tan_Buddha_by_Beria.jpg",
+    "author": "Béria Lima de Rodríguez",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "만모사원",
+   "name_local": "文武廟",
+   "type": "culture",
+   "area": "성완 할리우드로드",
+   "tags": [],
+   "one_liner": "1847년에 세운 홍콩의 오래된 사원",
+   "pros": [
+    "청나라 때 만든 종과 가마",
+    "할리우드로드에 위치",
+    "타이쿤과 걸어서 이동"
+   ],
+   "con": "향 연기가 짙어 눈이 매울 수 있어요",
+   "tip": "참배객을 방해하지 않게 조용히 둘러보고 플래시는 쓰지 않아요",
+   "hours": "08:00~18:00 (음력 1일·15일 등은 07:00부터)",
+   "fee": "",
+   "official_url": "https://www.tungwah.org.hk/en/heritage/historical-architecture/man-mo-temple/opening-and-address",
+   "sources": [
+    "https://www.tungwah.org.hk/en/heritage/historical-architecture/man-mo-temple/opening-and-address",
+    "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-man-mo-temple.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Interior_of_Man_Mo_Temple%2C_Hollywood_Road%2C_2006_%2801%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Interior_of_Man_Mo_Temple,_Hollywood_Road,_2006_(01).jpg",
+    "author": "Bahnfrend",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "웡타이신 사원",
+   "name_local": "黃大仙祠",
+   "type": "culture",
+   "area": "구룡 웡타이신",
+   "tags": [],
+   "one_liner": "소원을 빌러 오는 사람이 많은 사원",
+   "pros": [
+    "웡타이신역에서 도보 3분",
+    "소원을 비는 참배객이 많음",
+    "점괘 문화"
+   ],
+   "con": "오후 4시 30분이면 문을 닫아요",
+   "tip": "오전에 가면 덜 붐비고 지하철로 바로 갈 수 있어요",
+   "hours": "07:30~16:30",
+   "fee": "",
+   "official_url": "http://www.wongtaisintemple.org.hk/en",
+   "sources": [
+    "http://www.wongtaisintemple.org.hk/en",
+    "https://www.discoverhongkong.com/eng/place-to-go/culture/wong-tai-sin-temple.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Hong_Kong_China_Wong-Tai-Sin-Temple-01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_China_Wong-Tai-Sin-Temple-01.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "홍콩공원",
+   "name_local": "香港公園",
+   "type": "nature",
+   "area": "애드미럴티",
+   "tags": [
+    "free-admission",
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "빌딩 숲 사이의 무료 도심 공원",
+   "pros": [
+    "입장 무료",
+    "새장 관람관과 온실",
+    "어린이 놀이터"
+   ],
+   "con": "새장과 온실은 오후 5시에 닫아요",
+   "tip": "새장·온실을 먼저 보고 공원을 걸으면 시간이 맞아요",
+   "hours": "공원 06:00~23:00, 에드워드 유드 새장·온실 09:00~17:00",
+   "fee": "무료",
+   "official_url": "https://hkp.lcsd.gov.hk/en/visit",
+   "sources": [
+    "https://hkp.lcsd.gov.hk/en/visit"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Hong_Kong_Park_44.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Park_44.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "드래곤스 백",
+   "name_local": "龍脊",
+   "type": "nature",
+   "area": "홍콩섬 남동쪽 섹오",
+   "tags": [
+    "nature-walk",
+    "activity"
+   ],
+   "one_liner": "바다를 내려다보는 능선 산길",
+   "pros": [
+    "약 8km 능선 코스",
+    "해변에서 끝나는 길",
+    "섹오 컨트리파크"
+   ],
+   "con": "그늘이 적고 오르막이 가팔라요",
+   "tip": "물을 넉넉히 챙기고 더운 낮 시간은 피해서 걸어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-dragon-s-back.html",
+   "sources": [
+    "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-dragon-s-back.html",
+    "https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_cou/cou_vis_cou_so/cou_vis_cou_so.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Dragon%27s_Back%2C_Hong_Kong_02.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dragon%27s_Back,_Hong_Kong_02.jpg",
+    "author": "ChInG_*",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "name": "중환-미드레벨 에스컬레이터",
+   "name_local": "中環至半山自動扶梯",
+   "type": "attraction",
+   "area": "센트럴~미드레벨",
+   "tags": [],
+   "one_liner": "언덕 동네를 잇는 800m 지붕 에스컬레이터",
+   "pros": [
+    "1993년 개통",
+    "소호 골목과 연결",
+    "타이쿤 가는 길"
+   ],
+   "con": "오전에는 내려가는 방향으로만 움직여요",
+   "tip": "올라갈 때는 오전 10시 이후에 타야 해요",
+   "hours": "06:00~10:00 하행, 10:00~24:00 상행",
+   "fee": "",
+   "official_url": "https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/hillside_escalator/",
+   "sources": [
+    "https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/hillside_escalator/",
+    "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-central-mid-levels-escalator.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Central-Mid-Levels_Escalator_and_Walkway_System_15-07-2015%282%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Central-Mid-Levels_Escalator_and_Walkway_System_15-07-2015(2).jpg",
+    "author": "LN9267",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "옹핑 360 케이블카",
+   "name_local": "昂坪360",
+   "type": "leisure",
+   "area": "란타우섬 퉁청",
+   "tags": [
+    "activity"
+   ],
+   "one_liner": "바다와 산을 건너는 긴 케이블카",
+   "pros": [
+    "퉁청역에서 출발",
+    "바닥이 투명한 칸 선택",
+    "천단대불과 연결"
+   ],
+   "con": "정기 점검일에는 케이블카가 멈춰요",
+   "tip": "가기 전에 공식 사이트의 점검일 공지를 꼭 확인해요",
+   "hours": "10:00~18:00 (명절 등 변동)",
+   "fee": "",
+   "official_url": "https://www.np360.com.hk/en/",
+   "sources": [
+    "https://www.np360.com.hk/en/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg",
+    "author": "Sparktour",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "오션파크",
+   "name_local": "海洋公園",
+   "type": "leisure",
+   "area": "홍콩섬 남쪽",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "동물 전시와 놀이기구를 갖춘 테마파크",
+   "pros": [
+    "판다 관람 구역",
+    "동물 가까이 보는 체험",
+    "아이와 하루 일정"
+   ],
+   "con": "규모가 커서 이동이 많아요",
+   "tip": "운영 시간이 날마다 달라 공식 사이트에서 먼저 확인해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.oceanpark.com.hk/en",
+   "sources": [
+    "https://www.oceanpark.com.hk/en"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Hong_Kong_Ocean_Park_Chinese_Alligator.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Ocean_Park_Chinese_Alligator.jpg",
+    "author": "永愛所有小貓咪",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "홍콩 디즈니랜드",
+   "name_local": "香港迪士尼樂園",
+   "type": "leisure",
+   "area": "란타우섬",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "디즈니 캐릭터를 만나는 테마파크",
+   "pros": [
+    "디즈니 캐릭터 테마 구역",
+    "아이와 하루 일정",
+    "란타우섬에 위치"
+   ],
+   "con": "입장권 가격이 날짜마다 달라요",
+   "tip": "공식 사이트에서 날짜별 요금과 공연 시간을 미리 확인해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.hongkongdisneyland.com/",
+   "sources": [
+    "https://www.hongkongdisneyland.com/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Disneyland_Hong_Kong_-_Sleeping_Beauty_Castle_IMG_5416.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Disneyland_Hong_Kong_-_Sleeping_Beauty_Castle_IMG_5416.JPG",
+    "author": "Deror_avi",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "스타페리",
+   "name_local": "天星小輪",
+   "type": "leisure",
+   "area": "센트럴~침사추이",
+   "tags": [
+    "activity"
+   ],
+   "one_liner": "9분 만에 항구를 건너는 오래된 배",
+   "pros": [
+    "평일 위층 HK$5.0",
+    "배에서 보는 항구 풍경",
+    "양쪽 산책로와 연결"
+   ],
+   "con": "2027년 1월 25일부터 요금이 오를 예정이에요",
+   "tip": "위층이 아래층보다 조금 비싸지만 경치가 더 좋아요",
+   "hours": "",
+   "fee": "센트럴~침사추이 성인 위층 평일 HK$5.0, 주말·공휴일 HK$6.5",
+   "official_url": "https://www.starferry.com.hk/en/service?q=service",
+   "sources": [
+    "https://www.starferry.com.hk/en/service?q=service",
+    "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/index.html",
+    "https://www.tlb.gov.hk/eng/psp/pressreleases/transport/2026/20261021a.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg",
+    "author": "Baycrest",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "name": "템플 스트리트 야시장",
+   "name_local": "廟街夜市",
+   "type": "shopping",
+   "area": "야우마테이·조던",
+   "tags": [
+    "night-view",
+    "food",
+    "shopping"
+   ],
+   "one_liner": "노점과 길거리 음식이 모인 밤 시장",
+   "pros": [
+    "기념품·잡화 노점",
+    "포장마차 음식",
+    "점술 노점 거리"
+   ],
+   "con": "폭우나 태풍 때는 노점 운영이 바뀌어요",
+   "tip": "저녁 무렵 조던로드 입구 쪽부터 걸으면 먹거리 노점이 모여 있어요",
+   "hours": "먹거리 노점 14:00~23:00 (조던로드 입구 쪽)",
+   "fee": "",
+   "official_url": "https://www.discoverhongkong.com/eng/explore/attractions/temple-street.html",
+   "sources": [
+    "https://www.discoverhongkong.com/eng/explore/attractions/temple-street.html",
+    "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-temple-street-night-market.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Mercado_en_Temple_St.%2C_Hong_Kong%2C_2013-08-11%2C_DD_01.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mercado_en_Temple_St.,_Hong_Kong,_2013-08-11,_DD_01.JPG",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "레이디스 마켓",
+   "name_local": "女人街",
+   "type": "shopping",
+   "area": "몽콕 퉁초이가",
+   "tags": [
+    "shopping"
+   ],
+   "one_liner": "1km 가까이 이어진 노점 거리",
+   "pros": [
+    "노점 100곳 이상",
+    "옷·잡화·기념품",
+    "주변 길거리 음식"
+   ],
+   "con": "같은 물건도 가게마다 값이 달라요",
+   "tip": "오후부터 저녁까지 붐비니 원하는 물건 값을 몇 곳 비교하고 사요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-ladies-market.html",
+   "sources": [
+    "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-ladies-market.html",
+    "https://www.gohk.gov.hk/en/spots/spot_detail.php?spot=Tung+Choi+Street+%28Ladies%27+Market%29"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Mong_Kok_Road_and_Tung_Choi_Street_%28Hong_Kong%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mong_Kok_Road_and_Tung_Choi_Street_(Hong_Kong).jpg",
+    "author": "Mk2010",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "스탠리 마켓",
+   "name_local": "赤柱市集",
+   "type": "shopping",
+   "area": "홍콩섬 남쪽 스탠리",
+   "tags": [
+    "shopping"
+   ],
+   "one_liner": "바닷가 마을의 기념품 시장",
+   "pros": [
+    "옷과 잡화 가게",
+    "바닷가 산책과 연결",
+    "시내와 다른 마을 분위기"
+   ],
+   "con": "시내에서 버스로 오가는 시간이 길어요",
+   "tip": "시장 구경 뒤 바닷가 산책로까지 걸으면 반나절 일정이 돼요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-stanley-market.html",
+   "sources": [
+    "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-stanley-market.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Murray_House_Stanley_Hong_Kong.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Murray_House_Stanley_Hong_Kong.jpg",
+    "author": "Hankt",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "name": "카우키",
+   "name_local": "九記牛腩",
+   "type": "restaurant",
+   "area": "센트럴 고프 스트리트",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "1930년대부터 이어 온 소고기 국수집",
+   "pros": [
+    "맑은 국물 양지 국수",
+    "카레 양지 국수",
+    "미쉐린 가이드 선정"
+   ],
+   "con": "자리가 좁아 합석하고 줄도 서야 해요",
+   "tip": "식사 시간을 피해 오후에 가면 대기가 짧은 편이에요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/kau-kee",
+   "sources": [
+    "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/kau-kee"
+   ]
+  },
+  {
+   "name": "호흥키",
+   "name_local": "何洪記",
+   "type": "restaurant",
+   "area": "코즈웨이베이 하이산 플레이스",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "1940년대에 문을 연 완탕면집",
+   "pros": [
+    "탱탱한 완탕면",
+    "새우 완탕",
+    "2026 미쉐린 1스타"
+   ],
+   "con": "쇼핑몰 12층에 있어 처음엔 찾기 헷갈려요",
+   "tip": "식사 시간대에는 대기가 생기니 조금 이르게 가요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/ho-hung-kee",
+   "sources": [
+    "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/ho-hung-kee",
+    "https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list"
+   ]
+  },
+  {
+   "name": "막만키",
+   "name_local": "麥文記麵家",
+   "type": "restaurant",
+   "area": "조던",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "1958년 노점에서 시작한 완탕면집",
+   "pros": [
+    "손으로 빚은 완탕",
+    "미쉐린 빕구르망",
+    "템플 스트리트와 가까움"
+   ],
+   "con": "가게가 작아 식사 시간엔 기다릴 수 있어요",
+   "tip": "템플 스트리트 야시장 가기 전에 들르면 동선이 맞아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://mmk.hk/",
+   "sources": [
+    "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-mak-man-kee-noodle-shop.html"
+   ]
+  },
+  {
+   "name": "란퐁유엔",
+   "name_local": "蘭芳園",
+   "type": "restaurant",
+   "area": "센트럴 게이지 스트리트",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "1952년부터 밀크티를 만든 찻집",
+   "pros": [
+    "스타킹 밀크티",
+    "원앙차",
+    "돼지갈비 번"
+   ],
+   "con": "매장이 좁아 오래 앉아 있기 어려워요",
+   "tip": "가게 앞 초록 노점에서 밀크티만 포장할 수도 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.discoverhongkong.com/eng/place-to-go/lan-fong-yuen.html",
+   "sources": [
+    "https://www.discoverhongkong.com/eng/place-to-go/lan-fong-yuen.html",
+    "https://www.landmark.hk/en/visit/around-central/lan-fong-yuen"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "반나절: 침사추이 실내 코스",
+   "stops": [
+    "홍콩 우주박물관",
+    "홍콩 예술관",
+    "침사추이 해변 산책로"
+   ],
+   "note": "박물관 두 곳을 본 뒤 바로 앞 산책로에서 해 질 무렵 야경을 봐요"
+  },
+  {
+   "title": "하루: 센트럴 언덕과 피크",
+   "stops": [
+    "중환-미드레벨 에스컬레이터",
+    "타이쿤",
+    "피크 트램"
+   ],
+   "note": "오전 10시 이후 에스컬레이터로 올라 타이쿤을 보고 저녁에 피크로 가요"
+  }
+ ],
+ "faq": [
+  [
+   "홍콩 여행에 비자가 필요한가요?",
+   "대한민국 여권으로 관광 목적이면 90일까지 무비자로 머물 수 있어요 (2026-12 홍콩 이민국 기준, 출국 전 재확인)."
+  ],
+  [
+   "입국카드를 써야 하나요?",
+   "2024년 10월 16일부터 홍콩에 들어오고 나갈 때 입·출국카드를 쓰지 않아요. 여권만 보여 주면 돼요."
+  ],
+  [
+   "공항에서 시내까지 얼마나 걸리나요?",
+   "공항철도 에어포트 익스프레스로 홍콩역까지 약 24분, 구룡역까지 약 22분 걸려요."
+  ],
+  [
+   "박물관을 무료로 볼 수 있는 날이 있나요?",
+   "홍콩 예술관은 특별 전시를 빼면 늘 무료예요. 우주박물관 전시관은 수요일 무료, 과학관은 수요일에 상설 전시가 무료예요 (2026-12 확인, 방문 전 재확인)."
+  ],
+  [
+   "한국 충전기를 그대로 쓸 수 있나요?",
+   "홍콩은 220V, 50Hz이고 콘센트가 사각 3핀이에요. 전압은 같지만 플러그 모양이 달라 변환 어댑터가 필요해요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Hong_Kong_Harbour_Night_2019-06-11.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Harbour_Night_2019-06-11.jpg",
+  "author": "Benh LIEU SONG (Flickr)",
+  "license": "CC BY-SA 4.0"
+ },
+ "sources": [
+  "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials.html",
+  "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+  "https://www.gov.hk/en/residents/immigration/control/clearance.htm",
+  "https://hk.art.museum/en/web/ma/visit/opening-hours-and-admission.html"
+ ]
+}

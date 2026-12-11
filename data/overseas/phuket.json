@@ -1,0 +1,740 @@
+{
+ "slug": "phuket",
+ "name": "푸켓",
+ "country": "태국",
+ "checked": "2026-12-12",
+ "tagline": "해변과 올드타운, 일몰 곶을 한 섬에서",
+ "intro": "푸켓은 서쪽 해안에 빠통, 까론, 까타 해변이 이어지고 섬 가운데에 색색의 옛 상점 건물이 남은 푸켓타운이 있는 섬이에요. 남쪽 끝 프롬텝 곶에서 일몰을 보고, 일요일 저녁에는 올드타운 야시장을 걸을 수 있어요. 팡아만 섬 투어와 수족관, 워터파크도 있어 가족 여행에도 맞아요.",
+ "facts": {
+  "flight": "인천에서 직항 운항 (소요시간은 항공사·편마다 달라 예약 화면에서 확인). 방콕에서 국내선으로 약 1시간 20분",
+  "time_diff": "한국보다 2시간 느려요",
+  "currency": "태국 바트(THB)",
+  "visa": "대한민국 일반여권 무비자 90일, 입국 전 3일 이내 전자입국신고(TDAC) 필수 (2026-12 외교부·주태국대사관 기준, 출국 전 재확인)",
+  "best_season": "11~4월 건기에 바다가 맑아요. 5~10월은 우기로 서쪽 해변 파도가 높아지는 날이 있어요",
+  "power": "220V, 콘센트 모양이 여러 가지라 멀티 어댑터가 있으면 편해요",
+  "airport_to_center": "푸켓 국제공항에서 푸켓타운까지 차로 약 40분, 섬 북쪽 공항이라 남쪽 해변은 더 걸려요",
+  "sources": [
+   "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+   "https://overseas.mofa.go.kr/th-ko/brd/m_25795/view.do?seq=1347381",
+   "https://tdac.immigration.go.th/manual/kr/faq.html",
+   "https://www.thailandtravel.or.jp/areainfo/phuket/",
+   "https://www.thailandtravel.or.jp/phuket-international-airport/"
+  ]
+ },
+ "areas": [
+  {
+   "name": "빠통",
+   "good_for": "첫 방문·밤 활동",
+   "pros": "해변, 정실론 쇼핑몰, 공연장이 걸어서 이어져요",
+   "cons": "밤늦게까지 시끄럽고 공항에서 1시간 안팎 걸려요",
+   "yeogi_keyword": "푸켓 빠통"
+  },
+  {
+   "name": "까타·까론",
+   "good_for": "가족·해변 휴양",
+   "pros": "빠통보다 조용하고 까타 해변 남쪽은 스노클링을 하기 좋아요",
+   "cons": "푸켓타운까지 차로 30분 이상 걸려요",
+   "yeogi_keyword": "푸켓 까타"
+  },
+  {
+   "name": "푸켓타운(올드타운)",
+   "good_for": "문화 관광·먹거리",
+   "pros": "타이후아 박물관, 일요 야시장, 원춘 같은 식당이 걸어서 이어져요",
+   "cons": "해변까지는 차로 30~40분 가야 해요",
+   "yeogi_keyword": "푸켓 올드타운"
+  },
+  {
+   "name": "라와이·찰롱",
+   "good_for": "커플·일몰",
+   "pros": "프롬텝 곶과 왓 찰롱이 가까워요",
+   "cons": "식당과 상점이 띄엄띄엄 있어 차가 필요해요",
+   "yeogi_keyword": "푸켓 라와이"
+  }
+ ],
+ "places": [
+  {
+   "name": "빠통 해변",
+   "name_local": "Patong Beach",
+   "type": "nature",
+   "area": "섬 서쪽 해안, 공항에서 차로 1시간 안팎",
+   "tags": [
+    "activity",
+    "night-view"
+   ],
+   "one_liner": "푸켓에서 관광객이 가장 많은 해변",
+   "pros": [
+    "해양 스포츠",
+    "해변 앞 식당·상점",
+    "밤 공연과 거리"
+   ],
+   "con": "성수기에는 해변이 붐비고 소음이 커요",
+   "tip": "파라솔 자리는 오전에 잡는 편이 여유 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/patong-beach/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/patong-beach/",
+    "https://www.thailandtravel.or.jp/areainfo/phuket/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Patong_Beach_%281%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Patong_Beach_(1).jpg",
+    "author": "Wolfgang Holzem",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "까타 해변",
+   "name_local": "Kata Beach",
+   "type": "nature",
+   "area": "까론 해변 남쪽, 빠통에서 차로 약 25분",
+   "tags": [
+    "activity",
+    "kids"
+   ],
+   "one_liner": "북쪽엔 상점, 남쪽엔 스노클링",
+   "pros": [
+    "남쪽 바위 쪽 스노클링",
+    "북쪽 작은 번화가",
+    "빠통보다 한적함"
+   ],
+   "con": "우기에는 파도가 높아 수영을 못 하는 날이 있어요",
+   "tip": "해변의 깃발 색으로 수영 가능 여부를 확인해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/kata-beach/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/kata-beach/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Kata_Beach_%285730364074%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kata_Beach_(5730364074).jpg",
+    "author": "edwin.11",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "까론 뷰포인트",
+   "name_local": "Karon View Point",
+   "type": "nature",
+   "area": "까타 남쪽 언덕 도로",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "해변 세 곳을 한 번에 내려다보는 곳",
+   "pros": [
+    "까타노이·까타·까론 전경",
+    "차로 바로 올라감",
+    "프롬텝 곶 가는 길"
+   ],
+   "con": "주차 공간이 좁아 관광버스가 몰리면 붐벼요",
+   "tip": "오전에 가면 바다색이 잘 보여요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/karon-view-point/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/karon-view-point/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Karon_View_Point_02.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Karon_View_Point_02.jpg",
+    "author": "ADwarf",
+    "license": "Public domain"
+   }
+  },
+  {
+   "name": "프롬텝 곶",
+   "name_local": "Laem Phromthep",
+   "type": "nature",
+   "area": "섬 남쪽 끝 라와이, 빠통에서 차로 약 30분",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "섬 남쪽 끝의 일몰 명소",
+   "pros": [
+    "안다만해 일몰",
+    "기념 등대",
+    "코끼리상 사당"
+   ],
+   "con": "해 질 무렵에는 사람과 차가 많이 몰려요",
+   "tip": "일몰 30분 전에는 도착해야 자리를 잡아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/laem-phromthep/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/laem-phromthep/",
+    "https://www.thailandtravel.or.jp/first-phuket-trip"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Beautiful_Sunset_on_Promthep_Cape%2C_Phuket_island%2C_Thailand.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Beautiful_Sunset_on_Promthep_Cape,_Phuket_island,_Thailand.jpg",
+    "author": "Phuket@photographer.net",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "빅 부다",
+   "name_local": "Big Buddha",
+   "type": "culture",
+   "area": "섬 남부 낙껏 언덕, 찰롱에서 차로 약 15분",
+   "tags": [],
+   "one_liner": "언덕 위 대리석 대불",
+   "pros": [
+    "언덕에서 보는 섬 남부",
+    "흰 대리석 불상",
+    "왓 찰롱과 가까움"
+   ],
+   "con": "산사태 이후 통제된 적이 있어 방문 전 개방 여부를 확인해요",
+   "tip": "어깨와 무릎을 덮는 옷을 입어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/phra-phutthaminmongkol-akenakkeeree-big-buddha-image/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/phra-phutthaminmongkol-akenakkeeree-big-buddha-image/",
+    "https://www.thailandtravel.or.jp/first-phuket-trip"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_Big_Buddha%2C_Phuket.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Big_Buddha,_Phuket.jpg",
+    "author": "Subhrajyoti07",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "왓 찰롱",
+   "name_local": "Wat Chalong",
+   "type": "culture",
+   "area": "푸켓타운 남서쪽 약 8km",
+   "tags": [
+    "free-admission"
+   ],
+   "one_liner": "푸켓 사람들이 가장 많이 찾는 사원",
+   "pros": [
+    "금박이 덮인 고승상",
+    "높은 탑 내부 관람",
+    "입장료 없음"
+   ],
+   "con": "참배객이 많은 날에는 법당이 붐벼요",
+   "tip": "빅 부다와 같은 날 묶으면 동선이 짧아요",
+   "hours": "08:00~17:00",
+   "fee": "참배 자유(무료)",
+   "official_url": "https://www.thailandtravel.or.jp/wat-chalong/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/wat-chalong/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Phuket_Thailand_Wat-Chalong-01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Phuket_Thailand_Wat-Chalong-01.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "카오랑 전망대",
+   "name_local": "Khao Rang View Point",
+   "type": "nature",
+   "area": "푸켓타운 북서쪽 언덕",
+   "tags": [
+    "night-view",
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "푸켓타운을 내려다보는 언덕 공원",
+   "pros": [
+    "시내 전경",
+    "가족 소풍 공원",
+    "밤 야경"
+   ],
+   "con": "언덕길이라 걸어 오르기엔 경사가 있어요",
+   "tip": "저녁에는 야경, 낮에는 공원 산책으로 들러요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/rang-hill/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/rang-hill/"
+   ]
+  },
+  {
+   "name": "푸켓 올드타운",
+   "name_local": "Phuket Old Town",
+   "type": "attraction",
+   "area": "푸켓타운 탈랑·디북 거리 일대",
+   "tags": [
+    "food",
+    "nature-walk"
+   ],
+   "one_liner": "색색의 중국·포르투갈풍 상점 거리",
+   "pros": [
+    "옛 상점 건물 사진",
+    "카페와 식당",
+    "박물관이 가까움"
+   ],
+   "con": "한낮에는 그늘이 적어 더워요",
+   "tip": "오전 일찍이나 오후 늦게 걸으면 덜 더워요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/phuket-town/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/phuket-town/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Phuket_Old_Town_Street_View_07.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Phuket_Old_Town_Street_View_07.jpg",
+    "author": "JULIANISME",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "랏야이 일요 야시장",
+   "name_local": "Lard Yai Walking Street",
+   "type": "shopping",
+   "area": "푸켓타운 탈랑 거리",
+   "tags": [
+    "shopping",
+    "food",
+    "night-view"
+   ],
+   "one_liner": "일요일 저녁에만 여는 올드타운 야시장",
+   "pros": [
+    "조명 켜진 옛 거리",
+    "남부 음식 노점",
+    "공연 구역"
+   ],
+   "con": "일요일 저녁에만 열려요",
+   "tip": "16시쯤 가면 덜 붐벼요",
+   "hours": "일요일 16:00~22:00",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/lard-yai-walking-street",
+   "sources": [
+    "https://www.thailandtravel.or.jp/lard-yai-walking-street",
+    "https://www.tourismthailand.org/Shop/phuket-walking-street"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Thalang_Road%2C_Old_Phuket_Town.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Thalang_Road,_Old_Phuket_Town.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "타이후아 박물관",
+   "name_local": "Phuket Thaihua Museum",
+   "type": "culture",
+   "area": "푸켓타운 끄라비 거리",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "푸켓 화교 역사를 담은 박물관",
+   "pros": [
+    "옛 중국어 학교 건물",
+    "주석 광산·음식 전시",
+    "올드타운 중심"
+   ],
+   "con": "월요일은 문을 닫아요",
+   "tip": "올드타운 산책 중 더위를 피해 들르기 좋아요",
+   "hours": "09:00~17:00 (월요일 휴관)",
+   "fee": "200바트",
+   "official_url": "https://www.thailandtravel.or.jp/phuket-Thaihua-museum",
+   "sources": [
+    "https://www.thailandtravel.or.jp/phuket-Thaihua-museum"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E0%B8%A0%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%AB%E0%B8%B1%E0%B8%A702.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%E0%B8%A0%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%AB%E0%B8%B1%E0%B8%A702.jpg",
+    "author": "Akeluk",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "푸켓 아쿠아리움",
+   "name_local": "Phuket Aquarium",
+   "type": "leisure",
+   "area": "섬 동남쪽 판와 곶 끝, 푸켓타운에서 차로 약 30분",
+   "tags": [
+    "kids",
+    "rainy-day"
+   ],
+   "one_liner": "바닷속 터널이 있는 수족관",
+   "pros": [
+    "해저 터널 수조",
+    "고래 뼈 전시",
+    "바다 앞 위치"
+   ],
+   "con": "시내에서 떨어져 있어 차로 가야 해요",
+   "tip": "매표가 16:00에 끝나요. 키 108cm 미만 어린이는 무료예요",
+   "hours": "매일 08:30~16:30 (매표 16:00 마감)",
+   "fee": "외국인 성인 300바트, 어린이 150바트",
+   "official_url": "https://phuketaquarium.org/en",
+   "sources": [
+    "https://phuketaquarium.com/information",
+    "https://phuketaquarium.org/en"
+   ]
+  },
+  {
+   "name": "앤다만다 푸켓",
+   "name_local": "Andamanda Phuket",
+   "type": "leisure",
+   "area": "까투 지역, 빠통에서 차로 약 30분",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "슬라이드 12개가 있는 워터파크",
+   "pros": [
+    "어린이 전용 구역",
+    "유수풀",
+    "팔찌로 결제"
+   ],
+   "con": "요금이 높은 편이에요",
+   "tip": "오전 개장 시간에 맞춰 가면 대기가 짧아요",
+   "hours": "10:00~19:00",
+   "fee": "1일권 122cm 이상 1,500바트, 91~121cm 1,000바트, 90cm 미만 무료",
+   "official_url": "https://www.thailandtravel.or.jp/andamandaphuket",
+   "sources": [
+    "https://www.thailandtravel.or.jp/andamandaphuket"
+   ]
+  },
+  {
+   "name": "푸켓 판타씨",
+   "name_local": "Phuket FantaSea",
+   "type": "leisure",
+   "area": "까말라 해변, 빠통에서 차로 약 20분",
+   "tags": [
+    "kids",
+    "night-view",
+    "rainy-day"
+   ],
+   "one_liner": "저녁 공연을 보는 테마파크",
+   "pros": [
+    "실내 극장 공연",
+    "저녁 뷔페",
+    "아이와 볼 거리"
+   ],
+   "con": "공연이 저녁 시간이라 숙소로 돌아가는 차편을 챙겨야 해요",
+   "tip": "공연 날짜와 시간을 미리 예약해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/phuket-fantasea/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/phuket-fantasea/",
+    "https://www.thailandtravel.or.jp/areainfo/phuket/"
+   ]
+  },
+  {
+   "name": "팡아만",
+   "name_local": "Ao Phang-nga",
+   "type": "leisure",
+   "area": "푸켓 북동쪽 팡아주, 공항에서 차로 약 1시간",
+   "tags": [
+    "activity",
+    "nature-walk"
+   ],
+   "one_liner": "바다 위 바위섬 사이를 도는 투어",
+   "pros": [
+    "제임스 본드 섬",
+    "카누로 동굴 탐방",
+    "수상마을 빤이섬"
+   ],
+   "con": "투어 시간이 길어 하루를 거의 써요",
+   "tip": "배멀미가 있으면 큰 배 투어를 골라요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/ao-phang-nga",
+   "sources": [
+    "https://www.thailandtravel.or.jp/ao-phang-nga"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Ko_Tapu_%28James_Bond%29_Island_in_Phang_Nga_Bay%2C_Thailand.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ko_Tapu_(James_Bond)_Island_in_Phang_Nga_Bay,_Thailand.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "정실론",
+   "name_local": "Jungceylon",
+   "type": "shopping",
+   "area": "빠통 해변 뒤편 라우팃 거리",
+   "tags": [
+    "rainy-day",
+    "shopping",
+    "night-view",
+    "food"
+   ],
+   "one_liner": "빠통 중심의 대형 쇼핑몰",
+   "pros": [
+    "매장 200곳 이상",
+    "슈퍼마켓 기념품",
+    "밤 23:00까지 영업"
+   ],
+   "con": "주말 저녁에는 사람이 많아요",
+   "tip": "해변에서 걸어갈 수 있어 비 오는 오후에 들르기 좋아요",
+   "hours": "11:00~23:00",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/jungceylon",
+   "sources": [
+    "https://www.thailandtravel.or.jp/jungceylon"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Jungceylon_Shopping_Center.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jungceylon_Shopping_Center.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "히로인 기념비",
+   "name_local": "Heroines Monument",
+   "type": "culture",
+   "area": "탈랑 지역 공항 가는 길",
+   "tags": [],
+   "one_liner": "섬을 지킨 두 자매의 동상",
+   "pros": [
+    "푸켓 역사 이야기",
+    "공항 가는 길 정차",
+    "동상 앞 사진"
+   ],
+   "con": "볼거리가 동상 위주라 오래 머물지는 않아요",
+   "tip": "공항 오가는 길에 잠깐 들러요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/heroines-monument/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/heroines-monument/"
+   ]
+  },
+  {
+   "name": "왓 프라통",
+   "name_local": "Wat Phra Thong",
+   "type": "culture",
+   "area": "탈랑 지역, 공항에서 차로 약 15분",
+   "tags": [],
+   "one_liner": "땅에서 반쯤 드러난 불상의 사원",
+   "pros": [
+    "반만 드러난 불상 전설",
+    "현지 신앙",
+    "공항과 가까움"
+   ],
+   "con": "시내와 해변에서 멀어요",
+   "tip": "도착일이나 출국일에 들르면 동선이 맞아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/wat-phra-tong/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/wat-phra-tong/"
+   ]
+  },
+  {
+   "name": "세앙탐 사당",
+   "name_local": "Sang Tham Shrine",
+   "type": "culture",
+   "area": "푸켓타운 올드타운",
+   "tags": [],
+   "one_liner": "푸켓에서 가장 오래된 중국 사당",
+   "pros": [
+    "학업 기원 사당",
+    "화려한 지붕 장식",
+    "올드타운 산책 중"
+   ],
+   "con": "규모가 작아 오래 머물 곳은 아니에요",
+   "tip": "조용히 둘러보고 사진은 허락을 구해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/sang-tham-shrine/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/sang-tham-shrine/"
+   ]
+  },
+  {
+   "name": "주이뚜이 사당",
+   "name_local": "Jui Tui Shrine",
+   "type": "culture",
+   "area": "푸켓타운 라농 거리",
+   "tags": [],
+   "one_liner": "채식 축제의 중심 중국 사당",
+   "pros": [
+    "도교 여신 사당",
+    "10월 무렵 채식 축제",
+    "올드타운과 가까움"
+   ],
+   "con": "축제 기간에는 매우 붐벼요",
+   "tip": "축제 기간에 가면 흰 옷 입은 참가자를 볼 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/chui-tui-chinese-shrine/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/chui-tui-chinese-shrine/"
+   ]
+  },
+  {
+   "name": "렘뚝께 모켄족 마을",
+   "name_local": "Chao Lae Village (Laem Tukkae)",
+   "type": "culture",
+   "area": "섬 동쪽 시레섬, 푸켓타운에서 차로 약 15분",
+   "tags": [],
+   "one_liner": "바다 민족 모켄족이 사는 어촌 마을",
+   "pros": [
+    "바다 민족 생활 모습",
+    "어촌 풍경",
+    "푸켓타운에서 가까움"
+   ],
+   "con": "관광지보다는 생활 공간이라 예의가 필요해요",
+   "tip": "사진은 주민에게 먼저 물어보고 찍어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/chao-lae-village/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/chao-lae-village/"
+   ]
+  },
+  {
+   "name": "원춘",
+   "name_local": "One Chun",
+   "type": "restaurant",
+   "area": "푸켓타운 텝끄라싸띠 거리",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "옛 건물에서 내는 남부 가정식",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "게살 옐로 커리",
+    "무홍(돼지고기 조림)"
+   ],
+   "con": "저녁 시간에는 대기할 수 있어요",
+   "tip": "여럿이 가서 나눠 먹기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/en/phuket-region/phuket/restaurant/one-chun",
+   "sources": [
+    "https://guide.michelin.com/en/phuket-region/phuket/restaurant/one-chun"
+   ]
+  },
+  {
+   "name": "로띠 때우남",
+   "name_local": "Roti Thaew Nam",
+   "type": "restaurant",
+   "area": "푸켓타운 올드타운",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "아침 로띠와 커리를 파는 가게",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "로띠와 커리",
+    "아침 식사"
+   ],
+   "con": "일찍 문을 닫을 수 있어요",
+   "tip": "올드타운 아침 산책과 묶어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/en/phuket-region/phuket/restaurant/roti-taew-nam",
+   "sources": [
+    "https://guide.michelin.com/en/sg/phuket-region/phuket/restaurants"
+   ]
+  },
+  {
+   "name": "아뽕 매수니",
+   "name_local": "A Pong Mae Sunee",
+   "type": "restaurant",
+   "area": "푸켓타운",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "얇은 쌀과자 아뽕을 굽는 노점",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "바삭한 간식",
+    "올드타운 간식"
+   ],
+   "con": "노점이라 앉을 자리가 적어요",
+   "tip": "간식으로 사서 걸으며 먹기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/th/en/phuket-region/phuket/restaurant/a-pong-mae-sunee",
+   "sources": [
+    "https://guide.michelin.com/th/en/phuket-region/phuket/restaurants"
+   ]
+  },
+  {
+   "name": "낀깝이",
+   "name_local": "Kin-Kub-Ei",
+   "type": "restaurant",
+   "area": "푸켓타운",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "남부 태국 가정식을 내는 식당",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "남부 태국 요리",
+    "올드타운과 가까움"
+   ],
+   "con": "맵게 나오는 메뉴가 있으니 주문 때 말해요",
+   "tip": "매운 정도를 미리 조절해 달라고 해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/en/phuket-region/phuket/restaurant/kin-kub-ei",
+   "sources": [
+    "https://guide.michelin.com/en/th/phuket-region/restaurants"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "반나절: 남부 사원과 일몰 코스",
+   "stops": [
+    "왓 찰롱",
+    "빅 부다",
+    "까론 뷰포인트",
+    "프롬텝 곶"
+   ],
+   "note": "오후에 왓 찰롱에서 출발해 언덕 두 곳을 들른 뒤 프롬텝 곶 일몰로 마무리해요"
+  },
+  {
+   "title": "일요일: 올드타운 산책과 야시장",
+   "stops": [
+    "타이후아 박물관",
+    "푸켓 올드타운",
+    "원춘",
+    "랏야이 일요 야시장"
+   ],
+   "note": "오후 박물관과 거리 산책 뒤 이른 저녁을 먹고 16시 이후 야시장을 걸어요"
+  }
+ ],
+ "faq": [
+  [
+   "태국 전자입국신고(TDAC)는 언제 하나요?",
+   "도착일을 포함해 입국 3일 전부터 tdac.immigration.go.th에서 무료로 제출해요. 방콕을 거쳐 국내선으로 와도 태국 입국심사를 받으면 제출해야 해요."
+  ],
+  [
+   "푸켓은 비자 없이 며칠 머물 수 있나요?",
+   "대한민국 일반여권은 한·태 비자면제협정에 따라 90일까지 무비자예요(2026-12 주태국대사관 공지 기준, 출국 전 재확인)."
+  ],
+  [
+   "비 오는 날에는 어디가 좋아요?",
+   "타이후아 박물관, 푸켓 아쿠아리움, 정실론 쇼핑몰, 실내 공연장인 푸켓 판타씨를 묶어요."
+  ],
+  [
+   "아이와 가기 좋은 곳은요?",
+   "푸켓 아쿠아리움, 워터파크 앤다만다 푸켓, 공연을 보는 푸켓 판타씨, 남쪽에서 스노클링하는 까타 해변이 아이와 다니기 좋아요."
+  ],
+  [
+   "일몰은 어디서 보나요?",
+   "섬 남쪽 끝 프롬텝 곶이 일몰 명소예요. 빠통에서 차로 약 30분이라 해 지기 1시간 전에는 출발해요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Patong_Beach%2C_Phuket%2C_Thailand_Panorama.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Patong_Beach,_Phuket,_Thailand_Panorama.jpg",
+  "author": "Ryomaandres",
+  "license": "CC BY-SA 4.0"
+ },
+ "sources": [
+  "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+  "https://overseas.mofa.go.kr/th-ko/brd/m_25795/view.do?seq=1347381",
+  "https://tdac.immigration.go.th/manual/kr/faq.html",
+  "https://www.thailandtravel.or.jp/areainfo/phuket/",
+  "https://www.thailandtravel.or.jp/ag/phuket/sightseeing"
+ ]
+}

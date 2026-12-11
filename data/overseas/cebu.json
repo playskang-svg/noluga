@@ -1,0 +1,835 @@
+{
+ "slug": "cebu",
+ "name": "세부",
+ "country": "필리핀",
+ "checked": "2026-12-12",
+ "tagline": "바다 체험과 스페인 시대 유적을 한 번에",
+ "intro": "세부는 리조트가 모인 막탄 섬과 성당·요새 같은 스페인 시대 유적이 있는 세부 시티가 다리로 이어진 여행지예요. 남쪽으로 내려가면 오슬롭 고래상어, 카와산 캐녀닝, 모알보알 정어리 떼 같은 바다·계곡 체험이 있어요. 휴양과 시티 투어, 액티비티를 며칠에 나눠 섞어 짜기 좋아요.",
+ "facts": {
+  "flight": "인천에서 막탄-세부 공항까지 직항편이 운항해요 (비행시간은 항공사·편마다 다름)",
+  "time_diff": "한국보다 1시간 느려요",
+  "currency": "필리핀 페소(PHP)",
+  "visa": "대한민국 일반여권 관광 목적 무비자 30일. 입국 전 이트래블(eTravel)을 도착 72시간 이내에 무료로 등록하고 QR 코드를 준비해야 해요 (2026-12 외교부 해외안전여행·필리핀 관광부 기준, 출국 전 재확인)",
+  "best_season": "12~5월 건기가 여행하기 편해요. 6~11월은 비가 잦고 태풍 영향이 있을 수 있어요",
+  "power": "220V, 콘센트 모양이 숙소마다 달라 멀티 어댑터를 챙기면 편해요",
+  "airport_to_center": "막탄-세부 공항은 막탄 섬 안에 있어 주요 리조트·호텔까지 1시간 안쪽으로 이동해요 (필리핀 관광부 안내)",
+  "sources": [
+   "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+   "https://philippinetourism.co.kr/travel/entry-guidelines",
+   "https://philippinetourism.co.kr/travel/eTravel",
+   "https://philippinetourism.co.kr/destination/cebu"
+  ]
+ },
+ "areas": [
+  {
+   "name": "막탄 섬",
+   "good_for": "가족·휴양",
+   "pros": "공항과 가깝고 바닷가 리조트, 호핑투어 출발지가 모여 있어요",
+   "cons": "세부 시티 유적·쇼핑몰은 다리를 건너 차로 이동해야 해요",
+   "yeogi_keyword": "세부 막탄"
+  },
+  {
+   "name": "세부 시티 라훅·아이티 파크",
+   "good_for": "도시형 여행·커플",
+   "pros": "식당과 쇼핑몰이 가깝고 부사이 언덕 전망대로 가기 편해요",
+   "cons": "해변 리조트가 없고 출퇴근 시간 교통이 막혀요",
+   "yeogi_keyword": "세부 아이티파크"
+  },
+  {
+   "name": "세부 시티 다운타운",
+   "good_for": "역사 유적 위주",
+   "pros": "산토니뇨 성당, 마젤란 십자가, 산 페드로 요새가 걸어서 닿는 거리예요",
+   "cons": "숙소 선택지가 적고 밤에는 한산해요",
+   "yeogi_keyword": "세부시티"
+  },
+  {
+   "name": "모알보알",
+   "good_for": "다이빙·스노클링",
+   "pros": "정어리 떼 포인트와 다이브 숍이 가까워요",
+   "cons": "공항에서 차로 약 2시간 30분 걸려요 (필리핀 관광부 안내)",
+   "yeogi_keyword": "모알보알"
+  }
+ ],
+ "places": [
+  {
+   "name": "산토니뇨 성당",
+   "name_local": "Basilica Minore del Santo Niño",
+   "type": "culture",
+   "area": "세부 시티 다운타운",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "아기 예수상을 모신 세부 대표 성당",
+   "pros": [
+    "마젤란 십자가와 바로 옆",
+    "성당 안 종교 유물 박물관",
+    "시눌룩 축제의 중심지"
+   ],
+   "con": "미사 시간에는 붐비고 관람 동선이 제한돼요",
+   "tip": "민소매·짧은 바지는 피하고, 미사 중에는 조용히 둘러보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://santoninodecebubasilica.org/",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=%EC%84%B8%EB%B6%80-%EC%82%B0%ED%86%A0-%EB%8B%88%EB%87%A8-%EC%84%B1%EB%8B%B9&destUrl=cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Santo_Ni%C3%B1o_Basilica_Cebu_City_at_dawn_2026-07-12.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Santo_Ni%C3%B1o_Basilica_Cebu_City_at_dawn_2026-07-12.jpg",
+    "author": "LMP 2001",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "마젤란 십자가",
+   "name_local": "Magellan's Cross",
+   "type": "culture",
+   "area": "세부 시티 다운타운(산토니뇨 성당 옆)",
+   "tags": [],
+   "one_liner": "1521년 세례를 기념한 십자가",
+   "pros": [
+    "팔각정 천장 벽화",
+    "성당과 묶어 보기 좋음",
+    "세부 역사의 출발점"
+   ],
+   "con": "규모가 작아 머무는 시간이 짧아요",
+   "tip": "산토니뇨 성당과 함께 오전에 둘러보면 덜 더워요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=magellans-cross&destUrl=cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Magellan%27s_Cross_in_Cebu.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Magellan%27s_Cross_in_Cebu.jpg",
+    "author": "Carlo Joseph Moskito",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "산 페드로 요새",
+   "name_local": "Fort San Pedro",
+   "type": "culture",
+   "area": "세부 시티 항구 앞",
+   "tags": [
+    "kids"
+   ],
+   "one_liner": "스페인 시대 삼각형 요새",
+   "pros": [
+    "요새 안 작은 박물관",
+    "성벽 위 산책",
+    "다운타운 유적과 가까움"
+   ],
+   "con": "한낮에는 그늘이 적어 더워요",
+   "tip": "요금·시간은 현장 안내가 바뀔 수 있어 입구에서 확인하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=fort-san-pedro&destUrl=cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/San_Pedro_Fort_Cebu_03.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:San_Pedro_Fort_Cebu_03.jpg",
+    "author": "Philip Nalangan",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "세부 역사 기념비",
+   "name_local": "Heritage of Cebu Monument",
+   "type": "culture",
+   "area": "세부 시티 파리안 광장",
+   "tags": [],
+   "one_liner": "세부 역사를 담은 대형 조각상",
+   "pros": [
+    "마젤란·라푸라푸 장면",
+    "시눌룩 축제 조각",
+    "얍 산디에고 집과 가까움"
+   ],
+   "con": "광장형 기념물이라 볼거리는 짧아요",
+   "tip": "얍 산디에고 조상의 집과 묶어 걸어서 다니면 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=cebu-heritage-park&destUrl=cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cebu_Monument_in_Parian_heritage.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cebu_Monument_in_Parian_heritage.jpg",
+    "author": "Claudio monceda",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "얍 산디에고 조상의 집",
+   "name_local": "Yap-San Diego Ancestral House",
+   "type": "culture",
+   "area": "세부 시티 파리안",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "1700년대에 지은 옛 상인의 집",
+   "pros": [
+    "당시 가구·식기 전시",
+    "옛 건축 구조 그대로",
+    "다운타운 유적과 가까움"
+   ],
+   "con": "실내가 좁아 단체 관람객이 몰리면 답답해요",
+   "tip": "비 오는 날 다운타운 일정에 넣기 좋아요",
+   "hours": "08:00~19:00 (필리핀 관광부 안내)",
+   "fee": "₱50 (필리핀 관광부 안내)",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=yap-sandiego-ancestral-house&destUrl=cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Yap-San_Diego_Ancestral_House_20260113_02.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Yap-San_Diego_Ancestral_House_20260113_02.jpg",
+    "author": "西安兵马俑",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "카사 고로르도 박물관",
+   "name_local": "Casa Gorordo Museum",
+   "type": "culture",
+   "area": "세부 시티 파리안",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "1850년대 저택을 살린 생활사 박물관",
+   "pros": [
+    "옛 세부 가정의 생활 전시",
+    "공예·문화 프로그램",
+    "다운타운에서 가까움"
+   ],
+   "con": "일요일에는 문을 열지 않아요",
+   "tip": "월~토 낮에만 열어 일정 앞쪽에 넣는 게 좋아요",
+   "hours": "월~토 09:00~17:00",
+   "fee": "",
+   "official_url": "https://www.casagorordomuseum.org/",
+   "sources": [
+    "https://www.casagorordomuseum.org/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Items_of_Devotion_%E2%80%93_Found_Inside_Casa_Gorordo_Museum_2.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Items_of_Devotion_%E2%80%93_Found_Inside_Casa_Gorordo_Museum_2.jpg",
+    "author": "Bim24",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "수그보 박물관",
+   "name_local": "Museo Sugbo",
+   "type": "culture",
+   "area": "세부 시티 테헤로",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "옛 교도소 건물의 주립 박물관",
+   "pros": [
+    "세부 역사 유물 전시",
+    "2025년 재개관",
+    "요금 부담이 적음"
+   ],
+   "con": "다운타운 중심에서 조금 떨어져 있어요",
+   "tip": "산 페드로 요새에서 차로 몇 분 거리라 함께 묶기 좋아요",
+   "hours": "",
+   "fee": "일반 ₱50, 학생·노인·장애인 ₱25",
+   "official_url": "",
+   "sources": [
+    "https://sugbo.ph/2025/museo-sugbo-welcomes-you-back-2",
+    "https://www.cebu.gov.ph/2383/museo-sugbo-reopens-with-unveiling-of-cultural-property-and-provincial-marker"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Museo_Sugbu.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Museo_Sugbu.jpg",
+    "author": "Aries Eroles",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "세부 도교 사원",
+   "name_local": "Cebu Taoist Temple",
+   "type": "culture",
+   "area": "세부 시티 비벌리 힐스",
+   "tags": [],
+   "one_liner": "언덕 위에 지은 화려한 사원",
+   "pros": [
+    "시내를 내려다보는 전망",
+    "정돈된 조경",
+    "가톨릭 도시에서 드문 사원"
+   ],
+   "con": "예배 공간은 출입이 제한될 수 있어요",
+   "tip": "계단이 많아 편한 신발을 신고 가세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=taoist-temple&destUrl=cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Cebu_Taoist_Temple_in_Beverly_Hills_Subd.%2C_Cebu_City.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cebu_Taoist_Temple_in_Beverly_Hills_Subd.,_Cebu_City.jpg",
+    "author": "Exequiel Discipulo",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "레아 신전",
+   "name_local": "Temple of Leah",
+   "type": "attraction",
+   "area": "세부 시티 부사이 언덕",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "고대 그리스풍으로 지은 언덕 위 신전",
+   "pros": [
+    "세부 시내 전망",
+    "사진 찍기 좋은 기둥 회랑",
+    "탑스·시라오와 같은 동선"
+   ],
+   "con": "시내에서 오르막길을 차로 올라가야 해요",
+   "tip": "요금·운영시간이 자주 바뀌어 늦게 갈 땐 미리 확인하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=temple-of-leah&destUrl=cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Temple_of_Leah%2C_Cebu_City%2C_Jan_2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Temple_of_Leah,_Cebu_City,_Jan_2024.jpg",
+    "author": "Ralff Nestor Nacor",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "탑스 전망대",
+   "name_local": "Tops Lookout",
+   "type": "nature",
+   "area": "세부 시티 부사이 언덕",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "세부 시티를 한눈에 보는 언덕",
+   "pros": [
+    "해 질 녘 노을",
+    "안에 간단한 식당",
+    "레아 신전과 가까움"
+   ],
+   "con": "택시를 잡기 어려워 왕복 차량을 정해 두는 게 편해요",
+   "tip": "해 지기 전 도착해 노을과 야경을 이어서 보세요",
+   "hours": "",
+   "fee": "₱100 (필리핀 관광부 안내)",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=tops-hill&destUrl=cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Wikinights_Cebu_-_Tops_Lookout_%28019%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wikinights_Cebu_-_Tops_Lookout_(019).jpg",
+    "author": "Bjeweld",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "시라오 플라워 가든",
+   "name_local": "Sirao Flower Garden",
+   "type": "nature",
+   "area": "세부 시티 부사이 언덕",
+   "tags": [
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "꽃밭과 조형물이 있는 정원",
+   "pros": [
+    "사진 찍기 좋은 조형물",
+    "부사이 동선에 넣기 쉬움",
+    "아이와 걷기 좋음"
+   ],
+   "con": "그늘이 적어 한낮엔 더워요",
+   "tip": "오전에 가면 덜 덥고 사람도 적어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=sirao-garden&destUrl=cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Sirao_Garden.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sirao_Garden.jpg",
+    "author": "Maria Glenda Perico",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "막탄 슈라인",
+   "name_local": "Mactan Shrine",
+   "type": "culture",
+   "area": "막탄 섬 라푸라푸 시",
+   "tags": [
+    "kids"
+   ],
+   "one_liner": "라푸라푸 동상과 마젤란 기념비",
+   "pros": [
+    "막탄 전투 현장 앞",
+    "리조트에서 가까움",
+    "넓은 공원"
+   ],
+   "con": "볼거리가 공원 위주라 짧게 들르게 돼요",
+   "tip": "막탄 숙박이면 해 질 녘 산책 겸 들르기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=mactan-shrine&destUrl=cebu",
+    "https://www.philippinetourism.co.kr/pdf/Destination_Brochures/CEBU%20BROCHURE2022113_11426.pdf"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Mactan_Shrine_in_Lapu-Lapu_City.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mactan_Shrine_in_Lapu-Lapu_City.JPG",
+    "author": "Badz Patanag",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "오슬롭 고래상어 체험",
+   "name_local": "Oslob Whale Shark Watching",
+   "type": "leisure",
+   "area": "세부 남부 오슬롭(세부 시티에서 약 116km)",
+   "tags": [
+    "activity"
+   ],
+   "one_liner": "고래상어를 가까이서 보는 바다 체험",
+   "pros": [
+    "이른 아침 바다 체험",
+    "스노클링으로 관찰",
+    "남부 투어와 연계"
+   ],
+   "con": "세부 시티에서 멀어 새벽에 출발해야 해요",
+   "tip": "오전에만 운영해 새벽 출발 투어를 고르는 게 일반적이에요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=oslob-whale-shark&destUrl=cebu",
+    "https://tourism.cebu.gov.ph/explore/oslob"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Whale_shark_in_Oslob%2C_Cebu_02.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Whale_shark_in_Oslob,_Cebu_02.jpg",
+    "author": "Iampjanz",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "카와산 폭포·캐녀닝",
+   "name_local": "Kawasan Falls",
+   "type": "leisure",
+   "area": "세부 남부 바디안",
+   "tags": [
+    "activity",
+    "nature-walk"
+   ],
+   "one_liner": "옥빛 계곡을 따라 내려가는 캐녀닝",
+   "pros": [
+    "절벽 다이빙·물 미끄럼",
+    "폭포 아래 뗏목",
+    "오슬롭과 하루 코스"
+   ],
+   "con": "물살과 바위가 있어 어린아이에게는 무리예요",
+   "tip": "구명조끼·헬멧을 주는 업체를 고르고 젖어도 되는 신발을 신으세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=kawasan-falls&destUrl=cebu",
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=kawasan-canyoning&destUrl=cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Kawasan_Falls%2C_Cebu%2C_Philippines1.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kawasan_Falls,_Cebu,_Philippines1.jpg",
+    "author": "Andrewhaimerl",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "모알보알 정어리 떼",
+   "name_local": "Moalboal",
+   "type": "nature",
+   "area": "세부 서남부 모알보알",
+   "tags": [
+    "activity"
+   ],
+   "one_liner": "해변 가까이 정어리 떼를 보는 곳",
+   "pros": [
+    "얕은 곳에서 스노클링",
+    "다이브 숍이 많음",
+    "바다거북 관찰 가능"
+   ],
+   "con": "공항에서 차로 약 2시간 30분 걸려요",
+   "tip": "하루 일정보다 1박 이상 머물면 여유 있게 볼 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=moalboal&destUrl=cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sea_floor_in_Panagsama_Beach%2C_Moalboal_04.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sea_floor_in_Panagsama_Beach,_Moalboal_04.jpg",
+    "author": "Iampjanz",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "힐루뚱안 섬 호핑",
+   "name_local": "Hilutungan Island",
+   "type": "leisure",
+   "area": "막탄 섬 앞바다",
+   "tags": [
+    "activity",
+    "kids"
+   ],
+   "one_liner": "물이 맑은 스노클링 섬",
+   "pros": [
+    "막탄에서 배로 가까움",
+    "열대어 관찰",
+    "날루수안 섬과 묶음"
+   ],
+   "con": "파도 높은 날은 배가 뜨지 않을 수 있어요",
+   "tip": "호핑투어는 보통 날루수안 섬과 함께 돌아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=hilutungan-island&destUrl=cebu",
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=nalusuan-island&destUrl=cebu"
+   ]
+  },
+  {
+   "name": "올랑고 섬 야생동물 보호구역",
+   "name_local": "Olango Island Wildlife Sanctuary",
+   "type": "nature",
+   "area": "막탄 섬 동쪽 올랑고 섬",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "철새가 쉬어 가는 갯벌 보호구역",
+   "pros": [
+    "철새 관찰",
+    "막탄에서 배로 가까움",
+    "한적한 섬 풍경"
+   ],
+   "con": "철새 시기가 아니면 볼거리가 적어요",
+   "tip": "망원경이나 쌍안경을 챙기면 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://tourism.cebu.gov.ph/explore/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Olango_Island_by_Budots_Media_2021-06.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Olango_Island_by_Budots_Media_2021-06.jpg",
+    "author": "Budots2",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "세부 사파리 어드벤처 파크",
+   "name_local": "Cebu Safari and Adventure Park",
+   "type": "leisure",
+   "area": "세부 북부 카르멘(세부 시티에서 차로 약 1시간)",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "170헥타르 규모의 사파리 공원",
+   "pros": [
+    "백사자 사파리",
+    "버드 쇼",
+    "트램으로 이동"
+   ],
+   "con": "입장 마감이 오후 1시 30분이라 늦게 가면 못 들어가요",
+   "tip": "오전 일찍 출발하고, 놀이 기구는 입장료와 별도예요",
+   "hours": "매일 09:00~17:00 (입장 마감 13:30)",
+   "fee": "사파리 투어 ₱1,200부터",
+   "official_url": "https://www.cebusafari.ph/",
+   "sources": [
+    "https://www.cebusafari.ph/visitor-information",
+    "https://www.cebusafari.ph/"
+   ]
+  },
+  {
+   "name": "아얄라 센터 세부",
+   "name_local": "Ayala Center Cebu",
+   "type": "shopping",
+   "area": "세부 시티 비즈니스 파크",
+   "tags": [
+    "shopping",
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "식당과 매장이 모인 대형 쇼핑몰",
+   "pros": [
+    "비 오는 날 실내 일정",
+    "식당 선택지가 많음",
+    "환전·약국 이용"
+   ],
+   "con": "주말 저녁에는 붐비고 주차가 어려워요",
+   "tip": "더운 한낮에 쉬어 가는 일정으로 넣기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.ayalamalls.com/main/malls/ayala-center-cebu",
+   "sources": [
+    "https://www.ayalamalls.com/main/malls/ayala-center-cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Ayala_Center_Cebu_%2810-05-2022%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ayala_Center_Cebu_(10-05-2022).jpg",
+    "author": "PaulGorduiz106",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "시사이드 시티 몰",
+   "name_local": "SM Seaside City Cebu",
+   "type": "shopping",
+   "area": "세부 시티 남부 해안 매립지",
+   "tags": [
+    "shopping",
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "바다 옆 초대형 쇼핑몰",
+   "pros": [
+    "실내에서 오래 머물기 좋음",
+    "식당가가 넓음",
+    "아이와 쉬어 가기 좋음"
+   ],
+   "con": "시내 중심에서 조금 떨어져 있어요",
+   "tip": "남부 투어 갔다 돌아오는 길에 들르기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.smsupermalls.com/",
+   "sources": [
+    "https://www.smsupermalls.com/whats-new/lifestyle/sm-super-moms-club-hosts-first-meet-up-in-visayas-at-sm-seaside-city-cebu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/SM_City_Seaside_Cebu%2C_Jan_2024.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SM_City_Seaside_Cebu,_Jan_2024.jpg",
+    "author": "Ralff Nestor Nacor",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "카본 시장",
+   "name_local": "Carbon Market",
+   "type": "shopping",
+   "area": "세부 시티 다운타운",
+   "tags": [
+    "shopping",
+    "food"
+   ],
+   "one_liner": "세부에서 오래된 재래시장",
+   "pros": [
+    "열대 과일·건망고",
+    "현지 장보기 분위기",
+    "다운타운 유적과 가까움"
+   ],
+   "con": "사람이 많아 소지품을 잘 챙겨야 해요",
+   "tip": "현금을 잔돈으로 준비하고 가방은 앞으로 메세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://tourism.cebu.gov.ph/explore/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Carbon_Market_Cebu_City.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Carbon_Market_Cebu_City.jpg",
+    "author": "User:P199",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "알레그레 기타 공장",
+   "name_local": "Alegre Guitars",
+   "type": "shopping",
+   "area": "막탄 섬",
+   "tags": [
+    "shopping"
+   ],
+   "one_liner": "수제 기타를 만드는 공방",
+   "pros": [
+    "기타 만드는 과정 구경",
+    "미니 기타 기념품",
+    "막탄 숙소에서 가까움"
+   ],
+   "con": "악기에 관심이 없으면 볼거리가 적어요",
+   "tip": "큰 기타는 기내 반입 규정을 미리 확인하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://philippinetourism.co.kr/activity-spot/destination?actUrl=alegre-guitars&destUrl=cebu"
+   ]
+  },
+  {
+   "name": "리코스 레촌",
+   "name_local": "Rico's Lechon",
+   "type": "restaurant",
+   "area": "막탄 섬·만다우에 등 여러 지점",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "매운 레촌으로 알려진 통돼지구이집",
+   "pros": [
+    "오리지널·매운맛 두 가지",
+    "지점이 여러 곳",
+    "포장 카운터 운영"
+   ],
+   "con": "인기 시간대에는 대기가 생겨요",
+   "tip": "레촌은 갓 나온 점심때가 껍질이 바삭해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://ricoslechon.com/",
+   "sources": [
+    "https://ricoslechon.com/",
+    "https://philippinetourism.co.kr/destination/cebu"
+   ]
+  },
+  {
+   "name": "주부촌",
+   "name_local": "Zubuchon",
+   "type": "restaurant",
+   "area": "세부 시티·쇼핑몰·공항 지점",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "허브를 채워 굽는 세부식 레촌",
+   "pros": [
+    "소스 없이 먹는 세부식",
+    "쇼핑몰 지점이 많음",
+    "공항 지점도 있음"
+   ],
+   "con": "지점마다 메뉴 구성이 조금 달라요",
+   "tip": "출국 전 공항 지점에서 마지막으로 맛보는 여행자도 많아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.klook.com/en-PH/blog/lechon-fix-in-cebu",
+    "https://cebudestinations.com/guide/best-filipino-restaurants-in-cebu"
+   ]
+  },
+  {
+   "name": "하우스 오브 레촌",
+   "name_local": "House of Lechon",
+   "type": "restaurant",
+   "area": "세부 시티 아카시아 거리",
+   "tags": [
+    "food",
+    "indoor-date"
+   ],
+   "one_liner": "카르카르식 레촌을 내는 식당",
+   "pros": [
+    "에어컨 있는 실내",
+    "레촌 외 필리핀 요리",
+    "시내에서 가까움"
+   ],
+   "con": "단체 손님이 많은 시간엔 소란스러워요",
+   "tip": "레촌과 함께 키닐라우(생선 초절임)를 곁들여 보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://guidetothephilippines.ph/articles/what-to-experience/best-cebu-city-restaurants",
+    "https://cebudestinations.com/guide/best-filipino-restaurants-in-cebu"
+   ]
+  },
+  {
+   "name": "수그보 센트로(옛 라르시안)",
+   "name_local": "Sugbo Sentro Fuente Osmeña (Larsian)",
+   "type": "restaurant",
+   "area": "세부 시티 푸엔테 오스메냐 서클",
+   "tags": [
+    "food",
+    "night-view"
+   ],
+   "one_liner": "저녁에 붐비는 꼬치구이 노점가",
+   "pros": [
+    "꼬치·초리소 구이",
+    "저녁 현지 분위기",
+    "2023년 새 단장"
+   ],
+   "con": "야외라 비 오는 날은 불편해요",
+   "tip": "원하는 꼬치를 골라 굽고 밥(뿌소)과 함께 먹는 방식이에요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sugbo.ph/2023/larsian-cebus-is-back"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "하루: 다운타운 역사 산책",
+   "stops": [
+    "산토니뇨 성당",
+    "마젤란 십자가",
+    "산 페드로 요새"
+   ],
+   "note": "세 곳이 걸어서 닿아요. 오후엔 카사 고로르도 박물관이나 카본 시장을 이어 가세요"
+  },
+  {
+   "title": "반나절: 부사이 언덕 노을 코스",
+   "stops": [
+    "시라오 플라워 가든",
+    "레아 신전",
+    "탑스 전망대"
+   ],
+   "note": "오후에 출발해 정원, 신전, 전망대 순으로 올라가면 노을과 야경까지 볼 수 있어요"
+  }
+ ],
+ "faq": [
+  [
+   "세부는 비자가 필요한가요?",
+   "대한민국 일반여권은 관광 목적 30일 무비자예요. 30일보다 길면 현지 이민국에서 연장해야 해요 (2026-12 외교부·필리핀 관광부 기준, 출국 전 재확인)."
+  ],
+  [
+   "이트래블(eTravel)은 꼭 해야 하나요?",
+   "필리핀 입국자는 나이와 국적에 관계없이 이트래블 QR 코드를 준비해야 해요. 도착 72시간 이내에 등록하고, 등록은 무료예요. 결제를 요구하는 사이트는 공식이 아니에요."
+  ],
+  [
+   "오슬롭 고래상어는 몇 시에 가야 하나요?",
+   "오전에만 운영해 세부 시티나 막탄에서 새벽에 출발하는 일정이 일반적이에요. 오슬롭은 세부 시티에서 약 116km 남쪽에 있어요."
+  ],
+  [
+   "비 오는 날 세부에서 갈 만한 곳은요?",
+   "카사 고로르도 박물관, 수그보 박물관, 얍 산디에고 조상의 집 같은 실내 유적과 아얄라 센터, 시사이드 시티 몰 같은 대형 쇼핑몰이 있어요."
+  ],
+  [
+   "아이와 가기 좋은 곳은요?",
+   "세부 사파리 어드벤처 파크, 시라오 플라워 가든, 막탄 슈라인 공원, 힐루뚱안 섬 호핑이 있어요. 사파리는 입장 마감이 13시 30분이라 오전에 가세요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Cebu_City_Skyline_2022.png",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Cebu_City_Skyline_2022.png",
+  "author": "Ajifefuepwqwfe",
+  "license": "CC BY-SA 4.0"
+ },
+ "sources": [
+  "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+  "https://philippinetourism.co.kr/destination/cebu",
+  "https://philippinetourism.co.kr/travel/eTravel",
+  "https://tourism.cebu.gov.ph/explore/"
+ ]
+}

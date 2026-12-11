@@ -3,7 +3,10 @@
 import fs from 'node:fs';
 const KEY = process.env.TOURAPI_KEY; if (!KEY) throw new Error('TOURAPI_KEY 필요');
 const B = 'https://apis.data.go.kr/B551011/KorService2/';
-const REGIONS = { gangneung: [['51','150']], sokcho: [['51','210']], cheonan: [['44','131'], ['44','133']] };
+// 대상 지역: NOLUGA_REGIONS=jeju,busan (없으면 config/regions.json 에서 파일이 있는 지역 전부)
+const REGION_CFG = JSON.parse(fs.readFileSync('config/regions.json', 'utf8')).regions;
+const PICK = (process.env.NOLUGA_REGIONS || '').split(',').map(s => s.trim()).filter(Boolean);
+const REGIONS = Object.fromEntries(REGION_CFG.filter(r => r.tourapi && (PICK.length ? PICK.includes(r.slug) : true)).map(r => [r.slug, r.tourapi]));
 const TYPES = [12, 14, 28, 38, 39, 32];
 const only = process.argv[2];
 async function call(op, params) {
@@ -22,9 +25,10 @@ for (const [slug, codes] of Object.entries(REGIONS)) {
   if (only && only !== slug) continue;
   const all = [];
   for (const [lDongRegnCd, lDongSignguCd] of codes) for (const ct of TYPES) {
+    const area = lDongSignguCd ? { lDongRegnCd, lDongSignguCd } : { lDongRegnCd };
     let page = 1;
     while (true) {
-      const { items, total } = await call('areaBasedList2', { lDongRegnCd, lDongSignguCd, contentTypeId: ct, numOfRows: 100, pageNo: page, arrange: 'Q' });
+      const { items, total } = await call('areaBasedList2', { ...area, contentTypeId: ct, numOfRows: 100, pageNo: page, arrange: 'Q' });
       all.push(...items);
       if (page * 100 >= total || !items.length) break; page++;
     }
@@ -48,6 +52,7 @@ for (const [slug, codes] of Object.entries(REGIONS)) {
     }
   }
   await Promise.all(Array.from({ length: 6 }, worker));
+  fs.mkdirSync('data/raw', { recursive: true });
   fs.writeFileSync(`data/raw/${slug}.json`, JSON.stringify({ fetchedAt: new Date().toISOString(), list: all, detail: out }, null, 1));
   console.log(slug, 'detail', out.length);
 }

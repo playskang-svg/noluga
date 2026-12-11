@@ -417,5 +417,805 @@
   "prompt_or_url": "https://nol.yanolja.com/stay/domestic/1000101428",
   "image_url": "https://yaimg.yanolja.com/v5/2022/01/24/15/1280/61eeca8a934829.64878160.jpg",
   "alt": "천안 어반스테이 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y68400.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/68400",
+  "image_url": "https://image.withstatic.com/285/237/476/b5f87bd570b546299000e39c9160ac4d.jpg",
+  "alt": "서귀포 더비비스제주 펜션 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y57978.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/57978",
+  "image_url": "https://image.withstatic.com/175/203/254/62d9b2877142491c8de00ef86bd2d353.jpg",
+  "alt": "제주 커먼스테이 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y6982.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6982",
+  "image_url": "https://image.withstatic.com/giant/2026/11/05/fa/fa62f617a74a4dd4baa4f5b82abbdf19.jpg",
+  "alt": "제주 더포그레이스 호텔 앤 리조트 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y13033.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/13033",
+  "image_url": "https://image.withstatic.com/85/267/383/2e381581cde94d6c9635ca563bac680a.jpg",
+  "alt": "호텔 휘슬락 제주 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y46162.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/46162",
+  "image_url": "https://image.withstatic.com/giant/2025/12/11/a3/a3d13acb523746199739e902aae65dd2.jpg",
+  "alt": "서머셋 제주신화월드 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y7041.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/7041",
+  "image_url": "https://image.withstatic.com/210/146/207/245a1aa232624c36a0b9385d00e7ad78.jpg",
+  "alt": "신신호텔 제주오션 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y7532.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/7532",
+  "image_url": "https://image.withstatic.com/290/306/296/ac7ea5529999430f95668dfb5954d936.jpg",
+  "alt": "제주 아이브호텔앤리조트 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y6759.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6759",
+  "image_url": "https://image.withstatic.com/44/398/30/1a920a3db93d4fdbaae907cbbea69fd4.jpg",
+  "alt": "베스트웨스턴 제주 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y90604.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/90604",
+  "image_url": "https://image.withstatic.com/giant/2026/12/07/59/59a47ab2b46d4d9b91f54b8f5ea736d6.png",
+  "alt": "글로스터호텔 함덕 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y48099.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/48099",
+  "image_url": "https://image.withstatic.com/giant/2025/12/11/ca/ca15218e82a24366a2168897905acd01.jpg",
+  "alt": "랜딩관 제주신화월드 호텔앤리조트 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y54798.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/54798",
+  "image_url": "https://image.withstatic.com/112/483/142/8f4128383b944a37a5773241003b8df3.jpg",
+  "alt": "신화관 제주신화월드 호텔앤리조트 숙소 사진"
+ },
+ {
+  "file": "stay/jeju-y13078.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/13078",
+  "image_url": "https://image.withstatic.com/446/58/65/82ff406fde924d02b2a07a485eca2a84.jpg",
+  "alt": "호텔 난타 제주 숙소 사진"
+ },
+ {
+  "file": "stay/busan-y74744.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/74744",
+  "image_url": "https://image.withstatic.com/143/404/113/9c08c20333fc4f24a0170e26518a8f65.jpg",
+  "alt": "부산 오실라 숙소 사진"
+ },
+ {
+  "file": "stay/busan-y8232.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/8232",
+  "image_url": "https://image.withstatic.com/292/182/84/43d5bd34f1154832bb7249b6220dbcc1.jpg",
+  "alt": "부산 엣지 993펜션 숙소 사진"
+ },
+ {
+  "file": "stay/busan-y65561.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/65561",
+  "image_url": "https://image.withstatic.com/226/378/73/5cc2125b44c7448292852d3a5319b96d.jpg",
+  "alt": "호텔 센트럴베이 광안리 숙소 사진"
+ },
+ {
+  "file": "stay/busan-y45597.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/45597",
+  "image_url": "https://image.withstatic.com/392/59/148/d70db1ad39ab41d7baef77ce35cdf904.jpg",
+  "alt": "신라스테이 해운대 숙소 사진"
+ },
+ {
+  "file": "stay/busan-y67686.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/67686",
+  "image_url": "https://image.withstatic.com/365/480/193/eb196bea5f45420dab3dc9fdbcd5f0f9.jpg",
+  "alt": "신라스테이 서부산 숙소 사진"
+ },
+ {
+  "file": "stay/busan-y6326.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6326",
+  "image_url": "https://image.withstatic.com/227/163/371/dcd4fc13d88a40dc88bbb8a8894c7863.jpg",
+  "alt": "호텔 아쿠아펠리스 숙소 사진"
+ },
+ {
+  "file": "stay/busan-y57942.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/57942",
+  "image_url": "https://image.withstatic.com/441/144/58/1cf909be885c46a498d15c51ef827402.png",
+  "alt": "해운대 썬클라우드 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/busan-y84285.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/84285",
+  "image_url": "https://image.withstatic.com/307/32/89/9d573c474d9244588e52400d3fc145f2.jpg",
+  "alt": "뉴시즈 엘시티 레지던스 숙소 사진"
+ },
+ {
+  "file": "stay/busan-y61754.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/61754",
+  "image_url": "https://image.withstatic.com/0/38/250/d97bc27853ba4436b3da961b4c1fab79.jpg",
+  "alt": "라마다 앙코르 바이 윈덤 부산역 숙소 사진"
+ },
+ {
+  "file": "stay/busan-y70544.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/70544",
+  "image_url": "https://image.withstatic.com/389/192/417/d74d921edc92403d876cf444f4ba66e6.jpg",
+  "alt": "엘시티(LCT) 레지던스 와이컬렉션 숙소 사진"
+ },
+ {
+  "file": "stay/busan-y6307.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6307",
+  "image_url": "https://image.withstatic.com/277/35/13/837913ae5ac8408c96f32a3b2b5e8d97.jpg",
+  "alt": "호메르스 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y78854.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/78854",
+  "image_url": "https://image.withstatic.com/432/324/354/1f163b308bfa44d4899310c72a3228dc.jpg",
+  "alt": "솔라고 명동 호텔 & 레지던스 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y6950.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6950",
+  "image_url": "https://image.withstatic.com/355/321/216/0e77d773cb0740a1989d13ebfda0a11f.jpg",
+  "alt": "서머셋팰리스 서울 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y46146.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/46146",
+  "image_url": "https://image.withstatic.com/92/168/251/c1604d04694641c88b4bb3e599b3742f.jpg",
+  "alt": "홍대 나인브릭호텔 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y54927.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/54927",
+  "image_url": "https://image.withstatic.com/202/101/328/9da45b3607604e3998ed8bbafa04038d.jpg",
+  "alt": "홀리데이 인 익스프레스 서울 홍대 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y13067.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/13067",
+  "image_url": "https://image.withstatic.com/17/223/125/72857cd1ffbf4a6382f9ee875181b5ec.jpg",
+  "alt": "도미인 서울강남 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y6269.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6269",
+  "image_url": "https://image.withstatic.com/giant/2026/06/25/ec/eca3822a351f4edc9bc81bd8dbc4c7e7.png",
+  "alt": "로사나 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y6267.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6267",
+  "image_url": "https://image.withstatic.com/property/2025/10/13/a1/a1760efae4494da89b98189f7b6c9580.jpg",
+  "alt": "호텔 레이크 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y51906.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/51906",
+  "image_url": "https://image.withstatic.com/property/2025/07/04/8e/8e1e0bc7d74d45c182294ea6fe77482d.jpg",
+  "alt": "노보텔 앰배서더 동대문 호텔&레지던스 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y63874.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/63874",
+  "image_url": "https://image.withstatic.com/giant/2026/01/19/66/66af5e115c114559b3b46328749eebb6.jpg",
+  "alt": "나인트리 바이 파르나스 서울 동대문 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y51149.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/51149",
+  "image_url": "https://image.withstatic.com/243/199/146/962d9e53cf0445078a931d5d39a6bba1.jpg",
+  "alt": "페어필드 바이 메리어트 서울 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y50756.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/50756",
+  "image_url": "https://image.withstatic.com/454/198/289/983d639bcf724196b205108ba4d1a510.jpg",
+  "alt": "글래드 마포 숙소 사진"
+ },
+ {
+  "file": "stay/seoul-y6379.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6379",
+  "image_url": "https://image.withstatic.com/203/265/188/b7456adc7d634d258ff2701f5f80c250.png",
+  "alt": "롯데시티호텔 구로 숙소 사진"
+ },
+ {
+  "file": "stay/gyeongju-y50834.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/50834",
+  "image_url": "https://image.withstatic.com/377/129/249/1fe5a57a69884271910698c526e11d12.jpg",
+  "alt": "경주 아트인티아라 스파펜션 숙소 사진"
+ },
+ {
+  "file": "stay/gyeongju-y9854.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/9854",
+  "image_url": "https://image.withstatic.com/83/142/160/7d8333172cc64112aa8d489e9dfdbd47.jpg",
+  "alt": "힐튼 경주 숙소 사진"
+ },
+ {
+  "file": "stay/gyeongju-y6900.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6900",
+  "image_url": "https://image.withstatic.com/474/109/48/ac0bf8af5c2946fa9ce9902d47147e75.jpg",
+  "alt": "라한셀렉트 경주 숙소 사진"
+ },
+ {
+  "file": "stay/gyeongju-y7313.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/7313",
+  "image_url": "https://image.withstatic.com/18/221/438/6248a46b3f62469eaffbc4b1e50bf595.jpg",
+  "alt": "경주 코모도호텔 숙소 사진"
+ },
+ {
+  "file": "stay/gyeongju-y67295.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/67295",
+  "image_url": "https://image.withstatic.com/398/381/32/cfab7c168836490ab1d8d40b091dcf69.jpg",
+  "alt": "토모노야 호텔&료칸 경주 숙소 사진"
+ },
+ {
+  "file": "stay/gyeongju-y6281.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6281",
+  "image_url": "https://image.withstatic.com/giant/2025/12/25/b7/b742a0565ec94e19b78e1dbd7ba54738.png",
+  "alt": "더케이 호텔 경주 숙소 사진"
+ },
+ {
+  "file": "stay/gyeongju-y83955.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/83955",
+  "image_url": "https://image.withstatic.com/314/344/176/ea9151db649249608635f3a7550466e7.jpg",
+  "alt": "경주시티호텔 숙소 사진"
+ },
+ {
+  "file": "stay/gyeongju-y6577.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6577",
+  "image_url": "https://image.withstatic.com/property/2025/10/16/22/228899733c4b4c2bac74a9e08e7d57bf.jpg",
+  "alt": "소노캄 경주 숙소 사진"
+ },
+ {
+  "file": "stay/gyeongju-y72860.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/72860",
+  "image_url": "https://image.withstatic.com/130/397/168/8e5530c6910b4a6aada90401d4e0d137.jpg",
+  "alt": "이제 경주 숙소 사진"
+ },
+ {
+  "file": "stay/gyeongju-y10794.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/10794",
+  "image_url": "https://image.withstatic.com/property/2025/07/18/18/18dac8f5b3a94e138349115950c56ff0.jpg",
+  "alt": "신라부티크호텔 프리미엄 숙소 사진"
+ },
+ {
+  "file": "stay/yeosu-y58134.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/58134",
+  "image_url": "https://image.withstatic.com/49/194/61/78e8ccae420b497fb1a292f1c66e55a8.jpg",
+  "alt": "여수 웨스트힐스 프라이빗 풀빌라 숙소 사진"
+ },
+ {
+  "file": "stay/yeosu-y52020.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/52020",
+  "image_url": "https://image.withstatic.com/28/17/455/e4dcdb20617647eab82924c96c53d197.jpg",
+  "alt": "여수 썬힐스파펜션 숙소 사진"
+ },
+ {
+  "file": "stay/yeosu-y59268.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/59268",
+  "image_url": "https://image.withstatic.com/property/2025/07/14/c0/c077566231d3406dafe3bdf81b617dcc.jpg",
+  "alt": "유탑 마리나 호텔 & 리조트 여수 숙소 사진"
+ },
+ {
+  "file": "stay/yeosu-y65762.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/65762",
+  "image_url": "https://image.withstatic.com/property/2025/12/02/d3/d3dab53571d04a8fb24844a254b245d6.jpg",
+  "alt": "여수 라마다 프라자 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/yeosu-y72450.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/72450",
+  "image_url": "https://image.withstatic.com/327/17/414/71ccf6178ec044fa8bf59b318a322534.jpg",
+  "alt": "신라스테이 여수 엑스포역 숙소 사진"
+ },
+ {
+  "file": "stay/yeosu-y6626.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6626",
+  "image_url": "https://image.withstatic.com/382/326/30/5d064d36ce3442e2b6ba7c5d15826758.jpg",
+  "alt": "히든베이 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/yeosu-y59941.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/59941",
+  "image_url": "https://image.withstatic.com/giant/2026/12/03/c1/c124763a9cd7411fac4435c0b1f63133.jpg",
+  "alt": "디아크 리조트 숙소 사진"
+ },
+ {
+  "file": "stay/yeosu-y51584.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/51584",
+  "image_url": "https://image.withstatic.com/342/441/154/a5d9fe927551468187e3bc3db04b3bbd.jpg",
+  "alt": "헤이븐 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/yeosu-y51361.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/51361",
+  "image_url": "https://image.withstatic.com/444/384/2/4ec6da50a39c40b4a9648b26db826750.jpg",
+  "alt": "르 그랑블루 리조트 숙소 사진"
+ },
+ {
+  "file": "stay/yeosu-y67692.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/67692",
+  "image_url": "https://image.withstatic.com/giant/2026/11/13/2c/2ceaeb6996b843f0a051f05781a3857c.jpg",
+  "alt": "호텔 케니 여수 숙소 사진"
+ },
+ {
+  "file": "stay/jeonju-y88175.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/88175",
+  "image_url": "https://image.withstatic.com/property/2025/10/21/09/092b9c580c214cb986573c1c35fad078.jpg",
+  "alt": "전주 소소한 한옥 숙소 사진"
+ },
+ {
+  "file": "stay/jeonju-y66268.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/66268",
+  "image_url": "https://image.withstatic.com/giant/2026/05/07/49/49b18d88973b4157b7694e2c81ac1b9e.jpg",
+  "alt": "베스트웨스턴 플러스 전주 숙소 사진"
+ },
+ {
+  "file": "stay/jeonju-y64806.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/64806",
+  "image_url": "https://image.withstatic.com/giant/2025/12/15/d4/d44deb9cf8994196abe68b8097e40f0e.jpg",
+  "alt": "라한호텔 전주 숙소 사진"
+ },
+ {
+  "file": "stay/jeonju-y80781.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/80781",
+  "image_url": "https://image.withstatic.com/property/2025/07/22/64/643713a9da23412d8dc571215aa6168e.jpg",
+  "alt": "신라스테이 전주 한옥마을 숙소 사진"
+ },
+ {
+  "file": "stay/jeonju-y76992.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/76992",
+  "image_url": "https://image.withstatic.com/358/131/383/419a8472ffe5488cb717e3c048374daf.jpg",
+  "alt": "글로스터호텔 전주 숙소 사진"
+ },
+ {
+  "file": "stay/jeonju-y55432.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/55432",
+  "image_url": "https://image.withstatic.com/490/453/101/fc4840bbdeff4f2186f7e17a450ea22d.jpg",
+  "alt": "전주 다빈호텔 숙소 사진"
+ },
+ {
+  "file": "stay/jeonju-y69393.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/69393",
+  "image_url": "https://image.withstatic.com/218/178/18/13029d8fccf94f9295763a1c023bc02f.jpg",
+  "alt": "전주 관광호텔 꽃심 숙소 사진"
+ },
+ {
+  "file": "stay/jeonju-y66437.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/66437",
+  "image_url": "https://image.withstatic.com/374/99/213/5ee7e612221847bcb5c14e8aab79a6c7.jpg",
+  "alt": "호텔원 전주 이노시티 숙소 사진"
+ },
+ {
+  "file": "stay/jeonju-y53069.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/53069",
+  "image_url": "https://image.withstatic.com/116/399/283/dd4d80b474bf4edcb56f341f5e770fbf.jpg",
+  "alt": "엔브릿지 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/jeonju-y75537.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/75537",
+  "image_url": "https://image.withstatic.com/484/241/25/67d1c828d70540f5bcc13e818c4ee81c.jpg",
+  "alt": "전주 호텔 더 빈센트 숙소 사진"
+ },
+ {
+  "file": "stay/incheon-y84942.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/84942",
+  "image_url": "https://image.withstatic.com/437/324/13/6fcca80a0eb34df4adce4759d08a57dd.jpg",
+  "alt": "강화 에코펜션&글램핑 숙소 사진"
+ },
+ {
+  "file": "stay/incheon-y80334.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/80334",
+  "image_url": "https://image.withstatic.com/143/54/40/86119cc7323b4afb89df198f85746276.jpg",
+  "alt": "인스파이어 엔터테인먼트 리조트 숙소 사진"
+ },
+ {
+  "file": "stay/incheon-y7061.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/7061",
+  "image_url": "https://image.withstatic.com/giant/2026/11/30/6f/6ff6ce08961140df9934e65a26da9960.jpg",
+  "alt": "네스트호텔 인천 숙소 사진"
+ },
+ {
+  "file": "stay/incheon-y7530.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/7530",
+  "image_url": "https://image.withstatic.com/389/258/94/07fc5c4e621640cf96a882ecbec262ea.jpg",
+  "alt": "오라카이 송도파크 호텔, BW 프리미어 컬렉션 숙소 사진"
+ },
+ {
+  "file": "stay/incheon-y6872.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6872",
+  "image_url": "https://image.withstatic.com/297/5/244/487a8a4a6bf24d858c9d8947e3d47069.jpg",
+  "alt": "송도 센트럴파크 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/incheon-y81871.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/81871",
+  "image_url": "https://image.withstatic.com/360/25/222/2ad7cc1865da495188815bc5b7f6bd16.jpg",
+  "alt": "모두스테이송도 숙소 사진"
+ },
+ {
+  "file": "stay/incheon-y45684.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/45684",
+  "image_url": "https://image.withstatic.com/25/381/71/aede1869ae21450e8c2b6672474c3d4c.jpg",
+  "alt": "파라다이스호텔&리조트, 파라다이스시티 숙소 사진"
+ },
+ {
+  "file": "stay/incheon-y69194.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/69194",
+  "image_url": "https://image.withstatic.com/377/63/284/f30b3abac98a46f38dc937b8d500bd8a.jpg",
+  "alt": "어반스테이 송도달빛공원 숙소 사진"
+ },
+ {
+  "file": "stay/incheon-y47943.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/47943",
+  "image_url": "https://image.withstatic.com/property/2025/07/04/d8/d8c07ee385994944b04e33bc5f713b3f.jpg",
+  "alt": "웨스턴 그레이스 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/incheon-y51897.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/51897",
+  "image_url": "https://image.withstatic.com/giant/2026/06/23/c9/c9dc2cf59eee453fbefd62e557e00620.jpg",
+  "alt": "브릿지호텔 인천송도 (구 호텔 스카이파크 인천 송도) 숙소 사진"
+ },
+ {
+  "file": "stay/daegu-y63188.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/63188",
+  "image_url": "https://image.withstatic.com/property/2025/09/08/4a/4a5eef169ee74517851dcf3297bd5cb6.jpg",
+  "alt": "호텔 인터불고 대구 숙소 사진"
+ },
+ {
+  "file": "stay/daegu-y64812.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/64812",
+  "image_url": "https://image.withstatic.com/185/217/364/e98854e1c2704851a0a99fb4155d7e98.jpg",
+  "alt": "호텔 수성 숙소 사진"
+ },
+ {
+  "file": "stay/daegu-y6519.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6519",
+  "image_url": "https://image.withstatic.com/214/415/116/c55ba1abac8c416c954f2b20c0e47d71.jpg",
+  "alt": "인터불고 엑스코 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/daegu-y70072.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/70072",
+  "image_url": "https://image.withstatic.com/487/80/370/6be13523dd824ac8b6ea11910c9f3506.jpg",
+  "alt": "ACT 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/daegu-y67159.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/67159",
+  "image_url": "https://image.withstatic.com/490/283/225/132a74e24c1944f795e1b2cae58e62d2.jpg",
+  "alt": "대구 메리어트 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/daegu-y67361.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/67361",
+  "image_url": "https://image.withstatic.com/176/56/252/e39c6398ae68450dace91d7893808ea9.jpg",
+  "alt": "대구 JB 관광호텔 숙소 사진"
+ },
+ {
+  "file": "stay/daegu-y6531.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6531",
+  "image_url": "https://image.withstatic.com/160/353/201/0b658480650b46359c6761fb0d0a9200.jpg",
+  "alt": "엘디스 리젠트 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/daegu-y13585.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/13585",
+  "image_url": "https://image.withstatic.com/492/489/215/03485e14594748358741ee53ae375558.jpg",
+  "alt": "브라운도트 대구혁신도시점 숙소 사진"
+ },
+ {
+  "file": "stay/daegu-y80253.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/80253",
+  "image_url": "https://image.withstatic.com/property/2025/07/10/f7/f7aeb0178a0a427ca0df3380118d81bf.png",
+  "alt": "대구 더 아르코 호텔 라이온즈파크점 숙소 사진"
+ },
+ {
+  "file": "stay/daegu-y90097.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/90097",
+  "image_url": "https://image.withstatic.com/property/2026/03/10/53/53792e332aec4d98970f1952c029847a.jpg",
+  "alt": "동성로 머뭄 숙소 사진"
+ },
+ {
+  "file": "stay/daejeon-y62385.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/62385",
+  "image_url": "https://image.withstatic.com/447/60/482/94272063ad3041a8bc6786b87a1fed77.jpg",
+  "alt": "대전 장태산민가가든 숙소 사진"
+ },
+ {
+  "file": "stay/daejeon-y71737.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/71737",
+  "image_url": "https://image.withstatic.com/285/300/422/3e126e5ed66a41f4b6a4549dd4c6dabb.jpg",
+  "alt": "대전 시에스타펜션 숙소 사진"
+ },
+ {
+  "file": "stay/daejeon-y6884.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6884",
+  "image_url": "https://image.withstatic.com/392/488/66/76bf3cf8f51e46d49bb30c3f4adf813a.jpg",
+  "alt": "롯데시티호텔 대전 숙소 사진"
+ },
+ {
+  "file": "stay/daejeon-y65555.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/65555",
+  "image_url": "https://image.withstatic.com/393/122/37/7c4e32e1758246cba3519b0d779a576b.jpg",
+  "alt": "호텔 스카이파크 대전 1호점 숙소 사진"
+ },
+ {
+  "file": "stay/daejeon-y57160.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/57160",
+  "image_url": "https://image.withstatic.com/362/60/205/9a5979cf59fe43cdac5f55de0d456f91.jpg",
+  "alt": "대전 레지던스 호텔 라인(Line) 숙소 사진"
+ },
+ {
+  "file": "stay/daejeon-y48192.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/48192",
+  "image_url": "https://image.withstatic.com/164/433/172/0e801d74a82c4eaebe0e2685c09d7d6a.jpg",
+  "alt": "라미아 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/daejeon-y68867.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/68867",
+  "image_url": "https://image.withstatic.com/226/228/348/2ee8fc56b4744028bcae288f2780593a.jpg",
+  "alt": "호텔 오노마 대전, 오토그래프 컬렉션, 메리어트 인터내셔널 숙소 사진"
+ },
+ {
+  "file": "stay/daejeon-y6451.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6451",
+  "image_url": "https://image.withstatic.com/137/35/195/b2fd67fe2749422c92cca3db0417721f.jpg",
+  "alt": "에스앤나봄호텔 숙소 사진"
+ },
+ {
+  "file": "stay/daejeon-y10831.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/10831",
+  "image_url": "https://image.withstatic.com/425/179/224/c55a698e3b3548939cd1c4e1bc005f55.jpg",
+  "alt": "스탕달 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/daejeon-y74091.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/74091",
+  "image_url": "https://image.withstatic.com/341/102/481/3bb8859ac9834cdb9a22e900cd39a23b.jpg",
+  "alt": "호텔 디 에디션 숙소 사진"
+ },
+ {
+  "file": "stay/suwon-y7037.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/7037",
+  "image_url": "https://image.withstatic.com/390/474/50/0524af6636e1422fa49b1b5738efb0a6.jpg",
+  "alt": "이비스 앰배서더 수원 숙소 사진"
+ },
+ {
+  "file": "stay/suwon-y13568.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/13568",
+  "image_url": "https://image.withstatic.com/71/333/66/93824eb3e9c34d3aa6660d8a689b2223.jpg",
+  "alt": "벨라스위트 호텔 숙소 사진"
+ },
+ {
+  "file": "stay/suwon-y6489.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6489",
+  "image_url": "https://image.withstatic.com/426/38/197/efac84af0ae443b69c224d4f7e452e66.jpg",
+  "alt": "노보텔 앰배서더 수원 숙소 사진"
+ },
+ {
+  "file": "stay/suwon-y6994.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/6994",
+  "image_url": "https://image.withstatic.com/70/243/201/e3e7c45b3d144e5795a68dd6c369561a.jpg",
+  "alt": "해든호텔 하이엔드 수원 숙소 사진"
+ },
+ {
+  "file": "stay/suwon-y53532.jpg",
+  "kind": "stay",
+  "source": "yeogi",
+  "prompt_or_url": "https://www.yeogi.com/domestic-accommodations/53532",
+  "image_url": "https://image.withstatic.com/289/7/19/ed471c6101ca47bc88268a68bebc7e36.jpg",
+  "alt": "호텔 아르떼(Hotel Arte) 숙소 사진"
  }
 ]

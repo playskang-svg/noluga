@@ -1,0 +1,789 @@
+{
+ "slug": "chiangmai",
+ "name": "치앙마이",
+ "country": "태국",
+ "checked": "2026-12-12",
+ "tagline": "성벽 안 사원과 야시장, 산 위 사원까지",
+ "intro": "치앙마이는 해자로 둘러싸인 구시가 안에 왓 프라싱과 왓 체디루앙 같은 오래된 사원이 모여 있어 걸어서 둘러보기 좋은 도시예요. 서쪽 산 위에는 도이수텝 사원이, 동쪽에는 나이트 바자와 와로롯 시장이 있고, 일요일 저녁에는 구시가 큰길이 야시장으로 바뀌어요. 공항이 시내와 가까워 짧은 일정에도 맞아요.",
+ "facts": {
+  "flight": "인천에서 직항 운항 (소요시간은 항공사·편마다 달라 예약 화면에서 확인)",
+  "time_diff": "한국보다 2시간 느려요",
+  "currency": "태국 바트(THB)",
+  "visa": "대한민국 일반여권 무비자 90일, 입국 전 3일 이내 전자입국신고(TDAC) 필수 (2026-12 외교부·주태국대사관 기준, 출국 전 재확인)",
+  "best_season": "11~3월 건기가 다니기 편해요. 건기 아침은 쌀쌀할 수 있고, 5~9월은 비가 많아요",
+  "power": "220V, 콘센트 모양이 여러 가지라 멀티 어댑터가 있으면 편해요",
+  "airport_to_center": "치앙마이 국제공항이 시내와 가까워 구시가까지 차로 20분 안팎이에요",
+  "sources": [
+   "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+   "https://overseas.mofa.go.kr/th-ko/brd/m_25795/view.do?seq=1347381",
+   "https://tdac.immigration.go.th/manual/kr/faq.html",
+   "https://www.thailandtravel.or.jp/northenthai",
+   "https://www.thailandtravel.or.jp/areainfo/chiangmai"
+  ]
+ },
+ "areas": [
+  {
+   "name": "올드시티(구시가)",
+   "good_for": "첫 방문·사원 관광",
+   "pros": "왓 프라싱, 왓 체디루앙, 일요 야시장이 걸어서 이어져요",
+   "cons": "일요일 저녁에는 큰길이 막혀 차가 숙소 앞까지 못 갈 수 있어요",
+   "yeogi_keyword": "치앙마이 올드시티"
+  },
+  {
+   "name": "님만해민",
+   "good_for": "카페·쇼핑",
+   "pros": "원님만과 마야 쇼핑센터가 마주 보고 있고 카페가 많아요",
+   "cons": "구시가 사원까지는 차로 10분 넘게 가야 해요",
+   "yeogi_keyword": "치앙마이 님만해민"
+  },
+  {
+   "name": "나이트 바자·삥강변",
+   "good_for": "야시장·가족",
+   "pros": "나이트 바자와 와로롯 시장이 가까워 저녁 동선이 짧아요",
+   "cons": "밤늦게까지 시장 손님이 많아 주변이 붐벼요",
+   "yeogi_keyword": "치앙마이 나이트바자"
+  }
+ ],
+ "places": [
+  {
+   "name": "도이수텝 사원",
+   "name_local": "Wat Phra That Doi Suthep",
+   "type": "culture",
+   "area": "시내 서쪽 수텝산 해발 1,080m(구시가에서 차로 약 40분)",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "산꼭대기 황금 탑에서 시내를 내려다봐요",
+   "pros": [
+    "높이 22m 황금 탑",
+    "306계단 나가 계단",
+    "테라스의 시내 전경"
+   ],
+   "con": "계단이 가팔라 아이·어르신은 케이블카가 편해요",
+   "tip": "어깨와 무릎을 덮는 옷을 입어요. 케이블카는 1인 50바트예요",
+   "hours": "",
+   "fee": "30바트 (케이블카 1인 50바트)",
+   "official_url": "https://www.thailandtravel.or.jp/wat-phra-that-doi-suthep/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/wat-phra-that-doi-suthep/",
+    "https://www.thailandtravel.or.jp/northenthai"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Wat_Phra_That_Doi_Suthep%2C_Golden_Buddha%2C_Doi_Suthep%2C_Thailand.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep,_Golden_Buddha,_Doi_Suthep,_Thailand.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "왓 체디루앙",
+   "name_local": "Wat Chedi Luang",
+   "type": "culture",
+   "area": "구시가 한가운데 프라뽁끌라오 거리",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "무너진 거대한 탑이 남은 사원",
+   "pros": [
+    "약 600년 된 큰 탑",
+    "탑 안의 큰 불상",
+    "22:00까지 개방"
+   ],
+   "con": "한낮에는 경내에 그늘이 적어 더워요",
+   "tip": "저녁에 가면 조명 아래 탑을 볼 수 있어요",
+   "hours": "08:00~22:00",
+   "fee": "50바트",
+   "official_url": "https://www.thailandtravel.or.jp/wat-chedi-luang",
+   "sources": [
+    "https://www.thailandtravel.or.jp/wat-chedi-luang",
+    "https://www.thailandtravel.or.jp/northenthai"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/20171105_Wat_Chedi_Luang_Chiang_Mai_9897_DxO.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:20171105_Wat_Chedi_Luang_Chiang_Mai_9897_DxO.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "왓 프라싱",
+   "name_local": "Wat Phra Singh",
+   "type": "culture",
+   "area": "구시가 서쪽 쑤언독 문 안쪽",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "구시가에서 가장 큰 사원",
+   "pros": [
+    "라이캄 법당 벽화",
+    "황금 탑",
+    "밤 조명"
+   ],
+   "con": "법당 안에서는 조용히 관람해야 해요",
+   "tip": "왓 체디루앙과 걸어서 5분이라 함께 둘러봐요",
+   "hours": "07:00~22:00",
+   "fee": "50바트",
+   "official_url": "https://www.thailandtravel.or.jp/wat-phra-singh",
+   "sources": [
+    "https://www.thailandtravel.or.jp/wat-phra-singh",
+    "https://www.thailandtravel.or.jp/northenthai"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Chiang_Mai_-_Wat_Phra_Singh_-_0006.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_-_Wat_Phra_Singh_-_0006.jpg",
+    "author": "Stefan Fussan",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "왓 치앙만",
+   "name_local": "Wat Chiang Man",
+   "type": "culture",
+   "area": "구시가 북동쪽",
+   "tags": [],
+   "one_liner": "치앙마이에서 가장 오래된 사원",
+   "pros": [
+    "코끼리 15마리가 받친 탑",
+    "란나식 목조 건물",
+    "관광객이 적은 편"
+   ],
+   "con": "규모가 작아 볼거리가 많지는 않아요",
+   "tip": "구시가 사원 순례 마지막에 들르기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/northenthai",
+   "sources": [
+    "https://www.thailandtravel.or.jp/northenthai",
+    "https://www.thailandtravel.or.jp/areainfo/chiangmai"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Chiang_Mai_-_Wat_Chiang_Man_-_0001.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_-_Wat_Chiang_Man_-_0001.jpg",
+    "author": "Stefan Fussan",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "왓 우몽",
+   "name_local": "Wat Umong",
+   "type": "culture",
+   "area": "수텝 지역 숲속, 구시가에서 차로 약 20분",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "숲속 땅굴에서 명상하던 사원",
+   "pros": [
+    "벽돌 터널 법당",
+    "숲길 산책",
+    "명상 프로그램"
+   ],
+   "con": "모기가 있으니 긴 옷이나 기피제를 챙겨요",
+   "tip": "이른 아침에 가면 조용히 걸을 수 있어요",
+   "hours": "05:00~20:00",
+   "fee": "20바트",
+   "official_url": "https://www.thailandtravel.or.jp/wat-umong",
+   "sources": [
+    "https://www.thailandtravel.or.jp/wat-umong"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Wat_Umong_Suan_Phutthatham.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wat_Umong_Suan_Phutthatham.jpg",
+    "author": "Vano111ru",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "왓 수안독",
+   "name_local": "Wat Suan Dok",
+   "type": "culture",
+   "area": "구시가 서쪽 쑤언독 거리",
+   "tags": [],
+   "one_liner": "흰 탑이 모여 선 사원",
+   "pros": [
+    "흰 탑 무리",
+    "넓은 법당",
+    "님만해민과 가까움"
+   ],
+   "con": "구시가 밖이라 걸어가기엔 조금 멀어요",
+   "tip": "해 질 무렵 흰 탑 사진을 찍기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/wat-suan-Dok/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/wat-suan-Dok/",
+    "https://www.thailandtravel.or.jp/areainfo/chiangmai"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Wat_Suan_Dok_2026_%28325013%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wat_Suan_Dok_2026_(325013).jpg",
+    "author": "Setawut",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "타패 게이트",
+   "name_local": "Tha Phae Gate",
+   "type": "attraction",
+   "area": "구시가 동쪽 성문",
+   "tags": [],
+   "one_liner": "옛 성벽이 남은 구시가 동문",
+   "pros": [
+    "붉은 벽돌 성벽",
+    "일요 야시장 출발점",
+    "나이트 바자와 가까움"
+   ],
+   "con": "성문 앞 광장은 그늘이 없어 낮에 더워요",
+   "tip": "일요일 저녁에는 이 문에서 야시장이 시작돼요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/sunday-market",
+   "sources": [
+    "https://www.thailandtravel.or.jp/sunday-market"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/20171105_Tha_Phae_Gate_Chiang_Mai_9784_DxO.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:20171105_Tha_Phae_Gate_Chiang_Mai_9784_DxO.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "치앙마이 예술문화센터",
+   "name_local": "Chiang Mai City Arts & Cultural Centre",
+   "type": "culture",
+   "area": "구시가 삼왕상 뒤편",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "치앙마이 역사를 보여 주는 박물관",
+   "pros": [
+    "도시 역사 전시",
+    "삼왕상 광장",
+    "란나 민속박물관과 마주함"
+   ],
+   "con": "월·화요일은 문을 닫아요",
+   "tip": "란나 민속박물관과 같은 날 묶으면 좋아요",
+   "hours": "수~일 08:30~16:30 (월·화 휴관)",
+   "fee": "성인 90바트, 어린이 40바트",
+   "official_url": "https://cmocity.com/chiang-mai-art-cultural-centre",
+   "sources": [
+    "https://cmocity.com/chiang-mai-art-cultural-centre"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Chiang_Mai_-_Chiang_Mai_City_Art_and_Cultural_Center_-_0001.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_-_Chiang_Mai_City_Art_and_Cultural_Center_-_0001.jpg",
+    "author": "Stefan Fussan",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "란나 민속박물관",
+   "name_local": "Lanna Folklife Museum",
+   "type": "culture",
+   "area": "구시가 프라뽁끌라오 거리",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "란나 사람들의 생활과 불교 미술",
+   "pros": [
+    "사원 건축·의례 도구",
+    "벽화 전시",
+    "구시가 중심"
+   ],
+   "con": "월·화요일은 문을 닫아요",
+   "tip": "예술문화센터와 걸어서 바로라 함께 봐요",
+   "hours": "수~일 08:30~16:30 (월·화 휴관)",
+   "fee": "성인 90바트, 어린이 40바트",
+   "official_url": "https://cmocity.com/lanna-folklife-museum",
+   "sources": [
+    "https://cmocity.com/lanna-folklife-museum"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lanna_Folklife_Museum.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lanna_Folklife_Museum.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "선데이 마켓",
+   "name_local": "Sunday Walking Street",
+   "type": "shopping",
+   "area": "구시가 랏차담넌 거리, 타패 게이트부터 약 1km",
+   "tags": [
+    "shopping",
+    "food",
+    "night-view"
+   ],
+   "one_liner": "일요일 밤 구시가 큰길 야시장",
+   "pros": [
+    "수공예품과 생활용품",
+    "길거리 음식",
+    "야외 마사지"
+   ],
+   "con": "일요일에만 열고 밤에는 몹시 붐벼요",
+   "tip": "17시쯤 일찍 가면 걷기 편해요",
+   "hours": "일요일 17:00~24:00 무렵",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/sunday-market",
+   "sources": [
+    "https://www.thailandtravel.or.jp/sunday-market"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Chiang_Mai_sunday_evening_walking_street.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_sunday_evening_walking_street.jpg",
+    "author": "Takeaway",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "치앙마이 나이트 바자",
+   "name_local": "Chiang Mai Night Bazaar",
+   "type": "shopping",
+   "area": "창클란 거리, 구시가에서 차로 약 10분",
+   "tags": [
+    "shopping",
+    "night-view",
+    "food"
+   ],
+   "one_liner": "매일 밤 여는 오래된 야시장",
+   "pros": [
+    "공예품·옷 가게",
+    "아누산 시장 먹거리",
+    "연중무휴"
+   ],
+   "con": "관광객 대상 가게가 많아 값을 비교해야 해요",
+   "tip": "주말에는 일부 가게가 주말 시장으로 옮겨 오히려 한산해요",
+   "hours": "16:00~23:30 무렵 (연중무휴)",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/chiang-mai-night-bazaar",
+   "sources": [
+    "https://www.thailandtravel.or.jp/chiang-mai-night-bazaar"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/CHIANG_MAI_NIGHT_BAZAAR_THAILAND_FEB_2012_%286869571256%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:CHIANG_MAI_NIGHT_BAZAAR_THAILAND_FEB_2012_(6869571256).jpg",
+    "author": "calflier001",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "name": "와로롯 시장",
+   "name_local": "Warorot Market",
+   "type": "shopping",
+   "area": "삥강 서쪽 위차야논 거리",
+   "tags": [
+    "shopping",
+    "food",
+    "rainy-day"
+   ],
+   "one_liner": "현지인이 장을 보는 큰 실내 시장",
+   "pros": [
+    "가게 약 500곳",
+    "북부 먹거리·말린 음식",
+    "실내 건물"
+   ],
+   "con": "오후 늦게는 문 닫는 가게가 늘어요",
+   "tip": "오전에 가야 시장이 활기 있어요",
+   "hours": "월·수·일 05:00~18:00, 화 10:30~18:00, 목~토 09:00~18:00",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/warorot-market/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/warorot-market/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Warorot_market_2.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Warorot_market_2.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "반캉왓",
+   "name_local": "Baan Kang Wat",
+   "type": "leisure",
+   "area": "수텝 지역 왓 람픙 옆, 구시가에서 차로 20~30분",
+   "tags": [
+    "shopping",
+    "activity",
+    "kids"
+   ],
+   "one_liner": "작은 공방들이 모인 공예 마을",
+   "pros": [
+    "손으로 만든 공예품",
+    "만들기 체험 수업",
+    "카페와 카오소이집"
+   ],
+   "con": "월요일은 쉬어요",
+   "tip": "만들기 수업 시간을 현장에서 확인해요",
+   "hours": "화~일 10:00~18:00 (월요일 휴무)",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/baan-khang-wat",
+   "sources": [
+    "https://www.thailandtravel.or.jp/baan-khang-wat"
+   ]
+  },
+  {
+   "name": "원님만",
+   "name_local": "One Nimman",
+   "type": "shopping",
+   "area": "님만해민 거리 입구, 마야 쇼핑센터 맞은편",
+   "tags": [
+    "shopping",
+    "night-view",
+    "food"
+   ],
+   "one_liner": "벽돌 아치 건물의 쇼핑 단지",
+   "pros": [
+    "태국 디자이너 상품",
+    "야시장 구역",
+    "시계탑 광장"
+   ],
+   "con": "주말 저녁에는 사람이 많아요",
+   "tip": "해 질 무렵 불이 켜질 때 가면 분위기가 좋아요",
+   "hours": "매일 11:00~21:00 (야시장 구역 22:00까지)",
+   "fee": "",
+   "official_url": "https://onenimman.com/",
+   "sources": [
+    "https://www.onenimman.com/en/contact-us"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/One_Nimman.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:One_Nimman.jpg",
+    "author": "F.Borromini",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "마야 쇼핑센터",
+   "name_local": "MAYA Lifestyle Shopping Center",
+   "type": "shopping",
+   "area": "님만해민 교차로",
+   "tags": [
+    "rainy-day",
+    "shopping"
+   ],
+   "one_liner": "님만해민의 대형 쇼핑몰",
+   "pros": [
+    "식당가와 카페",
+    "옥상 공간",
+    "원님만과 마주함"
+   ],
+   "con": "주말에는 주차장이 붐벼요",
+   "tip": "비 오는 오후에 님만해민 일정과 묶어요",
+   "hours": "10:00~22:00",
+   "fee": "",
+   "official_url": "https://mayashoppingcenter.com/",
+   "sources": [
+    "https://mayashoppingcenter.com/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Interior_of_Chiang_Mai_MAYA%2C_January_2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Interior_of_Chiang_Mai_MAYA,_January_2025.jpg",
+    "author": "Starfizzure",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "치앙마이 나이트 사파리",
+   "name_local": "Chiang Mai Night Safari",
+   "type": "leisure",
+   "area": "도이수텝-뿌이 국립공원 남쪽, 구시가에서 차로 약 30분",
+   "tags": [
+    "kids",
+    "night-view",
+    "activity"
+   ],
+   "one_liner": "밤에 트램을 타고 보는 사파리",
+   "pros": [
+    "야간 트램 사파리",
+    "호숫가 산책로",
+    "아이와 볼 동물"
+   ],
+   "con": "시내에서 떨어져 있어 돌아오는 차편을 챙겨야 해요",
+   "tip": "매표가 21:00에 끝나요. 키 100cm 미만 어린이는 무료예요",
+   "hours": "11:00~22:00 (매표 21:00 마감)",
+   "fee": "",
+   "official_url": "https://chiangmainightsafari.com/",
+   "sources": [
+    "https://chiangmainightsafari.com/en/visit/%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B9%80%E0%B8%AA%E0%B8%94%E0%B8%87",
+    "https://chiangmainightsafari.com/en/promotion/ticket-price"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Chiang_Mai_Night_Safari_Savanna_Safari.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_Night_Safari_Savanna_Safari.JPG",
+    "author": "KungDekZa",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "치앙마이 동물원",
+   "name_local": "Chiang Mai Zoo",
+   "type": "leisure",
+   "area": "도이수텝 산기슭, 님만해민에서 차로 약 10분",
+   "tags": [
+    "kids",
+    "rainy-day"
+   ],
+   "one_liner": "산기슭에 있는 동물원과 수족관",
+   "pros": [
+    "산비탈 동물원",
+    "실내 수족관",
+    "님만해민과 가까움"
+   ],
+   "con": "수족관은 입장권을 따로 사야 해요",
+   "tip": "비가 오면 실내 수족관 위주로 둘러봐요",
+   "hours": "",
+   "fee": "동물원 성인 350바트, 3~12세 120바트 (수족관 별도)",
+   "official_url": "http://www.chiangmai.zoothailand.org/",
+   "sources": [
+    "https://chiangmai.zoothailand.org/en/ewt_news.php?nid=173"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A7%E0%B9%8C%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_Chiang_Mai_Zoo_%281%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A7%E0%B9%8C%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_%E0%B8%AD.%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87_%E0%B8%88.%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_Chiang_Mai_Zoo_(1).jpg",
+    "author": "กสิณธร ราชโอรส",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "도이인타논 국립공원",
+   "name_local": "Doi Inthanon National Park",
+   "type": "nature",
+   "area": "치앙마이 남서쪽, 차로 2시간 안팎",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "태국에서 가장 높은 산",
+   "pros": [
+    "정상 해발 2,565m",
+    "왕실 쌍탑",
+    "폭포와 숲길"
+   ],
+   "con": "정상은 시내보다 훨씬 추워 겉옷이 필요해요",
+   "tip": "당일 투어로 다녀오면 폭포와 쌍탑을 함께 봐요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/northenthai",
+   "sources": [
+    "https://chiangmaipicks.com/guides/day-trips-from-chiang-mai"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Doi_Inthanon%2C_Royal_Pagoda%2C_Thailand.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Doi_Inthanon,_Royal_Pagoda,_Thailand.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "로열 파크 랏차프륵",
+   "name_local": "Royal Park Rajapruek",
+   "type": "nature",
+   "area": "시내 남서쪽, 나이트 사파리 옆",
+   "tags": [
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "꽃과 정원이 넓게 펼쳐진 왕실 공원",
+   "pros": [
+    "정원 순환 트램 포함",
+    "태국 전통 건물",
+    "넓은 꽃밭"
+   ],
+   "con": "공원이 넓어 한낮에 걸으면 지쳐요",
+   "tip": "나이트 사파리와 같은 날 묶으면 동선이 맞아요",
+   "hours": "매일 08:00~18:00",
+   "fee": "외국인 성인 200바트, 키 100~140cm 150바트, 100cm 미만 무료",
+   "official_url": "https://www.royalparkrajapruek.org/Admission",
+   "sources": [
+    "https://www.royalparkrajapruek.org/Admission"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Royal_Park_Rajapruek%2C_Chiang_Mai_%286%29_%2812301785496%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Royal_Park_Rajapruek,_Chiang_Mai_(6)_(12301785496).jpg",
+    "author": "Iain Cameron",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "퀸 시리킷 식물원",
+   "name_local": "Queen Sirikit Botanic Garden",
+   "type": "nature",
+   "area": "매림 매사 계곡, 시내에서 차로 약 40분",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "산자락의 큰 식물원과 온실",
+   "pros": [
+    "온실 단지",
+    "숲 위 산책로",
+    "매사 폭포와 가까움"
+   ],
+   "con": "시내에서 멀어 차를 빌리거나 투어로 가야 해요",
+   "tip": "매사 폭포와 같은 날 묶어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "http://qsbg.org/",
+   "sources": [
+    "http://qsbg.org/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_Queen_Sirikit_Botanic_Garden_-_Chiang_Mai_2013_2651.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Queen_Sirikit_Botanic_Garden_-_Chiang_Mai_2013_2651.jpg",
+    "author": "User:Amada44",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "카오소이 매싸이",
+   "name_local": "Khao Soi Mae Sai",
+   "type": "restaurant",
+   "area": "창푸악 지역",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "북부 국수 카오소이 전문점",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "카레 국물 국수",
+    "현지인 손님이 많음"
+   ],
+   "con": "점심이 지나면 일찍 문을 닫을 수 있어요",
+   "tip": "점심 일찍 가요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/th/en/chiang-mai-region/chiang-mai/restaurant/khao-soi-mae-sai",
+   "sources": [
+    "https://guide.michelin.com/th/en/chiang-mai-region/chiang-mai/restaurant/khao-soi-mae-sai",
+    "https://guide.michelin.com/th/en/chiang-mai-region/chiang-mai/restaurants/bib-gourmand"
+   ]
+  },
+  {
+   "name": "흐언 므안 짜이",
+   "name_local": "Huen Muan Jai",
+   "type": "restaurant",
+   "area": "창푸악 지역",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "란나식 옛집에서 먹는 북부 요리",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "북부 태국 요리",
+    "전통 가옥 분위기"
+   ],
+   "con": "인기 시간대에는 대기가 있어요",
+   "tip": "여럿이 가서 북부 소시지와 반찬을 나눠 먹어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/th/en/chiang-mai-region/chiang-mai/restaurant/huen-muan-jai",
+   "sources": [
+    "https://guide.michelin.com/th/en/chiang-mai-region/chiang-mai/restaurants/bib-gourmand"
+   ]
+  },
+  {
+   "name": "로띠 빠데",
+   "name_local": "Roti Pa Day",
+   "type": "restaurant",
+   "area": "타패 거리",
+   "tags": [
+    "food",
+    "night-view"
+   ],
+   "one_liner": "저녁에 여는 로띠 노점",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "바나나 로띠",
+    "나이트 바자 가는 길"
+   ],
+   "con": "노점이라 앉을 자리가 거의 없어요",
+   "tip": "저녁 산책 중 간식으로 사 먹어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/th/en/chiang-mai-region/chiang-mai/restaurant/rotee-pa-day",
+   "sources": [
+    "https://guide.michelin.com/th/en/chiang-mai-region/chiang-mai/restaurants/bib-gourmand"
+   ]
+  },
+  {
+   "name": "꾸어이짭 창모이 땃마이",
+   "name_local": "Guay Jub Chang Moi Tat Mai",
+   "type": "restaurant",
+   "area": "창모이 지역, 와로롯 시장 근처",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "후추 국물 꾸어이짭 국숫집",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "돌돌 말린 쌀국수",
+    "와로롯 시장과 가까움"
+   ],
+   "con": "가게가 작아 식사 시간엔 기다려야 해요",
+   "tip": "와로롯 시장 구경과 묶어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/en/chiang-mai-region/chiang-mai/restaurant/guay-jub-chang-moi-tat-mai",
+   "sources": [
+    "https://guide.michelin.com/en/th/chiang-mai-region/chiang-mai/restaurants/bib-gourmand"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "하루: 구시가 사원과 일요 야시장",
+   "stops": [
+    "왓 프라싱",
+    "왓 체디루앙",
+    "치앙마이 예술문화센터",
+    "선데이 마켓"
+   ],
+   "note": "오전엔 사원, 오후엔 박물관을 보고 17시 무렵 타패 게이트 쪽 야시장으로 가요"
+  },
+  {
+   "title": "반나절: 도이수텝과 서쪽 산기슭",
+   "stops": [
+    "도이수텝 사원",
+    "왓 우몽",
+    "반캉왓"
+   ],
+   "note": "아침에 산 위 사원을 먼저 보고 내려오며 숲속 사원과 공예 마을에 들러요"
+  }
+ ],
+ "faq": [
+  [
+   "태국 전자입국신고(TDAC)는 언제 하나요?",
+   "도착일을 포함해 입국 3일 전부터 tdac.immigration.go.th에서 무료로 제출해요. 방콕을 거쳐 국내선으로 와도 태국 입국심사를 받으면 제출해야 해요."
+  ],
+  [
+   "치앙마이는 비자 없이 며칠 머물 수 있나요?",
+   "대한민국 일반여권은 한·태 비자면제협정에 따라 90일까지 무비자예요(2026-12 주태국대사관 공지 기준, 출국 전 재확인)."
+  ],
+  [
+   "도이수텝 사원은 어떻게 올라가요?",
+   "주차장에서 나가 조각이 있는 306계단을 걷거나 케이블카(1인 50바트)를 타요. 사원 입장료는 30바트예요(2026-12 태국관광청 기준)."
+  ],
+  [
+   "비 오는 날에는 어디가 좋아요?",
+   "치앙마이 예술문화센터와 란나 민속박물관, 실내 시장인 와로롯 시장, 마야 쇼핑센터, 치앙마이 동물원 수족관을 묶어요."
+  ],
+  [
+   "아이와 가기 좋은 곳은요?",
+   "치앙마이 나이트 사파리, 치앙마이 동물원, 트램이 도는 로열 파크 랏차프륵, 만들기 수업이 있는 반캉왓이 아이와 다니기 좋아요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Chiang_Mai_from_Wat_Phra_That_Doi_Suthep%2C_January_2025.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_from_Wat_Phra_That_Doi_Suthep,_January_2025.jpg",
+  "author": "Starfizzure",
+  "license": "CC BY-SA 4.0"
+ },
+ "sources": [
+  "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+  "https://overseas.mofa.go.kr/th-ko/brd/m_25795/view.do?seq=1347381",
+  "https://tdac.immigration.go.th/manual/kr/faq.html",
+  "https://www.thailandtravel.or.jp/areainfo/chiangmai",
+  "https://www.thailandtravel.or.jp/northenthai"
+ ]
+}

@@ -1,0 +1,728 @@
+{
+ "slug": "nhatrang",
+ "name": "나트랑",
+ "country": "베트남",
+ "checked": "2026-12-12",
+ "tagline": "해변 산책과 섬 놀이, 온천 머드",
+ "intro": "나트랑은 시내 앞으로 긴 해변이 이어져 바다 휴양을 중심으로 일정을 짜기 좋아요. 참파 유적과 성당, 시장이 해변에서 가까이 모여 있고, 앞바다 혼째 섬에는 테마파크와 케이블카가, 혼문 섬에는 스노클링 바다가 있어요. 외곽의 온천 머드와 해산물 식당까지 묶으면 가족 여행에도 맞아요.",
+ "facts": {
+  "flight": "인천에서 깜라인 국제공항으로 가는 직항편이 있어요. 소요시간은 항공사·편마다 달라 예약할 때 확인하세요.",
+  "time_diff": "한국보다 2시간 느려요",
+  "currency": "베트남 동(VND)",
+  "visa": "대한민국 일반여권 무비자 45일, 여권 잔여 유효기간 6개월 이상, 출국 예약 항공권 필요 (2026-12 외교부 해외안전여행 기준, 출국 전 재확인)",
+  "best_season": "1~8월이 비교적 건조해요. 9~12월은 우기라 비와 태풍 영향을 받을 수 있어요",
+  "power": "220V, 한국 플러그 대부분 사용 가능",
+  "airport_to_center": "깜라인 국제공항은 나트랑 시내에서 약 35km 떨어져 있어 차로 이동해요(공항 공식 안내)",
+  "sources": [
+   "https://0404.go.kr/ntnSafetyInfo/86/detail",
+   "https://overseas.mofa.go.kr/vn-ko/brd/m_26405/view.do?seq=11",
+   "https://camranh.aero/homepage"
+  ]
+ },
+ "areas": [
+  {
+   "name": "쩐푸 해변 거리",
+   "good_for": "첫 방문·도보 여행",
+   "pros": "해변, 야시장, 식당이 걸어서 닿아요",
+   "cons": "섬 테마파크와 온천은 배·차로 이동해요",
+   "yeogi_keyword": "나트랑 쩐푸"
+  },
+  {
+   "name": "시내 북쪽(뽀나가르·혼총 주변)",
+   "good_for": "조용한 숙박",
+   "pros": "참파 유적과 혼총 바위가 가까워요",
+   "cons": "중심 해변 거리 식당가까지는 차로 이동해요",
+   "yeogi_keyword": "나트랑 혼총"
+  },
+  {
+   "name": "혼째 섬",
+   "good_for": "아이 동반 리조트",
+   "pros": "빈원더스와 리조트가 섬 안에 있어요",
+   "cons": "시내로 나오려면 케이블카나 배를 타야 해요",
+   "yeogi_keyword": "나트랑 혼째"
+  },
+  {
+   "name": "깜라인 바이다이 해변",
+   "good_for": "리조트 휴양",
+   "pros": "공항과 가까운 해변 리조트 지역이에요",
+   "cons": "나트랑 시내까지 차로 꽤 이동해요",
+   "yeogi_keyword": "깜라인"
+  }
+ ],
+ "places": [
+  {
+   "name": "뽀나가르 참탑",
+   "name_local": "Tháp Bà Ponagar",
+   "type": "culture",
+   "area": "시내 북쪽 까이강 하구 언덕",
+   "tags": [],
+   "one_liner": "천 년 넘은 참파 사원 탑",
+   "pros": [
+    "참파 건축",
+    "강 하구 전망",
+    "시내에서 가까움"
+   ],
+   "con": "사원이라 어깨와 무릎을 가리는 옷이 필요해요",
+   "tip": "요금과 운영시간은 안내마다 달라 현장 매표소에서 확인하세요. 오전이 덜 더워요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://ttdhsdl.khanhhoa.gov.vn/TourismResources/Detail/VanHoa-2"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Templo_Po_Nagar_13.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Templo_Po_Nagar_13.jpg",
+    "author": "RG72",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "롱선사",
+   "name_local": "Chùa Long Sơn",
+   "type": "culture",
+   "area": "시내 서쪽 짜이투이산 기슭",
+   "tags": [],
+   "one_liner": "언덕 위 흰 불상이 있는 사찰",
+   "pros": [
+    "흰 좌불상",
+    "시내 전망",
+    "도심에서 가까움"
+   ],
+   "con": "불상까지 계단을 꽤 올라야 해요",
+   "tip": "사찰 안에서는 조용히 하고 단정한 옷차림으로 가세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Chùa_Long_Sơn_(Nha_Trang)"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Long_Son_Pagoda_3.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Long_Son_Pagoda_3.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "나트랑 대성당",
+   "name_local": "Nhà thờ Núi Nha Trang",
+   "type": "culture",
+   "area": "시내 중심 언덕 위",
+   "tags": [],
+   "one_liner": "돌로 지은 언덕 위 성당",
+   "pros": [
+    "고딕풍 석조 건물",
+    "시내 중심",
+    "롱선사와 가까움"
+   ],
+   "con": "미사 시간에는 내부 관람이 제한될 수 있어요",
+   "tip": "롱선사와 묶어 반나절 시내 코스로 다니기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Christ_the_King_Cathedral,_Nha_Trang"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Christ_the_King_Cathedral_Nha_Trang.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Christ_the_King_Cathedral_Nha_Trang.JPG",
+    "author": "Vinhtantran",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "나트랑 해변",
+   "name_local": "Bãi biển Nha Trang",
+   "type": "nature",
+   "area": "시내 동쪽 쩐푸 거리 앞",
+   "tags": [
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "시내 앞으로 길게 이어진 해변",
+   "pros": [
+    "해변 산책로",
+    "숙소와 가까움",
+    "일출 감상"
+   ],
+   "con": "바람이 센 날은 파도가 높아 수영이 어려울 수 있어요",
+   "tip": "한낮을 피해 이른 아침이나 저녁에 해변 공원을 걸어 보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nha_Trang"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Nha_Trang_Beach_10.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nha_Trang_Beach_10.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "혼총",
+   "name_local": "Hòn Chồng",
+   "type": "nature",
+   "area": "시내 북쪽 해안",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "바다 위로 포개진 큰 바위",
+   "pros": [
+    "바위 해안 풍경",
+    "바다 전망",
+    "시내에서 가까움"
+   ],
+   "con": "바위가 미끄러울 수 있어 샌들보다 운동화가 편해요",
+   "tip": "뽀나가르 참탑과 가까워 함께 묶으면 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Hòn_Chồng"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Hon_Chong_from_Co_Tien_beach.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hon_Chong_from_Co_Tien_beach.JPG",
+    "author": "Vinhtantran",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "해양학 박물관",
+   "name_local": "Bảo tàng Hải dương học",
+   "type": "culture",
+   "area": "시내 남쪽 꺼우다 항구 근처",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "바다 생물 표본과 수조가 있는 곳",
+   "pros": [
+    "바다 생물 전시",
+    "실내 관람",
+    "6세 미만 무료"
+   ],
+   "con": "시설이 오래된 편이라 최신 수족관을 기대하면 아쉬울 수 있어요",
+   "tip": "혼째 섬 가는 길목이라 빈원더스 가기 전후로 들르기 좋아요",
+   "hours": "매일 06:00~18:00",
+   "fee": "40,000동(대학생 20,000동, 초중고생 10,000동, 6세 미만 무료)",
+   "official_url": "https://baotanghdh.vn/",
+   "sources": [
+    "https://baotanghdh.vn/",
+    "https://baotanghdh.vn/tham-quan"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Ekranoplan_Thang_Long_1000_-_Vi%E1%BB%87n_H%E1%BA%A3i_d%C6%B0%C6%A1ng_h%E1%BB%8Dc_Nha_Trang_01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ekranoplan_Thang_Long_1000_-_Vi%E1%BB%87n_H%E1%BA%A3i_d%C6%B0%C6%A1ng_h%E1%BB%8Dc_Nha_Trang_01.jpg",
+    "author": "Tnt1984",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "예르생 박물관",
+   "name_local": "Bảo tàng Alexandre Yersin",
+   "type": "culture",
+   "area": "시내 해변 거리 북쪽",
+   "tags": [
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "나트랑을 개척한 의학자 기념관",
+   "pros": [
+    "실내 전시",
+    "짧은 관람",
+    "해변에서 가까움"
+   ],
+   "con": "규모가 작아 오래 머물기는 어려워요",
+   "tip": "해변 산책 중 비가 오면 잠시 들르기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alexandre_Yersin"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Yersin_Museum_%28Nha_Trang%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Yersin_Museum_(Nha_Trang).jpg",
+    "author": "Walej",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "바오다이 별장",
+   "name_local": "Biệt thự Bảo Đại",
+   "type": "culture",
+   "area": "시내 남쪽 꺼우다 바닷가 언덕",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "마지막 황제가 쓰던 바닷가 별장",
+   "pros": [
+    "바다 전망 정원",
+    "옛 별장 건물",
+    "해양학 박물관과 가까움"
+   ],
+   "con": "일부 건물은 숙소로 쓰여 관람 범위가 정해져 있어요",
+   "tip": "해양학 박물관과 걸어서 묶어 보면 동선이 짧아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Biệt_điện_Cầu_Đá"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Bao_Dai_Villa%2C_Nha_Trang_1.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bao_Dai_Villa,_Nha_Trang_1.jpg",
+    "author": "Lyn Gateley",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "쩜흐엉 탑",
+   "name_local": "Tháp Trầm Hương",
+   "type": "attraction",
+   "area": "쩐푸 해변 거리 2/4 광장",
+   "tags": [],
+   "one_liner": "해변 광장의 연꽃 모양 탑",
+   "pros": [
+    "해변 중심 위치",
+    "만남 장소",
+    "야시장과 가까움"
+   ],
+   "con": "탑 자체를 보는 데는 오래 걸리지 않아요",
+   "tip": "해변 산책을 시작하는 기준점으로 삼기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Tháp_Trầm_Hương"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Turo_Tr%E1%BA%A7m_H%C6%B0%C6%A1ng_05.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Turo_Tr%E1%BA%A7m_H%C6%B0%C6%A1ng_05.jpg",
+    "author": "RG72",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "혼문 섬",
+   "name_local": "Hòn Mun",
+   "type": "nature",
+   "area": "나트랑 앞바다 섬(배로 이동)",
+   "tags": [
+    "activity"
+   ],
+   "one_liner": "산호를 보는 스노클링 섬",
+   "pros": [
+    "산호 군락",
+    "해양 보호구역",
+    "섬 투어로 이동"
+   ],
+   "con": "바다 상태에 따라 배가 뜨지 않는 날이 있어요",
+   "tip": "투어 예약 전 날씨와 파도 예보를 확인하세요. 래시가드를 챙기면 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Hòn_Mun"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hon_Mun_island_%28H%C3%B2n_Mun%29%2C_Cam_Ranh%2C_Nha_Trang%2C_Vi%E1%BB%87t_Nam_20140518_105634_%28taken_with_Samsung_Galaxy_Note_3%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hon_Mun_island_(H%C3%B2n_Mun),_Cam_Ranh,_Nha_Trang,_Vi%E1%BB%87t_Nam_20140518_105634_(taken_with_Samsung_Galaxy_Note_3).jpg",
+    "author": "Nguyen Hung Vu",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "바호 폭포",
+   "name_local": "Suối Ba Hồ",
+   "type": "nature",
+   "area": "나트랑 북쪽 약 25km 닌호아(차로 이동)",
+   "tags": [
+    "nature-walk",
+    "activity"
+   ],
+   "one_liner": "세 개의 못을 잇는 숲속 계곡",
+   "pros": [
+    "계곡 물놀이",
+    "숲길",
+    "시내와 다른 풍경"
+   ],
+   "con": "바위 구간이 많아 어린아이와 가기엔 험해요",
+   "tip": "비가 온 뒤에는 바위가 미끄러우니 맑은 날 가세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://ttdhsdl.khanhhoa.gov.vn/TourismResources/Detail/ThienNhien-1056"
+   ]
+  },
+  {
+   "name": "빈펄 케이블카",
+   "name_local": "Cáp treo Vinpearl Nha Trang",
+   "type": "attraction",
+   "area": "시내 남쪽 선착장에서 혼째 섬까지",
+   "tags": [
+    "kids"
+   ],
+   "one_liner": "바다 위를 건너는 섬 케이블카",
+   "pros": [
+    "바다 위 전망",
+    "빈원더스 입장권에 포함",
+    "섬까지 빠른 이동"
+   ],
+   "con": "날씨가 나쁘면 운행을 멈추고 배로 대신 이동해요",
+   "tip": "빈원더스 표준 입장권에 왕복 케이블카가 포함돼요. 창가 쪽에서 앞바다가 잘 보여요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://vinwonders.com/en/vinwonders-nha-trang-visitor-regulations-ticket-pricing-official-website",
+   "sources": [
+    "https://vinwonders.com/en/vinwonders-nha-trang-visitor-regulations-ticket-pricing-official-website"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Vinpearl_Nha_Trang_cable_car_-_panoramio_%28176%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vinpearl_Nha_Trang_cable_car_-_panoramio_(176).jpg",
+    "author": "Андрей Бобровский",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "name": "빈원더스 나트랑",
+   "name_local": "VinWonders Nha Trang",
+   "type": "leisure",
+   "area": "혼째 섬(케이블카·배로 이동)",
+   "tags": [
+    "kids",
+    "activity",
+    "night-view"
+   ],
+   "one_liner": "바다 건너 섬 안의 테마파크",
+   "pros": [
+    "왕복 케이블카 포함",
+    "놀이기구·워터파크",
+    "하루 종일 머물 수 있음"
+   ],
+   "con": "날씨가 나쁘면 케이블카가 멈추고 배로 대신 이동해요",
+   "tip": "16시 이후 입장권이 따로 있어요. 워터파크 일부 기구는 키·나이 제한이 있어요",
+   "hours": "09:00~20:00",
+   "fee": "표준 입장권(왕복 케이블카 포함) 키 140cm 이상 1,050,000동, 100~140cm·60세 이상 800,000동, 100cm 미만 무료",
+   "official_url": "https://vinwonders.com/en/vinwonders-nha-trang",
+   "sources": [
+    "https://vinwonders.com/en/vinwonders-nha-trang",
+    "https://vinwonders.com/en/vinwonders-nha-trang-visitor-regulations-ticket-pricing-official-website"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Nha_Trang_Bay_and_Vinwonders._Nha_Trang%2C_Vietnam._June_2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nha_Trang_Bay_and_Vinwonders._Nha_Trang,_Vietnam._June_2025.jpg",
+    "author": "Rayrayokocha",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "아쿠아필드 나트랑",
+   "name_local": "Aquafield Nha Trang",
+   "type": "leisure",
+   "area": "혼째 섬 빈펄 하버 2층",
+   "tags": [
+    "rainy-day",
+    "kids",
+    "indoor-date",
+    "night-view"
+   ],
+   "one_liner": "혼째 섬 안의 한국식 찜질 시설",
+   "pros": [
+    "실내 찜질방",
+    "늦은 밤까지 운영",
+    "케이블카 묶음 상품"
+   ],
+   "con": "성별로 구역이 나뉘어 가족이 함께 있기 어려울 수 있어요",
+   "tip": "키 100cm 미만 어린이는 부모와 같은 구역에 들어갈 수 있어요",
+   "hours": "매일 10:00~22:00",
+   "fee": "찜질 4시간 500,000동",
+   "official_url": "https://aquafield.vinwonders.com/",
+   "sources": [
+    "https://vinwonders.com/vi/uu-dai/aquafield-nha-trang",
+    "https://aquafield.vinwonders.com/"
+   ]
+  },
+  {
+   "name": "아이리조트",
+   "name_local": "I-Resort Nha Trang",
+   "type": "leisure",
+   "area": "시내 서쪽 떠이나트랑(차로 이동)",
+   "tags": [
+    "activity"
+   ],
+   "one_liner": "광천 머드와 온천 풀",
+   "pros": [
+    "머드 목욕",
+    "온천 풀",
+    "스파"
+   ],
+   "con": "시내에서 떨어져 있어 차량을 이용해야 해요",
+   "tip": "머드 뒤 씻고 갈아입을 옷을 챙기세요. 요금은 공식 요금표에서 확인하세요",
+   "hours": "08:00~17:30",
+   "fee": "",
+   "official_url": "https://www.i-resort.vn/",
+   "sources": [
+    "https://www.i-resort.vn/",
+    "https://dulichso.khanhhoa.gov.vn/en/article/i-resort-nha-trang-7ca"
+   ]
+  },
+  {
+   "name": "탑바 온천",
+   "name_local": "Suối khoáng nóng Tháp Bà",
+   "type": "leisure",
+   "area": "시내 북쪽, 뽀나가르 참탑 근처",
+   "tags": [
+    "activity",
+    "kids"
+   ],
+   "one_liner": "시내와 가까운 머드 온천",
+   "pros": [
+    "머드 목욕",
+    "온천 풀",
+    "시내에서 가까움"
+   ],
+   "con": "주말에는 머드 탕 대기가 생길 수 있어요",
+   "tip": "지방 관광 안내는 가족 방문 시 오전 9~10시나 오후 5~6시를 권해요",
+   "hours": "매일 07:00~19:30",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://ttdhsdl.khanhhoa.gov.vn/TourismResources/Detail/ThienNhien-1060"
+   ]
+  },
+  {
+   "name": "담시장",
+   "name_local": "Chợ Đầm",
+   "type": "shopping",
+   "area": "시내 북쪽 중심가",
+   "tags": [
+    "shopping",
+    "rainy-day",
+    "food"
+   ],
+   "one_liner": "둥근 건물의 시내 대표 시장",
+   "pros": [
+    "건어물·기념품",
+    "지붕 있는 실내",
+    "현지 먹거리"
+   ],
+   "con": "가격표가 없는 곳이 많아 값을 먼저 물어봐요",
+   "tip": "건어물은 포장 상태를 확인하고 사세요. 오전에 가면 덜 더워요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Chợ_Đầm"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/DAM_MARKET_AREA_NHA_TRANG_VIETNAM_JAN_2012_%287056886127%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:DAM_MARKET_AREA_NHA_TRANG_VIETNAM_JAN_2012_(7056886127).jpg",
+    "author": "calflier001",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "name": "나트랑 야시장",
+   "name_local": "Chợ đêm Nha Trang",
+   "type": "shopping",
+   "area": "쩐푸 해변 거리 일대",
+   "tags": [
+    "night-view",
+    "shopping",
+    "food"
+   ],
+   "one_liner": "해변 거리의 저녁 시장",
+   "pros": [
+    "기념품 가게",
+    "길거리 음식",
+    "해변 산책과 연결"
+   ],
+   "con": "시장이 여러 곳으로 나뉘어 위치를 미리 확인해야 해요",
+   "tip": "기념품은 값을 흥정하는 경우가 많아요. 해변 저녁 산책과 묶어 보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://nha-trang-guide.com/food"
+   ]
+  },
+  {
+   "name": "쏨머이 시장",
+   "name_local": "Chợ Xóm Mới",
+   "type": "shopping",
+   "area": "시내 응오자뜨 거리 49",
+   "tags": [
+    "shopping",
+    "food"
+   ],
+   "one_liner": "현지인이 장 보는 재래시장",
+   "pros": [
+    "신선한 해산물",
+    "현지 생활 시장",
+    "시내 중심"
+   ],
+   "con": "관광객 대상 시장이 아니라 기념품은 적어요",
+   "tip": "아침 장이 활발해요. 과일은 무게와 값을 먼저 확인하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://dulichso.khanhhoa.gov.vn/en/article/xom-moi-market-in-nha-trang-a-seafood-paradise-for-tourists"
+   ]
+  },
+  {
+   "name": "넴느엉 당반꾸옌",
+   "name_local": "Nem nướng Đặng Văn Quyên",
+   "type": "restaurant",
+   "area": "시내 란옹 거리 16A",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "나트랑식 돼지고기 꼬치 쌈",
+   "pros": [
+    "대표 향토 음식",
+    "가족 경영 노포",
+    "시내 중심"
+   ],
+   "con": "저녁에는 자리가 금방 찰 수 있어요",
+   "tip": "라이스페이퍼에 채소와 꼬치를 싸서 땅콩 소스에 찍어 먹어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://nemdangvanquyen.vn/",
+   "sources": [
+    "https://nemdangvanquyen.vn/",
+    "https://dulichso.khanhhoa.gov.vn/en/article/nha-trang-nem-nuong-the-quintessential-rice-paper-roll-of-the-coastal-city-a7e"
+   ]
+  },
+  {
+   "name": "넴느엉 부탄안",
+   "name_local": "Nem nướng Vũ Thành An",
+   "type": "restaurant",
+   "area": "시내 또히엔타인 거리 15",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "지방 관광청이 꼽은 넴느엉 집",
+   "pros": [
+    "넴느엉 전문",
+    "시내 중심",
+    "간단한 한 끼"
+   ],
+   "con": "메뉴가 넴느엉 위주라 선택지가 적어요",
+   "tip": "담시장 구경과 묶어 점심으로 들르기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://dulichso.khanhhoa.gov.vn/en/article/nha-trang-nem-nuong-the-quintessential-rice-paper-roll-of-the-coastal-city-a7e"
+   ]
+  },
+  {
+   "name": "락까인 소고기구이",
+   "name_local": "Quán Bò Nướng Lạc Cảnh",
+   "type": "restaurant",
+   "area": "시내 응우옌빈키엠 거리, 담시장 근처",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "식탁 숯불에 굽는 양념 소고기",
+   "pros": [
+    "이름난 양념 소고기",
+    "직접 굽는 숯불",
+    "담시장과 가까움"
+   ],
+   "con": "연기가 많이 나서 옷에 냄새가 밸 수 있어요",
+   "tip": "고기가 익는 데 시간이 걸려요. 여유 있게 저녁 일찍 가세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnam.travel/things-to-do/must-eat-specialty-dishes-in-nha-trang"
+   ]
+  },
+  {
+   "name": "쩐푸 다리 북쪽 해산물 식당가",
+   "name_local": "Hải sản Nha Trang",
+   "type": "restaurant",
+   "area": "쩐푸 다리 북쪽 해안 도로",
+   "tags": [
+    "food",
+    "night-view"
+   ],
+   "one_liner": "수조에서 골라 먹는 해산물 거리",
+   "pros": [
+    "살아 있는 해산물",
+    "바닷바람 저녁",
+    "조리법 선택"
+   ],
+   "con": "무게 단위 가격이라 주문 전에 무게와 값을 확인해야 해요",
+   "tip": "고른 해산물의 무게를 눈앞에서 확인하고 조리법을 정하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnam.travel/things-to-do/must-eat-specialty-dishes-in-nha-trang"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "반나절: 시내 북쪽 코스",
+   "stops": [
+    "뽀나가르 참탑",
+    "혼총",
+    "탑바 온천"
+   ],
+   "note": "오전에 참탑과 혼총 바위를 보고 가까운 탑바 온천에서 머드 목욕으로 마무리해요"
+  },
+  {
+   "title": "하루: 섬과 해변 코스",
+   "stops": [
+    "해양학 박물관",
+    "빈원더스 나트랑",
+    "나트랑 야시장"
+   ],
+   "note": "남쪽 박물관을 본 뒤 케이블카로 혼째 섬에 건너가고 저녁엔 해변 거리 야시장을 걸어요"
+  }
+ ],
+ "faq": [
+  [
+   "나트랑은 비자가 필요한가요?",
+   "대한민국 일반여권은 무비자로 45일까지 머물 수 있어요. 여권 잔여 유효기간 6개월 이상과 출국 예약 항공권이 필요해요(2026-12 외교부 해외안전여행 기준, 출국 전 재확인)."
+  ],
+  [
+   "공항에서 시내까지 얼마나 먼가요?",
+   "깜라인 국제공항 공식 안내에 따르면 나트랑 시내까지 약 35km예요. 택시나 셔틀 등 차량으로 이동해요."
+  ],
+  [
+   "빈원더스 입장료는 얼마인가요?",
+   "공식 요금표 기준 왕복 케이블카 포함 표준 입장권이 키 140cm 이상 1,050,000동, 100~140cm와 60세 이상 800,000동이에요. 100cm 미만은 무료예요(2026-12 확인, 방문 전 재확인)."
+  ],
+  [
+   "비 오는 날은 어디가 좋나요?",
+   "해양학 박물관, 예르생 박물관 같은 실내 전시나 혼째 섬의 아쿠아필드 찜질 시설이 있어요. 지붕 있는 담시장도 시내에서 가까워요."
+  ],
+  [
+   "우기에 가도 괜찮나요?",
+   "9~12월은 비가 많은 시기예요. 외교부는 2026-11에 카인호아성 집중호우와 홍수·산사태 주의를 공지했어요. 출발 전 기상과 안전공지를 확인하세요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Nha_Trang_skyline.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Nha_Trang_skyline.jpg",
+  "author": "kenner116",
+  "license": "CC BY 2.0"
+ },
+ "sources": [
+  "https://0404.go.kr/ntnSafetyInfo/86/detail",
+  "https://ttdhsdl.khanhhoa.gov.vn/",
+  "https://dulichso.khanhhoa.gov.vn/",
+  "https://vietnam.travel/things-to-do/must-eat-specialty-dishes-in-nha-trang"
+ ]
+}

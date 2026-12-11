@@ -17,7 +17,10 @@ const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.arg
 const APPLY_ONLY = process.argv.includes('--apply-only');
 const KEY = process.env.TOURAPI_KEY; if (!KEY && !APPLY_ONLY) throw new Error('TOURAPI_KEY 필요 (캐시만 반영하려면 --apply-only)');
 const B = 'https://apis.data.go.kr/B551011/KorService2/';
-const REGIONS = ['cheonan', 'sokcho', 'gangneung'];
+// 대상 지역: NOLUGA_REGIONS=jeju,busan (없으면 config/regions.json 에서 파일이 있는 지역 전부)
+const REGION_CFG = JSON.parse(fs.readFileSync('config/regions.json', 'utf8')).regions;
+const PICK = (process.env.NOLUGA_REGIONS || '').split(',').map(s => s.trim()).filter(Boolean);
+const REGIONS = REGION_CFG.map(r => r.slug).filter(s => (PICK.length ? PICK.includes(s) : true) && fs.existsSync(`data/places/${s}.json`));
 const CACHE = arg('--cache') || process.env.NOLUGA_INFO_CACHE || 'data/raw/info-cache.json';
 const read = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 const exists = f => fs.existsSync(f);

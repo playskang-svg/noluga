@@ -1,0 +1,805 @@
+{
+ "slug": "bangkok",
+ "name": "방콕",
+ "country": "태국",
+ "checked": "2026-12-12",
+ "tagline": "왕궁과 강변, 쇼핑몰이 지하철로 이어지는 도시",
+ "intro": "방콕은 왕궁, 왓 포, 왓 아룬이 짜오프라야강을 사이에 두고 모여 있어 하루에 큰 사원을 묶어 보기 좋아요. 시암과 수쿰윗에는 쇼핑몰과 수족관이 지하철역에 붙어 있어 더운 날이나 비 오는 날에도 일정이 끊기지 않아요. 밤에는 차이나타운 거리 음식과 고층 전망대가 기다려요.",
+ "facts": {
+  "flight": "인천에서 직항 운항 (소요시간은 항공사·편마다 달라 예약 화면에서 확인)",
+  "time_diff": "한국보다 2시간 느려요",
+  "currency": "태국 바트(THB)",
+  "visa": "대한민국 일반여권 무비자 90일, 입국 전 3일 이내 전자입국신고(TDAC) 필수 (2026-12 외교부·주태국대사관 기준, 출국 전 재확인)",
+  "best_season": "11~2월이 비교적 덜 덥고 비가 적어요. 3~5월은 무덥고 6~10월은 우기예요",
+  "power": "220V, 콘센트 모양이 여러 가지라 멀티 어댑터가 있으면 편해요",
+  "airport_to_center": "수완나품 공항에서 공항철도(ARL)를 타면 시내 파야타이역까지 갈아타지 않고 가요",
+  "sources": [
+   "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+   "https://overseas.mofa.go.kr/th-ko/brd/m_25795/view.do?seq=1347381",
+   "https://tdac.immigration.go.th/manual/kr/faq.html",
+   "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+  ]
+ },
+ "areas": [
+  {
+   "name": "시암·칫롬",
+   "good_for": "첫 방문·쇼핑",
+   "pros": "BTS 두 노선이 만나는 시암역 주변에 쇼핑몰과 수족관이 모여 있어요",
+   "cons": "왕궁 쪽 구시가까지는 택시나 배로 갈아타야 해요",
+   "yeogi_keyword": "방콕 시암"
+  },
+  {
+   "name": "수쿰윗(아속~프롬퐁)",
+   "good_for": "가족·장기 체류",
+   "pros": "BTS와 MRT가 만나는 아속역이 있어 어디로든 이동이 편해요",
+   "cons": "출퇴근 시간에는 도로가 막혀 택시 이동이 느려요",
+   "yeogi_keyword": "방콕 수쿰윗"
+  },
+  {
+   "name": "짜오프라야 강변",
+   "good_for": "커플·야경",
+   "pros": "강변 호텔 셔틀 보트로 아이콘시암·아시아티크에 가기 쉬워요",
+   "cons": "지하철역에서 떨어진 호텔이 많아 보트 시간을 맞춰야 해요",
+   "yeogi_keyword": "방콕 리버사이드"
+  },
+  {
+   "name": "카오산·라따나꼬신",
+   "good_for": "사원 관광·저예산",
+   "pros": "왕궁, 왓 포, 국립박물관까지 걸어서 가거나 보트로 가까워요",
+   "cons": "BTS가 닿지 않아 시암·수쿰윗으로 갈 때 시간이 걸려요",
+   "yeogi_keyword": "방콕 카오산"
+  },
+  {
+   "name": "실롬·사톤",
+   "good_for": "출장·야경",
+   "pros": "마하나콘 스카이워크와 룸피니 공원이 가깝고 BTS·MRT가 지나요",
+   "cons": "주말에는 업무 지구라 식당 일부가 쉬어요",
+   "yeogi_keyword": "방콕 실롬"
+  }
+ ],
+ "places": [
+  {
+   "name": "왕궁·왓 프라깨오",
+   "name_local": "The Grand Palace & Wat Phra Kaew",
+   "type": "culture",
+   "area": "라따나꼬신(구시가), MRT 사남차이역 인근",
+   "tags": [],
+   "one_liner": "에메랄드 불상을 모신 왕실 사원",
+   "pros": [
+    "왕궁 건물과 사원을 함께 관람",
+    "입장권에 직물박물관 포함",
+    "왓 포와 걸어서 연결"
+   ],
+   "con": "반바지·민소매 차림은 입장할 수 없어요",
+   "tip": "매표가 15:30에 끝나요. 왓 포보다 먼저 가요",
+   "hours": "08:30~16:30 (매표 15:30 마감)",
+   "fee": "외국인 500바트",
+   "official_url": "https://www.royalgrandpalace.th/en/visit/practical-information",
+   "sources": [
+    "https://www.royalgrandpalace.th/en/visit/faq",
+    "https://www.royalgrandpalace.th/en/visit/practical-information"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/A_roof_of_a_building_at_the_Grand_Palace%2C_Bangkok%2C_sunrise%2C_2017.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:A_roof_of_a_building_at_the_Grand_Palace,_Bangkok,_sunrise,_2017.jpg",
+    "author": "Bjørn Erik Pedersen",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "왓 포",
+   "name_local": "Wat Pho",
+   "type": "culture",
+   "area": "왕궁 남쪽, MRT 사남차이역 1번 출구",
+   "tags": [],
+   "one_liner": "길이 46m 와불을 모신 사원",
+   "pros": [
+    "거대한 와불",
+    "경내 마사지 정자",
+    "왕궁과 도보 연결"
+   ],
+   "con": "와불 법당은 단체 관람객으로 붐벼요",
+   "tip": "무릎을 덮는 옷을 입어요. 120cm 미만 어린이는 무료예요",
+   "hours": "08:00~19:30",
+   "fee": "외국인 300바트",
+   "official_url": "https://www.watpho.com/",
+   "sources": [
+    "https://www.watpho.com/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Wat_Pho_Temple_Bangkok_1.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wat_Pho_Temple_Bangkok_1.jpg",
+    "author": "Philip Nalangan",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "왓 아룬",
+   "name_local": "Wat Arun",
+   "type": "culture",
+   "area": "짜오프라야강 서쪽 톤부리, 타띠엔 선착장에서 건너는 배",
+   "tags": [],
+   "one_liner": "타일 장식 탑이 서 있는 새벽 사원",
+   "pros": [
+    "강 건너에서 보는 탑",
+    "타일 조각 장식",
+    "왓 포에서 배로 몇 분"
+   ],
+   "con": "탑 계단이 가팔라 오르내릴 때 조심해야 해요",
+   "tip": "해 질 무렵 강 건너편에서 보면 탑 실루엣이 잘 보여요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+   "sources": [
+    "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+    "https://www.tourismthailand.org/bangkok"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Templo_Wat_Arun%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_30.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "짐 톰슨 하우스",
+   "name_local": "Jim Thompson House",
+   "type": "culture",
+   "area": "BTS 내셔널 스타디움역 1번 출구",
+   "tags": [
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "태국 전통 목조 가옥 박물관",
+   "pros": [
+    "가이드 동행 관람",
+    "실크·아시아 미술 소장품",
+    "정원 카페"
+   ],
+   "con": "본관은 가이드와 함께만 들어갈 수 있어요",
+   "tip": "신발을 벗고 들어가요. 20cm 넘는 가방은 사물함에 넣어요",
+   "hours": "매일 10:00~17:00",
+   "fee": "성인 250바트, 10~21세 150바트, 10세 미만 무료",
+   "official_url": "https://jimthompsonhouse.org/visitor-information",
+   "sources": [
+    "https://jimthompsonhouse.org/visitor-information"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Service_Home_Jim_Thompson_House_photo_Don_Ramey_Logan.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Service_Home_Jim_Thompson_House_photo_Don_Ramey_Logan.jpg",
+    "author": "Don Ramey Logan",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "방콕 국립박물관",
+   "name_local": "Bangkok National Museum",
+   "type": "culture",
+   "area": "왕궁 북쪽 나프라탓 거리",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "태국 역사·미술 유물을 모은 박물관",
+   "pros": [
+    "옛 궁전 건물 전시",
+    "왕실 장례 수레 전시",
+    "왕궁과 가까움"
+   ],
+   "con": "월·화요일은 문을 닫아요",
+   "tip": "왕궁 관람 다음 날 오전에 따로 잡으면 여유 있어요",
+   "hours": "수~일 08:30~16:00 (월·화 휴관)",
+   "fee": "외국인 240바트",
+   "official_url": "https://www.am2026thailand.go.th/explore-bangkok/national-museum-bangkok",
+   "sources": [
+    "https://www.am2026thailand.go.th/explore-bangkok/national-museum-bangkok"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Bangkok_National_Museum_2018-12-21_%2833%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_2018-12-21_(33).jpg",
+    "author": "Index Librorum Permissorum",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "왓 사켓(황금산)",
+   "name_local": "Wat Saket",
+   "type": "culture",
+   "area": "구시가 판파 운하 선착장 인근",
+   "tags": [],
+   "one_liner": "언덕 위 황금 탑에서 보는 구시가",
+   "pros": [
+    "계단 끝 전망 테라스",
+    "구시가 지붕 풍경",
+    "왓 랏차낫다와 가까움"
+   ],
+   "con": "계단이 300개가 넘어 더운 낮에는 힘들어요",
+   "tip": "오후 늦게 올라가면 덜 더워요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+   "sources": [
+    "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Golden_Mount_of_Wat_Saket_%285%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Golden_Mount_of_Wat_Saket_(5).jpg",
+    "author": "Radosław Botev",
+    "license": "CC BY 3.0 pl"
+   }
+  },
+  {
+   "name": "왓 벤차마보핏",
+   "name_local": "Wat Benchamabophit",
+   "type": "culture",
+   "area": "두싯 지역, 구시가에서 차로 약 15분",
+   "tags": [],
+   "one_liner": "대리석으로 지은 사원",
+   "pros": [
+    "흰 대리석 본당",
+    "회랑의 불상 컬렉션",
+    "비교적 조용함"
+   ],
+   "con": "중심가에서 떨어져 있어 택시로 가야 해요",
+   "tip": "크루아 압손과 같은 두싯 지역이라 함께 묶어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.tourismthailand.org/bangkok",
+   "sources": [
+    "https://www.tourismthailand.org/bangkok"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Wat_Benchamabophit_Thailand.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wat_Benchamabophit_Thailand.jpg",
+    "author": "Philip Nalangan",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "방콕 예술문화센터",
+   "name_local": "Bangkok Art and Culture Centre",
+   "type": "culture",
+   "area": "BTS 내셔널 스타디움역 3층 연결",
+   "tags": [
+    "rainy-day",
+    "free-admission",
+    "indoor-date"
+   ],
+   "one_liner": "무료로 보는 현대미술 전시관",
+   "pros": [
+    "전시 대부분 무료",
+    "BTS역과 바로 연결",
+    "아트숍과 카페"
+   ],
+   "con": "월요일과 새해·송끄란 연휴에는 쉬어요",
+   "tip": "시암 쇼핑 전후로 1~2시간 들르기 좋아요",
+   "hours": "화~일 10:00~20:00 (월요일 휴관)",
+   "fee": "무료 (특별 행사 제외)",
+   "official_url": "https://www.bacc.or.th/en/plan-your-visit",
+   "sources": [
+    "https://www.bacc.or.th/en/plan-your-visit",
+    "https://www.bacc.or.th/en"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Modern_art%2C_Bangkok_Art_and_Culture_Centre%2C_Rama_I_Road_in_central_Bangkok%2C_Thailand.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Modern_art,_Bangkok_Art_and_Culture_Centre,_Rama_I_Road_in_central_Bangkok,_Thailand.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "룸피니 공원",
+   "name_local": "Lumphini Park",
+   "type": "nature",
+   "area": "실롬·라마4세 거리, MRT 실롬·룸피니역",
+   "tags": [
+    "kids",
+    "nature-walk",
+    "free-admission",
+    "night-view"
+   ],
+   "one_liner": "도심 한가운데의 큰 호수 공원",
+   "pros": [
+    "놀이터와 호수 보트",
+    "아침 운동하는 시민 풍경",
+    "밤 22:00까지 개방"
+   ],
+   "con": "자전거는 10:00~15:00에만 탈 수 있어요",
+   "tip": "저녁에는 빌딩 불빛이 호수에 비쳐요",
+   "hours": "매일 04:30~22:00",
+   "fee": "무료",
+   "official_url": "https://greener.bangkok.go.th/en/park/suan-lumpini",
+   "sources": [
+    "https://greener.bangkok.go.th/en/park/suan-lumpini"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Lumphini_Park_at_night%2C_Bangkok%2C_Thailand.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lumphini_Park_at_night,_Bangkok,_Thailand.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "벤짜끼띠 공원",
+   "name_local": "Benjakitti Park",
+   "type": "nature",
+   "area": "MRT 퀸시리킷 국립컨벤션센터역 인근",
+   "tags": [
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "호수와 숲 산책로가 있는 도심 공원",
+   "pros": [
+    "5.8km 숲 산책로",
+    "오리배·카약",
+    "놀이터"
+   ],
+   "con": "그늘이 적은 구간은 한낮에 더워요",
+   "tip": "이른 아침이나 해 질 무렵 걷기 좋아요",
+   "hours": "매일 04:30~22:00",
+   "fee": "",
+   "official_url": "https://greener.bangkok.go.th/en/park/benjakitti-park",
+   "sources": [
+    "https://greener.bangkok.go.th/en/park/benjakitti-park"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bangkok_Benjakiti_Park_2.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bangkok_Benjakiti_Park_2.jpg",
+    "author": "Mr.Peerapong Prasutr",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "짜뚜짝 주말시장",
+   "name_local": "Chatuchak Weekend Market",
+   "type": "shopping",
+   "area": "MRT 깜팽펫역, BTS 모칫역",
+   "tags": [
+    "shopping",
+    "food"
+   ],
+   "one_liner": "주말에만 전체가 여는 대형 시장",
+   "pros": [
+    "옷·잡화·식물 구역",
+    "시장 안 먹거리",
+    "지하철역과 가까움"
+   ],
+   "con": "평일에는 일부 구역만 열어요",
+   "tip": "더위를 피해 문 여는 시간에 맞춰 가요. 현금을 챙겨요",
+   "hours": "토·일 09:00~18:00 (평일은 일부 구역만)",
+   "fee": "",
+   "official_url": "https://www.thailandtravel.or.jp/chatuchak-weekend-market/",
+   "sources": [
+    "https://www.thailandtravel.or.jp/chatuchak-weekend-market/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Chatuchak_weekend_market_roofs.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chatuchak_weekend_market_roofs.jpg",
+    "author": "Jarcje at en.wikipedia",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "name": "아이콘시암",
+   "name_local": "ICONSIAM",
+   "type": "shopping",
+   "area": "짜오프라야강 서쪽, BTS 골드라인 짜런나콘역",
+   "tags": [
+    "rainy-day",
+    "shopping",
+    "food"
+   ],
+   "one_liner": "강변에 선 대형 쇼핑몰",
+   "pros": [
+    "실내 수상시장 푸드코트",
+    "강 건너 시내 풍경",
+    "선착장 연결"
+   ],
+   "con": "규모가 커서 층과 동선을 미리 정해야 해요",
+   "tip": "셔틀 보트를 타면 강 건너편에서 바로 와요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.iconsiam.com/",
+   "sources": [
+    "https://www.iconsiam.com/"
+   ]
+  },
+  {
+   "name": "아시아티크",
+   "name_local": "Asiatique The Riverfront",
+   "type": "shopping",
+   "area": "짜오프라야강 동쪽 강변, 사톤 선착장에서 셔틀 보트",
+   "tags": [
+    "shopping",
+    "night-view",
+    "food"
+   ],
+   "one_liner": "강변 창고를 고친 야간 쇼핑 거리",
+   "pros": [
+    "강변 대관람차",
+    "기념품 가게",
+    "강변 식당"
+   ],
+   "con": "낮에는 문을 연 가게가 적어요",
+   "tip": "해 진 뒤에 가야 조명과 가게가 다 열려요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.asiatiquethailand.com/",
+   "sources": [
+    "https://www.asiatiquethailand.com/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Asiatique_The_Riverfront_08.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Asiatique_The_Riverfront_08.jpg",
+    "author": "Boonlert",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "짜오프라야 익스프레스 보트",
+   "name_local": "Chao Phraya Express Boat",
+   "type": "leisure",
+   "area": "사톤(중앙) 선착장부터 강을 따라 운항",
+   "tags": [
+    "activity",
+    "kids"
+   ],
+   "one_liner": "강을 따라 사원을 잇는 수상 버스",
+   "pros": [
+    "왕궁·왓 포 선착장 정차",
+    "차 막힘 없이 이동",
+    "강변 풍경 감상"
+   ],
+   "con": "깃발 색에 따라 서는 선착장이 달라요",
+   "tip": "사톤 선착장에서 타면 BTS 사판탁신역과 이어져요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.chaophrayaexpressboat.com/",
+   "sources": [
+    "https://www.chaophrayaexpressboat.com/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Chao_Phraya_Express_Boat_Yellow_Line.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chao_Phraya_Express_Boat_Yellow_Line.jpg",
+    "author": "Akkharawin Khainbundit",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "마하나콘 스카이워크",
+   "name_local": "Mahanakhon SkyWalk",
+   "type": "attraction",
+   "area": "실롬, BTS 총논시역 3번 출구",
+   "tags": [
+    "night-view",
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "78층 유리 바닥 전망대",
+   "pros": [
+    "74층 실내 전망대",
+    "78층 유리 바닥",
+    "자정까지 운영"
+   ],
+   "con": "해 질 무렵 시간대는 요금이 더 비싸요",
+   "tip": "15:30 전에 입장하면 낮 요금이에요",
+   "hours": "매일 10:00~24:00",
+   "fee": "성인 1,000바트(10:00~15:30), 1,200바트(15:30~19:00)",
+   "official_url": "https://www.kingpowermahanakhon.co.th/experience/mahanakhon-skywalk",
+   "sources": [
+    "https://www.kingpowermahanakhon.co.th/experience/mahanakhon-skywalk"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/King_Power_Mahanakhon_Rooftop_View_of_Bangkok.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:King_Power_Mahanakhon_Rooftop_View_of_Bangkok.jpg",
+    "author": "Shivashanky",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "시라이프 방콕 오션 월드",
+   "name_local": "SEA LIFE Bangkok Ocean World",
+   "type": "leisure",
+   "area": "시암 파라곤 지하, BTS 시암역",
+   "tags": [
+    "kids",
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "쇼핑몰 지하의 대형 수족관",
+   "pros": [
+    "상어·펭귄 먹이 주기",
+    "BTS역과 바로 연결",
+    "실내라 날씨 무관"
+   ],
+   "con": "주말 오후에는 아이 동반 관람객이 많아요",
+   "tip": "최소 90분은 잡아요. 먹이 주기 시간표를 확인해요",
+   "hours": "매일 10:00~20:00 (마지막 입장 19:00)",
+   "fee": "",
+   "official_url": "https://www.visitsealife.com/bangkok/en/plan/before-you-visit/opening-hours/",
+   "sources": [
+    "https://www.visitsealife.com/bangkok/en/plan/before-you-visit/opening-hours/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/SEA_LIFE_Bangkok_Ocean_World_in_2018_%28201%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SEA_LIFE_Bangkok_Ocean_World_in_2018_(201).jpg",
+    "author": "กสิณธร ราชโอรส",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "사파리 월드",
+   "name_local": "Safari World",
+   "type": "leisure",
+   "area": "방콕 북동쪽 외곽, 시내에서 차로 약 1시간",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "차를 타고 동물을 보는 사파리 공원",
+   "pros": [
+    "차량 사파리 구간",
+    "동물 공연",
+    "하루 종일 놀 거리"
+   ],
+   "con": "시내에서 멀어 차량을 따로 잡아야 해요",
+   "tip": "오전에 출발해 사파리 구간부터 보면 동물이 활발해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.safariworld.com/",
+   "sources": [
+    "https://www.safariworld.com/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Safari_World.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Safari_World.jpg",
+    "author": "Lerdsuwa",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "카오산 로드",
+   "name_local": "Khao San Road",
+   "type": "attraction",
+   "area": "라따나꼬신 북쪽, 왕궁에서 차로 약 10분",
+   "tags": [
+    "night-view",
+    "food"
+   ],
+   "one_liner": "밤늦게까지 붐비는 여행자 거리",
+   "pros": [
+    "길거리 음식",
+    "저렴한 숙소와 마사지",
+    "왕궁과 가까움"
+   ],
+   "con": "밤에는 음악 소리가 커 아이와 걷기 불편해요",
+   "tip": "소지품은 앞으로 메고 다녀요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219",
+   "sources": [
+    "https://www.tourismthailand.org/bangkok"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Khaosan_Road%2C_2018_%2808%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Khaosan_Road,_2018_(08).jpg",
+    "author": "Bahnfrend",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "야오와랏(차이나타운)",
+   "name_local": "Yaowarat",
+   "type": "attraction",
+   "area": "MRT 왓망꼰역, 후아람퐁역 인근",
+   "tags": [
+    "night-view",
+    "food"
+   ],
+   "one_liner": "밤이면 노점이 펼쳐지는 차이나타운",
+   "pros": [
+    "해산물·국수 노점",
+    "한자 간판 거리 풍경",
+    "왓 뜨라이밋과 가까움"
+   ],
+   "con": "저녁에는 인도가 좁고 사람이 많아요",
+   "tip": "해 진 뒤 노점이 열려요. 왓 뜨라이밋을 먼저 보고 걸어가요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.tourismthailand.org/Articles/the-adventure-through-bangkok-s-chinatown",
+   "sources": [
+    "https://www.tourismthailand.org/Articles/the-adventure-through-bangkok-s-chinatown"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/2016_Bangkok%2C_Dystrykt_Samphanthawong%2C_Ulica_Yaowarat_%2805%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2016_Bangkok,_Dystrykt_Samphanthawong,_Ulica_Yaowarat_(05).jpg",
+    "author": "Marcin Konsek",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "담넌사두억 수상시장",
+   "name_local": "Damnoen Saduak Floating Market",
+   "type": "shopping",
+   "area": "방콕에서 남서쪽 약 80km(차로 약 2시간)",
+   "tags": [
+    "shopping",
+    "food"
+   ],
+   "one_liner": "작은 배 위에서 파는 수상시장",
+   "pros": [
+    "배 위 국수와 과일",
+    "운하를 따라 보트 투어",
+    "메끌롱 기찻길 시장과 묶음"
+   ],
+   "con": "오후에는 문을 닫는 가게가 많아요",
+   "tip": "오전 9시 전에 도착하면 가장 활기가 있어요",
+   "hours": "07:00~13:00 무렵",
+   "fee": "",
+   "official_url": "https://www.tourismthailand.org/Attraction/damnoen-saduak-floating-market",
+   "sources": [
+    "https://www.tourismthailand.org/Attraction/damnoen-saduak-floating-market",
+    "https://www.thailandtravel.or.jp/damnoen-saduak-floating-market"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/%2802g%29_Damnoen_Saduak_Floating_Market_%28NgnL%29-07598.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:(02g)_Damnoen_Saduak_Floating_Market_(NgnL)-07598.jpg",
+    "author": "No(0)GoodNamesLeft",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "제이파이",
+   "name_local": "Jay Fai",
+   "type": "restaurant",
+   "area": "구시가 마하차이 거리",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "게살 오믈렛으로 알려진 노점 식당",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "게살 오믈렛",
+    "셰프가 직접 조리"
+   ],
+   "con": "줄이 길고 현금만 받아요",
+   "tip": "예약이 가능한지 미리 확인하고 현금을 챙겨요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/jay-fai",
+   "sources": [
+    "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/jay-fai"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bangkok_street_food_-_Jay_Fai_-_51444505872.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bangkok_street_food_-_Jay_Fai_-_51444505872.jpg",
+    "author": "Streets of Food",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "팁싸마이",
+   "name_local": "Thipsamai",
+   "type": "restaurant",
+   "area": "구시가 마하차이 거리(제이파이와 가까움)",
+   "tags": [
+    "food",
+    "night-view"
+   ],
+   "one_liner": "1966년부터 이름을 이어 온 팟타이집",
+   "pros": [
+    "달걀로 감싼 팟타이",
+    "밤 늦게까지 영업",
+    "구시가 숙소와 가까움"
+   ],
+   "con": "화요일은 쉬어요",
+   "tip": "저녁 식사 시간대는 붐비니 늦은 밤에 가도 좋아요",
+   "hours": "매일 09:00~24:00 (화요일 휴무)",
+   "fee": "",
+   "official_url": "https://thipsamai.com/",
+   "sources": [
+    "https://thipsamai.com/"
+   ]
+  },
+  {
+   "name": "크루아 압손",
+   "name_local": "Krua Apsorn",
+   "type": "restaurant",
+   "area": "두싯 삼센 거리",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "가족이 운영하는 태국 가정식당",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "게살 커리 등 집밥 메뉴",
+    "왓 벤차마보핏과 가까움"
+   ],
+   "con": "점심시간에는 대기할 수 있어요",
+   "tip": "여럿이 가서 반찬처럼 나눠 먹기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/krua-apsorn-sam-sen",
+   "sources": [
+    "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/krua-apsorn-sam-sen"
+   ]
+  },
+  {
+   "name": "팟타이 파이타루",
+   "name_local": "Pad Thai Fai Ta Lu",
+   "type": "restaurant",
+   "area": "구시가 프라나콘 지역",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "센 불에 볶는 팟타이 전문점",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "불향 나는 팟타이",
+    "왕궁 지역과 가까움"
+   ],
+   "con": "가게가 작아 자리가 적어요",
+   "tip": "왕궁·국립박물관 관람 뒤 점심으로 들르기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/eat-pad-thai",
+   "sources": [
+    "https://guide.michelin.com/en/th/bangkok-region/bangkok/restaurants"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "하루: 구시가 사원 코스",
+   "stops": [
+    "왕궁·왓 프라깨오",
+    "왓 포",
+    "왓 아룬"
+   ],
+   "note": "왕궁을 먼저 보고 왓 포로 걸어간 뒤 타띠엔 선착장에서 배로 왓 아룬에 건너가요"
+  },
+  {
+   "title": "비 오는 날: 시암 실내 코스",
+   "stops": [
+    "짐 톰슨 하우스",
+    "방콕 예술문화센터",
+    "시라이프 방콕 오션 월드"
+   ],
+   "note": "BTS 내셔널 스타디움역과 시암역 사이라 비를 거의 맞지 않고 이동해요"
+  }
+ ],
+ "faq": [
+  [
+   "태국은 비자 없이 며칠 머물 수 있나요?",
+   "대한민국 일반여권은 한·태 비자면제협정에 따라 90일까지 무비자예요. 태국의 30일 무비자 단축과 관계없이 적용돼요(2026-12 주태국대사관 공지 기준, 출국 전 재확인)."
+  ],
+  [
+   "태국 전자입국신고(TDAC)는 언제 하나요?",
+   "도착일을 포함해 입국 3일 전부터 tdac.immigration.go.th에서 무료로 제출해요. 어린이도 각자 내야 하고, 접수 확인 메일을 저장해 입국심사 때 보여 줘요."
+  ],
+  [
+   "왕궁에 갈 때 옷차림 규정이 있나요?",
+   "반바지, 민소매, 몸에 붙거나 비치는 옷은 입장할 수 없어요. 긴 바지나 긴 치마에 소매 있는 옷을 입어요."
+  ],
+  [
+   "비 오는 날에는 어디가 좋아요?",
+   "짐 톰슨 하우스, 방콕 예술문화센터, 시라이프 방콕, 방콕 국립박물관, 마하나콘 스카이워크 실내 전망대를 묶어요."
+  ],
+  [
+   "아이와 가기 좋은 곳은요?",
+   "시라이프 방콕 수족관, 사파리 월드, 놀이터가 있는 룸피니 공원과 벤짜끼띠 공원, 짜오프라야 익스프레스 보트가 아이와 다니기 좋아요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Chao_Phraya_River_and_Bangkok_skyline_%28267%29.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Chao_Phraya_River_and_Bangkok_skyline_(267).jpg",
+  "author": "Gkm563",
+  "license": "CC0"
+ },
+ "sources": [
+  "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+  "https://overseas.mofa.go.kr/th-ko/brd/m_25795/view.do?seq=1347381",
+  "https://www.mofa.go.kr/th-ko/brd/m_25795/view.do?seq=1347228",
+  "https://tdac.immigration.go.th/manual/kr/faq.html",
+  "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+ ]
+}

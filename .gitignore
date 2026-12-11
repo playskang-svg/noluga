@@ -7,3 +7,5 @@ design/benchmark/*.jpg
 design/benchmark/*.png
 public/img/_staging/
 data/page-dump.json
+
+.work/

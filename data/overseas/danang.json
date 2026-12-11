@@ -1,0 +1,767 @@
+{
+ "slug": "danang",
+ "name": "다낭",
+ "country": "베트남",
+ "checked": "2026-12-12",
+ "tagline": "해변과 시내, 야시장이 가까운 도시",
+ "intro": "다낭은 해변 휴양과 도시 구경을 한 번에 하기 좋은 곳이에요. 미케 해변과 한강 주변 시내, 용다리와 야시장이 가까이 모여 있어 저녁 산책 동선이 짧아요. 남쪽으로는 오행산과 호이안 구시가, 서쪽 산지로는 바나힐까지 하루 일정으로 다녀올 수 있어 아이와 함께하는 가족 여행에도 맞아요.",
+ "facts": {
+  "flight": "인천에서 다낭으로 가는 직항편이 있어요. 소요시간은 항공사·편마다 달라 예약할 때 확인하세요.",
+  "time_diff": "한국보다 2시간 느려요",
+  "currency": "베트남 동(VND)",
+  "visa": "대한민국 일반여권 무비자 45일, 여권 잔여 유효기간 6개월 이상, 출국 예약 항공권 필요 (2026-12 외교부 해외안전여행 기준, 출국 전 재확인)",
+  "best_season": "2~8월이 비교적 건조해요. 9~12월은 비가 많고 태풍 영향을 받을 수 있어요",
+  "power": "220V, 한국 플러그 대부분 사용 가능",
+  "airport_to_center": "다낭 국제공항은 시내 중심에서 약 1km 거리라 가까워요(공항 공식 안내)",
+  "sources": [
+   "https://0404.go.kr/ntnSafetyInfo/86/detail",
+   "https://overseas.mofa.go.kr/vn-ko/brd/m_26405/view.do?seq=11",
+   "https://acv.vn/danangairport/en/about-us-2"
+  ]
+ },
+ "areas": [
+  {
+   "name": "미케 해변",
+   "good_for": "가족·첫 방문",
+   "pros": "해변 바로 앞이고 숙소와 식당이 많아요",
+   "cons": "호이안·바나힐은 차로 따로 이동해요",
+   "yeogi_keyword": "다낭 미케"
+  },
+  {
+   "name": "한강 주변 시내(하이쩌우)",
+   "good_for": "도보 여행·야경",
+   "pros": "용다리, 한시장, 참 조각 박물관이 걸어서 닿아요",
+   "cons": "해변까지는 다리를 건너 차로 이동해요",
+   "yeogi_keyword": "다낭 한강"
+  },
+  {
+   "name": "논느억 해변",
+   "good_for": "리조트 휴양",
+   "pros": "오행산과 호이안 방향으로 가까워요",
+   "cons": "시내 식당·야시장은 차로 다녀와야 해요",
+   "yeogi_keyword": "다낭 논느억"
+  },
+  {
+   "name": "호이안 구시가 주변",
+   "good_for": "야경·산책",
+   "pros": "등불 거리와 강변을 걸어서 다녀요",
+   "cons": "다낭 공항·시내까지는 차로 이동해요",
+   "yeogi_keyword": "호이안"
+  }
+ ],
+ "places": [
+  {
+   "name": "바나힐",
+   "name_local": "Sun World Ba Na Hills",
+   "type": "leisure",
+   "area": "다낭 서쪽 산지(케이블카로 올라가요)",
+   "tags": [
+    "kids",
+    "activity",
+    "night-view"
+   ],
+   "one_liner": "케이블카로 오르는 산 위 테마파크",
+   "pros": [
+    "골든브리지 산책",
+    "왕복 케이블카 포함",
+    "놀이시설이 한곳에"
+   ],
+   "con": "산 위라 안개가 끼면 전망이 가려질 수 있어요",
+   "tip": "산 위는 시내보다 서늘할 수 있어 얇은 겉옷을 챙기세요. 저녁 식사 포함 야간 상품도 있어요",
+   "hours": "08:00~22:00",
+   "fee": "다낭 외 방문객 성인 1,000,000동, 키 1~1.4m 어린이·70세 이상 800,000동, 키 1m 미만 무료(왕복 케이블카 포함)",
+   "official_url": "https://sunworld.vn/en/banahills",
+   "sources": [
+    "https://sunworld.vn/en/banahills",
+    "https://sunworld.vn/en/banahills/sunworld-news/price-list-tickets-services-sun-world-ba-na-hills-year-2026-19796"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Golden_Bridge_at_Ba_Na_Hills_20250718.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Golden_Bridge_at_Ba_Na_Hills_20250718.jpg",
+    "author": "DvTor8303",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "오행산",
+   "name_local": "Ngũ Hành Sơn",
+   "type": "nature",
+   "area": "다낭 남쪽, 미케 해변과 호이안 사이",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "동굴과 사원이 있는 대리석 산",
+   "pros": [
+    "산 위 바다 전망",
+    "동굴 속 사원",
+    "엘리베이터 이용 가능"
+   ],
+   "con": "계단과 바위길이 많아 걷기 편한 신발이 필요해요",
+   "tip": "더운 한낮을 피해 오전에 오르면 수월해요. 엘리베이터와 암푸 동굴은 표를 따로 사요",
+   "hours": "",
+   "fee": "투이선 성인 40,000동, 6세 미만 무료. 엘리베이터 편도 15,000동·왕복 30,000동, 암푸 동굴 성인 20,000동",
+   "official_url": "https://danangfantasticity.com/en/culture-en/the-marble-mountains",
+   "sources": [
+    "https://danangfantasticity.com/en/culture-en/the-marble-mountains"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Da_Nang_Marble_Mountains_2020_IMG_4008.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Da_Nang_Marble_Mountains_2020_IMG_4008.jpg",
+    "author": "Kuroczynski",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "용다리",
+   "name_local": "Cầu Rồng",
+   "type": "attraction",
+   "area": "한강 위, 참 조각 박물관 앞",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "주말 밤 불을 뿜는 용 모양 다리",
+   "pros": [
+    "불과 물 쇼",
+    "한강 야경",
+    "시내에서 도보권"
+   ],
+   "con": "쇼가 없는 평일 밤에는 조명만 볼 수 있어요",
+   "tip": "불·물 쇼는 금·토·일요일과 공휴일 밤 9시예요. 강가에서 보면 용 모양이 잘 보여요",
+   "hours": "불·물 쇼 금·토·일요일·공휴일 21:00",
+   "fee": "",
+   "official_url": "http://danangfantasticity.com/en/countdown-event/the-dragon-show",
+   "sources": [
+    "http://danangfantasticity.com/en/countdown-event/the-dragon-show"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Da_Nang_Dragon_Bridge.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Da_Nang_Dragon_Bridge.jpg",
+    "author": "Person-with-No Name",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "미케 해변",
+   "name_local": "Bãi biển Mỹ Khê",
+   "type": "nature",
+   "area": "다낭 동쪽 해안",
+   "tags": [
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "시내와 가까운 긴 모래 해변",
+   "pros": [
+    "넓은 모래사장",
+    "해변 산책",
+    "숙소가 가까움"
+   ],
+   "con": "파도가 높은 날이 있어 안전요원이 있는 구역에서 수영해요",
+   "tip": "한낮 햇볕이 강해요. 이른 아침이나 해 질 무렵 산책하기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Bãi_biển_Mỹ_Khê"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/My_Khe_Beach_Danang_Highrises.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Danang_Highrises.jpg",
+    "author": "Jpatokal",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "린응사",
+   "name_local": "Chùa Linh Ứng Sơn Trà",
+   "type": "culture",
+   "area": "손짜 반도 남쪽 산기슭",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "바다를 내려다보는 큰 관음상",
+   "pros": [
+    "바다 전망",
+    "큰 관음상",
+    "시내에서 가까움"
+   ],
+   "con": "사원이라 노출이 많은 옷은 피하는 편이 좋아요",
+   "tip": "미케 해변 일정과 묶어 오전에 다녀오면 동선이 짧아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Chùa_Linh_Ứng",
+    "https://vi.wikipedia.org/wiki/Bán_đảo_Sơn_Trà"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Son-Tra-Peninsula_Da-Nang_Vietnam_Linh-Ung-Pagoda-01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Son-Tra-Peninsula_Da-Nang_Vietnam_Linh-Ung-Pagoda-01.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "손짜 반도",
+   "name_local": "Bán đảo Sơn Trà",
+   "type": "nature",
+   "area": "다낭 북동쪽 반도",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "숲과 바다가 맞닿은 반도",
+   "pros": [
+    "해안 드라이브",
+    "숲길 전망",
+    "시내에서 가까움"
+   ],
+   "con": "산길은 경사가 있어 차량으로 오르는 편이 편해요",
+   "tip": "린응사와 묶어 보고 해가 지기 전에 내려오세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Bán_đảo_Sơn_Trà"
+   ]
+  },
+  {
+   "name": "참 조각 박물관",
+   "name_local": "Bảo tàng Điêu khắc Chăm Đà Nẵng",
+   "type": "culture",
+   "area": "한강 서쪽, 용다리 앞",
+   "tags": [
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "참파 왕국의 석조 조각 전시",
+   "pros": [
+    "실내 전시",
+    "용다리와 가까움",
+    "16세 미만 무료"
+   ],
+   "con": "조각 위주라 배경지식이 없으면 짧게 느껴질 수 있어요",
+   "tip": "더위나 비를 피해 들르기 좋아요. 저녁 용다리 야경과 묶으면 동선이 짧아요",
+   "hours": "매일 07:00~17:00",
+   "fee": "60,000동(16세 미만 무료)",
+   "official_url": "https://chammuseum.vn/",
+   "sources": [
+    "https://chammuseum.vn/wp-content/uploads/2026/10/125.TB_.BTDKC_.signed.signed.pdf"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Le_mus%C3%A9e_Cham_%28Da_Nang%29_%284395751687%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Le_mus%C3%A9e_Cham_(Da_Nang)_(4395751687).jpg",
+    "author": "Jean-Pierre Dalbéra from Paris, France",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "다낭 대성당",
+   "name_local": "Nhà thờ Chính tòa Đà Nẵng",
+   "type": "culture",
+   "area": "하이쩌우 시내 쩐푸 거리",
+   "tags": [],
+   "one_liner": "분홍빛 외관의 시내 성당",
+   "pros": [
+    "눈에 띄는 외관",
+    "한시장과 가까움",
+    "시내 도보권"
+   ],
+   "con": "미사 시간에는 내부 관람이 제한될 수 있어요",
+   "tip": "한시장과 걸어서 묶어 보면 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Nhà_thờ_chính_tòa_Đà_Nẵng"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Da_Nang_Cathedral_20190919.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Da_Nang_Cathedral_20190919.jpg",
+    "author": "Suicasmo",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "다낭 박물관",
+   "name_local": "Bảo tàng Đà Nẵng",
+   "type": "culture",
+   "area": "하이쩌우 시내 쩐푸 거리",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "다낭의 자연과 역사를 보는 박물관",
+   "pros": [
+    "영상·3D 맵핑 전시",
+    "어린이 공간",
+    "16세 미만 무료"
+   ],
+   "con": "전시 설명은 베트남어 비중이 높을 수 있어요",
+   "tip": "입구는 쩐푸 거리 31번지예요. 다낭 대성당·한시장과 걸어서 묶을 수 있어요",
+   "hours": "매일 08:00~17:00",
+   "fee": "50,000동(16세 미만 무료)",
+   "official_url": "https://baotangdanang.vn/",
+   "sources": [
+    "https://baotangdanang.vn/bao-tang-da-nang-1",
+    "https://danangfantasticity.com/en/the-da-nang-museum"
+   ]
+  },
+  {
+   "name": "다낭 미술관",
+   "name_local": "Bảo tàng Mỹ thuật Đà Nẵng",
+   "type": "culture",
+   "area": "하이쩌우 시내 레주언 거리",
+   "tags": [
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "베트남 현대 미술을 보는 곳",
+   "pros": [
+    "실내 전시",
+    "조용한 관람",
+    "요금 부담이 적음"
+   ],
+   "con": "규모가 크지 않아 1시간 안팎이면 둘러봐요",
+   "tip": "설명·해설은 오전 8:00~11:30, 오후 1:30~5:00에 제공돼요",
+   "hours": "매일 08:00~17:00",
+   "fee": "20,000동",
+   "official_url": "https://dnfam.vn/",
+   "sources": [
+    "https://dnfam.vn/",
+    "https://danangfantasticity.com/len-lich-kham-pha-da-nang-2026-cap-nhat-gia-ve-tham-quan-cac-diem-khu-du-lich"
+   ]
+  },
+  {
+   "name": "하이반 고개",
+   "name_local": "Đèo Hải Vân",
+   "type": "nature",
+   "area": "다낭 북쪽, 후에 방향 해안 고개",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "바다와 산이 보이는 해안 고갯길",
+   "pros": [
+    "해안 전망",
+    "옛 관문 유적",
+    "드라이브 코스"
+   ],
+   "con": "굽은 산길이라 멀미가 있으면 힘들 수 있어요",
+   "tip": "맑은 날 오전에 가면 해안선이 잘 보여요. 차량이나 투어로 이동해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/H%E1%BA%A3i_V%C3%A2n_Pass"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/L%C4%83ng_C%C3%B4%2C_H%E1%BA%A3i_V%C3%A2n_Pass%2C_2020-01_CN-01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_C%C3%B4,_H%E1%BA%A3i_V%C3%A2n_Pass,_2020-01_CN-01.jpg",
+    "author": "Steffen Schmitz",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "호이안 구시가",
+   "name_local": "Phố cổ Hội An",
+   "type": "culture",
+   "area": "다낭 남쪽 호이안(차로 이동)",
+   "tags": [
+    "night-view",
+    "food",
+    "shopping"
+   ],
+   "one_liner": "등불이 켜지는 유네스코 옛 거리",
+   "pros": [
+    "등불 야경",
+    "옛 상가 건물",
+    "강변 산책"
+   ],
+   "con": "구시가 일부 건물은 관람권이 따로 필요해요",
+   "tip": "해 질 무렵 도착하면 낮 풍경과 등불 켜진 거리를 모두 볼 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://whc.unesco.org/en/list/948",
+   "sources": [
+    "https://whc.unesco.org/en/list/948"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/H%E1%BB%99i_An%2C_Ancient_Town%2C_2020-01_CN-10.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-10.jpg",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "내원교",
+   "name_local": "Chùa Cầu",
+   "type": "culture",
+   "area": "호이안 구시가 서쪽",
+   "tags": [],
+   "one_liner": "지붕 덮인 옛 목조 다리",
+   "pros": [
+    "호이안의 상징",
+    "구시가 한가운데",
+    "사진 명소"
+   ],
+   "con": "다리 자체는 짧아 오래 머무는 곳은 아니에요",
+   "tip": "구시가 산책 중에 들르고 아침 일찍 가면 한적해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Japanese_Covered_Bridge"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/H%E1%BB%99i_An%2C_Ch%C3%B9a_C%E1%BA%A7u%2C_2020-01_CN-02.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-02.jpg",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "아시아파크",
+   "name_local": "Sun World Danang Wonders (Asia Park)",
+   "type": "leisure",
+   "area": "한강 서쪽, 시내 남쪽",
+   "tags": [
+    "kids",
+    "night-view",
+    "activity"
+   ],
+   "one_liner": "대관람차가 있는 저녁 놀이공원",
+   "pros": [
+    "높이 115m 대관람차",
+    "저녁 시간 운영",
+    "시내와 가까움"
+   ],
+   "con": "운영 요일과 시간이 바뀐 적이 있어 미리 확인해야 해요",
+   "tip": "대관람차는 해가 진 뒤 타면 한강 야경이 보여요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://danangfantasticity.com/en/cung-kham-pha/asia-park-cong-vien-chau-a-sun-world-danang-wonders",
+    "https://sunworld.vn/vi/check-in/vong-quay-sun-wheel-tai-asia-park-niem-tu-hao-cua-da-nang-6125"
+   ]
+  },
+  {
+   "name": "빈원더스 남호이안",
+   "name_local": "VinWonders Nam Hội An",
+   "type": "leisure",
+   "area": "호이안 남쪽 해안(시내에서 차로 약 1시간)",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "강 위 사파리가 있는 테마파크",
+   "pros": [
+    "배로 도는 사파리",
+    "놀이기구 구역",
+    "전통문화 구역"
+   ],
+   "con": "다낭 시내에서 멀어 하루를 잡고 가는 편이 좋아요",
+   "tip": "평일과 주말 운영 시간이 달라요. 출발 전에 공식 사이트에서 확인하세요",
+   "hours": "월~금 09:00~18:00, 토·일 09:00~19:00",
+   "fee": "",
+   "official_url": "https://vinwonders.com/en/vinwonders-nam-hoi-an",
+   "sources": [
+    "https://vinwonders.com/en/vinwonders-nam-hoi-an",
+    "https://danangfantasticity.com/to-hop-noi-bat/vinwonders-nam-hoi-an"
+   ]
+  },
+  {
+   "name": "바이머우 코코넛 숲 바구니배",
+   "name_local": "Rừng dừa Bảy Mẫu",
+   "type": "leisure",
+   "area": "호이안 구시가에서 약 3km, 껌탄 마을",
+   "tags": [
+    "kids",
+    "activity",
+    "nature-walk"
+   ],
+   "one_liner": "동그란 바구니배로 도는 야자 수로",
+   "pros": [
+    "바구니배 체험",
+    "야자숲 수로",
+    "구시가와 가까움"
+   ],
+   "con": "햇볕을 가릴 곳이 적어 한낮에는 더워요",
+   "tip": "입장권과 배는 마을 매표소에서 사요. 배는 2인 1척 기준이에요",
+   "hours": "07:30~18:30",
+   "fee": "입장 30,000동, 바구니배 1척(2인) 45분 150,000동·60분 180,000동",
+   "official_url": "https://danangfantasticity.com/en/heritage-landscape/bay-mau-coconut-forest",
+   "sources": [
+    "https://danangfantasticity.com/en/heritage-landscape/bay-mau-coconut-forest"
+   ]
+  },
+  {
+   "name": "한시장",
+   "name_local": "Chợ Hàn",
+   "type": "shopping",
+   "area": "하이쩌우 시내, 한강 서쪽",
+   "tags": [
+    "shopping",
+    "rainy-day",
+    "food"
+   ],
+   "one_liner": "2층 건물 안의 시내 대표 시장",
+   "pros": [
+    "지붕 있는 실내 시장",
+    "기념품·건어물",
+    "대성당과 가까움"
+   ],
+   "con": "가격표가 없는 가게가 많아 값을 먼저 물어봐야 해요",
+   "tip": "1층은 식료품, 2층은 옷·원단 가게가 많아요. 오전에 가면 덜 더워요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://danangfantasticity.com/en/local-markets/han-market-2"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Han_Market_-_Da_Nang%2C_Vietnam_-_DSC02375.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Han_Market_-_Da_Nang,_Vietnam_-_DSC02375.JPG",
+    "author": "Daderot",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "꼰시장",
+   "name_local": "Chợ Cồn",
+   "type": "shopping",
+   "area": "하이쩌우 시내 서쪽",
+   "tags": [
+    "shopping",
+    "food",
+    "rainy-day"
+   ],
+   "one_liner": "현지 먹거리가 모인 큰 재래시장",
+   "pros": [
+    "현지 간식 골목",
+    "생활용품",
+    "지붕 있는 구역"
+   ],
+   "con": "통로가 좁고 오토바이가 드나들어 혼잡할 수 있어요",
+   "tip": "먹거리 구역은 점심 무렵 들르면 고르기 쉬워요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Chợ_Cồn",
+    "https://danangfantasticity.com/en/discovery/famous-local-markets-in-danang"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Con_Market_at_sunset.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Con_Market_at_sunset.jpg",
+    "author": "Christophe95",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "헬리오 야시장",
+   "name_local": "Chợ đêm Helio",
+   "type": "shopping",
+   "area": "하이쩌우 2/9 거리, 아시아파크 근처",
+   "tags": [
+    "night-view",
+    "food",
+    "free-admission"
+   ],
+   "one_liner": "저녁에 여는 먹거리 야시장",
+   "pros": [
+    "입장 무료",
+    "길거리 음식",
+    "게임 부스"
+   ],
+   "con": "시내 중심에서는 조금 떨어져 있어 차로 이동해요",
+   "tip": "관광청 안내 기준 17:00~22:30 운영이에요. 아시아파크와 같은 날 묶기 좋아요",
+   "hours": "매일 17:00~22:30",
+   "fee": "입장 무료",
+   "official_url": "",
+   "sources": [
+    "https://danangfantasticity.com/en/night-market/a-glimpse-of-5-most-famous-night-markets-in-danang"
+   ]
+  },
+  {
+   "name": "손짜 야시장",
+   "name_local": "Chợ đêm Sơn Trà",
+   "type": "shopping",
+   "area": "한강 동쪽, 용다리 근처",
+   "tags": [
+    "night-view",
+    "food",
+    "shopping"
+   ],
+   "one_liner": "용다리 옆 기념품·먹거리 야시장",
+   "pros": [
+    "용다리와 가까움",
+    "기념품 가게",
+    "해산물 꼬치"
+   ],
+   "con": "값을 흥정하는 가게가 많아 미리 가격을 물어봐요",
+   "tip": "불 쇼가 있는 주말 밤에 용다리와 묶어 보면 동선이 짧아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://danangfantasticity.com/en/night-market/a-glimpse-of-5-most-famous-night-markets-in-danang"
+   ]
+  },
+  {
+   "name": "미꽝 1A",
+   "name_local": "Mì Quảng 1A",
+   "type": "restaurant",
+   "area": "하이쩌우 시내 하이폰 거리",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "다낭식 비빔국수 미꽝 노포",
+   "pros": [
+    "지역 대표 국수",
+    "시내 중심",
+    "간단한 한 끼"
+   ],
+   "con": "식사 시간에는 자리가 금방 차요",
+   "tip": "미꽝은 국물이 적은 국수라 곁들이는 채소와 함께 비벼 먹어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/M%C3%AC_Qu%E1%BA%A3ng"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Mi_Quang_1A_Danang.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mi_Quang_1A_Danang.jpg",
+    "author": "Jpatokal",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "반쎄오 바즈엉",
+   "name_local": "Bánh xèo Bà Dưỡng",
+   "type": "restaurant",
+   "area": "하이쩌우 시내 골목 안",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "골목 안 반쎄오 전문점",
+   "pros": [
+    "바삭한 반쎄오",
+    "넴루이 꼬치",
+    "현지 분위기"
+   ],
+   "con": "골목 안쪽이라 처음 가면 입구를 찾기 어려울 수 있어요",
+   "tip": "라이스페이퍼에 채소와 함께 싸서 소스에 찍어 먹어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/B%C3%A1nh_x%C3%A8o"
+   ]
+  },
+  {
+   "name": "반미 프엉",
+   "name_local": "Bánh Mì Phượng",
+   "type": "restaurant",
+   "area": "호이안 구시가 판쩌우찐 거리",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "호이안의 이름난 반미 가게",
+   "pros": [
+    "속이 꽉 찬 반미",
+    "구시가 안",
+    "포장 쉬움"
+   ],
+   "con": "줄이 길 때가 있어 기다릴 수 있어요",
+   "tip": "구시가 산책 전에 포장해 가면 시간을 아낄 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/B%C3%A1nh_m%C3%AC"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/B%C3%A1nh_M%C3%AC_Ph%C6%B0%E1%BB%A3ng_%282024%29_-_img_01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_M%C3%AC_Ph%C6%B0%E1%BB%A3ng_(2024)_-_img_01.jpg",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "껌가 바부오이",
+   "name_local": "Cơm gà Bà Buội",
+   "type": "restaurant",
+   "area": "호이안 구시가 판쩌우찐 거리",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "호이안식 닭고기 덮밥 노포",
+   "pros": [
+    "호이안식 닭밥",
+    "구시가 안",
+    "오래된 가게"
+   ],
+   "con": "메뉴가 닭고기 밥 위주라 선택지가 적어요",
+   "tip": "점심 무렵 구시가 산책과 묶어 들르기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vnexpress.net/4-quan-com-ga-khach-nen-thu-khi-den-hoi-an-4898902.html"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "반나절: 한강 야경 코스",
+   "stops": [
+    "참 조각 박물관",
+    "한시장",
+    "용다리"
+   ],
+   "note": "오후에 박물관과 시장을 보고 저녁엔 다리로 걸어가요. 불 쇼는 금·토·일 21시예요"
+  },
+  {
+   "title": "하루: 오행산과 호이안 코스",
+   "stops": [
+    "오행산",
+    "내원교",
+    "호이안 구시가"
+   ],
+   "note": "오전에 오행산을 오른 뒤 남쪽 호이안으로 내려가 등불이 켜지는 저녁까지 머물러요"
+  }
+ ],
+ "faq": [
+  [
+   "다낭은 비자가 필요한가요?",
+   "대한민국 일반여권은 무비자로 45일까지 머물 수 있어요. 여권 잔여 유효기간 6개월 이상과 출국 예약 항공권이 필요해요(2026-12 외교부 해외안전여행 기준, 출국 전 재확인)."
+  ],
+  [
+   "용다리 불 쇼는 언제 하나요?",
+   "다낭 관광청 안내에 따르면 매주 금·토·일요일과 공휴일 밤 9시에 불과 물을 뿜어요. 일정은 바뀔 수 있어 방문 전에 확인하세요."
+  ],
+  [
+   "바나힐 입장료는 얼마인가요?",
+   "썬월드 공식 안내 기준 다낭 외 방문객 성인 1,000,000동, 키 1~1.4m 어린이와 70세 이상 800,000동이에요. 왕복 케이블카가 포함돼요(2026-12 확인, 방문 전 재확인)."
+  ],
+  [
+   "비 오는 날 갈 만한 곳이 있나요?",
+   "참 조각 박물관, 다낭 박물관, 다낭 미술관은 실내 전시라 비를 피하기 좋아요. 지붕 있는 한시장도 시내에서 함께 묶을 수 있어요."
+  ],
+  [
+   "공항에서 시내까지 먼가요?",
+   "공항 공식 안내에 따르면 다낭 국제공항은 시내 중심에서 약 1km 거리예요. 한강 주변 숙소라면 이동이 짧아요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Bright_Da_Nang_skyline_%28Unsplash%29.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Bright_Da_Nang_skyline_(Unsplash).jpg",
+  "author": "NGO TUNG thanhtungo",
+  "license": "CC0"
+ },
+ "sources": [
+  "https://0404.go.kr/ntnSafetyInfo/86/detail",
+  "https://danangfantasticity.com/en/",
+  "https://danangfantasticity.com/len-lich-kham-pha-da-nang-2026-cap-nhat-gia-ve-tham-quan-cac-diem-khu-du-lich"
+ ]
+}

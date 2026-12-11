@@ -1,0 +1,799 @@
+{
+ "slug": "hochiminh",
+ "name": "호치민",
+ "country": "베트남",
+ "checked": "2026-12-12",
+ "tagline": "성당, 시장, 강변 야경이 걸어서 이어지는 도시",
+ "intro": "호치민은 1군 중심가에 독립궁, 중앙우체국, 벤탄 시장이 걸어서 이어져 첫 방문에 동선 짜기 쉬운 도시예요. 박물관이 많아 비 오는 날 일정도 채우기 좋고, 밤에는 응우옌후에 거리와 사이공강변, 고층 전망대에서 야경을 볼 수 있어요. 꾸찌 터널은 반나절 근교 일정으로 다녀와요.",
+ "facts": {
+  "flight": "인천에서 직항 운항 (소요시간은 항공사·편마다 달라 예약 화면에서 확인)",
+  "time_diff": "한국보다 2시간 느려요",
+  "currency": "베트남 동(VND)",
+  "visa": "대한민국 일반여권 무비자 45일 (2026-12 외교부 해외안전여행 기준, 출국 전 재확인)",
+  "best_season": "12~4월 건기가 다니기 편해요. 5~11월 우기에는 오후 소나기가 잦아요",
+  "power": "220V, 콘센트 모양이 여러 가지라 멀티 어댑터가 있으면 편해요",
+  "airport_to_center": "떤선녓 국제공항에서 1군 중심가까지 차로 약 30분 (교통 상황에 따라 달라요)",
+  "sources": [
+   "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+   "https://www.vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city"
+  ]
+ },
+ "areas": [
+  {
+   "name": "1군 동커이·응우옌후에",
+   "good_for": "첫 방문·도보 관광",
+   "pros": "오페라하우스, 중앙우체국, 응우옌후에 거리가 걸어서 이어져요",
+   "cons": "숙박비가 높은 편이고 주말 밤에는 거리가 붐벼요",
+   "yeogi_keyword": "호치민 1군 동커이"
+  },
+  {
+   "name": "벤탄 시장 주변",
+   "good_for": "쇼핑·먹거리",
+   "pros": "벤탄 시장, 독립궁, 전쟁 박물관까지 걸어서 갈 수 있어요",
+   "cons": "시장 주변은 낮에 오토바이와 사람이 많아요",
+   "yeogi_keyword": "호치민 벤탄"
+  },
+  {
+   "name": "부이비엔·팜응우라오",
+   "good_for": "혼자 여행·저예산",
+   "pros": "게스트하우스와 저렴한 숙소가 모여 있고 밤늦게까지 문을 열어요",
+   "cons": "주말 밤에는 음악 소리가 커서 잠귀 밝으면 불편해요",
+   "yeogi_keyword": "호치민 부이비엔"
+  },
+  {
+   "name": "타오디엔(옛 2군)",
+   "good_for": "가족·장기 체류",
+   "pros": "카페와 레스토랑이 많고 중심가보다 조용해요",
+   "cons": "1군 명소까지는 차나 수상버스로 이동해야 해요",
+   "yeogi_keyword": "호치민 타오디엔"
+  }
+ ],
+ "places": [
+  {
+   "name": "독립궁",
+   "name_local": "Dinh Độc Lập",
+   "type": "culture",
+   "area": "1군 중심가(벤탄 시장에서 도보 약 15분)",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "남베트남 대통령궁을 그대로 둔 곳",
+   "pros": [
+    "회의실·지하 벙커 공개",
+    "정원이 넓어 쉬기 좋음",
+    "시내 중심이라 동선이 짧음"
+   ],
+   "con": "특별 행사 날에는 관람이 제한될 수 있어요",
+   "tip": "오전 일찍 가면 단체 관람객이 적어요. 전동차 관람권을 더할 수 있어요",
+   "hours": "07:00~18:00 (매표는 정문 기준 07:00~18:00)",
+   "fee": "통합권(궁+전시) 성인 80,000VND, 6~16세 20,000VND",
+   "official_url": "https://dinhdoclap.gov.vn/en/visiting-hours/",
+   "sources": [
+    "https://dinhdoclap.gov.vn/en/visiting-hours/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Independence_Palace%2C_Ho_Chi_Minh_%28LRM_20230823_093633%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Independence_Palace,_Ho_Chi_Minh_(LRM_20230823_093633).jpg",
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "전쟁 박물관",
+   "name_local": "Bảo tàng Chứng tích Chiến tranh",
+   "type": "culture",
+   "area": "3군 보반딴 거리(독립궁에서 도보 약 10분)",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "베트남 전쟁의 기록을 모은 박물관",
+   "pros": [
+    "상설 전시 9개 주제",
+    "야외에 전투기·전차 전시",
+    "실내 관람만 2시간 안팎"
+   ],
+   "con": "사진 전시가 많아 어린아이와는 맞지 않을 수 있어요",
+   "tip": "폐관 1시간 전에 매표가 끝나요. 독립궁과 묶으면 동선이 짧아요",
+   "hours": "07:30~17:30 (매표 17:00 마감)",
+   "fee": "성인 60,000VND (2026-10-01부터)",
+   "official_url": "https://baotangchungtichchientranh.vn/en/visit",
+   "sources": [
+    "https://baotangchungtichchientranh.vn/en/visit",
+    "https://ticket.baotangchungtichchientranh.vn/terms-and-conditions-en.html"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/War_Remnants_Museum%2C_HCMC%2C_front.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:War_Remnants_Museum,_HCMC,_front.JPG",
+    "author": "Prenn",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "사이공 중앙우체국",
+   "name_local": "Bưu điện Trung tâm Sài Gòn",
+   "type": "culture",
+   "area": "1군 파리코뮌 광장(노트르담 대성당 맞은편)",
+   "tags": [
+    "free-admission"
+   ],
+   "one_liner": "아치형 천장의 옛 우체국 건물",
+   "pros": [
+    "지금도 쓰는 현역 우체국",
+    "옛 지도와 나무 전화 부스",
+    "기념품·엽서 판매"
+   ],
+   "con": "관람객이 몰리는 낮에는 내부가 붐벼요",
+   "tip": "엽서를 써서 바로 부칠 수 있어요. 성당과 한 번에 둘러봐요",
+   "hours": "07:30~18:00",
+   "fee": "무료 (2026-12 확인, 방문 전 재확인)",
+   "official_url": "https://visithcmc.vn/10-must-visit-attractions-in-ho-chi-minh-city",
+   "sources": [
+    "https://visithcmc.vn/top-5-indochinese-architectural-buildings-in-ho-chi-minh-city",
+    "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ho_Chi_Minh_City%2C_Central_Post_Office%2C_2020-01_CN-01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_Central_Post_Office,_2020-01_CN-01.jpg",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "사이공 노트르담 대성당",
+   "name_local": "Nhà thờ Đức Bà Sài Gòn",
+   "type": "culture",
+   "area": "1군 파리코뮌 광장",
+   "tags": [],
+   "one_liner": "붉은 벽돌로 지은 프랑스풍 성당",
+   "pros": [
+    "광장에서 외관 사진",
+    "중앙우체국과 바로 붙어 있음",
+    "주변에 카페가 많음"
+   ],
+   "con": "복원 공사로 내부 관람이 제한될 수 있어요",
+   "tip": "외관은 오전 햇빛이 좋은 시간에 보기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city",
+    "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Basilica_of_Our_Lady_Immaculate.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Basilica_of_Our_Lady_Immaculate.jpg",
+    "author": "Maksim Sokolov (maxergon.com)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "벤탄 시장",
+   "name_local": "Chợ Bến Thành",
+   "type": "shopping",
+   "area": "1군 레러이 거리 끝(지하철 1호선 벤탄역 앞)",
+   "tags": [
+    "shopping",
+    "food",
+    "rainy-day",
+    "free-admission"
+   ],
+   "one_liner": "호치민 대표 실내 재래시장",
+   "pros": [
+    "커피·건어물·기념품",
+    "시장 안 먹거리 골목",
+    "지하철역과 가까움"
+   ],
+   "con": "관광객 대상 가게가 많아 값을 먼저 물어봐야 해요",
+   "tip": "낮에는 실내 시장, 저녁에는 바깥 골목 야시장을 함께 볼 수 있어요",
+   "hours": "06:00~19:00 (야시장은 19:00 이후)",
+   "fee": "무료 입장",
+   "official_url": "",
+   "sources": [
+    "https://visithcmc.vn/explore-ben-thanh-market-an-attractive-destination-for-your-trip-to-ho-chi-minh-city",
+    "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ben_Thanh%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_01.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ben_Thanh,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_01.JPG",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "빈떠이 시장",
+   "name_local": "Chợ Bình Tây",
+   "type": "shopping",
+   "area": "쩌런(차이나타운) 일대, 1군에서 차로 약 20분",
+   "tags": [
+    "shopping"
+   ],
+   "one_liner": "쩌런 화교 상권의 도매 시장",
+   "pros": [
+    "안뜰이 있는 옛 시장 건물",
+    "도매가 중심이라 물건이 많음",
+    "주변 화교 사원과 묶기 좋음"
+   ],
+   "con": "도매 위주라 낱개 구매는 어려운 가게도 있어요",
+   "tip": "오전에 가야 시장이 활발해요. 주변 거리 음식도 함께 봐요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://visithcmc.vn/10-must-visit-attractions-in-ho-chi-minh-city"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Binh_Tay_market_5.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Binh_Tay_market_5.jpg",
+    "author": "Syced",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "응우옌후에 보행자 거리",
+   "name_local": "Phố đi bộ Nguyễn Huệ",
+   "type": "attraction",
+   "area": "1군 시청에서 바익당 부두까지",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "시청 앞부터 강변까지 이어진 광장",
+   "pros": [
+    "저녁 조명이 켜진 시청",
+    "주변 카페 아파트 건물",
+    "강변까지 걸어서 이동"
+   ],
+   "con": "낮에는 그늘이 적어 더워요",
+   "tip": "해 질 무렵부터 사람이 늘어요. 42 응우옌후에 건물 카페도 함께 봐요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/",
+    "https://www.vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Ho_Chi_Minh_City%2C_Nguyen_Hue_Street%2C_2020-01_CN-03.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_Nguyen_Hue_Street,_2020-01_CN-03.jpg",
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "랜드마크 81 스카이뷰",
+   "name_local": "Landmark 81 SkyView",
+   "type": "attraction",
+   "area": "빈탄 지역, 1군에서 차로 약 15분",
+   "tags": [
+    "night-view",
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "베트남에서 가장 높은 건물 전망대",
+   "pros": [
+    "통유리로 보는 시내 전경",
+    "실내라 날씨 영향이 적음",
+    "아래층에 쇼핑몰"
+   ],
+   "con": "중심가에서 떨어져 있어 차로 이동해야 해요",
+   "tip": "해 지기 30분 전쯤 올라가면 낮과 밤 풍경을 모두 볼 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnam.travel/things-to-do/10-tourist-spots-not-be-missed-ho-chi-minh-city"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Landmark_81_%2832099609868%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Landmark_81_(32099609868).jpg",
+    "author": "Christine und Hagen Graf",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "사이공 스카이덱",
+   "name_local": "Saigon Skydeck",
+   "type": "attraction",
+   "area": "1군 비텍스코 파이낸셜 타워 49층",
+   "tags": [
+    "night-view",
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "1군 한가운데의 49층 전망대",
+   "pros": [
+    "사이공강이 내려다보임",
+    "중심가라 걸어서 갈 수 있음",
+    "실내 전망대"
+   ],
+   "con": "유리 반사가 있어 밤 사진은 각도를 찾아야 해요",
+   "tip": "폐관 45분 전에 입장이 끝나요",
+   "hours": "09:30~21:30 (마지막 입장 45분 전)",
+   "fee": "",
+   "official_url": "http://www.bitexcofinancialtower.com/?page_id=1434",
+   "sources": [
+    "http://www.bitexcofinancialtower.com/?page_id=1434"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Vista_de_Ciudad_Ho_Chi_Minh_desde_Bitexco_Financial_Tower%2C_Vietnam%2C_2013-08-14%2C_DD_13.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vista_de_Ciudad_Ho_Chi_Minh_desde_Bitexco_Financial_Tower,_Vietnam,_2013-08-14,_DD_13.JPG",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "호치민시 박물관",
+   "name_local": "Bảo tàng Thành phố Hồ Chí Minh",
+   "type": "culture",
+   "area": "1군 리뜨쫑 거리(독립궁에서 도보 약 10분)",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "옛 지아롱 궁전에 들어선 도시 박물관",
+   "pros": [
+    "프랑스 식민지 시대 건물",
+    "도시 역사 전시",
+    "건물 앞 사진 명소"
+   ],
+   "con": "전시 설명 중 한국어 안내는 없어요",
+   "tip": "시내 산책 중 더위를 피해 들르기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://news.tuoitre.vn/ho-chi-minh-city-raises-museum-admission-fees-for-domestic-international-visitors-10326093012042006.htm"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Museum_of_Ho_Chi_Minh_City_%28formerly_Gia_Long_Palace%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Museum_of_Ho_Chi_Minh_City_(formerly_Gia_Long_Palace).jpg",
+    "author": "Gary Todd",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "베트남 역사박물관",
+   "name_local": "Bảo tàng Lịch sử TP.HCM",
+   "type": "culture",
+   "area": "1군 사이공 동식물원 입구 안쪽",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "선사시대부터 왕조까지 유물 전시",
+   "pros": [
+    "동식물원과 한 번에 방문",
+    "왕조 시대 유물",
+    "수상인형극 공연장이 있음"
+   ],
+   "con": "점심시간(11:30~13:00)에는 문을 닫아요",
+   "tip": "월요일은 휴관해요. 동식물원 관람과 같은 날로 묶어요",
+   "hours": "화~일 08:00~11:30, 13:00~17:00 (월요일 휴관)",
+   "fee": "",
+   "official_url": "http://www.baotanglichsutphcm.com.vn/",
+   "sources": [
+    "http://www.baotanglichsutphcm.com.vn/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Mural_at_the_Museum_of_Vietnamese_History%2C_Ho_Chi_Minh_City_-_20121014-02.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mural_at_the_Museum_of_Vietnamese_History,_Ho_Chi_Minh_City_-_20121014-02.JPG",
+    "author": "Jacklee",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "호치민시 미술관",
+   "name_local": "Bảo tàng Mỹ thuật TP.HCM",
+   "type": "culture",
+   "area": "1군 포득찐 거리(벤탄 시장에서 도보 약 10분)",
+   "tags": [
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "옛 저택을 쓰는 시립 미술관",
+   "pros": [
+    "색유리 창과 계단 건물",
+    "베트남 근현대 미술",
+    "조용히 둘러보기 좋음"
+   ],
+   "con": "건물 일부는 냉방이 약할 수 있어요",
+   "tip": "벤탄 시장 쇼핑 전후로 들르기 좋아요",
+   "hours": "08:00~17:00",
+   "fee": "",
+   "official_url": "http://baotangmythuattphcm.com.vn/dat-ve",
+   "sources": [
+    "http://baotangmythuattphcm.com.vn/dat-ve"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Museum_of_Fine_Arts%2C_HCMC.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Museum_of_Fine_Arts,_HCMC.jpg",
+    "author": "thalling55",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "사이공 동식물원",
+   "name_local": "Thảo Cầm Viên Sài Gòn",
+   "type": "nature",
+   "area": "1군 응우옌빈키엠 거리",
+   "tags": [
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "시내 한가운데의 오래된 동물원",
+   "pros": [
+    "큰 나무 그늘 산책로",
+    "동물 관람과 놀이기구",
+    "역사박물관과 같은 부지"
+   ],
+   "con": "한낮에는 동물들이 그늘에 숨어 잘 안 보여요",
+   "tip": "오전 일찍 가면 덜 덥고 동물도 활발해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://saigonzoo.vn/",
+   "sources": [
+    "https://saigonzoo.vn/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Thao_cam_vien_%2C_Phuong_Da_kao%2C_quan_1%2C_tphcmvn_-_panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Thao_cam_vien_,_Phuong_Da_kao,_quan_1,_tphcmvn_-_panoramio.jpg",
+    "author": "trungydang",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "name": "꾸찌 터널",
+   "name_local": "Địa đạo Củ Chi",
+   "type": "leisure",
+   "area": "시내에서 북서쪽으로 약 70km(차로 1시간 30분 안팎)",
+   "tags": [
+    "activity",
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "전쟁 때 쓰던 땅굴을 걸어 보는 곳",
+   "pros": [
+    "좁은 터널 직접 체험",
+    "숲속 야외 전시",
+    "반나절 투어로 다녀옴"
+   ],
+   "con": "터널 안이 좁고 더워 폐소공포증이 있으면 힘들어요",
+   "tip": "벤즈억과 벤딘 두 곳이 있어요. 오전에 출발하면 더위를 덜 받아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "http://diadaocuchi.com.vn/",
+   "sources": [
+    "http://diadaocuchi.com.vn/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Cu_Chi_Tunnels_Vietnam_war.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cu_Chi_Tunnels_Vietnam_war.jpg",
+    "author": "Andre Hospers",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "떤딘 성당",
+   "name_local": "Nhà thờ Tân Định",
+   "type": "culture",
+   "area": "3군 하이바쯩 거리",
+   "tags": [],
+   "one_liner": "분홍색 외벽이 눈에 띄는 성당",
+   "pros": [
+    "분홍빛 외관 사진",
+    "떤딘 시장과 가까움",
+    "중심가에서 차로 10분"
+   ],
+   "con": "미사 시간에는 내부 관람을 삼가야 해요",
+   "tip": "길 건너편에서 찍으면 성당 전체가 담겨요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://visithcmc.vn/top-5-indochinese-architectural-buildings-in-ho-chi-minh-city"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Tan_Dinh_Church_27_December_2020.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tan_Dinh_Church_27_December_2020.jpg",
+    "author": "Prof MK",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "옥황사",
+   "name_local": "Chùa Ngọc Hoàng",
+   "type": "culture",
+   "area": "1군 북쪽 다카오 일대",
+   "tags": [],
+   "one_liner": "향 연기 가득한 도교 사원",
+   "pros": [
+    "조각과 목상이 많은 법당",
+    "연못의 거북이",
+    "시내에서 가까움"
+   ],
+   "con": "공간이 좁아 사람이 많으면 붐벼요",
+   "tip": "사원 안에서는 노출이 적은 옷을 입어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Jade_Emperor_Pagoda_-_Altar.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jade_Emperor_Pagoda_-_Altar.jpg",
+    "author": "P. Hughes",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "사이공 오페라하우스",
+   "name_local": "Nhà hát Thành phố Hồ Chí Minh",
+   "type": "culture",
+   "area": "1군 동커이 거리",
+   "tags": [
+    "night-view",
+    "indoor-date"
+   ],
+   "one_liner": "프랑스 시대에 지은 시립 극장",
+   "pros": [
+    "공연 관람 가능",
+    "저녁 조명이 켜진 외관",
+    "동커이 거리 산책"
+   ],
+   "con": "공연이 없는 날에는 내부 관람이 어려워요",
+   "tip": "공연 일정을 미리 확인하고 저녁 산책과 묶어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Ho_Chi_Minh_City_Opera_House.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Opera_House.jpg",
+    "author": "HĐ",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "사이공 수상버스",
+   "name_local": "Saigon Waterbus",
+   "type": "leisure",
+   "area": "1군 바익당 부두 출발, 사이공강 노선",
+   "tags": [
+    "activity",
+    "night-view",
+    "kids"
+   ],
+   "one_liner": "사이공강을 따라 달리는 수상버스",
+   "pros": [
+    "한 번 타는 데 15,000VND",
+    "강에서 보는 랜드마크 81",
+    "타오디엔까지 20분"
+   ],
+   "con": "운항 시간은 계절·공휴일에 따라 바뀌어요",
+   "tip": "해 질 무렵 바익당에서 타오디엔까지 가면 강변 야경을 볼 수 있어요",
+   "hours": "",
+   "fee": "1회 15,000VND",
+   "official_url": "https://saigonwaterbus.com/",
+   "sources": [
+    "https://saigonwaterbus.com/",
+    "https://saigonwaterbus.com/dat-ve-truc-tuyen"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Landmark_81_and_Saigon_Waterbus.png",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Landmark_81_and_Saigon_Waterbus.png",
+    "author": "Cuong Tran",
+    "license": "Public domain"
+   }
+  },
+  {
+   "name": "담센 공원",
+   "name_local": "Công viên Văn hóa Đầm Sen",
+   "type": "leisure",
+   "area": "11군, 1군에서 차로 약 30분",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "호수를 낀 대형 놀이공원",
+   "pros": [
+    "놀이기구와 작은 동물원",
+    "호수 둘레 기차",
+    "워터파크가 옆에 있음"
+   ],
+   "con": "중심가에서 멀고 주말에는 현지 가족이 많아요",
+   "tip": "평일은 18:00에 닫아요. 저녁까지 놀려면 금~일에 가요",
+   "hours": "월·화·목 07:30~18:00, 수 07:00~18:00, 금~일 07:30~20:00",
+   "fee": "",
+   "official_url": "https://damsenpark.vn/",
+   "sources": [
+    "https://damsenpark.vn/",
+    "https://vietnamtourism.gov.vn/en/post/19437"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Dam_Sen_Park_20140816.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dam_Sen_Park_20140816.jpg",
+    "author": "Yanee134",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "부이비엔 거리",
+   "name_local": "Phố đi bộ Bùi Viện",
+   "type": "attraction",
+   "area": "1군 팜응우라오 일대",
+   "tags": [
+    "night-view",
+    "food"
+   ],
+   "one_liner": "밤늦게까지 불이 켜진 여행자 거리",
+   "pros": [
+    "길거리 맥주와 음식",
+    "저렴한 숙소 밀집",
+    "주말 밤 차 없는 거리"
+   ],
+   "con": "음악 소리가 크고 아이와 걷기에는 붐벼요",
+   "tip": "소지품은 앞으로 메고 다녀요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://silverlandhotels.com/things-to-do-in-ho-chi-minh-city"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/B%C3%B9i_vi%E1%BB%87n_street-Ph%E1%BA%A1m_Ng%C5%A9_L%C3%A3o%2C_Qu%E1%BA%ADn_1%2C_TPHCM%2C_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:B%C3%B9i_vi%E1%BB%87n_street-Ph%E1%BA%A1m_Ng%C5%A9_L%C3%A3o,_Qu%E1%BA%ADn_1,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "author": "trungydang",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "name": "반쎄오 46A",
+   "name_local": "Bánh Xèo 46A",
+   "type": "restaurant",
+   "area": "1군 딘꽁짱 거리(떤딘 성당 근처)",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "커다란 반쎄오를 굽는 식당",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "쌈 채소를 넉넉히 줌",
+    "떤딘 성당과 가까움"
+   ],
+   "con": "저녁에는 자리가 금방 차요",
+   "tip": "채소에 반쎄오를 싸서 소스에 찍어 먹어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/vn/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/banh-xeo-46a",
+   "sources": [
+    "https://guide.michelin.com/en/vn/ho-chi-minh/restaurants/bib-gourmand"
+   ]
+  },
+  {
+   "name": "퍼레",
+   "name_local": "Phở Lệ",
+   "type": "restaurant",
+   "area": "5군 응우옌짜이 거리(쩌런 방향)",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "진한 국물로 알려진 쌀국수집",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "소고기 쌀국수 전문",
+    "빈떠이 시장 가는 길"
+   ],
+   "con": "식사 시간에는 줄을 서야 할 수 있어요",
+   "tip": "빈떠이 시장 일정 전후로 들르면 동선이 맞아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/vn/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-le-district-5",
+   "sources": [
+    "https://guide.michelin.com/en/vn/ho-chi-minh/restaurants/bib-gourmand"
+   ]
+  },
+  {
+   "name": "껌땀 바기엔",
+   "name_local": "Cơm Tấm Ba Ghiền",
+   "type": "restaurant",
+   "area": "푸뉴언 지역, 1군에서 차로 약 20분",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "숯불 돼지갈비를 올린 깨진 쌀밥",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "두툼한 숯불 돼지갈비",
+    "현지인 손님이 많음"
+   ],
+   "con": "중심가에서 떨어져 있어 차로 가야 해요",
+   "tip": "공항 오가는 길에 들르기 좋은 위치예요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/vn/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/com-tam-ba-ghien",
+   "sources": [
+    "https://guide.michelin.com/en/article/travel/2-days-in-ho-chi-minh-city-for-street-food-lovers"
+   ]
+  },
+  {
+   "name": "반꾸온 떠이호 127",
+   "name_local": "Bánh Cuốn Tây Hồ 127",
+   "type": "restaurant",
+   "area": "1군 딘띠엔황 거리",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "즉석에서 미는 쌀전병 반꾸온",
+   "pros": [
+    "미쉐린 가이드에 소개",
+    "주방에서 바로 만들어 줌",
+    "채식 메뉴도 있음"
+   ],
+   "con": "오후 늦게는 재료가 떨어질 수 있어요",
+   "tip": "아침 식사로 가볍게 먹기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guide.michelin.com/vn/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/banh-cuon-tay-ho-127",
+   "sources": [
+    "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-guide-vietnam-2026"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "하루: 1군 도보 역사 코스",
+   "stops": [
+    "독립궁",
+    "전쟁 박물관",
+    "사이공 중앙우체국",
+    "벤탄 시장"
+   ],
+   "note": "오전 독립궁과 박물관, 오후 성당 광장과 시장 순서면 걸어서 다녀요"
+  },
+  {
+   "title": "저녁: 강변 야경 코스",
+   "stops": [
+    "응우옌후에 보행자 거리",
+    "사이공 수상버스",
+    "사이공 스카이덱"
+   ],
+   "note": "해 질 무렵 수상버스를 타고 돌아와 거리와 전망대에서 야경을 봐요"
+  }
+ ],
+ "faq": [
+  [
+   "베트남은 비자 없이 며칠 머물 수 있나요?",
+   "대한민국 일반여권은 45일까지 무비자예요(2026-12 외교부 해외안전여행 기준). 더 머물려면 출국 전에 베트남 전자비자를 받아야 하니 출국 전 재확인하세요."
+  ],
+  [
+   "비 오는 날에는 어디가 좋아요?",
+   "독립궁, 전쟁 박물관, 호치민시 미술관, 베트남 역사박물관처럼 실내 관람이 긴 곳을 묶어요. 전망대인 사이공 스카이덱도 실내예요."
+  ],
+  [
+   "아이와 가기 좋은 곳은요?",
+   "사이공 동식물원과 바로 옆 베트남 역사박물관, 놀이공원인 담센 공원, 사이공 수상버스가 아이와 다니기 좋아요."
+  ],
+  [
+   "언제 가면 덜 더울까요?",
+   "12~4월 건기에는 비가 적어 걷기 편해요. 5~11월 우기에는 오후에 소나기가 잦으니 실내 일정을 섞어요."
+  ],
+  [
+   "박물관 입장료는 얼마예요?",
+   "독립궁 통합권은 성인 80,000VND, 전쟁 박물관은 성인 60,000VND예요(2026-12 공식 사이트 확인). 요금이 바뀔 수 있으니 방문 전 재확인하세요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/R%C3%ADo_Saig%C3%B3n%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_29.JPG",
+  "file_page": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_29.JPG",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0"
+ },
+ "sources": [
+  "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+  "https://www.vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city",
+  "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/",
+  "https://visithcmc.vn/10-must-visit-attractions-in-ho-chi-minh-city"
+ ]
+}

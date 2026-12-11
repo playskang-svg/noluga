@@ -1,28 +1,415 @@
 {
   "regions": [
-    { "slug": "gangneung", "name": "강릉", "province": "강원", "wave": 1, "active": true, "priority": 1,
+    {
+      "slug": "gangneung",
+      "name": "강릉",
+      "province": "강원",
+      "wave": 1,
+      "active": true,
+      "priority": 1,
       "tagline": "바다, 커피, 솔숲이 한 도시에",
       "intro": "경포·안목 해변과 커피거리, 오죽헌 같은 역사 명소가 가까이 모여 있어요. 비 오는 날 실내 코스와 주차 편한 곳만 골라 정리했어요.",
-      "lodging_query": "강릉 숙소" },
-    { "slug": "sokcho", "name": "속초", "province": "강원", "wave": 1, "active": true, "priority": 2,
+      "lodging_query": "강릉 숙소",
+      "tourapi": [
+        [
+          "51",
+          "150"
+        ]
+      ],
+      "nav": 4
+    },
+    {
+      "slug": "sokcho",
+      "name": "속초",
+      "province": "강원",
+      "wave": 1,
+      "active": true,
+      "priority": 2,
       "tagline": "설악산과 동해, 항구 먹거리",
       "intro": "설악산 국립공원과 속초해변, 중앙시장이 차로 20분 안에 모여 있어요. 아이와 가기 좋은 곳, 주차 쉬운 곳 위주로 정리했어요.",
-      "lodging_query": "속초 숙소" },
-    { "slug": "cheonan", "name": "천안", "province": "충남", "wave": 1, "active": true, "priority": 3,
+      "lodging_query": "속초 숙소",
+      "tourapi": [
+        [
+          "51",
+          "210"
+        ]
+      ],
+      "nav": 5
+    },
+    {
+      "slug": "cheonan",
+      "name": "천안",
+      "province": "충남",
+      "wave": 1,
+      "active": true,
+      "priority": 3,
       "tagline": "KTX 30분, 가까운 주말 나들이",
       "intro": "독립기념관, 각원사, 신불당 맛집거리까지 KTX·전철로 닿는 근교 여행지예요. 실내 코스와 무료 주차 장소를 따로 모았어요.",
       "lodging_query": "천안 숙소",
-      "local_site": { "name": "천안 놀러가", "url": "https://cheonan.noluga.com/" } },
-    { "slug": "jeju", "name": "제주", "wave": 2, "active": false },
-    { "slug": "gyeongju", "name": "경주", "wave": 2, "active": false },
-    { "slug": "yeosu", "name": "여수", "wave": 2, "active": false },
-    { "slug": "gapyeong", "name": "가평", "wave": 3, "active": false },
-    { "slug": "yangyang", "name": "양양", "wave": 3, "active": false },
-    { "slug": "gongju", "name": "공주", "wave": 3, "active": false },
-    { "slug": "asan", "name": "아산", "wave": 3, "active": false },
-    { "slug": "jeonju", "name": "전주", "wave": 3, "active": false },
-    { "slug": "busan", "name": "부산", "wave": 4, "active": false },
-    { "slug": "daejeon", "name": "대전", "wave": 4, "active": false },
-    { "slug": "suwon", "name": "수원", "wave": 4, "active": false }
+      "local_site": {
+        "name": "천안 놀러가",
+        "url": "https://cheonan.noluga.com/"
+      },
+      "tourapi": [
+        [
+          "44",
+          "131"
+        ],
+        [
+          "44",
+          "133"
+        ]
+      ],
+      "nav": 9
+    },
+    {
+      "slug": "jeju",
+      "name": "제주",
+      "province": "제주",
+      "wave": 2,
+      "active": true,
+      "priority": 4,
+      "tagline": "오름과 바다, 돌담길이 이어지는 섬",
+      "intro": "제주시와 서귀포시의 해변, 오름, 박물관, 시장을 한 번에 정리했어요. 비 오는 날 실내 코스와 아이와 갈 곳, 주차 편한 곳을 상황별로 골랐어요.",
+      "lodging_query": "제주 숙소",
+      "tourapi": [
+        [
+          "50",
+          "110"
+        ],
+        [
+          "50",
+          "130"
+        ]
+      ],
+      "nav": 3
+    },
+    {
+      "slug": "busan",
+      "name": "부산",
+      "province": "부산",
+      "wave": 2,
+      "active": true,
+      "priority": 5,
+      "tagline": "바다와 시장, 야경이 가까운 항구 도시",
+      "intro": "해운대·광안리 같은 해변과 감천문화마을, 자갈치시장까지 지하철로 닿는 곳이 많아요. 비 올 때 실내, 야경, 아이와 갈 곳을 상황별로 정리했어요.",
+      "lodging_query": "부산 숙소",
+      "tourapi": [
+        [
+          "26"
+        ]
+      ],
+      "nav": 2
+    },
+    {
+      "slug": "seoul",
+      "name": "서울",
+      "province": "서울",
+      "wave": 2,
+      "active": true,
+      "priority": 6,
+      "tagline": "궁궐과 한강, 전시와 시장이 한 도시에",
+      "intro": "경복궁과 북촌, 한강공원, 박물관과 시장까지 대중교통으로 둘러보기 좋은 곳을 모았어요. 비 오는 날 실내, 무료 관람, 야경 명소를 상황별로 골랐어요.",
+      "lodging_query": "서울 숙소",
+      "tourapi": [
+        [
+          "11"
+        ]
+      ],
+      "nav": 1
+    },
+    {
+      "slug": "gyeongju",
+      "name": "경주",
+      "province": "경북",
+      "wave": 2,
+      "active": false,
+      "priority": 7,
+      "tagline": "천년 고도의 유적과 야경",
+      "intro": "불국사와 대릉원, 동궁과 월지, 황리단길이 가까이 모여 있어요. 유적 관람 시간과 주차, 아이와 갈 곳을 상황별로 정리했어요.",
+      "lodging_query": "경주 숙소",
+      "tourapi": [
+        [
+          "47",
+          "130"
+        ]
+      ],
+      "nav": 6
+    },
+    {
+      "slug": "yeosu",
+      "name": "여수",
+      "province": "전남",
+      "wave": 2,
+      "active": false,
+      "priority": 8,
+      "tagline": "밤바다와 섬, 해산물의 도시",
+      "intro": "오동도와 돌산공원, 해상케이블카, 낭만포차 거리까지 바다를 따라 볼거리가 이어져요. 야경과 비 오는 날 코스를 상황별로 골랐어요.",
+      "lodging_query": "여수 숙소",
+      "tourapi": [
+        [
+          "12",
+          "130"
+        ]
+      ],
+      "nav": 7
+    },
+    {
+      "slug": "jeonju",
+      "name": "전주",
+      "province": "전북",
+      "wave": 2,
+      "active": false,
+      "priority": 9,
+      "tagline": "한옥마을과 맛의 도시",
+      "intro": "전주한옥마을과 경기전, 남부시장, 덕진공원을 걸어서 묶기 좋아요. 아침 식사, 비 올 때 실내, 주차 편한 곳을 상황별로 정리했어요.",
+      "lodging_query": "전주 숙소",
+      "tourapi": [
+        [
+          "52",
+          "111"
+        ],
+        [
+          "52",
+          "113"
+        ]
+      ],
+      "nav": 8
+    },
+    {
+      "slug": "incheon",
+      "name": "인천",
+      "province": "인천",
+      "wave": 3,
+      "active": true,
+      "priority": 10,
+      "tagline": "차이나타운과 섬, 공항이 가까운 바다 도시",
+      "intro": "차이나타운과 개항장 거리, 월미도, 송도, 섬 여행지까지 정리했어요. 아이와 갈 곳과 비 오는 날 실내를 상황별로 골랐어요.",
+      "lodging_query": "인천 숙소",
+      "tourapi": [
+        [
+          "28"
+        ]
+      ],
+      "nav": 10
+    },
+    {
+      "slug": "daegu",
+      "name": "대구",
+      "province": "대구",
+      "wave": 3,
+      "active": true,
+      "priority": 11,
+      "tagline": "근대 골목과 시장, 팔공산",
+      "intro": "근대골목과 서문시장, 수성못, 팔공산까지 시내와 근교를 함께 묶었어요. 비 오는 날 실내와 아이와 갈 곳을 상황별로 정리했어요.",
+      "lodging_query": "대구 숙소",
+      "tourapi": [
+        [
+          "27"
+        ]
+      ]
+    },
+    {
+      "slug": "daejeon",
+      "name": "대전",
+      "province": "대전",
+      "wave": 3,
+      "active": true,
+      "priority": 12,
+      "tagline": "과학관과 숲, 빵의 도시",
+      "intro": "국립중앙과학관과 엑스포과학공원, 장태산 휴양림, 대청호까지 모았어요. 아이와 갈 곳, 비 오는 날 실내를 상황별로 골랐어요.",
+      "lodging_query": "대전 숙소",
+      "tourapi": [
+        [
+          "30"
+        ]
+      ]
+    },
+    {
+      "slug": "suwon",
+      "name": "수원",
+      "province": "경기",
+      "wave": 3,
+      "active": false,
+      "priority": 13,
+      "tagline": "화성 성곽과 행궁, 통닭거리",
+      "intro": "수원화성과 화성행궁, 행리단길, 광교호수공원을 하루에 묶기 좋아요. 무료 주차와 비 오는 날 실내를 상황별로 정리했어요.",
+      "lodging_query": "수원 숙소",
+      "tourapi": [
+        [
+          "41",
+          "111"
+        ],
+        [
+          "41",
+          "113"
+        ],
+        [
+          "41",
+          "115"
+        ],
+        [
+          "41",
+          "117"
+        ]
+      ]
+    },
+    {
+      "slug": "gapyeong",
+      "name": "가평",
+      "province": "경기",
+      "wave": 3,
+      "active": false,
+      "priority": 14,
+      "tagline": "북한강과 섬, 수목원",
+      "intro": "남이섬과 쁘띠프랑스, 아침고요수목원, 북한강 레저까지 모았어요. 아이와 갈 곳과 비 오는 날 코스를 상황별로 골랐어요.",
+      "lodging_query": "가평 숙소",
+      "tourapi": [
+        [
+          "41",
+          "820"
+        ]
+      ]
+    },
+    {
+      "slug": "chuncheon",
+      "name": "춘천",
+      "province": "강원",
+      "wave": 3,
+      "active": false,
+      "priority": 15,
+      "tagline": "호수와 닭갈비, 레고랜드",
+      "intro": "소양강 스카이워크와 의암호, 김유정문학촌, 닭갈비골목을 묶기 좋아요. 아이와 갈 곳, 비 오는 날 실내를 상황별로 정리했어요.",
+      "lodging_query": "춘천 숙소",
+      "tourapi": [
+        [
+          "51",
+          "110"
+        ]
+      ]
+    },
+    {
+      "slug": "yangyang",
+      "name": "양양",
+      "province": "강원",
+      "wave": 3,
+      "active": false,
+      "priority": 16,
+      "tagline": "서핑 해변과 낙산사",
+      "intro": "낙산사와 하조대, 서피비치 같은 해변이 해안을 따라 이어져요. 해변 주차와 비 오는 날 코스를 상황별로 골랐어요.",
+      "lodging_query": "양양 숙소",
+      "tourapi": [
+        [
+          "51",
+          "830"
+        ]
+      ]
+    },
+    {
+      "slug": "pyeongchang",
+      "name": "평창",
+      "province": "강원",
+      "wave": 3,
+      "active": false,
+      "priority": 17,
+      "tagline": "대관령 목장과 오대산",
+      "intro": "대관령 양떼목장, 월정사 전나무숲, 스키장까지 사계절 코스를 모았어요. 아이와 갈 곳과 실내 코스를 상황별로 정리했어요.",
+      "lodging_query": "평창 숙소",
+      "tourapi": [
+        [
+          "51",
+          "760"
+        ]
+      ]
+    },
+    {
+      "slug": "tongyeong",
+      "name": "통영",
+      "province": "경남",
+      "wave": 3,
+      "active": false,
+      "priority": 18,
+      "tagline": "케이블카와 섬, 굴의 도시",
+      "intro": "미륵산 케이블카와 동피랑, 중앙시장, 섬 여행 배편까지 정리했어요. 야경과 비 오는 날 실내를 상황별로 골랐어요.",
+      "lodging_query": "통영 숙소",
+      "tourapi": [
+        [
+          "48",
+          "220"
+        ]
+      ]
+    },
+    {
+      "slug": "geoje",
+      "name": "거제",
+      "province": "경남",
+      "wave": 3,
+      "active": false,
+      "priority": 19,
+      "tagline": "외도와 바람의 언덕, 해안 드라이브",
+      "intro": "바람의 언덕과 외도 보타니아, 해금강, 몽돌해변이 해안을 따라 이어져요. 아이와 갈 곳과 주차 편한 곳을 상황별로 정리했어요.",
+      "lodging_query": "거제 숙소",
+      "tourapi": [
+        [
+          "48",
+          "310"
+        ]
+      ]
+    },
+    {
+      "slug": "pohang",
+      "name": "포항",
+      "province": "경북",
+      "wave": 3,
+      "active": false,
+      "priority": 20,
+      "tagline": "호미곶 일출과 스페이스워크",
+      "intro": "호미곶과 스페이스워크, 영일대해수욕장, 죽도시장을 묶기 좋아요. 야경과 아이와 갈 곳을 상황별로 골랐어요.",
+      "lodging_query": "포항 숙소",
+      "tourapi": [
+        [
+          "47",
+          "111"
+        ],
+        [
+          "47",
+          "113"
+        ]
+      ]
+    },
+    {
+      "slug": "gongju",
+      "name": "공주",
+      "province": "충남",
+      "wave": 3,
+      "active": false,
+      "priority": 21,
+      "tagline": "백제 왕도의 성곽과 고분",
+      "intro": "공산성과 무령왕릉과 왕릉원, 국립공주박물관, 제민천 골목을 걸어서 둘러보기 좋아요. 무료 관람과 비 오는 날 실내를 상황별로 정리했어요.",
+      "lodging_query": "공주 숙소",
+      "tourapi": [
+        [
+          "44",
+          "150"
+        ]
+      ]
+    },
+    {
+      "slug": "asan",
+      "name": "아산",
+      "province": "충남",
+      "wave": 3,
+      "active": false,
+      "priority": 22,
+      "tagline": "온천과 외암마을, 은행나무길",
+      "intro": "온양온천과 외암민속마을, 현충사, 곡교천 은행나무길을 모았어요. 아이와 갈 곳과 비 오는 날 실내를 상황별로 골랐어요.",
+      "lodging_query": "아산 숙소",
+      "tourapi": [
+        [
+          "44",
+          "200"
+        ]
+      ]
+    }
   ]
 }

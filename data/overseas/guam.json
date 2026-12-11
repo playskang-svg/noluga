@@ -1,0 +1,794 @@
+{
+ "slug": "guam",
+ "name": "괌",
+ "country": "미국령",
+ "checked": "2026-12-12",
+ "tagline": "호텔 앞 바다와 차모로 문화",
+ "intro": "괌은 호텔이 모인 투몬 만 앞바다에서 바로 물놀이를 하고, 차로 조금만 가면 수도 하갓냐의 스페인 시대 유적과 남부 해안 마을까지 닿는 섬이에요. 쇼핑몰과 박물관 같은 실내 장소도 있어 비 오는 날 대안이 있고, 아이와 함께하는 가족 여행 일정을 짜기에도 편한 곳이에요.",
+ "facts": {
+  "flight": "인천에서 괌 국제공항까지 직항편이 운항해요 (비행시간은 항공사·편마다 다름)",
+  "time_diff": "한국보다 1시간 빨라요",
+  "currency": "미국 달러(USD)",
+  "visa": "대한민국 여권은 괌-북마리아나 비자면제 프로그램으로 최대 45일 체류할 수 있어요. 2024년 11월 29일부터 출발 전 G-CNMI ETA(무료 전자여행허가)를 받아야 하고, 유효한 ESTA가 있으면 최대 90일 체류가 가능해요. 도착 72시간 전부터 괌 전자 세관신고서(EDF)도 내야 해요 (2026-12 외교부 해외안전여행·괌정부관광청 기준, 출국 전 재확인)",
+  "best_season": "1~5월 건기가 비가 적어요. 7~11월은 우기로 태풍 영향이 있을 수 있어요",
+  "power": "110~120V, 한국 플러그가 맞지 않아 어댑터(돼지코)가 필요해요",
+  "airport_to_center": "괌 국제공항에서 투몬 호텔가까지 차로 가까운 거리예요 (교통 상황에 따라 다름)",
+  "sources": [
+   "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+   "https://www.welcometoguam.co.kr/about-guam/entry-and-exit-formalities",
+   "https://g-cnmi-eta.cbp.dhs.gov/",
+   "https://www.dhs.gov/guam-cnmi-visa-waiver-program"
+  ]
+ },
+ "areas": [
+  {
+   "name": "투몬",
+   "good_for": "가족·첫 방문",
+   "pros": "호텔 앞이 바로 투몬 비치이고 쇼핑몰·식당이 걸어서 닿아요",
+   "cons": "남부 해안 명소는 차로 이동해야 해요",
+   "yeogi_keyword": "괌 투몬"
+  },
+  {
+   "name": "타무닝",
+   "good_for": "실속 숙박",
+   "pros": "투몬과 하갓냐 사이라 양쪽 이동이 편해요",
+   "cons": "해변 바로 앞 숙소가 적어요",
+   "yeogi_keyword": "괌 타무닝"
+  },
+  {
+   "name": "하갓냐",
+   "good_for": "역사·문화",
+   "pros": "스페인 광장, 대성당, 괌 박물관, 차모로 빌리지가 모여 있어요",
+   "cons": "리조트형 숙소가 적고 저녁엔 조용해요",
+   "yeogi_keyword": "괌 하갓냐"
+  }
+ ],
+ "places": [
+  {
+   "name": "투몬 비치",
+   "name_local": "Tumon Bay",
+   "type": "nature",
+   "area": "투몬 호텔가 앞",
+   "tags": [
+    "kids",
+    "night-view"
+   ],
+   "one_liner": "호텔 앞에서 바로 들어가는 바다",
+   "pros": [
+    "잔잔한 만 안쪽",
+    "스노클링 가능",
+    "해 질 녘 노을"
+   ],
+   "con": "호텔 앞 구간은 투숙객이 많아 붐벼요",
+   "tip": "산호를 밟지 않도록 아쿠아슈즈를 신으세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/things-to-do/beaches/",
+    "https://www.welcometoguam.co.kr/about-guam/villages/tamuning-tumon-harmon/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Guam_Tumon_Bay_beach.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Guam_Tumon_Bay_beach.jpg",
+    "author": "NJo",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "name": "사랑의 절벽",
+   "name_local": "Puntan Dos Amantes (Two Lovers Point)",
+   "type": "attraction",
+   "area": "투몬 만 북쪽 끝 절벽",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "투몬 만을 내려다보는 절벽 전망대",
+   "pros": [
+    "차모로 전설이 얽힌 곳",
+    "층층이 이어진 전망대",
+    "노을 명소"
+   ],
+   "con": "전망대 공간이 넓지 않아 단체가 오면 붐벼요",
+   "tip": "운영 종료가 19시라 노을은 일찍 지는 계절에 맞춰 가세요",
+   "hours": "매일 09:00~19:00",
+   "fee": "전망대 $3",
+   "official_url": "https://tlpguam.com/",
+   "sources": [
+    "https://tlpguam.com/pages/visit",
+    "https://www.welcometoguam.co.kr/listing/puntan-dos-amantes/1587",
+    "https://www.welcometoguam.co.kr/articles/post/photospot"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Two_lovers_point_%2880103943%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Two_lovers_point_(80103943).jpg",
+    "author": "Dorothy from USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "이파오 비치 공원",
+   "name_local": "Ypao Beach Park",
+   "type": "leisure",
+   "area": "투몬 남쪽 끝",
+   "tags": [
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "잔디밭과 바다가 붙은 공원",
+   "pros": [
+    "나무 그늘과 잔디",
+    "얕은 바다 물놀이",
+    "현지인 피크닉 장소"
+   ],
+   "con": "주말에는 행사와 현지 가족으로 붐벼요",
+   "tip": "평일 오전이 한적해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/things-to-do/beaches/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/A_big_GUAM_sign_at_Ypao_Beach_%2849331975366%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:A_big_GUAM_sign_at_Ypao_Beach_(49331975366).jpg",
+    "author": "Daniel Ramirez from Honolulu, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "건 비치",
+   "name_local": "Gun Beach",
+   "type": "nature",
+   "area": "투몬 만 북쪽",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "옛 일본군 포대가 남은 해변",
+   "pros": [
+    "전쟁 유적과 해변",
+    "투몬에서 걸어서 감",
+    "노을 보기 좋음"
+   ],
+   "con": "바위가 많아 물놀이는 조심해야 해요",
+   "tip": "해변 끝 포대 쪽은 길이 울퉁불퉁해 운동화가 편해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/things-to-do/world-war-ii-sites/historical-sites/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/One_of_two_20cm_Japanese_guns.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:One_of_two_20cm_Japanese_guns.jpg",
+    "author": "LegoLooney27",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "스페인 광장",
+   "name_local": "Plaza de España",
+   "type": "culture",
+   "area": "하갓냐",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "스페인 총독 관저 터의 광장",
+   "pros": [
+    "초콜릿 하우스 건물",
+    "대성당과 바로 옆",
+    "그늘진 정원"
+   ],
+   "con": "건물 내부 관람은 제한돼요",
+   "tip": "아가냐 대성당, 라테 스톤 공원과 걸어서 묶으세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/about-guam/villages/hagatna/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Chocolate_House_in_Hagatna.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chocolate_House_in_Hagatna.JPG",
+    "author": "Abasaa",
+    "license": "Public domain"
+   }
+  },
+  {
+   "name": "아가냐 대성당",
+   "name_local": "Dulce Nombre de Maria Cathedral Basilica",
+   "type": "culture",
+   "area": "하갓냐(스페인 광장 옆)",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "하갓냐 중심의 가톨릭 대성당",
+   "pros": [
+    "스페인 광장과 붙어 있음",
+    "스테인드글라스",
+    "괌 가톨릭의 중심"
+   ],
+   "con": "미사 시간에는 관람이 제한돼요",
+   "tip": "성당 예절에 맞게 어깨를 가리는 옷을 챙기세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/about-guam/villages/hagatna/",
+    "https://www.welcometoguam.co.kr/chamorro-culture/churches/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Dulce_Nombre_de_Maria_Cathedral_Basilica.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dulce_Nombre_de_Maria_Cathedral_Basilica.JPG",
+    "author": "Abasaa",
+    "license": "Public domain"
+   }
+  },
+  {
+   "name": "라테 스톤 공원",
+   "name_local": "Latte Stone Park",
+   "type": "culture",
+   "area": "하갓냐",
+   "tags": [],
+   "one_liner": "차모로 전통 돌기둥을 옮겨 둔 공원",
+   "pros": [
+    "라테 스톤 실물",
+    "하갓냐 유적과 가까움",
+    "짧게 들르기 좋음"
+   ],
+   "con": "규모가 작아 오래 머물 곳은 아니에요",
+   "tip": "공원 뒤편 일본군 동굴도 함께 보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/about-guam/villages/hagatna/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/THE_LATTE_STONE_-_panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:THE_LATTE_STONE_-_panoramio.jpg",
+    "author": "竹森聖",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "name": "산타 아게다 요새",
+   "name_local": "Fort Santa Agueda",
+   "type": "culture",
+   "area": "하갓냐 언덕",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "하갓냐 시내를 내려다보는 옛 요새",
+   "pros": [
+    "하갓냐 만 전망",
+    "스페인 시대 요새",
+    "차로 쉽게 오름"
+   ],
+   "con": "요새 자체는 작아요",
+   "tip": "해 질 녘에 하갓냐 시내 불빛을 보러 가기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/chamorro-culture/heritage-sites/spanish-forts/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Fort_Santa_Agueda1.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Fort_Santa_Agueda1.JPG",
+    "author": "Abasaa",
+    "license": "Public domain"
+   }
+  },
+  {
+   "name": "태평양 전쟁 국립역사공원",
+   "name_local": "War in the Pacific National Historical Park",
+   "type": "culture",
+   "area": "아산·아갓 해안",
+   "tags": [
+    "free-admission",
+    "nature-walk"
+   ],
+   "one_liner": "1944년 전투 현장을 보존한 국립공원",
+   "pros": [
+    "입장권 필요 없음",
+    "아산 만 전망대",
+    "해안 산책"
+   ],
+   "con": "구역이 여러 곳에 나뉘어 차로 옮겨 다녀야 해요",
+   "tip": "먼저 방문자센터에서 지도와 전시를 보고 다니면 이해가 쉬워요",
+   "hours": "",
+   "fee": "무료",
+   "official_url": "https://www.nps.gov/wapa/",
+   "sources": [
+    "https://www.nps.gov/wapa/planyourvisit/fees.htm"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/General_view_-_War_in_the_Pacific_National_Historical_Park_%28Asan_Beach_Unit%29_-_DSC00850.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:General_view_-_War_in_the_Pacific_National_Historical_Park_(Asan_Beach_Unit)_-_DSC00850.JPG",
+    "author": "Daderot",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "T. 스텔 뉴먼 방문자센터",
+   "name_local": "T. Stell Newman Visitor Center",
+   "type": "culture",
+   "area": "아산 인근 해군기지 정문 앞",
+   "tags": [
+    "rainy-day",
+    "kids",
+    "free-admission"
+   ],
+   "one_liner": "태평양 전쟁 전시와 영상 관",
+   "pros": [
+    "전쟁사 전시·영화",
+    "주니어 레인저 활동",
+    "무료 입장"
+   ],
+   "con": "일요일·월요일에는 문을 닫아요",
+   "tip": "아이와 가면 주니어 레인저 활동지를 받아 보세요",
+   "hours": "화~토 09:00~16:00",
+   "fee": "무료",
+   "official_url": "https://www.nps.gov/wapa/planyourvisit/visitorcenters.htm",
+   "sources": [
+    "https://www.nps.gov/wapa/planyourvisit/visitorcenters.htm",
+    "https://www.nps.gov/wapa/planyourvisit/fees.htm"
+   ]
+  },
+  {
+   "name": "괌 박물관",
+   "name_local": "Guam Museum",
+   "type": "culture",
+   "area": "하갓냐 스키너 광장 앞",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "차모로 역사와 문화를 다룬 박물관",
+   "pros": [
+    "차모로 문화 전시",
+    "하갓냐 유적과 가까움",
+    "실내 관람"
+   ],
+   "con": "운영 요일이 정해져 있어 미리 확인해야 해요",
+   "tip": "차모로 빌리지와 가까워 수요일 오후에 묶기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://guammuseum.org/",
+   "sources": [
+    "https://www.welcometoguam.co.kr/listing/guam-museum/2962/",
+    "https://guammuseum.org/"
+   ]
+  },
+  {
+   "name": "리티디안 포인트",
+   "name_local": "Ritidian Point (Guam National Wildlife Refuge)",
+   "type": "nature",
+   "area": "섬 최북단 이고",
+   "tags": [
+    "nature-walk",
+    "free-admission"
+   ],
+   "one_liner": "국립 야생동물보호구역 안 해변",
+   "pros": [
+    "개발되지 않은 해변",
+    "맑은 바다 빛깔",
+    "자연 산책로"
+   ],
+   "con": "월·화요일과 공휴일, 파도 높은 날은 닫혀요. 라이프가드가 없어요",
+   "tip": "16시에 닫으니 오전에 먼저 들르고, 산호초 바깥으로 나가지 마세요",
+   "hours": "수~일 07:30~16:00 (월·화, 연방 공휴일, 파도 높은 날 휴무)",
+   "fee": "무료",
+   "official_url": "https://www.fws.gov/refuge/guam",
+   "sources": [
+    "https://www.fws.gov/refuge/guam",
+    "https://www.welcometoguam.co.kr/about-guam/villages/yigo/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Ritidian_Point_at_Guam_%2829610014224%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ritidian_Point_at_Guam_(29610014224).jpg",
+    "author": "白士 李",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "탈로포포 폭포 공원",
+   "name_local": "Talofofo Falls Resort Park",
+   "type": "nature",
+   "area": "남부 탈로포포",
+   "tags": [
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "폭포와 곤돌라가 있는 공원",
+   "pros": [
+    "계곡 폭포",
+    "요코이 동굴",
+    "남부 드라이브 코스"
+   ],
+   "con": "투몬에서 차로 꽤 가야 해요",
+   "tip": "남부 해안 일주 드라이브 중간에 들르면 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/things-to-do/adventures/waterfalls/",
+    "https://www.welcometoguam.co.kr/about-guam/villages/talofofo/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Talofofo_Falls_bridge.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Talofofo_Falls_bridge.jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "솔레다드 요새",
+   "name_local": "Fort Nuestra Señora de la Soledad",
+   "type": "culture",
+   "area": "남부 우마탁",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "우마탁 만을 내려다보는 요새 터",
+   "pros": [
+    "남부 해안 전망",
+    "스페인 시대 유적",
+    "우마탁 마을과 가까움"
+   ],
+   "con": "편의시설이 거의 없어요",
+   "tip": "남부 일주 때 우마탁 마을과 함께 보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/chamorro-culture/heritage-sites/spanish-forts/",
+    "https://www.welcometoguam.co.kr/about-guam/villages/umatac/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Fort_Nuestra_Se%C3%B1ora_de_la_Soled%C3%A5d_-_Umatac%2C_Guam_-_DSC00943.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Fort_Nuestra_Se%C3%B1ora_de_la_Soled%C3%A5d_-_Umatac,_Guam_-_DSC00943.JPG",
+    "author": "Daderot",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "이나라한 천연 수영장",
+   "name_local": "Inarajan Natural Pools",
+   "type": "nature",
+   "area": "남부 이나라한",
+   "tags": [
+    "activity"
+   ],
+   "one_liner": "바위가 파도를 막아 생긴 바다 웅덩이",
+   "pros": [
+    "잔잔한 바닷물 웅덩이",
+    "남부 마을 풍경",
+    "드라이브 쉼터"
+   ],
+   "con": "파도가 높은 날은 위험해요",
+   "tip": "날씨가 좋은 날 물놀이 준비를 해 가세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/about-guam/villages/inarajan/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Salaglula_Pools_-_Inarajan%2C_Guam_-_DSC00979.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Salaglula_Pools_-_Inarajan,_Guam_-_DSC00979.JPG",
+    "author": "Daderot",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "코코스 섬",
+   "name_local": "Cocos Island",
+   "type": "leisure",
+   "area": "남부 메리조 앞바다",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "배로 건너가는 작은 해변 섬",
+   "pros": [
+    "얕고 맑은 바다",
+    "해양 레저 프로그램",
+    "하루 일정으로 다녀옴"
+   ],
+   "con": "배편 시간이 정해져 있어 자유롭게 오가기 어려워요",
+   "tip": "왕복 배와 레저가 묶인 상품으로 예약하는 경우가 많아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/about-guam/villages/merizo/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Cocos_Island_%28Guam%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cocos_Island_(Guam).jpg",
+    "author": "LittleT889",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "밸리 오브 더 라테",
+   "name_local": "Valley of the Latte Adventure Park",
+   "type": "leisure",
+   "area": "남부 탈로포포 강",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "강을 따라 차모로 문화를 체험하는 공원",
+   "pros": [
+    "리버 크루즈",
+    "카약·패들보드",
+    "차모로 문화 시연"
+   ],
+   "con": "예약제라 당일 이용이 어려울 수 있어요",
+   "tip": "출발 시간이 정해져 있어 미리 예약하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/chamorro-culture/cultural-presentations/valley-of-the-latte/"
+   ]
+  },
+  {
+   "name": "차모로 빌리지 수요 야시장",
+   "name_local": "Chamorro Village Wednesday Night Market",
+   "type": "shopping",
+   "area": "하갓냐",
+   "tags": [
+    "night-view",
+    "food",
+    "shopping",
+    "kids"
+   ],
+   "one_liner": "수요일 밤에 열리는 현지 야시장",
+   "pros": [
+    "바비큐 등 현지 음식",
+    "전통 춤 공연",
+    "괌산 공예품"
+   ],
+   "con": "수요일이 아니면 야시장이 열리지 않아요",
+   "tip": "수요일 저녁 일정을 비워 두고 현금을 준비하세요",
+   "hours": "수요일 17:30~21:30 (수요 야시장)",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/things-to-do/shopping/chamorro-village/",
+    "https://www.welcometoguam.co.kr/event/%EC%B0%A8%EB%AA%A8%EB%A1%9C-%EB%B9%8C%EB%A6%AC%EC%A7%80-%EC%88%98%EC%9A%94-%EC%95%BC%EC%8B%9C%EC%9E%A5-(chamorro-village%3A-wednesday-night-market)/518427"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Chamorro_Village_%2827223949484%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chamorro_Village_(27223949484).jpg",
+    "author": "yuki5287 from Fukuoka city, Japan",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "마이크로네시아 몰",
+   "name_local": "Micronesia Mall",
+   "type": "shopping",
+   "area": "데데도(투몬 북쪽)",
+   "tags": [
+    "shopping",
+    "rainy-day",
+    "kids",
+    "night-view"
+   ],
+   "one_liner": "괌에서 큰 실내 쇼핑몰",
+   "pros": [
+    "실내에서 오래 머물기 좋음",
+    "푸드코트",
+    "저녁 늦게까지 운영"
+   ],
+   "con": "투몬 남쪽 숙소에서는 셔틀이나 차가 필요해요",
+   "tip": "비 오는 날이나 한낮 더위를 피할 때 좋아요",
+   "hours": "월~토 10:00~21:00, 일 10:00~20:00",
+   "fee": "",
+   "official_url": "https://www.micronesiamall.com/",
+   "sources": [
+    "https://www.micronesiamall.com/",
+    "https://www.welcometoguam.co.kr/things-to-do/shopping/shopping-centers/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Micronesia_Mall1.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Micronesia_Mall1.JPG",
+    "author": "Abasaa",
+    "license": "Public domain"
+   }
+  },
+  {
+   "name": "괌 프리미어 아웃렛",
+   "name_local": "Guam Premier Outlets",
+   "type": "shopping",
+   "area": "타무닝",
+   "tags": [
+    "shopping",
+    "rainy-day"
+   ],
+   "one_liner": "브랜드 매장이 모인 아웃렛",
+   "pros": [
+    "의류·잡화 매장",
+    "식당가",
+    "투몬에서 가까움"
+   ],
+   "con": "매장 규모가 큰 편은 아니에요",
+   "tip": "세일 일정은 공식 사이트 행사 안내에서 확인하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.gpoguam.com/",
+   "sources": [
+    "https://www.gpoguam.com/",
+    "https://www.welcometoguam.co.kr/things-to-do/shopping/shopping-centers/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Guam_Premier_Outlets.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Guam_Premier_Outlets.JPG",
+    "author": "Abasaa",
+    "license": "Public domain"
+   }
+  },
+  {
+   "name": "제프스 파이러츠 코브",
+   "name_local": "Jeff's Pirates Cove",
+   "type": "restaurant",
+   "area": "남부 탈로포포 이판",
+   "tags": [
+    "food",
+    "rainy-day"
+   ],
+   "one_liner": "1979년 문을 연 해변 식당",
+   "pros": [
+    "바다 앞 식당과 바",
+    "작은 해변 박물관",
+    "남부 드라이브 쉼터"
+   ],
+   "con": "투몬에서 차로 꽤 멀어요",
+   "tip": "식사 손님은 해변 박물관을 무료로 볼 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.jeffspiratescove.com/",
+   "sources": [
+    "https://www.welcometoguam.co.kr/listing/jeffs-pirates-cove/162",
+    "https://www.jeffspiratescove.com/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Jeff%27s_Pirate_Cove_boat_-_Guam_%284175352831%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jeff%27s_Pirate_Cove_boat_-_Guam_(4175352831).jpg",
+    "author": "Dave O",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "name": "메스클라 차모로 퓨전 비스트로",
+   "name_local": "Meskla Chamoru Fusion Bistro",
+   "type": "restaurant",
+   "area": "하갓냐",
+   "tags": [
+    "food",
+    "indoor-date"
+   ],
+   "one_liner": "차모로 전통 요리를 내는 비스트로",
+   "pros": [
+    "피에스타 플래터",
+    "소꼬리찜",
+    "2009년부터 운영"
+   ],
+   "con": "저녁 시간에는 자리가 빨리 차요",
+   "tip": "여러 차모로 음식을 맛보려면 플래터 메뉴가 편해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/things-to-do/restaurants/",
+    "https://heytravel.kr/%EA%B4%8C%EC%9D%98-%EB%A7%9B"
+   ]
+  },
+  {
+   "name": "피카스 카페",
+   "name_local": "Pika's Cafe",
+   "type": "restaurant",
+   "area": "투몬 위쪽 마린 코어 드라이브",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "차모로식 브런치로 알려진 식당",
+   "pros": [
+    "차모로 소시지 베네딕트",
+    "현지 식재료",
+    "브런치 메뉴"
+   ],
+   "con": "주말 브런치 시간엔 대기가 생겨요",
+   "tip": "평일 오전에 가면 덜 기다려요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/things-to-do/restaurants/",
+    "https://heytravel.kr/%EA%B4%8C%EC%9D%98-%EB%A7%9B"
+   ]
+  },
+  {
+   "name": "피셔맨스 코브",
+   "name_local": "Fisherman's Cove",
+   "type": "restaurant",
+   "area": "투몬 힐튼 로드",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "생선을 골라 조리법을 정하는 해산물집",
+   "pros": [
+    "근해 생선 진열대",
+    "시푸드 보일",
+    "아히 포케"
+   ],
+   "con": "해산물 시가 메뉴라 가격 확인이 필요해요",
+   "tip": "저녁 5~6시 해피 아워에는 음료가 저렴해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.welcometoguam.co.kr/things-to-do/restaurants/",
+    "https://heytravel.kr/%EA%B4%8C%EC%9D%98-%EB%A7%9B"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "반나절: 하갓냐 역사 산책",
+   "stops": [
+    "스페인 광장",
+    "아가냐 대성당",
+    "라테 스톤 공원"
+   ],
+   "note": "세 곳이 걸어서 닿아요. 수요일이면 저녁에 차모로 빌리지 야시장으로 이어 가세요"
+  },
+  {
+   "title": "하루: 남부 해안 드라이브",
+   "stops": [
+    "태평양 전쟁 국립역사공원",
+    "솔레다드 요새",
+    "제프스 파이러츠 코브"
+   ],
+   "note": "서해안을 따라 남쪽으로 내려가 우마탁을 지나 동쪽 탈로포포에서 늦은 점심을 먹는 동선이에요"
+  }
+ ],
+ "faq": [
+  [
+   "괌에 가려면 ESTA가 꼭 필요한가요?",
+   "45일 이내 괌만 여행하면 ESTA 대신 무료 G-CNMI ETA를 받으면 돼요. 유효한 ESTA가 있으면 최대 90일 체류할 수 있어요. 미국 본토·하와이를 거치면 ESTA나 비자가 필요해요 (2026-12 기준, 출국 전 재확인)."
+  ],
+  [
+   "G-CNMI ETA는 언제 신청하나요?",
+   "미국 세관국경보호청은 늦어도 탑승 5일 전까지 공식 사이트(g-cnmi-eta.cbp.dhs.gov)에서 신청하라고 안내해요. 신청에는 여권, 셀카 사진, 이메일 등이 필요해요."
+  ],
+  [
+   "입국 때 따로 내야 하는 서류가 있나요?",
+   "괌에 들어오는 모든 여행객은 괌 전자 세관신고서(EDF)를 내야 해요. 도착 72시간 전부터 작성할 수 있고 가족당 1장이에요."
+  ],
+  [
+   "비 오는 날 괌에서 갈 만한 곳은요?",
+   "괌 박물관, 태평양 전쟁 국립역사공원 방문자센터(화~토), 마이크로네시아 몰, 괌 프리미어 아웃렛처럼 실내에서 오래 머물 수 있는 곳이 있어요."
+  ],
+  [
+   "무료로 갈 수 있는 곳이 있나요?",
+   "태평양 전쟁 국립역사공원은 입장권이 필요 없고 방문자센터 전시도 무료예요. 리티디안 포인트(괌 국립야생동물보호구역)도 무료지만 수~일 07:30~16:00에만 열어요. 사랑의 절벽 전망대는 $3예요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Guam_Tumon_Bay_beach.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Guam_Tumon_Bay_beach.jpg",
+  "author": "NJo",
+  "license": "CC BY 3.0"
+ },
+ "sources": [
+  "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+  "https://www.welcometoguam.co.kr/about-guam/entry-and-exit-formalities",
+  "https://www.welcometoguam.co.kr/things-to-do/",
+  "https://www.nps.gov/wapa/"
+ ]
+}

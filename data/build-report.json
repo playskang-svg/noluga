@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "places": 496,
+ "places": 1598,
  "pages": [
   {
    "url": "/gangneung/rainy-day",
@@ -29,7 +29,7 @@
   },
   {
    "url": "/gangneung/easy-parking-cafe",
-   "n": 7,
+   "n": 6,
    "indexable": true
   },
   {
@@ -229,6 +229,456 @@
   },
   {
    "url": "/cheonan/half-day-course",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/rainy-day",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/indoor-date",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/kids",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/pet",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/free-parking",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/easy-parking-cafe",
+   "n": 11,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/breakfast",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/food",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/cafe",
+   "n": 13,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/free-admission",
+   "n": 20,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/nature-walk",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/activity",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/night-view",
+   "n": 6,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/shopping",
+   "n": 8,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/stay",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/jeju/half-day-course",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/busan/rainy-day",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/busan/indoor-date",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/busan/kids",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/busan/pet",
+   "n": 13,
+   "indexable": true
+  },
+  {
+   "url": "/busan/free-parking",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/busan/easy-parking-cafe",
+   "n": 8,
+   "indexable": true
+  },
+  {
+   "url": "/busan/breakfast",
+   "n": 7,
+   "indexable": true
+  },
+  {
+   "url": "/busan/food",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/busan/cafe",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/busan/free-admission",
+   "n": 20,
+   "indexable": true
+  },
+  {
+   "url": "/busan/nature-walk",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/busan/activity",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/busan/night-view",
+   "n": 10,
+   "indexable": true
+  },
+  {
+   "url": "/busan/shopping",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/busan/stay",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/busan/half-day-course",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/rainy-day",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/indoor-date",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/kids",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/pet",
+   "n": 13,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/free-parking",
+   "n": 8,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/breakfast",
+   "n": 3,
+   "indexable": false
+  },
+  {
+   "url": "/seoul/food",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/cafe",
+   "n": 3,
+   "indexable": false
+  },
+  {
+   "url": "/seoul/free-admission",
+   "n": 20,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/nature-walk",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/activity",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/night-view",
+   "n": 8,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/shopping",
+   "n": 10,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/stay",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/seoul/half-day-course",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/rainy-day",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/indoor-date",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/kids",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/pet",
+   "n": 10,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/free-parking",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/breakfast",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/food",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/free-admission",
+   "n": 20,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/nature-walk",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/activity",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/shopping",
+   "n": 4,
+   "indexable": false
+  },
+  {
+   "url": "/incheon/stay",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/incheon/half-day-course",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/rainy-day",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/indoor-date",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/kids",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/pet",
+   "n": 6,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/free-parking",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/breakfast",
+   "n": 6,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/food",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/cafe",
+   "n": 3,
+   "indexable": false
+  },
+  {
+   "url": "/daegu/free-admission",
+   "n": 20,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/nature-walk",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/activity",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/night-view",
+   "n": 5,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/shopping",
+   "n": 8,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/stay",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daegu/half-day-course",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/rainy-day",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/indoor-date",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/kids",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/pet",
+   "n": 14,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/free-parking",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/easy-parking-cafe",
+   "n": 8,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/food",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/cafe",
+   "n": 9,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/free-admission",
+   "n": 20,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/nature-walk",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/activity",
+   "n": 15,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/night-view",
+   "n": 5,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/shopping",
+   "n": 10,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/stay",
+   "n": 13,
+   "indexable": true
+  },
+  {
+   "url": "/daejeon/half-day-course",
    "n": 9,
    "indexable": true
   }

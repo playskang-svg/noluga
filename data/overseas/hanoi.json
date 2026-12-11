@@ -1,0 +1,819 @@
+{
+ "slug": "hanoi",
+ "name": "하노이",
+ "country": "베트남",
+ "checked": "2026-12-12",
+ "tagline": "호수와 구시가, 천 년 도읍의 유적",
+ "intro": "하노이는 걸어서 도시 역사와 거리 음식을 함께 보는 여행에 맞아요. 호안끼엠 호수를 중심으로 구시가 골목과 수상인형극장, 오페라하우스가 모여 있고, 서쪽 바딘 지구에는 문묘와 탕롱 황성, 호찌민 묘소가 있어요. 주말 밤에는 호수 주변이 보행자 거리로 바뀌고, 비 오는 날 갈 박물관도 많아요.",
+ "facts": {
+  "flight": "인천에서 하노이 노이바이 국제공항으로 가는 직항편이 있어요. 소요시간은 항공사·편마다 달라 예약할 때 확인하세요.",
+  "time_diff": "한국보다 2시간 느려요",
+  "currency": "베트남 동(VND)",
+  "visa": "대한민국 일반여권 무비자 45일, 여권 잔여 유효기간 6개월 이상, 출국 예약 항공권 필요 (2026-12 외교부 해외안전여행 기준, 출국 전 재확인)",
+  "best_season": "9~11월 가을이 선선해요. 6~8월은 덥고 비가 많고, 12~2월은 쌀쌀해요",
+  "power": "220V, 한국 플러그 대부분 사용 가능",
+  "airport_to_center": "노이바이 국제공항에서 시내 중심까지 택시로 약 35분이에요(교통 상황에 따라 달라요)",
+  "sources": [
+   "https://0404.go.kr/ntnSafetyInfo/86/detail",
+   "https://overseas.mofa.go.kr/vn-ko/brd/m_26405/view.do?seq=11",
+   "https://www.ana.co.jp/en/us/travel-information/airport-and-city-info/hanoi"
+  ]
+ },
+ "areas": [
+  {
+   "name": "구시가(호안끼엠)",
+   "good_for": "첫 방문·도보 여행",
+   "pros": "호수, 수상인형극장, 거리 음식이 걸어서 닿아요",
+   "cons": "오토바이가 많고 골목이 붐벼요",
+   "yeogi_keyword": "하노이 구시가"
+  },
+  {
+   "name": "프렌치 쿼터",
+   "good_for": "조용한 숙박·가족",
+   "pros": "오페라하우스, 호아로 수용소, 여성 박물관이 가까워요",
+   "cons": "구시가 야시장까지는 조금 걸어야 해요",
+   "yeogi_keyword": "하노이 오페라하우스"
+  },
+  {
+   "name": "서호 주변(떠이호)",
+   "good_for": "호수 산책·장기 숙박",
+   "pros": "호숫가 산책과 쩐꾸옥 사원이 가까워요",
+   "cons": "구시가와 바딘 명소는 차로 이동해요",
+   "yeogi_keyword": "하노이 서호"
+  },
+  {
+   "name": "바딘 지구",
+   "good_for": "역사 유적 위주",
+   "pros": "문묘, 탕롱 황성, 호찌민 묘소가 가까워요",
+   "cons": "저녁 먹거리와 야시장은 구시가로 이동해요",
+   "yeogi_keyword": "하노이 바딘"
+  }
+ ],
+ "places": [
+  {
+   "name": "호안끼엠 호수",
+   "name_local": "Hồ Hoàn Kiếm",
+   "type": "nature",
+   "area": "구시가 남쪽, 시내 중심",
+   "tags": [
+    "nature-walk",
+    "night-view"
+   ],
+   "one_liner": "시내 한가운데의 산책 호수",
+   "pros": [
+    "호숫가 산책",
+    "응옥선 사당",
+    "구시가와 바로 연결"
+   ],
+   "con": "호수 둘레 도로는 평일에 차와 오토바이가 많아요",
+   "tip": "금~일 저녁에는 호수 주변이 보행자 거리로 바뀌어 걷기 편해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnamtourism.gov.vn/en/post/13238",
+    "https://hanoigo.hanoi.gov.vn/en/place/pho-di-bo-ho-guom"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hanoi%2C_Vietnam%2C_Hoan_Kiem_Lake.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Hoan_Kiem_Lake.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "응옥선 사당",
+   "name_local": "Đền Ngọc Sơn",
+   "type": "culture",
+   "area": "호안끼엠 호수 북쪽 섬",
+   "tags": [],
+   "one_liner": "붉은 다리로 건너는 호수 위 사당",
+   "pros": [
+    "붉은 테혹 다리",
+    "호수 전망",
+    "구시가 바로 앞"
+   ],
+   "con": "공간이 좁아 단체 관광객이 몰리면 붐벼요",
+   "tip": "아침 일찍 가면 다리 위 사진을 여유 있게 찍을 수 있어요",
+   "hours": "",
+   "fee": "50,000동",
+   "official_url": "",
+   "sources": [
+    "https://vietnamtourism.gov.vn/en/post/19390"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Ngoc_Son_Temple%2C_Hanoi_%2815%29_%2837780892234%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ngoc_Son_Temple,_Hanoi_(15)_(37780892234).jpg",
+    "author": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "하노이 구시가",
+   "name_local": "Phố cổ Hà Nội",
+   "type": "attraction",
+   "area": "호안끼엠 호수 북쪽",
+   "tags": [
+    "night-view",
+    "food",
+    "shopping"
+   ],
+   "one_liner": "업종별 옛 거리가 이어진 골목",
+   "pros": [
+    "거리 음식",
+    "옛 상가 거리",
+    "주말 야시장"
+   ],
+   "con": "인도에 오토바이가 서 있어 걷기 불편한 곳이 많아요",
+   "tip": "주말 밤 항다오 거리 야시장과 묶어 걸어 보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnam.travel/things-to-do/explore-old-quarter-your-way"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Old_Quarter_street_scene%2C_Hanoi_%281%29_%2838464672752%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Old_Quarter_street_scene,_Hanoi_(1)_(38464672752).jpg",
+    "author": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "문묘",
+   "name_local": "Văn Miếu Quốc Tử Giám",
+   "type": "culture",
+   "area": "바딘 지구 남쪽 꾸옥뜨지암 거리",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "베트남 첫 대학이 있던 공자 사당",
+   "pros": [
+    "옛 정원과 문",
+    "과거 급제비",
+    "야간 투어"
+   ],
+   "con": "단체 관광객이 많은 시간대엔 붐벼요",
+   "tip": "수·토·일 저녁에는 야간 투어가 따로 열려요. 16세 미만은 무료예요",
+   "hours": "매일 08:00~17:00(야간 투어 수·토·일 18:30~22:00)",
+   "fee": "70,000동(16세 미만 무료)",
+   "official_url": "https://vanmieu.gov.vn/vi/visitor-information",
+   "sources": [
+    "https://vanmieu.gov.vn/vi/visitor-information"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Main_gate_of_the_Temple_of_Literature%2C_Hanoi%2C_Vietnam%2C_20240123_0929_3068.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Main_gate_of_the_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0929_3068.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "호찌민 묘소",
+   "name_local": "Lăng Chủ tịch Hồ Chí Minh",
+   "type": "culture",
+   "area": "바딘 광장",
+   "tags": [],
+   "one_liner": "바딘 광장의 대리석 묘소",
+   "pros": [
+    "바딘 광장",
+    "한기둥 사원과 가까움",
+    "국가 상징 장소"
+   ],
+   "con": "오전에만 열고 정기 보수 기간에는 문을 닫아요",
+   "tip": "어깨와 무릎을 가리는 옷을 입고 오전 일찍 가세요. 운영일은 방문 전에 확인하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnam.travel/things-to-do/perfect-weekend-ha-noi"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hanoi_Vietnam_Mausoleum-of-Ho-Chi-Minh-03.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Mausoleum-of-Ho-Chi-Minh-03.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "한기둥 사원",
+   "name_local": "Chùa Một Cột",
+   "type": "culture",
+   "area": "바딘 광장 뒤편",
+   "tags": [],
+   "one_liner": "기둥 하나 위에 세운 작은 사원",
+   "pros": [
+    "독특한 모양",
+    "묘소와 가까움",
+    "짧은 관람"
+   ],
+   "con": "규모가 작아 오래 머무는 곳은 아니에요",
+   "tip": "호찌민 묘소와 같은 동선으로 묶어 보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/One_Pillar_Pagoda"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/One_Pillar_Pagoda%2C_Hanoi%2C_Vietnam%2C_20240123_1122_3222.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:One_Pillar_Pagoda,_Hanoi,_Vietnam,_20240123_1122_3222.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "탕롱 황성",
+   "name_local": "Hoàng thành Thăng Long",
+   "type": "culture",
+   "area": "바딘 지구 호앙지에우 거리",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "천 년 도읍의 왕궁 터",
+   "pros": [
+    "유네스코 세계유산",
+    "발굴 유적",
+    "넓은 경내"
+   ],
+   "con": "그늘이 적어 한낮에는 더워요",
+   "tip": "문묘와 걸어서 묶을 수 있어요. 온라인 예매도 가능해요",
+   "hours": "매일 08:00~17:00",
+   "fee": "100,000동",
+   "official_url": "https://hoangthanhthanglong.vn/en/ticket-price",
+   "sources": [
+    "https://hoangthanhthanglong.vn/en/ticket-price",
+    "https://hoangthanhthanglong.vn/gia-ve-tham-quan-hoang-thanh-thang-long"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Central_Sector_of_the_Imperial_Citadel_of_Thang_Long_-_Hanoi.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Central_Sector_of_the_Imperial_Citadel_of_Thang_Long_-_Hanoi.jpg",
+    "author": "katiebordner",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "베트남 민족학 박물관",
+   "name_local": "Bảo tàng Dân tộc học Việt Nam",
+   "type": "culture",
+   "area": "시내 서쪽 꺼우저이(차로 이동)",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "54개 민족의 생활을 보는 박물관",
+   "pros": [
+    "실내 전시관",
+    "야외 전통 가옥",
+    "아이와 관람"
+   ],
+   "con": "시내 중심에서 멀어 차로 오가야 해요",
+   "tip": "월요일은 휴관이에요. 실내 전시 뒤 야외 가옥까지 보면 반나절 걸려요",
+   "hours": "08:30~17:30(월요일·설 연휴 휴관)",
+   "fee": "40,000동",
+   "official_url": "https://www.vme.org.vn/en",
+   "sources": [
+    "https://www.vme.org.vn/en"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Tr%E1%BB%91ng_%C4%90%E1%BB%93ng_building%2C_Vietnam_Museum_of_Ethnology.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tr%E1%BB%91ng_%C4%90%E1%BB%93ng_building,_Vietnam_Museum_of_Ethnology.jpg",
+    "author": "Nam Hy Hoàng Phong",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "name": "호아로 수용소",
+   "name_local": "Di tích Nhà tù Hỏa Lò",
+   "type": "culture",
+   "area": "프렌치 쿼터, 호안끼엠 남서쪽",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "식민지·전쟁기 수용소 유적",
+   "pros": [
+    "실내 전시",
+    "시내 중심",
+    "16세 미만 무료"
+   ],
+   "con": "수감 생활을 재현한 전시가 무거울 수 있어요",
+   "tip": "명절·공휴일에도 문을 열어요. 조용히 관람하세요",
+   "hours": "매일 08:00~17:00",
+   "fee": "50,000동(16세 미만 무료)",
+   "official_url": "https://hoalo.vn/EN/Home/Ve",
+   "sources": [
+    "https://hoalo.vn/EN/Home/Ve"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Hoa_Lo_Prison_%28Maison_Centrale%29%2C_Hanoi_%286923115824%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hoa_Lo_Prison_(Maison_Centrale),_Hanoi_(6923115824).jpg",
+    "author": "David McKelvey from Brisbane, Australia",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "하노이 오페라하우스",
+   "name_local": "Nhà hát Lớn Hà Nội",
+   "type": "culture",
+   "area": "프렌치 쿼터 짱띠엔 거리 끝",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "프랑스식 대극장 건물",
+   "pros": [
+    "고전 건축",
+    "저녁 조명",
+    "공연 관람"
+   ],
+   "con": "공연이 없는 날은 외관만 볼 수 있어요",
+   "tip": "공연 일정은 미리 확인하고, 저녁 조명이 켜진 외관을 함께 보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hanoi_Opera_House"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hanoi_Opera_House%2C_24_December_2016.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hanoi_Opera_House,_24_December_2016.jpg",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "성 요셉 대성당",
+   "name_local": "Nhà thờ Lớn Hà Nội",
+   "type": "culture",
+   "area": "구시가 서쪽 냐토 거리",
+   "tags": [],
+   "one_liner": "구시가 옆 고딕풍 성당",
+   "pros": [
+    "오래된 석조 외관",
+    "주변 카페 거리",
+    "구시가 도보권"
+   ],
+   "con": "미사 시간 외에는 내부 출입이 제한될 수 있어요",
+   "tip": "성당 앞 골목 카페에서 쉬어 가기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Joseph%27s_Cathedral,_Hanoi"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Hanoi_sjc.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hanoi_sjc.jpg",
+    "author": "Bonjin/凡人[ラナ]",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "name": "쩐꾸옥 사원",
+   "name_local": "Chùa Trấn Quốc",
+   "type": "culture",
+   "area": "서호 동쪽 작은 섬",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "서호 위의 오래된 탑 사원",
+   "pros": [
+    "붉은 다층탑",
+    "호수 풍경",
+    "서호 산책과 연결"
+   ],
+   "con": "사원이라 짧은 옷은 피하는 편이 좋아요",
+   "tip": "해 질 무렵 서호 산책과 묶으면 호수 풍경이 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tr%E1%BA%A5n_Qu%E1%BB%91c_Pagoda"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Tran_Quoc_Pagoda%2C_Hanoi%2C_Vietnam%2C_20240204_1409_5812.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tran_Quoc_Pagoda,_Hanoi,_Vietnam,_20240204_1409_5812.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "서호",
+   "name_local": "Hồ Tây",
+   "type": "nature",
+   "area": "시내 북서쪽 떠이호",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "시내에서 가장 큰 호수",
+   "pros": [
+    "호숫가 산책",
+    "노을 풍경",
+    "호숫가 카페"
+   ],
+   "con": "호수가 넓어 한 바퀴를 걷기엔 멀어요",
+   "tip": "쩐꾸옥 사원 주변 구간만 걸어도 충분해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/West_Lake_(Hanoi)"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/West_Lake_%28Hanoi%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:West_Lake_(Hanoi).jpg",
+    "author": "Rungbachduong",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "베트남 여성 박물관",
+   "name_local": "Bảo tàng Phụ nữ Việt Nam",
+   "type": "culture",
+   "area": "프렌치 쿼터 리타이또 거리",
+   "tags": [
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "여성의 삶과 전통 의상을 보는 곳",
+   "pros": [
+    "실내 전시",
+    "전통 의상",
+    "시내 중심"
+   ],
+   "con": "전시가 여러 층이라 계단 이동이 있어요",
+   "tip": "호아로 수용소와 가까워 비 오는 날 함께 묶기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vietnamese_Women%27s_Museum"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Vietnamese_Women%27s_Museum%2C_Women%27s_Fashion_section.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vietnamese_Women%27s_Museum,_Women%27s_Fashion_section.JPG",
+    "author": "Aumusee",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "베트남 국립미술관",
+   "name_local": "Bảo tàng Mỹ thuật Việt Nam",
+   "type": "culture",
+   "area": "바딘 지구, 문묘 맞은편",
+   "tags": [
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "옛 조각부터 근현대 회화까지",
+   "pros": [
+    "실내 전시",
+    "문묘와 가까움",
+    "조용한 관람"
+   ],
+   "con": "전시가 넓어 대충 보면 지나치는 작품이 많아요",
+   "tip": "문묘 관람 뒤 길 건너 바로 들르기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vietnam_National_Museum_of_Fine_Arts"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Vietnam_National_Museum_of_Fine_Arts_01.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vietnam_National_Museum_of_Fine_Arts_01.JPG",
+    "author": "Daaé",
+    "license": "Public domain"
+   }
+  },
+  {
+   "name": "롱비엔 다리",
+   "name_local": "Cầu Long Biên",
+   "type": "attraction",
+   "area": "구시가 동쪽 홍강 위",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "홍강을 건너는 옛 철교",
+   "pros": [
+    "철교 구조",
+    "홍강 풍경",
+    "구시가와 가까움"
+   ],
+   "con": "보행로가 좁고 오토바이 옆을 걸어야 해요",
+   "tip": "동쑤언 시장 구경 뒤 걸어서 들르기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Long_Bi%C3%AAn_Bridge"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Long-bien-bridge-3371615.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Long-bien-bridge-3371615.jpg",
+    "author": "Quangpraha",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "탕롱 수상인형극장",
+   "name_local": "Nhà hát Múa rối Thăng Long",
+   "type": "leisure",
+   "area": "호안끼엠 호수 북동쪽 딘띠엔호앙 거리 57B",
+   "tags": [
+    "kids",
+    "rainy-day",
+    "night-view"
+   ],
+   "one_liner": "물 위에서 펼치는 전통 인형극",
+   "pros": [
+    "실내 공연",
+    "저녁 공연",
+    "호수 바로 옆"
+   ],
+   "con": "공연 시간이 정해져 있어 미리 예매하는 게 좋아요",
+   "tip": "공연은 약 50분이고 하루 여러 회 열려요. 저녁 회차는 일찍 매진될 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://nhahatmuaroithanglong.vn/en",
+   "sources": [
+    "https://nhahatmuaroithanglong.vn/en",
+    "https://nhahatmuaroithanglong.vn/en/ticket-book"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Hanoi_Vietnam_Thang-Long-Water-Puppet-Theatre-01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Thang-Long-Water-Puppet-Theatre-01.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "밧짱 도자기 마을",
+   "name_local": "Làng gốm Bát Tràng",
+   "type": "leisure",
+   "area": "시내에서 약 14km, 홍강 건너 쟈럼",
+   "tags": [
+    "kids",
+    "activity",
+    "shopping"
+   ],
+   "one_liner": "직접 그릇을 빚는 도자기 마을",
+   "pros": [
+    "도자기 만들기",
+    "도자기 시장",
+    "도자기 박물관"
+   ],
+   "con": "시내에서 떨어져 있어 반나절 이상 잡아야 해요",
+   "tip": "만든 도자기는 말려서 가져가요. 시장에서 생활 그릇도 고를 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnamtourism.gov.vn/en/post/20487"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Bat-Trang-Ceramic-Village1.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bat-Trang-Ceramic-Village1.jpg",
+    "author": "Steven C. Price",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "호안끼엠 보행자 거리",
+   "name_local": "Phố đi bộ Hồ Gươm",
+   "type": "leisure",
+   "area": "호안끼엠 호수 주변",
+   "tags": [
+    "kids",
+    "night-view",
+    "nature-walk"
+   ],
+   "one_liner": "주말 밤 차 없는 호숫가 거리",
+   "pros": [
+    "차 없는 거리",
+    "거리 공연",
+    "아이 놀이"
+   ],
+   "con": "주말 저녁에는 사람이 많아 아이를 잘 챙겨야 해요",
+   "tip": "금·토·일 저녁(여름 19시, 겨울 18시부터) 차량을 막아요",
+   "hours": "금·토·일 저녁(여름 19:00, 겨울 18:00부터)",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnamtourism.gov.vn/en/post/13238",
+    "https://hanoigo.hanoi.gov.vn/en/place/pho-di-bo-ho-guom"
+   ]
+  },
+  {
+   "name": "동쑤언 시장",
+   "name_local": "Chợ Đồng Xuân",
+   "type": "shopping",
+   "area": "구시가 북쪽",
+   "tags": [
+    "shopping",
+    "rainy-day"
+   ],
+   "one_liner": "구시가 북쪽의 큰 실내 도매시장",
+   "pros": [
+    "지붕 있는 건물",
+    "생활용품·원단",
+    "구시가 도보권"
+   ],
+   "con": "도매 위주라 낱개로 안 파는 가게도 있어요",
+   "tip": "롱비엔 다리와 가까워 함께 묶어 보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C4%90%E1%BB%93ng_Xu%C3%A2n_Market"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Dong_Xuan_market.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dong_Xuan_market.jpg",
+    "author": "Juliana Ng from Singapore",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "구시가 주말 야시장",
+   "name_local": "Chợ đêm phố cổ Hàng Đào",
+   "type": "shopping",
+   "area": "구시가 항다오 거리",
+   "tags": [
+    "night-view",
+    "food",
+    "shopping"
+   ],
+   "one_liner": "주말 밤 열리는 구시가 야시장",
+   "pros": [
+    "길거리 음식",
+    "주말 밤 운영",
+    "호수와 가까움"
+   ],
+   "con": "주말에만 열려 평일 일정이면 볼 수 없어요",
+   "tip": "보행자 거리와 이어져 호수 산책 뒤 걸어가기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnam.travel/things-to-do/explore-old-quarter-your-way",
+    "http://sovhttdl.hanoi.gov.vn/en/hanoi-officially-expands-walking-space-old-quarter-january-1-2021"
+   ]
+  },
+  {
+   "name": "퍼 쟈쭈옌 밧단",
+   "name_local": "Phở Gia Truyền Bát Đàn",
+   "type": "restaurant",
+   "area": "구시가 밧단 거리 49",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "줄 서서 먹는 하노이식 소고기 쌀국수",
+   "pros": [
+    "맑은 소고기 국물",
+    "구시가 안",
+    "미쉐린 빕구르망 선정"
+   ],
+   "con": "줄을 서서 주문하고 직접 그릇을 들고 자리를 찾아요",
+   "tip": "점심 시간대엔 문을 닫아요. 아침 일찍 가면 줄이 짧아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen",
+    "https://vnexpress.net/xep-hang-an-pho-ha-noi-ngay-le-2-9-5115756.html"
+   ]
+  },
+  {
+   "name": "분짜 흐엉리엔",
+   "name_local": "Bún chả Hương Liên",
+   "type": "restaurant",
+   "area": "하이바쯩 레반흐우 거리 24",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "숯불 고기 국수 분짜 노포",
+   "pros": [
+    "하노이식 분짜",
+    "오래된 가게",
+    "프렌치 쿼터와 가까움"
+   ],
+   "con": "점심 시간에는 자리가 금방 차요",
+   "tip": "국수와 채소를 소스에 담가 고기와 함께 먹어요. 튀김 넴을 곁들여도 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnam.travel/things-to-do/explore-old-quarter-your-way"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Bun_cha_Hanoi.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bun_cha_Hanoi.jpg",
+    "author": "Weetjesman",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "카페 지앙",
+   "name_local": "Café Giảng",
+   "type": "restaurant",
+   "area": "구시가 호안끼엠 북쪽",
+   "tags": [
+    "food",
+    "indoor-date"
+   ],
+   "one_liner": "에그커피를 처음 만든 카페",
+   "pros": [
+    "원조 에그커피",
+    "구시가 안",
+    "실내 좌석"
+   ],
+   "con": "좁은 골목 안이라 자리가 좁아요",
+   "tip": "구시가 산책 중 쉬어 가기 좋아요. 에그커피 말고 일반 커피도 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnam.travel/things-to-do/explore-old-quarter-your-way",
+    "https://vietnam.travel/things-to-do/perfect-weekend-ha-noi"
+   ]
+  },
+  {
+   "name": "짜까 라봉",
+   "name_local": "Chả cá Lã Vọng",
+   "type": "restaurant",
+   "area": "구시가 짜까 거리 14",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "강황 생선구이 짜까의 원조집",
+   "pros": [
+    "원조 짜까",
+    "식탁에서 굽는 생선",
+    "구시가 안"
+   ],
+   "con": "메뉴가 짜까 하나라 선택지가 없어요",
+   "tip": "생선에 딜과 쪽파를 볶아 쌀국수, 땅콩과 함께 먹어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnam.travel/things-to-do/explore-old-quarter-your-way",
+    "https://en.wikipedia.org/wiki/Ch%E1%BA%A3_c%C3%A1_L%C3%A3_V%E1%BB%8Dng"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "반나절: 바딘 역사 코스",
+   "stops": [
+    "호찌민 묘소",
+    "한기둥 사원",
+    "문묘"
+   ],
+   "note": "오전 일찍 묘소와 사원을 보고 남쪽 문묘까지 이동해요. 묘소는 오전에만 열어요"
+  },
+  {
+   "title": "저녁: 호수와 구시가 코스",
+   "stops": [
+    "호안끼엠 호수",
+    "탕롱 수상인형극장",
+    "구시가 주말 야시장"
+   ],
+   "note": "호숫가를 걷고 저녁 인형극을 본 뒤 주말이면 항다오 거리 야시장으로 가요"
+  }
+ ],
+ "faq": [
+  [
+   "하노이는 비자가 필요한가요?",
+   "대한민국 일반여권은 무비자로 45일까지 머물 수 있어요. 여권 잔여 유효기간 6개월 이상과 출국 예약 항공권이 필요해요(2026-12 외교부 해외안전여행 기준, 출국 전 재확인)."
+  ],
+  [
+   "문묘와 탕롱 황성 입장료는 얼마인가요?",
+   "공식 사이트 기준 문묘 70,000동, 탕롱 황성 100,000동이고 두 곳 모두 08:00~17:00에 열어요(2026-12 확인, 방문 전 재확인)."
+  ],
+  [
+   "보행자 거리는 언제 열리나요?",
+   "베트남 관광청 안내에 따르면 금·토·일 저녁에 호안끼엠 호수 주변 도로의 차량을 막아요. 여름은 19시, 겨울은 18시부터예요."
+  ],
+  [
+   "비 오는 날 갈 곳이 있나요?",
+   "수상인형극장, 호아로 수용소, 여성 박물관, 국립미술관, 민족학 박물관처럼 실내에서 오래 머무는 곳이 많아요."
+  ],
+  [
+   "공항에서 시내까지 얼마나 걸리나요?",
+   "항공사 공식 안내 기준 노이바이 공항에서 시내 중심까지 택시로 약 35분이에요. 출퇴근 시간에는 더 걸릴 수 있어요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sunset_over_Hanoi_After_the_Rain.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Sunset_over_Hanoi_After_the_Rain.jpg",
+  "author": "Christopher Crouzet",
+  "license": "CC BY-SA 4.0"
+ },
+ "sources": [
+  "https://0404.go.kr/ntnSafetyInfo/86/detail",
+  "https://vietnam.travel/places-to-go/northern-vietnam/ha-noi",
+  "https://vietnamtourism.gov.vn/en/post/19390",
+  "https://hanoigo.hanoi.gov.vn/en/place/pho-di-bo-ho-guom"
+ ]
+}

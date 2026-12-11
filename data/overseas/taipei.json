@@ -1,0 +1,733 @@
+{
+ "slug": "taipei",
+ "name": "타이베이",
+ "country": "대만",
+ "checked": "2026-12-12",
+ "tagline": "박물관과 야시장이 지하철로 한 줄",
+ "intro": "타이베이는 박물관과 사원, 야시장, 전망대가 지하철로 촘촘하게 이어진 도시예요. 시내에서 멀지 않은 곳에 양명산과 베이터우 같은 산과 온천 지대가 있어 하루는 도심, 하루는 자연으로 나누기 좋아요. 비 오는 날에는 고궁박물원과 과학관, 저녁에는 야시장과 샹산 야경으로 일정을 짜기 쉬워요.",
+ "facts": {
+  "flight": "인천에서 타오위안 공항까지 직항편이 있어요. 비행시간은 항공편마다 달라 예약할 때 확인해요",
+  "time_diff": "한국보다 1시간 느려요",
+  "currency": "신타이완 달러(TWD)",
+  "visa": "대한민국 여권 관광 목적 무비자 90일, 입국 시 여권 유효기간 6개월 이상 (2026-12 대만관광청 기준, 출국 전 재확인)",
+  "best_season": "10~12월이 비교적 선선해요. 6~9월은 덥고 습하며 태풍 영향이 있어요",
+  "power": "110V, 11자 2핀 콘센트. 한국 220V 전용 기기는 쓸 수 없어요",
+  "airport_to_center": "타오위안 공항철도 직행으로 타이베이 메인역까지 1터미널 약 35분, 2터미널 약 39분",
+  "sources": [
+   "https://www.taiwantour.or.kr/introduction/faq.html",
+   "https://www.taoyuan-airport.com/airport_mrt?lang=en",
+   "https://twac.immigration.gov.tw/faq"
+  ]
+ },
+ "areas": [
+  {
+   "name": "타이베이 메인역 주변",
+   "good_for": "첫 방문·공항 이동",
+   "pros": "공항철도 직행 종점이고 지하철 환승이 편해요. 국립대만박물관이 걸어서 가까워요",
+   "cons": "역이 넓고 출구가 많아 길 찾기에 시간이 걸려요",
+   "yeogi_keyword": "타이베이 메인역"
+  },
+  {
+   "name": "시먼딩",
+   "good_for": "쇼핑·저녁 산책",
+   "pros": "룽산쓰가 지하철 한 정거장 거리이고 늦게까지 여는 가게가 많아요",
+   "cons": "주말 저녁에는 사람이 많고 시끄러울 수 있어요",
+   "yeogi_keyword": "타이베이 시먼딩"
+  },
+  {
+   "name": "신이구",
+   "good_for": "야경·전망",
+   "pros": "타이베이 101, 샹산 등산로, 쑹산 문화창의원구가 가까워요",
+   "cons": "고궁박물원과 스린 쪽으로 가려면 이동 시간이 길어요",
+   "yeogi_keyword": "타이베이 신이"
+  }
+ ],
+ "places": [
+  {
+   "name": "타이베이 101 전망대",
+   "name_local": "台北101觀景台",
+   "type": "attraction",
+   "area": "신이구",
+   "tags": [
+    "night-view",
+    "rainy-day",
+    "kids",
+    "indoor-date"
+   ],
+   "one_liner": "도시 전체가 내려다보이는 초고층 전망대",
+   "pros": [
+    "88·89층 실내 전망층",
+    "아래층 쇼핑몰과 한 건물",
+    "샹산 등산로와 가까움"
+   ],
+   "con": "흐린 날에는 시야가 크게 줄어요",
+   "tip": "맑은 날 해 질 무렵에 오르면 낮 풍경과 야경을 함께 볼 수 있어요",
+   "hours": "",
+   "fee": "일반권 성인 NT$600, 학생·115cm 이상 어린이 NT$540, 115cm 미만 무료. 101층은 NT$380 추가",
+   "official_url": "https://www.taipei-101.com.tw/en/observatory/ticket/information",
+   "sources": [
+    "https://www.taipei-101.com.tw/en/observatory/ticket/information"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Taipei_Taiwan_Taipei-101-Tower-01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-101-Tower-01.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "국립고궁박물원",
+   "name_local": "國立故宮博物院",
+   "type": "culture",
+   "area": "스린구(시내 북쪽)",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "중국 황실 유물을 모은 대형 박물관",
+   "pros": [
+    "취옥백채 등 대표 소장품",
+    "17세 이하 입장 무료",
+    "비 오는 날 반나절 코스"
+   ],
+   "con": "시내 중심에서 버스로 갈아타야 해 오가는 시간이 걸려요",
+   "tip": "관람객이 적은 오전 일찍 가서 인기 전시실부터 먼저 봐요",
+   "hours": "",
+   "fee": "일반 NT$350, 17세 이하 무료(외국인 포함)",
+   "official_url": "https://www.npm.gov.tw/Articles.aspx?l=2&sno=02007004",
+   "sources": [
+    "https://www.npm.gov.tw/Articles.aspx?l=2&sno=02007004",
+    "https://www.npm.gov.tw/Articles.aspx?l=1&sno=02007004"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/National_Palace_Museum%2C_Taipei.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:National_Palace_Museum,_Taipei.jpg",
+    "author": "Jason Zhang",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "룽산쓰",
+   "name_local": "艋舺龍山寺",
+   "type": "culture",
+   "area": "완화구(시먼딩 남쪽)",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "밤 10시까지 문을 여는 오래된 사원",
+   "pros": [
+    "이른 아침부터 밤까지 개방",
+    "룽산쓰역에서 가까움",
+    "시먼딩과 묶기 쉬움"
+   ],
+   "con": "참배객이 많은 시간에는 경내가 붐벼요",
+   "tip": "기도하는 사람이 많으니 조용히 걷고 참배를 방해하지 않게 사진을 찍어요",
+   "hours": "06:00~22:00 (마지막 입장 21:45)",
+   "fee": "",
+   "official_url": "https://www.travel.taipei/en/attraction/details/487",
+   "sources": [
+    "https://www.travel.taipei/en/attraction/details/487"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Longshan_Temple%2C_Taipei_01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "중정기념당",
+   "name_local": "中正紀念堂",
+   "type": "culture",
+   "area": "중정구",
+   "tags": [],
+   "one_liner": "흰 벽에 푸른 지붕을 얹은 기념관",
+   "pros": [
+    "넓은 광장과 정원",
+    "국가희극원·음악청과 마주함",
+    "도심 한가운데 위치"
+   ],
+   "con": "본관 안은 전시 위주라 머무는 시간이 짧은 편이에요",
+   "tip": "정시에 열리는 의장대 교대식은 비가 오면 취소되니 날씨를 보고 가요",
+   "hours": "본관 09:00~18:00",
+   "fee": "",
+   "official_url": "https://travel.taipei/en/attraction/details/445",
+   "sources": [
+    "https://travel.taipei/en/attraction/details/445",
+    "https://www.taipeitourism.org/taipei-museums/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chiang_Kai-shek_memorial_amk.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_memorial_amk.jpg",
+    "author": "AngMoKio",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "국립대만박물관",
+   "name_local": "國立臺灣博物館",
+   "type": "culture",
+   "area": "228평화기념공원",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "대만의 자연과 사람을 소개하는 박물관",
+   "pros": [
+    "메인역에서 걸어서 이동",
+    "아이와 둘러보기 좋은 전시",
+    "돔 천장의 옛 건물"
+   ],
+   "con": "규모가 크지 않아 한두 시간이면 다 봐요",
+   "tip": "통합권으로 길 건너 고생물관까지 함께 보면 동선이 짧아요",
+   "hours": "화~일 09:30~17:00 (매표 16:30까지), 월요일 휴관",
+   "fee": "",
+   "official_url": "https://www.ntm.gov.tw/en/cp.aspx?n=5674",
+   "sources": [
+    "https://www.ntm.gov.tw/en/cp.aspx?n=5674",
+    "https://www.ntm.gov.tw/cp.aspx?n=5458"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/National_Taiwan_Museum_20240225.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_20240225.jpg",
+    "author": "Suicasmo",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "타이베이 천문과학교육관",
+   "name_local": "臺北市立天文科學教育館",
+   "type": "culture",
+   "area": "스린구",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "별과 우주를 체험하는 과학관",
+   "pros": [
+    "실내 전시 위주",
+    "아이와 체험하기 좋음",
+    "스린 일대 일정과 묶기 쉬움"
+   ],
+   "con": "운영시간·요금은 공식 사이트에서 먼저 확인해요",
+   "tip": "돔 영상관은 회차제라 도착하면 상영 시간부터 확인해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.tam.gov.taipei/",
+   "sources": [
+    "https://www.tam.gov.taipei/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Taipei_Astronomical_Museum_Entrance_20230324.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Taipei_Astronomical_Museum_Entrance_20230324.jpg",
+    "author": "Wutthichai Charoenburi",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "타이베이 공자묘",
+   "name_local": "臺北市孔廟",
+   "type": "culture",
+   "area": "다퉁구 위안산",
+   "tags": [
+    "free-admission",
+    "night-view"
+   ],
+   "one_liner": "무료로 둘러보는 조용한 공자 사당",
+   "pros": [
+    "입장료 없음",
+    "밤 9시까지 개방",
+    "위안산역에서 걸어서 10분"
+   ],
+   "con": "월요일은 문을 닫아요",
+   "tip": "바로 옆 바오안궁까지 함께 둘러보면 한 시간 남짓 걸려요",
+   "hours": "화~일 08:30~21:00, 월요일 휴원",
+   "fee": "무료",
+   "official_url": "https://tct.gov.taipei/News_Content.aspx?n=E1DAB7270307AF9D&s=4A373EEBD86D5BF6&sms=87415A8B9CE81B16",
+   "sources": [
+    "https://tct.gov.taipei/News_Content.aspx?n=E1DAB7270307AF9D&s=4A373EEBD86D5BF6&sms=87415A8B9CE81B16"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/2021_Taipei_Confucius_Temple%E5%8F%B0%E5%8C%97%E5%AD%94%E5%AD%90%E5%BB%9F%E6%98%8E%E5%80%AB%E5%A0%82.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2021_Taipei_Confucius_Temple%E5%8F%B0%E5%8C%97%E5%AD%94%E5%AD%90%E5%BB%9F%E6%98%8E%E5%80%AB%E5%A0%82.jpg",
+    "author": "Taiwankengo",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "화산1914 문화창의산업원구",
+   "name_local": "華山1914文化創意產業園區",
+   "type": "culture",
+   "area": "중정구",
+   "tags": [
+    "rainy-day",
+    "indoor-date"
+   ],
+   "one_liner": "옛 양조장을 바꾼 전시·공연 공간",
+   "pros": [
+    "기획 전시가 자주 열림",
+    "카페와 소품점",
+    "도심 한가운데"
+   ],
+   "con": "전시마다 요금과 운영 시간이 따로예요",
+   "tip": "가기 전에 열리는 전시 일정을 먼저 확인해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.travel.taipei/en/attraction/details/515"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Huashan_1914_Creative_Park_Chuan_Ching_Stage_2015.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Huashan_1914_Creative_Park_Chuan_Ching_Stage_2015.jpg",
+    "author": "Wpcpey",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "쑹산 문화창의원구",
+   "name_local": "松山文創園區",
+   "type": "culture",
+   "area": "신이구",
+   "tags": [
+    "indoor-date"
+   ],
+   "one_liner": "1937년 담배공장을 바꾼 문화 공간",
+   "pros": [
+    "옛 공장 건물과 연못",
+    "디자인 전시와 상점",
+    "101과 같은 신이구"
+   ],
+   "con": "전시가 없는 날은 둘러볼 곳이 적어요",
+   "tip": "오후에 들러 산책한 뒤 101로 넘어가면 동선이 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.songshanculturalpark.org/english",
+   "sources": [
+    "https://www.songshanculturalpark.org/english",
+    "https://www.travel.taipei/en/attraction/details/586"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Entrance_1%2C_Songshan_Cultural_and_Creative_Park_20160723.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Entrance_1,_Songshan_Cultural_and_Creative_Park_20160723.jpg",
+    "author": "Solomon203",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "샹산 등산로",
+   "name_local": "象山親山步道",
+   "type": "nature",
+   "area": "신이구",
+   "tags": [
+    "night-view",
+    "nature-walk"
+   ],
+   "one_liner": "101과 도심 야경을 보는 짧은 산길",
+   "pros": [
+    "24시간 개방",
+    "샹산역에서 바로 출발",
+    "101이 가까이 보이는 산길"
+   ],
+   "con": "계단이 많아 더운 날엔 땀이 많이 나요",
+   "tip": "해 지기 30분 전에 오르면 노을과 야경을 이어서 볼 수 있어요",
+   "hours": "24시간 개방",
+   "fee": "",
+   "official_url": "https://www.travel.taipei/en/attraction/details/564",
+   "sources": [
+    "https://www.travel.taipei/en/attraction/details/564"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Taipei_night_skyline_and_Elephant_Mountain_May_2025.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Taipei_night_skyline_and_Elephant_Mountain_May_2025.jpg",
+    "author": "4300streetcar",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "양명산 국가공원",
+   "name_local": "陽明山國家公園",
+   "type": "nature",
+   "area": "시내 북쪽 산지",
+   "tags": [
+    "nature-walk",
+    "night-view"
+   ],
+   "one_liner": "화산 지형과 초원이 펼쳐진 국립공원",
+   "pros": [
+    "칭톈강 초원 산책",
+    "꽃시계와 온천 지대",
+    "산 위 야경 명소"
+   ],
+   "con": "산 위는 날씨가 자주 바뀌고 시내보다 쌀쌀해요",
+   "tip": "버스로 오르내리는 시간이 길어 하루 일정으로 잡아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.travel.taipei/en/attraction/details/523",
+   "sources": [
+    "https://www.travel.taipei/en/attraction/details/523",
+    "https://www.travel.taipei/en/fun/tour/details/1185"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Gate_of_Yangmingshan_National_Forest_Park_%28Hunan%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gate_of_Yangmingshan_National_Forest_Park_(Hunan).jpg",
+    "author": "Huangdan2060",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "베이터우 지열곡",
+   "name_local": "北投地熱谷",
+   "type": "nature",
+   "area": "베이터우구",
+   "tags": [
+    "nature-walk",
+    "free-admission"
+   ],
+   "one_liner": "김이 피어오르는 초록빛 온천 연못",
+   "pros": [
+    "신베이터우역에서 걸어서 이동",
+    "연못을 도는 산책로",
+    "온천 마을 산책과 묶기 좋음"
+   ],
+   "con": "물이 매우 뜨거워 손을 담글 수 없어요",
+   "tip": "물가 쪽 난간 밖으로 나가지 말고, 가까운 온천 거리와 함께 둘러봐요",
+   "hours": "09:00~17:00 (요일별 휴무는 공식 페이지 확인)",
+   "fee": "무료",
+   "official_url": "https://www.travel.taipei/en/attraction/details/536",
+   "sources": [
+    "https://www.travel.taipei/en/attraction/details/536",
+    "https://www.travel.taipei/en/news/details/37639"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Thermal_Valley_in_Beitou.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Thermal_Valley_in_Beitou.jpg",
+    "author": "GiveMeMollusks",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "마오쿵 곤돌라",
+   "name_local": "貓空纜車",
+   "type": "leisure",
+   "area": "원산구(동물원역)",
+   "tags": [
+    "activity",
+    "night-view"
+   ],
+   "one_liner": "차밭 언덕 위까지 오르는 곤돌라",
+   "pros": [
+    "동물원역에서 출발",
+    "밤 9시 이후까지 운행",
+    "산 위 찻집 거리"
+   ],
+   "con": "바람이 세거나 정기 점검일이면 운행하지 않아요",
+   "tip": "월요일은 정기 점검일이 많으니 공식 공지를 보고 가요",
+   "hours": "평일 09:00~21:00, 휴일 09:00~22:00, 월요일 정기 점검(예외 있음)",
+   "fee": "",
+   "official_url": "https://english.gondola.taipei/cp.aspx?n=0FC5FEA256DB1B77",
+   "sources": [
+    "https://english.gondola.taipei/cp.aspx?n=0FC5FEA256DB1B77"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Taipei_Taiwan_Maokong-Gondola-01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Maokong-Gondola-01.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "타이베이 시립동물원",
+   "name_local": "臺北市立動物園",
+   "type": "leisure",
+   "area": "원산구",
+   "tags": [
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "산자락에 넓게 펼쳐진 시립 동물원",
+   "pros": [
+    "일반 입장료 NT$100",
+    "실내 전시관도 있음",
+    "마오쿵 곤돌라와 같은 역"
+   ],
+   "con": "규모가 커서 다 보려면 많이 걸어요",
+   "tip": "구내 셔틀 열차(NT$5)를 타면 안쪽까지 덜 걸어요",
+   "hours": "09:00~17:00 (마지막 입장 16:00)",
+   "fee": "일반 NT$100",
+   "official_url": "https://english.zoo.gov.taipei/cp.aspx?n=4AC205302039EC51",
+   "sources": [
+    "https://english.zoo.gov.taipei/cp.aspx?n=4AC205302039EC51",
+    "https://english.zoo.gov.taipei/cp.aspx?n=8ED5B9F3BA1D301D"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Taipei_Zoo_Entrance.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Taipei_Zoo_Entrance.jpg",
+    "author": "Yu tptw",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "양명산 온천 지역",
+   "name_local": "陽明山溫泉區",
+   "type": "leisure",
+   "area": "양명산",
+   "tags": [
+    "activity"
+   ],
+   "one_liner": "유황 온천이 모인 산자락 마을",
+   "pros": [
+    "양명산 국립공원과 같은 동선",
+    "온천욕으로 쉬어 가기",
+    "시내보다 선선한 공기"
+   ],
+   "con": "유황 냄새가 진하고 시설마다 요금이 달라요",
+   "tip": "탕에 들어가기 전 시설별 이용 시간과 요금을 확인해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.travel.taipei/en/attraction/details/435",
+   "sources": [
+    "https://www.travel.taipei/en/attraction/details/435",
+    "https://www.travel.taipei/en/fun/tour/details/1185"
+   ]
+  },
+  {
+   "name": "디화제",
+   "name_local": "迪化街",
+   "type": "shopping",
+   "area": "다퉁구 다다오청",
+   "tags": [
+    "shopping",
+    "food"
+   ],
+   "one_liner": "차와 약재 가게가 늘어선 옛 거리",
+   "pros": [
+    "청나라 말기부터 이어진 상권",
+    "옛 건물 외관이 남아 있음",
+    "차·말린 과일 쇼핑"
+   ],
+   "con": "음력 설 직전에는 사람이 매우 많아요",
+   "tip": "오전에 가면 가게 구경이 여유롭고 사진 찍기도 좋아요",
+   "hours": "거리는 상시 개방, 가게별 영업시간은 다름",
+   "fee": "",
+   "official_url": "https://www.travel.taipei/en/attraction/details/1686",
+   "sources": [
+    "https://www.travel.taipei/en/attraction/details/1686"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Buildings_along_Dihua_Street_07.23_%282%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Buildings_along_Dihua_Street_07.23_(2).jpg",
+    "author": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "name": "스린 야시장",
+   "name_local": "士林觀光夜市",
+   "type": "shopping",
+   "area": "스린구",
+   "tags": [
+    "food",
+    "night-view",
+    "shopping"
+   ],
+   "one_liner": "먹거리와 놀거리가 모인 대형 야시장",
+   "pros": [
+    "오후 4시부터 자정까지",
+    "츠셴궁 주변 먹자골목",
+    "지엔탄역에서 가까움"
+   ],
+   "con": "저녁 시간에는 통로가 매우 붐벼요",
+   "tip": "가까운 역은 스린역보다 지엔탄역이에요. 이른 저녁에 가면 덜 붐벼요",
+   "hours": "16:00~24:00",
+   "fee": "",
+   "official_url": "https://travel.taipei/en/attraction/details/1692",
+   "sources": [
+    "https://travel.taipei/en/attraction/details/1692"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Shilin_Night_Market_02.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_02.jpg",
+    "author": "Exec8",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "라오허제 야시장",
+   "name_local": "饒河街觀光夜市",
+   "type": "shopping",
+   "area": "쑹산구",
+   "tags": [
+    "food",
+    "night-view"
+   ],
+   "one_liner": "한 줄로 길게 이어진 야시장",
+   "pros": [
+    "후추빵·약재갈비탕",
+    "한 방향으로 걷기 쉬운 구조",
+    "쑹산역 바로 옆"
+   ],
+   "con": "주말 저녁에는 인기 노점 줄이 길어요",
+   "tip": "줄이 긴 가게부터 먼저 사고 한 방향으로 천천히 걸어요",
+   "hours": "17:00~24:00",
+   "fee": "",
+   "official_url": "https://www.travel.taipei/en/attraction/details/1691",
+   "sources": [
+    "https://www.travel.taipei/en/attraction/details/1691",
+    "https://guide.michelin.com/tw/en/article/travel/best-night-market-taipei-food-travel-guide"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/West_Entrance_of_Raohe_Street_Night_Market_20080910.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:West_Entrance_of_Raohe_Street_Night_Market_20080910.jpg",
+    "author": "Chung Shao Tung",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "name": "푸항더우장",
+   "name_local": "阜杭豆漿",
+   "type": "restaurant",
+   "area": "중정구 중샤오둥루",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "줄 서서 먹는 대만식 아침 두유집",
+   "pros": [
+    "진한 두유와 유탸오",
+    "갓 구운 사오빙",
+    "미쉐린 빕구르망 선정 이력"
+   ],
+   "con": "대기 줄이 길고 오전에 품절이 잦아요",
+   "tip": "아침 일찍 가야 짭짤한 두유까지 맛볼 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.travel.taipei/en/featured/details/17507"
+   ]
+  },
+  {
+   "name": "융캉 우육면",
+   "name_local": "永康牛肉麵館",
+   "type": "restaurant",
+   "area": "다안구 진산난루",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "매콤한 쓰촨식 국물의 우육면집",
+   "pros": [
+    "큼직한 소고기",
+    "매콤한 국물",
+    "미쉐린 빕구르망 선정 이력"
+   ],
+   "con": "식사 시간에는 기다려야 해요",
+   "tip": "식사 시간대를 피해 오후 늦게 가면 대기가 짧은 편이에요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.travel.taipei/en/shop/details/597",
+   "sources": [
+    "https://guide.michelin.com/en/article/travel/taipei-2018-bib-gourmand-beef-noodles"
+   ]
+  },
+  {
+   "name": "린둥팡 우육면",
+   "name_local": "林東芳牛肉麵",
+   "type": "restaurant",
+   "area": "중산구",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "약재 향이 은은한 우육면집",
+   "pros": [
+    "약재 향 국물",
+    "소 부속으로 낸 육수",
+    "미쉐린 빕구르망 선정 이력"
+   ],
+   "con": "인기가 많아 식사 시간엔 기다릴 수 있어요",
+   "tip": "식사 시간대를 피해 가면 대기가 짧아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://guide.michelin.com/en/article/travel/taipei-2018-bib-gourmand-beef-noodles"
+   ]
+  },
+  {
+   "name": "랴오자 우육면",
+   "name_local": "廖家牛肉麵",
+   "type": "restaurant",
+   "area": "다안구 진화제",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "빕구르망에 오른 노포 우육면",
+   "pros": [
+    "오래 이어 온 노포",
+    "정강이살 고명",
+    "미쉐린 빕구르망 선정 이력"
+   ],
+   "con": "쉬는 날이 따로 있어 헛걸음할 수 있어요",
+   "tip": "가기 전에 영업하는 날인지 먼저 확인해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://guide.michelin.com/en/article/travel/taipei-2018-bib-gourmand-beef-noodles"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "반나절: 신이구 야경 코스",
+   "stops": [
+    "쑹산 문화창의원구",
+    "타이베이 101 전망대",
+    "샹산 등산로"
+   ],
+   "note": "오후에 문화원구를 보고 101에 오른 뒤 해 질 무렵 샹산에 올라요"
+  },
+  {
+   "title": "하루: 비 오는 날 실내 코스",
+   "stops": [
+    "국립고궁박물원",
+    "타이베이 천문과학교육관",
+    "스린 야시장"
+   ],
+   "note": "오전 박물관, 오후 과학관을 본 뒤 저녁은 가까운 야시장에서 먹어요"
+  }
+ ],
+ "faq": [
+  [
+   "대만 여행에 비자가 필요한가요?",
+   "대한민국 여권으로 관광 목적이면 90일까지 무비자로 머물 수 있어요. 입국할 때 여권 유효기간이 6개월 이상 남아 있어야 하고 왕복이나 다음 행선지 항공권이 필요해요 (2026-12 대만관광청 기준, 출국 전 재확인)."
+  ],
+  [
+   "입국신고서는 어떻게 내나요?",
+   "대만 이민서 온라인 입국신고 사이트에서 미리 낼 수 있어요. 도착 7일 전부터 제출할 수 있고 수수료는 없어요."
+  ],
+  [
+   "공항에서 시내까지 어떻게 가나요?",
+   "타오위안 공항철도 직행열차로 1터미널에서 타이베이 메인역까지 약 35분, 2터미널에서 약 39분 걸려요. 직행열차는 06:00~23:00 사이에 다녀요."
+  ],
+  [
+   "한국 전자제품을 그대로 쓸 수 있나요?",
+   "대만 전압은 110V이고 콘센트는 11자 2핀이에요. 한국 220V 전용 제품은 쓸 수 없으니 충전기에 100~240V 표기가 있는지 확인해요."
+  ],
+  [
+   "고궁박물원은 아이 요금이 따로 있나요?",
+   "국립고궁박물원은 17세 이하는 외국인도 무료예요. 일반 입장료는 NT$350이에요 (2026-12 확인, 방문 전 재확인)."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Taipei_Taiwan_Taipei-101-Tower-01.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-101-Tower-01.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0"
+ },
+ "sources": [
+  "https://www.taiwantour.or.kr/introduction/faq.html",
+  "https://twac.immigration.gov.tw/faq",
+  "https://www.taoyuan-airport.com/airport_mrt?lang=en",
+  "https://www.travel.taipei/en"
+ ]
+}

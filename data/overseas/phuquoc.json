@@ -1,0 +1,712 @@
+{
+ "slug": "phuquoc",
+ "name": "푸꾸옥",
+ "country": "베트남",
+ "checked": "2026-12-12",
+ "tagline": "해변 휴양과 섬 테마파크, 노을",
+ "intro": "푸꾸옥은 해변 리조트에서 쉬면서 테마파크와 노을을 함께 즐기기 좋은 섬이에요. 북쪽에는 사파리와 빈원더스, 그랜드월드가 모여 있고, 남쪽에는 혼텀 케이블카와 선셋타운, 고운 모래의 사오 해변이 있어요. 서쪽 중심 즈엉동에서는 딘꺼우 노을과 야시장, 섬 향토 국수를 맛볼 수 있어요.",
+ "facts": {
+  "flight": "인천에서 푸꾸옥 국제공항으로 가는 직항편이 있어요. 소요시간은 항공사·편마다 달라 예약할 때 확인하세요.",
+  "time_diff": "한국보다 2시간 느려요",
+  "currency": "베트남 동(VND)",
+  "visa": "대한민국 일반여권 무비자 45일, 여권 잔여 유효기간 6개월 이상, 출국 예약 항공권 필요 (2026-12 외교부 해외안전여행 기준, 출국 전 재확인)",
+  "best_season": "11~4월 건기가 맑은 날이 많아요. 5~10월은 우기라 소나기가 잦아요",
+  "power": "220V, 한국 플러그 대부분 사용 가능",
+  "airport_to_center": "푸꾸옥 국제공항은 즈엉동 남쪽 즈엉떠에 있어 중심가까지 차로 이동해요",
+  "sources": [
+   "https://0404.go.kr/ntnSafetyInfo/86/detail",
+   "https://overseas.mofa.go.kr/vn-ko/brd/m_26405/view.do?seq=11",
+   "https://acv.vn/phuquocairport/en"
+  ]
+ },
+ "areas": [
+  {
+   "name": "즈엉동 중심가",
+   "good_for": "첫 방문·식당 위주",
+   "pros": "야시장, 딘꺼우, 향토 음식점이 걸어서 닿아요",
+   "cons": "북쪽 테마파크와 남쪽 케이블카는 차로 이동해요",
+   "yeogi_keyword": "푸꾸옥 즈엉동"
+  },
+  {
+   "name": "롱비치(바이쯔엉)",
+   "good_for": "노을·리조트",
+   "pros": "서쪽 해변이라 해 지는 바다를 보기 좋아요",
+   "cons": "해변이 길어 숙소 위치마다 중심가 거리가 달라요",
+   "yeogi_keyword": "푸꾸옥 롱비치"
+  },
+  {
+   "name": "북부 바이다이·간저우",
+   "good_for": "아이 동반 가족",
+   "pros": "빈원더스, 사파리, 그랜드월드가 가까워요",
+   "cons": "중심가·남부 명소까지는 차로 오래 걸려요",
+   "yeogi_keyword": "푸꾸옥 북부"
+  },
+  {
+   "name": "남부 안터이",
+   "good_for": "케이블카·선셋타운",
+   "pros": "혼텀 케이블카와 선셋타운이 가까워요",
+   "cons": "북부 테마파크까지는 섬을 가로질러 가야 해요",
+   "yeogi_keyword": "푸꾸옥 안터이"
+  }
+ ],
+ "places": [
+  {
+   "name": "빈원더스 푸꾸옥",
+   "name_local": "VinWonders Phú Quốc",
+   "type": "leisure",
+   "area": "섬 북부 간저우",
+   "tags": [
+    "kids",
+    "activity",
+    "night-view",
+    "rainy-day"
+   ],
+   "one_liner": "수족관과 놀이기구가 있는 테마파크",
+   "pros": [
+    "놀이기구 구역",
+    "실내 수족관 공연",
+    "저녁 공연"
+   ],
+   "con": "규모가 커서 하루를 잡아도 모두 보기 어려울 수 있어요",
+   "tip": "저녁 공연은 매일 19:00, 수족관 공연은 14:00·15:30이에요. 시간표는 공식 사이트에서 확인하세요",
+   "hours": "매일 09:00~19:30",
+   "fee": "",
+   "official_url": "https://vinwonders.com/en/vinwonders-phu-quoc/",
+   "sources": [
+    "https://vinwonders.com/en/vinwonders-phu-quoc/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/VinWonders_Phu_Quoc_from_ferris_wheel.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:VinWonders_Phu_Quoc_from_ferris_wheel.jpg",
+    "author": "lol1VNIO",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "빈펄 사파리",
+   "name_local": "Vinpearl Safari Phú Quốc",
+   "type": "leisure",
+   "area": "섬 북부 간저우, 빈원더스 근처",
+   "tags": [
+    "kids",
+    "night-view",
+    "nature-walk"
+   ],
+   "one_liner": "동물이 풀려 있는 반야생 사파리",
+   "pros": [
+    "버스로 도는 사파리",
+    "어린이 사육사 체험",
+    "야간 사파리"
+   ],
+   "con": "운영 시간이 오후 4시까지라 오전에 가야 여유 있어요",
+   "tip": "어린이 사육사 체험과 동물 공연은 시간대가 정해져 있어요. 야간 사파리는 19:00~21:30이에요",
+   "hours": "매일 09:00~16:00(야간 사파리 19:00~21:30)",
+   "fee": "",
+   "official_url": "https://vinwonders.com/vi/vinpearl-safari-phu-quoc",
+   "sources": [
+    "https://vinwonders.com/vi/vinpearl-safari-phu-quoc"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Vinpearl_Safari_Ph%C3%BA_Qu%E1%BB%91c.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vinpearl_Safari_Ph%C3%BA_Qu%E1%BB%91c.jpg",
+    "author": "Khoitran1957",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "혼텀 케이블카",
+   "name_local": "Sun World Hòn Thơm",
+   "type": "leisure",
+   "area": "섬 남부 안터이에서 혼텀 섬까지",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "바다 위를 건너 섬으로 가는 케이블카",
+   "pros": [
+    "바다 위 전망",
+    "섬 워터파크",
+    "섬 마을 구경"
+   ],
+   "con": "케이블카 운행 시간대가 나뉘어 있어 시간을 맞춰야 해요",
+   "tip": "케이블카는 시간대를 나눠 운행해요. 공식 사이트에서 당일 운행 시간을 확인하세요",
+   "hours": "09:30~17:00",
+   "fee": "",
+   "official_url": "https://sunworld.vn/en/hon-thom",
+   "sources": [
+    "https://sunworld.vn/en/hon-thom",
+    "https://sunworld.vn/vi/hon-thom/di-chuyen/huong-dan-di-chuyen-toi-sun-world-hon-thom-nhanh-chong-nhat-17766"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/H%C3%B2n_Th%C6%A1m_cable_car_above_the_An_Th%E1%BB%9Bi_township.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:H%C3%B2n_Th%C6%A1m_cable_car_above_the_An_Th%E1%BB%9Bi_township.jpg",
+    "author": "Klientos",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "키스 브리지",
+   "name_local": "Cầu Hôn",
+   "type": "attraction",
+   "area": "섬 남부 선셋타운",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "노을 명소인 바다 위 끊긴 다리",
+   "pros": [
+    "노을 풍경",
+    "밤 공연",
+    "선셋타운 산책"
+   ],
+   "con": "해 질 무렵에는 사람이 몰려 사진 찍기 어려울 수 있어요",
+   "tip": "밤 공연은 표를 따로 사요. 노을 시간보다 일찍 도착해 자리를 잡으세요",
+   "hours": "",
+   "fee": "공연 관람권 950,000동, 키 1m 미만 무료",
+   "official_url": "https://sunworld.vn/en/hon-thom",
+   "sources": [
+    "https://sunworld.vn/en/hon-thom/shows-events/how-to-buy-kiss-of-the-sea-show-tickets-and-save-32464"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Kiss_Bridge_at_sunset_Phu_Quoc_Island_Vietnam.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kiss_Bridge_at_sunset_Phu_Quoc_Island_Vietnam.jpg",
+    "author": "Vivu Vietnam",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "선셋타운",
+   "name_local": "Thị trấn Hoàng Hôn (Sunset Town)",
+   "type": "attraction",
+   "area": "섬 남부 안터이, 혼텀 케이블카 역 옆",
+   "tags": [
+    "night-view",
+    "nature-walk"
+   ],
+   "one_liner": "지중해풍 건물이 모인 해변 마을",
+   "pros": [
+    "노을 산책",
+    "케이블카 역과 가까움",
+    "저녁 공연"
+   ],
+   "con": "숙소·상점 위주라 낮에는 한산할 수 있어요",
+   "tip": "혼텀 케이블카를 탄 뒤 저녁까지 머물며 노을과 키스 브리지를 보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sunworld.vn/vi/hon-thom/di-chuyen/huong-dan-di-chuyen-toi-sun-world-hon-thom-nhanh-chong-nhat-17766",
+    "https://sunworld.vn/en/hon-thom/shows-events/how-to-buy-kiss-of-the-sea-show-tickets-and-save-32464"
+   ]
+  },
+  {
+   "name": "그랜드월드",
+   "name_local": "Grand World Phú Quốc",
+   "type": "attraction",
+   "area": "섬 북부 바이다이",
+   "tags": [
+    "night-view",
+    "free-admission",
+    "shopping"
+   ],
+   "one_liner": "밤늦게까지 불이 켜진 거리",
+   "pros": [
+    "낮 공연 무료",
+    "운하 곤돌라",
+    "야경 거리"
+   ],
+   "con": "곤돌라와 밤 공연은 요금을 따로 내요",
+   "tip": "낮 공연은 무료예요. 저녁에 가면 조명이 켜진 거리를 볼 수 있어요",
+   "hours": "",
+   "fee": "낮 공연 무료, 밤 공연 300,000동, 곤돌라 200,000동(키 140cm 이상 기준)",
+   "official_url": "https://vinwonders.com/vi/grand-world-phu-quoc",
+   "sources": [
+    "https://vinwonders.com/en/grandworld-phu-quoc-price-and-regulations/",
+    "https://vinwonders.com/vi/grand-world-phu-quoc"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/2023-07-30_Grand_World_Ph%C3%BA_Qu%E1%BB%91c_DSCF2045.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2023-07-30_Grand_World_Ph%C3%BA_Qu%E1%BB%91c_DSCF2045.jpg",
+    "author": "松岡明芳",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "테디베어 박물관",
+   "name_local": "Teddy Bear Museum Phú Quốc",
+   "type": "culture",
+   "area": "그랜드월드 안",
+   "tags": [
+    "rainy-day",
+    "kids",
+    "indoor-date"
+   ],
+   "one_liner": "곰 인형 전시가 있는 실내 박물관",
+   "pros": [
+    "실내 관람",
+    "아이와 사진",
+    "그랜드월드와 묶기"
+   ],
+   "con": "요금이 따로 있어 그랜드월드 무료 구역과 구분해야 해요",
+   "tip": "비 오는 날 그랜드월드 일정에 넣기 좋아요. 밤 공연과 묶은 표도 있어요",
+   "hours": "",
+   "fee": "키 140cm 이상 200,000동, 100~140cm·60세 이상 150,000동",
+   "official_url": "https://vinwonders.com/en/grandworld-phu-quoc-price-and-regulations/",
+   "sources": [
+    "https://vinwonders.com/en/grandworld-phu-quoc-price-and-regulations/"
+   ]
+  },
+  {
+   "name": "사오 해변",
+   "name_local": "Bãi Sao",
+   "type": "nature",
+   "area": "섬 남동부 해안",
+   "tags": [
+    "nature-walk",
+    "kids"
+   ],
+   "one_liner": "모래가 고운 남부 해변",
+   "pros": [
+    "고운 흰 모래",
+    "잔잔한 물빛",
+    "해변 식당"
+   ],
+   "con": "중심가에서 멀어 차로 오가야 해요",
+   "tip": "남부 케이블카 일정과 묶으면 이동이 줄어요. 한낮 햇볕에 대비하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Bãi_Sao"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Bai_Sao_Beach.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bai_Sao_Beach.jpg",
+    "author": "Prince Roy",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "롱비치",
+   "name_local": "Bãi Trường",
+   "type": "nature",
+   "area": "섬 서쪽 해안, 즈엉동 남쪽",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "노을이 지는 서쪽 긴 해변",
+   "pros": [
+    "해 지는 바다",
+    "긴 해변 산책",
+    "숙소가 많음"
+   ],
+   "con": "구간마다 해변 상태와 분위기가 달라요",
+   "tip": "해 지기 30분 전쯤 해변에 나가면 노을을 여유 있게 봐요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ph%C3%BA_Qu%E1%BB%91c"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sunset_on_the_Long_Beach_in_Phu_Quoc_Island%2C_Vietnam%2C_5_March_2019.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sunset_on_the_Long_Beach_in_Phu_Quoc_Island,_Vietnam,_5_March_2019.jpg",
+    "author": "Alexey Komarov",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "딘꺼우",
+   "name_local": "Dinh Cậu",
+   "type": "culture",
+   "area": "즈엉동 강 하구 바위",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "바닷가 바위 위의 작은 사당",
+   "pros": [
+    "어부들의 사당",
+    "바다 전망",
+    "야시장과 가까움"
+   ],
+   "con": "규모가 작아 짧게 들르는 곳이에요",
+   "tip": "해 질 무렵 들른 뒤 야시장으로 걸어가면 동선이 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Dinh_Cậu"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Dinh_C%E1%BA%ADu_Ph%C3%BA_Qu%E1%BB%91c.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dinh_C%E1%BA%ADu_Ph%C3%BA_Qu%E1%BB%91c.jpg",
+    "author": "Hoangvantoanajc",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "푸꾸옥 감옥 유적",
+   "name_local": "Di tích Nhà tù Phú Quốc",
+   "type": "culture",
+   "area": "섬 남부 안터이 방향",
+   "tags": [
+    "rainy-day"
+   ],
+   "one_liner": "전쟁 시기 수용소 역사 유적",
+   "pros": [
+    "역사 전시관",
+    "당시 재현 모형",
+    "남부 일정과 연결"
+   ],
+   "con": "잔혹한 장면을 재현한 전시가 있어 아이와는 신중히 고르세요",
+   "tip": "전시관 영상과 유물을 보고 조용히 관람하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnamtourism.gov.vn/en/post/10775"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Phu_Quoc_Prison_02.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Phu_Quoc_Prison_02.jpg",
+    "author": "Frank Fox",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "호국사",
+   "name_local": "Thiền viện Trúc Lâm Hộ Quốc",
+   "type": "culture",
+   "area": "섬 남동부 바닷가 산기슭",
+   "tags": [
+    "nature-walk",
+    "free-admission"
+   ],
+   "one_liner": "바다를 앞에 둔 큰 사찰",
+   "pros": [
+    "바다와 산 풍경",
+    "넓은 경내",
+    "조용한 분위기"
+   ],
+   "con": "사찰이라 노출이 많은 옷은 피해야 해요",
+   "tip": "사오 해변과 같은 동쪽 방향이라 함께 묶어 보세요",
+   "hours": "",
+   "fee": "무료",
+   "official_url": "",
+   "sources": [
+    "https://dulich.phuquoc.gov.vn/vi/chuahoquoctrucla",
+    "https://sunworld.vn/vi/hon-thom/tin-tuc-du-lich/chua-ho-quoc-thien-vien-truc-lam-ho-quoc-di-san-van-hoa-va-kien-truc-doc-dao-5904"
+   ]
+  },
+  {
+   "name": "느억맘 공장",
+   "name_local": "Nhà thùng nước mắm Phú Quốc",
+   "type": "culture",
+   "area": "즈엉동 주변",
+   "tags": [
+    "shopping"
+   ],
+   "one_liner": "섬 특산 생선 소스 숙성 현장",
+   "pros": [
+    "큰 나무 숙성통",
+    "특산품 구매",
+    "짧은 견학"
+   ],
+   "con": "냄새가 강해 예민하면 힘들 수 있어요",
+   "tip": "기내 반입 규정상 액체 포장을 확인하고 사세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fish_sauce"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Vats_at_a_Fish_Sauce_Factory_on_Phu_Quoc_Island_in_Vietnam_01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vats_at_a_Fish_Sauce_Factory_on_Phu_Quoc_Island_in_Vietnam_01.jpg",
+    "author": "Frank Fox",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "수오이짠 계곡",
+   "name_local": "Suối Tranh",
+   "type": "nature",
+   "area": "섬 중부 즈엉동 동쪽 산자락",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "숲속 계곡과 작은 폭포",
+   "pros": [
+    "숲길 산책",
+    "계곡 물소리",
+    "중심가에서 가까움"
+   ],
+   "con": "건기에는 물이 적어 폭포가 약해요",
+   "tip": "우기 끝 무렵에 가야 물이 많아요. 미끄러운 바위를 조심하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Suối_Tranh"
+   ]
+  },
+  {
+   "name": "푸꾸옥 국립공원",
+   "name_local": "Vườn quốc gia Phú Quốc",
+   "type": "nature",
+   "area": "섬 북부 산지",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "섬 북쪽의 넓은 숲",
+   "pros": [
+    "숲길 트레킹",
+    "계곡과 폭포",
+    "섬 생태 관찰"
+   ],
+   "con": "길이 험한 구간이 있어 가이드와 함께 가는 편이 안전해요",
+   "tip": "건기에 가고 긴소매와 벌레 기피제를 챙기세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ph%C3%BA_Qu%E1%BB%91c_National_Park"
+   ]
+  },
+  {
+   "name": "함닌 어촌",
+   "name_local": "Làng chài Hàm Ninh",
+   "type": "nature",
+   "area": "섬 동쪽 해안",
+   "tags": [
+    "food",
+    "nature-walk"
+   ],
+   "one_liner": "꽃게로 이름난 동쪽 어촌",
+   "pros": [
+    "함닌 꽃게",
+    "바다 위 식당",
+    "어촌 풍경"
+   ],
+   "con": "해산물은 무게 단위라 무게와 값을 먼저 확인해야 해요",
+   "tip": "관광청 안내 기준 입장은 무료예요. 이른 아침이나 저녁 바다 풍경이 좋아요",
+   "hours": "",
+   "fee": "입장 무료",
+   "official_url": "",
+   "sources": [
+    "https://dulich.phuquoc.gov.vn/en/langchaihamninh"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ham_Ninh_Phuquoc_Vietnam_-_panoramio.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ham_Ninh_Phuquoc_Vietnam_-_panoramio.jpg",
+    "author": "trungydang",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "name": "즈엉동 야시장",
+   "name_local": "Chợ đêm Phú Quốc",
+   "type": "shopping",
+   "area": "즈엉동 중심가, 딘꺼우 근처",
+   "tags": [
+    "night-view",
+    "food",
+    "shopping"
+   ],
+   "one_liner": "해산물과 기념품이 모인 야시장",
+   "pros": [
+    "해산물 가판",
+    "기념품 가게",
+    "딘꺼우와 가까움"
+   ],
+   "con": "2026년 운영 구역이 줄어 예전보다 작을 수 있어요",
+   "tip": "2026년 운영 범위가 바뀌어 방문 당일 위치를 확인하세요. 해산물은 무게를 눈앞에서 재요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnamtourism.gov.vn/en/post/6690",
+    "https://phuquocislandguide.com/things-to-do/night-market"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Live_seafood_for_sale_in_Phu_Quoc_night_market_Vietnam.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Live_seafood_for_sale_in_Phu_Quoc_night_market_Vietnam.jpg",
+    "author": "FrogsLegs71",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "즈엉동 시장",
+   "name_local": "Chợ Dương Đông",
+   "type": "shopping",
+   "area": "즈엉동 중심가",
+   "tags": [
+    "shopping",
+    "food"
+   ],
+   "one_liner": "섬 주민이 장 보는 재래시장",
+   "pros": [
+    "현지 생활 시장",
+    "건어물·후추",
+    "아침 먹거리"
+   ],
+   "con": "관광 시장이 아니라 안내가 거의 없어요",
+   "tip": "아침 일찍 가야 시장이 활발해요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vi.wikipedia.org/wiki/Dương_Đông_(Phú_Quốc)",
+    "https://dulich.phuquoc.gov.vn/vi/choduongdong"
+   ]
+  },
+  {
+   "name": "분꾸어이 끼엔서이",
+   "name_local": "Bún quậy Kiến Xây",
+   "type": "restaurant",
+   "area": "즈엉동 박당 거리 28",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "직접 소스를 만드는 섬 국수",
+   "pros": [
+    "섬 대표 국수",
+    "소스 직접 조합",
+    "중심가 위치"
+   ],
+   "con": "셀프 방식이 낯설어 처음엔 주문이 헷갈릴 수 있어요",
+   "tip": "설탕, 소금, 깔라만시, 고추로 소스를 직접 맞춰 찍어 먹어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://vietnam.travel/things-to-do/phu-quoc-signature-noodle-bun-quay/",
+    "https://phuquoc.angiang.gov.vn/top-20-quan-an-ngon-phu-quoc-cuc-hut-khach",
+    "https://dulich.phuquoc.gov.vn/vi/bunquaykienxay"
+   ]
+  },
+  {
+   "name": "분껜 웃르엄",
+   "name_local": "Bún kèn Út Lượm",
+   "type": "restaurant",
+   "area": "즈엉동 30/4 거리 42",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "코코넛 생선 국수 분껜",
+   "pros": [
+    "섬 향토 국수",
+    "코코넛 국물",
+    "간단한 한 끼"
+   ],
+   "con": "코코넛 향이 진해 취향이 갈릴 수 있어요",
+   "tip": "채소와 고추를 더해 입맛에 맞춰 드세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://phuquoc.angiang.gov.vn/top-20-quan-an-ngon-phu-quoc-cuc-hut-khach",
+    "https://dulich.phuquoc.gov.vn/vi/bunkenutluom"
+   ]
+  },
+  {
+   "name": "라커이",
+   "name_local": "Quán Ra Khơi",
+   "type": "restaurant",
+   "area": "즈엉동 30/4 거리 131",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "청어회 무침으로 알려진 해산물집",
+   "pros": [
+    "그날 잡은 해산물",
+    "청어회 무침",
+    "조리법 선택"
+   ],
+   "con": "해산물 시세에 따라 값이 달라져요",
+   "tip": "수조 해산물은 무게와 값을 먼저 확인하고 주문하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://phuquoc.angiang.gov.vn/top-20-quan-an-ngon-phu-quoc-cuc-hut-khach"
+   ]
+  },
+  {
+   "name": "반깐게 꾸옥안",
+   "name_local": "Bánh canh ghẹ Quốc Anh",
+   "type": "restaurant",
+   "area": "즈엉동 응우옌쭝쭉 거리 176",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "꽃게를 올린 쫄깃한 쌀국수",
+   "pros": [
+    "꽃게 국수",
+    "걸쭉한 국물",
+    "중심가 위치"
+   ],
+   "con": "게를 손으로 발라 먹어야 해서 손이 많이 가요",
+   "tip": "아침이나 점심 한 끼로 가볍게 들르기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://phuquoc.angiang.gov.vn/top-20-quan-an-ngon-phu-quoc-cuc-hut-khach"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "반나절: 즈엉동 노을 코스",
+   "stops": [
+    "딘꺼우",
+    "즈엉동 야시장",
+    "분꾸어이 끼엔서이"
+   ],
+   "note": "해 질 무렵 딘꺼우 바위에서 노을을 보고 야시장을 걸은 뒤 섬 국수로 마무리해요"
+  },
+  {
+   "title": "하루: 북부 테마파크 코스",
+   "stops": [
+    "빈펄 사파리",
+    "빈원더스 푸꾸옥",
+    "그랜드월드"
+   ],
+   "note": "오전 사파리, 오후 빈원더스를 본 뒤 저녁엔 그랜드월드 조명 거리로 옮겨요"
+  }
+ ],
+ "faq": [
+  [
+   "푸꾸옥은 비자가 필요한가요?",
+   "대한민국 일반여권은 무비자로 45일까지 머물 수 있어요. 여권 잔여 유효기간 6개월 이상과 출국 예약 항공권이 필요해요(2026-12 외교부 해외안전여행 기준, 출국 전 재확인)."
+  ],
+  [
+   "빈펄 사파리는 몇 시까지 하나요?",
+   "공식 사이트 기준 매일 09:00~16:00이고, 야간 사파리는 19:00~21:30에 따로 운영해요(2026-12 확인, 방문 전 재확인)."
+  ],
+  [
+   "그랜드월드는 입장료가 있나요?",
+   "공식 요금표에는 낮 공연이 무료로 나와 있어요. 밤 공연, 곤돌라, 테디베어 박물관은 요금을 따로 내요."
+  ],
+  [
+   "비 오는 날 갈 곳이 있나요?",
+   "빈원더스의 실내 수족관 공연, 그랜드월드 안 테디베어 박물관, 감옥 유적 전시관처럼 실내 관람이 있는 곳을 고르면 좋아요."
+  ],
+  [
+   "북부와 남부 중 어디에 묵을까요?",
+   "사파리·빈원더스·그랜드월드 위주면 북부, 혼텀 케이블카·선셋타운 위주면 남부 안터이가 가까워요. 식당과 야시장은 즈엉동 중심가가 편해요."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Kem_Beach_aerial_view_Phu_Quoc_Island_Vietnam.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kem_Beach_aerial_view_Phu_Quoc_Island_Vietnam.jpg",
+  "author": "Vivu Vietnam",
+  "license": "CC BY-SA 4.0"
+ },
+ "sources": [
+  "https://0404.go.kr/ntnSafetyInfo/86/detail",
+  "https://dulich.phuquoc.gov.vn/",
+  "https://vinwonders.com/en/vinwonders-phu-quoc/",
+  "https://sunworld.vn/en/hon-thom"
+ ]
+}

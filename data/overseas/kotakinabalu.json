@@ -1,0 +1,846 @@
+{
+ "slug": "kotakinabalu",
+ "name": "코타키나발루",
+ "country": "말레이시아",
+ "checked": "2026-12-12",
+ "tagline": "노을 해변과 키나발루 산",
+ "intro": "코타키나발루는 사바 주의 주도로, 시내 앞바다에 툰쿠 압둘 라만 해양공원 섬들이 있어 배로 금방 건너가요. 탄중 아루 해변의 노을과 시내 야시장, 차로 2시간 거리의 키나발루 국립공원 고원 지대를 함께 묶기 좋아요. 휴양과 자연 체험을 무리 없이 섞는 가족 여행에 맞아요.",
+ "facts": {
+  "flight": "인천에서 코타키나발루 국제공항까지 직항편이 운항해요 (비행시간은 항공사·편마다 다름)",
+  "time_diff": "한국보다 1시간 느려요",
+  "currency": "말레이시아 링깃(MYR)",
+  "visa": "대한민국 일반여권 무비자 90일(협정). 입국 전 도착일 포함 3일 이내에 말레이시아 디지털 입국카드(MDAC)를 이민국 공식 사이트에서 무료로 등록해야 해요 (2026-12 외교부 해외안전여행·주말레이시아 대사관 기준, 출국 전 재확인)",
+  "best_season": "2~4월이 비가 비교적 적어요. 10~1월은 비가 많은 편이에요",
+  "power": "240V, 영국식(G타입) 콘센트라 어댑터가 필요해요",
+  "airport_to_center": "코타키나발루 국제공항은 시내 남쪽 탄중 아루 근처에 있어 시내까지 차로 가까워요 (교통 상황에 따라 다름)",
+  "sources": [
+   "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+   "https://www.mofa.go.kr/my-ko/brd/m_1923/view.do?seq=1346611",
+   "https://imigresen-online.imi.gov.my/mdac/main",
+   "https://rai.malaysia.gov.my/en/digital-services/apply---malaysia-digital-arrival-card-mdac"
+  ]
+ },
+ "areas": [
+  {
+   "name": "시내 가야 스트리트·워터프런트",
+   "good_for": "첫 방문·자유여행",
+   "pros": "야시장, 일요 시장, 식당, 제셀톤 포인트 선착장이 걸어서 닿아요",
+   "cons": "해변 리조트 분위기는 없어요",
+   "yeogi_keyword": "코타키나발루 시내"
+  },
+  {
+   "name": "탄중 아루",
+   "good_for": "노을·가족",
+   "pros": "공항이 가깝고 노을 해변 앞 리조트가 있어요",
+   "cons": "시내 야시장까지는 차로 이동해요",
+   "yeogi_keyword": "코타키나발루 탄중아루"
+  },
+  {
+   "name": "수트라 하버",
+   "good_for": "가족 리조트",
+   "pros": "리조트 안 선착장에서 섬으로 가는 배를 탈 수 있어요",
+   "cons": "리조트 밖 식당은 차를 타야 해요",
+   "yeogi_keyword": "코타키나발루 수트라하버"
+  },
+  {
+   "name": "쿤다상",
+   "good_for": "산·고원 여행",
+   "pros": "키나발루 국립공원, 목장, 전쟁기념공원이 가까워요",
+   "cons": "시내에서 차로 2시간 안팎 걸리고 밤엔 쌀쌀해요",
+   "yeogi_keyword": "쿤다상"
+  }
+ ],
+ "places": [
+  {
+   "name": "키나발루 국립공원",
+   "name_local": "Kinabalu Park",
+   "type": "nature",
+   "area": "시내에서 차로 약 2시간, 쿤다상 인근",
+   "tags": [
+    "nature-walk",
+    "kids"
+   ],
+   "one_liner": "유네스코 세계유산 열대 산림 공원",
+   "pros": [
+    "키나발루 산 풍경",
+    "공원 본부 산책로",
+    "선선한 고원 기후"
+   ],
+   "con": "정상 등반은 허가와 숙소 예약이 필요해요",
+   "tip": "오전에 가야 구름이 덜 껴 산이 잘 보여요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.sabahparks.org.my/",
+   "sources": [
+    "https://sabahtourism.com/destination/kinabalu-park/",
+    "https://www.sabahparks.org.my/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/St._John%27s_Peak_Mount_Kinabalu_3.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:St._John%27s_Peak_Mount_Kinabalu_3.jpg",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "툰쿠 압둘 라만 해양공원",
+   "name_local": "Tunku Abdul Rahman Park",
+   "type": "nature",
+   "area": "시내 앞바다(제셀톤 포인트에서 배)",
+   "tags": [
+    "kids",
+    "activity"
+   ],
+   "one_liner": "시내에서 배로 가는 섬 해양공원",
+   "pros": [
+    "마누칸·사피 등 섬",
+    "스노클링",
+    "배로 짧은 이동"
+   ],
+   "con": "주말·성수기에는 섬이 붐벼요",
+   "tip": "제셀톤 포인트, DBKK 선착장, 수트라 하버에서 배가 떠요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.sabahparks.org.my/",
+   "sources": [
+    "https://sabahtourism.com/destination/tunku-abdul-rahman-park/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Manukan%2C_Mamutik_%26_Sulug_-_Happy_Islands.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Manukan,_Mamutik_%26_Sulug_-_Happy_Islands.jpg",
+    "author": "Thien Zie Yung",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "name": "마무틱 섬",
+   "name_local": "Pulau Mamutik",
+   "type": "nature",
+   "area": "툰쿠 압둘 라만 해양공원",
+   "tags": [
+    "activity"
+   ],
+   "one_liner": "공원에서 가장 작은 섬",
+   "pros": [
+    "스노클링하기 좋은 바다",
+    "섬이 작아 한적함",
+    "시내에서 가까움"
+   ],
+   "con": "편의시설이 적어요",
+   "tip": "호핑으로 다른 섬과 묶어 가는 경우가 많아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/tunku-abdul-rahman-park/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Pulau_Mamutik_02.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pulau_Mamutik_02.jpg",
+    "author": "Atlasmotor",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "코타키나발루 시티 모스크",
+   "name_local": "Kota Kinabalu City Mosque",
+   "type": "culture",
+   "area": "리카스 만",
+   "tags": [
+    "night-view"
+   ],
+   "one_liner": "물 위에 떠 보이는 모스크",
+   "pros": [
+    "인공 호수에 비친 모습",
+    "이슬람 건축",
+    "사진 명소"
+   ],
+   "con": "금요일은 관람이 닫혀요",
+   "tip": "복장 규정이 있어 현장에서 가리개 옷을 빌릴 수 있어요",
+   "hours": "월~일 08:00~12:00, 14:00~15:30, 16:00~17:00 (금요일 휴관, 변동 가능)",
+   "fee": "RM 5 (가리개 옷 대여 RM 5~10)",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/city-mosque/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/KotaKinabalu_Sabah_CityMosque-08.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:KotaKinabalu_Sabah_CityMosque-08.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "사바 주립 모스크",
+   "name_local": "Sabah State Mosque",
+   "type": "culture",
+   "area": "시내 남쪽 셈불란",
+   "tags": [],
+   "one_liner": "황금 돔이 있는 주립 모스크",
+   "pros": [
+    "현대 이슬람 건축",
+    "시내에서 가까움",
+    "공항 가는 길"
+   ],
+   "con": "예배 시간에는 관람이 제한돼요",
+   "tip": "방문 시간이 기도 시간에 따라 바뀔 수 있어 미리 확인하세요",
+   "hours": "월~목·토·일 08:00~12:00, 14:00~17:00 / 금 14:00~17:00 (변동 가능)",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/sabah-state-mosque/"
+   ]
+  },
+  {
+   "name": "사바 주립 박물관",
+   "name_local": "Sabah State Museum & Heritage Village",
+   "type": "culture",
+   "area": "시내 남쪽 자란 무지움",
+   "tags": [
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "사바 역사와 민족 문화를 전시한 박물관",
+   "pros": [
+    "민족 전통 가옥 마을",
+    "역사·자연 전시",
+    "시내에서 가까움"
+   ],
+   "con": "단지가 넓어 걸어서 오가는 거리가 있어요",
+   "tip": "야외 전통 가옥 마을은 비가 그친 뒤 둘러보세요",
+   "hours": "매일 09:00~17:00",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/sabah-state-museum-heritage-village/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/KotaKinabalu_Sabah_Sabah-State-Museum-01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:KotaKinabalu_Sabah_Sabah-State-Museum-01.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "시그널 힐 트레일",
+   "name_local": "Signal Hill Trail",
+   "type": "nature",
+   "area": "시내 동쪽 언덕(앳킨슨 시계탑에서 출발)",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "시내 언덕 숲 위를 걷는 산책로",
+   "pros": [
+    "숲 위 공중 산책로",
+    "시내·바다 전망 데크",
+    "시내 중심에서 걸어감"
+   ],
+   "con": "정상의 전망대 건물은 보수 공사로 닫혀 있어요",
+   "tip": "30~60분 걸려요. 외국인은 입장료가 있어 공식 안내에서 확인하세요",
+   "hours": "매일 07:00~19:00 (정상 전망대 건물은 휴관 중)",
+   "fee": "",
+   "official_url": "https://signalhill.my/",
+   "sources": [
+    "https://signalhill.my/visitor-information",
+    "https://signalhill.my/about"
+   ]
+  },
+  {
+   "name": "탄중 아루 해변",
+   "name_local": "Tanjung Aru Beach",
+   "type": "nature",
+   "area": "시내 남쪽 공항 근처",
+   "tags": [
+    "night-view",
+    "kids"
+   ],
+   "one_liner": "노을로 알려진 시내 근처 해변",
+   "pros": [
+    "해 질 녘 노을",
+    "노점 먹거리",
+    "공항에서 가까움"
+   ],
+   "con": "바다 수질과 물살이 날마다 달라 수영엔 주의해야 해요",
+   "tip": "노을 시간 30분 전쯤 도착해 자리를 잡으세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/tanjung-aru-beach/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Sunset_At_Tanjung_Aru_Beach.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sunset_At_Tanjung_Aru_Beach.jpg",
+    "author": "Irvine Isaac",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "코타키나발루 워터프런트",
+   "name_local": "The Waterfront Kota Kinabalu",
+   "type": "attraction",
+   "area": "시내 해안",
+   "tags": [
+    "night-view",
+    "food"
+   ],
+   "one_liner": "바다 앞 식당·바가 모인 산책로",
+   "pros": [
+    "남중국해 노을",
+    "저녁 식당가",
+    "시내 호텔에서 걸어감"
+   ],
+   "con": "저녁엔 붐비고 주차가 어려워요",
+   "tip": "노을을 본 뒤 필리피노 마켓 야시장으로 걸어가기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/the-waterfront/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Kota_Kinabalu_waterfront%2C_2024_%2803%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kota_Kinabalu_waterfront,_2024_(03).jpg",
+    "author": "Bahnfrend",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "필리피노 마켓 야시장",
+   "name_local": "Filipino Market & Night Market",
+   "type": "shopping",
+   "area": "시내 해안(워터프런트 남쪽)",
+   "tags": [
+    "night-view",
+    "food",
+    "shopping"
+   ],
+   "one_liner": "해산물 구이가 모인 바닷가 야시장",
+   "pros": [
+    "해산물·꼬치 구이",
+    "수공예품 시장",
+    "시내 중심"
+   ],
+   "con": "바닥이 젖어 있고 붐벼요",
+   "tip": "해산물은 무게와 가격을 먼저 확인하고 주문하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/handicraft-market/",
+    "https://sabahtourism.com/destination/kota-kinabalu-central-market-2/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Filipino_market_Kota_Kinabalu%2C_2024_%2804%29.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Filipino_market_Kota_Kinabalu,_2024_(04).jpg",
+    "author": "Bahnfrend",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "가야 스트리트 선데이 마켓",
+   "name_local": "Gaya Street Sunday Market",
+   "type": "shopping",
+   "area": "시내 가야 스트리트",
+   "tags": [
+    "shopping",
+    "food"
+   ],
+   "one_liner": "일요일 아침에만 열리는 거리 시장",
+   "pros": [
+    "수공예품·간식",
+    "현지 분위기",
+    "이 펑 락사와 같은 거리"
+   ],
+   "con": "일요일 오전에만 열려요",
+   "tip": "더워지기 전 이른 아침에 가세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/gaya-street-sunday-market/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/KotaKinabalu_Sabah_Gaya-Street-Sunday-Market-12.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:KotaKinabalu_Sabah_Gaya-Street-Sunday-Market-12.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "앳킨슨 시계탑",
+   "name_local": "Atkinson Clock Tower",
+   "type": "culture",
+   "area": "시내 시그널 힐 아래",
+   "tags": [],
+   "one_liner": "1905년에 세운 시내에서 가장 오래된 건축물",
+   "pros": [
+    "2차대전 폭격을 견딘 건물",
+    "시그널 힐 트레일 출발점",
+    "24시간 볼 수 있음"
+   ],
+   "con": "규모가 작아요",
+   "tip": "시그널 힐 트레일과 이어서 걸어 보세요",
+   "hours": "24시간",
+   "fee": "",
+   "official_url": "https://signalhill.my/explore/atkinson-clock-tower",
+   "sources": [
+    "https://signalhill.my/explore/atkinson-clock-tower",
+    "https://sabahtourism.com/article/international-day-of-monuments-and-sites?locale=zh_cn"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/AtkinsonClockTower-KotaKinabalu.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:AtkinsonClockTower-KotaKinabalu.jpg",
+    "author": "(WT-shared) Robert Biuk-Aghai",
+    "license": "CC BY-SA 1.0"
+   }
+  },
+  {
+   "name": "마리마리 문화마을",
+   "name_local": "Mari Mari Cultural Village",
+   "type": "culture",
+   "area": "시내에서 차로 약 30분 숲속",
+   "tags": [
+    "kids"
+   ],
+   "one_liner": "사바 5개 민족의 생활을 보여 주는 마을",
+   "pros": [
+    "민족 전통 가옥",
+    "불 피우기·바람총 시연",
+    "전통 춤 공연"
+   ],
+   "con": "가이드 투어 시간에 맞춰야 해요",
+   "tip": "투어는 예약제라 시간대를 미리 정하세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.marimariculturalvillage.com/",
+   "sources": [
+    "https://sabahtourism.com/destination/discover-mari-mari-cultural-village-a-journey-into-sabah-heritage/",
+    "https://www.marimariculturalvillage.com/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Pelita_at_Mari_Mari_Cultural_Village_01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pelita_at_Mari_Mari_Cultural_Village_01.jpg",
+    "author": "Ahmad Ali Karim",
+    "license": "CC0"
+   }
+  },
+  {
+   "name": "록 카위 야생동물공원",
+   "name_local": "Lok Kawi Wildlife Park",
+   "type": "leisure",
+   "area": "시내에서 차로 약 45분(21km)",
+   "tags": [
+    "kids",
+    "nature-walk"
+   ],
+   "one_liner": "사바 야생동물국이 운영하는 동물공원",
+   "pros": [
+    "오랑우탄 등 보르네오 동물",
+    "정글 산책로",
+    "요금 부담이 적음"
+   ],
+   "con": "카드가 안 돼 현금이 필요해요",
+   "tip": "물과 선크림을 챙기고 오전에 가세요",
+   "hours": "",
+   "fee": "외국인 성인 RM 20, 어린이 RM 10 (현금)",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/lok-kawi-wildlife-park/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Lok_Kawi_Wildlife_Park_29_December_2023_05.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lok_Kawi_Wildlife_Park_29_December_2023_05.jpg",
+    "author": "Pangalau",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "키울루 강 래프팅",
+   "name_local": "Kiulu White Water Rafting",
+   "type": "leisure",
+   "area": "시내에서 차로 약 1시간",
+   "tags": [
+    "activity",
+    "kids"
+   ],
+   "one_liner": "초보자도 타는 완만한 강 래프팅",
+   "pros": [
+    "1~2등급 완만한 물살",
+    "7~15km 구간",
+    "시골 풍경"
+   ],
+   "con": "비가 많이 오면 운영이 바뀔 수 있어요",
+   "tip": "가족 단위 초보 코스로 많이 찾아요. 여벌옷을 챙기세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/kiulu-white-water-rafting/"
+   ]
+  },
+  {
+   "name": "코타키나발루 습지 센터",
+   "name_local": "Kota Kinabalu Wetlands",
+   "type": "nature",
+   "area": "시내 북쪽 리카스",
+   "tags": [
+    "nature-walk",
+    "kids"
+   ],
+   "one_liner": "시내 안 맹그로브 숲 보호구역",
+   "pros": [
+    "맹그로브 숲 산책 데크",
+    "새 관찰",
+    "시내에서 가까움"
+   ],
+   "con": "한낮에는 덥고 그늘이 적은 구간이 있어요",
+   "tip": "새를 보려면 이른 아침이 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/kota-kinabalu-wetlands/"
+   ]
+  },
+  {
+   "name": "포링 온천",
+   "name_local": "Poring Hot Spring",
+   "type": "nature",
+   "area": "라나우 인근 키나발루 국립공원 구역",
+   "tags": [
+    "nature-walk",
+    "kids"
+   ],
+   "one_liner": "온천과 캐노피 워크가 있는 숲",
+   "pros": [
+    "노천 온천",
+    "41m 높이 캐노피 워크",
+    "폭포 산책로"
+   ],
+   "con": "시내에서 멀어 키나발루 공원과 하루에 묶어야 해요",
+   "tip": "라플레시아 개화 소식이 있으면 함께 보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/poring-hot-spring/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Poring_-_Hot_Springs_0012.JPG",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Poring_-_Hot_Springs_0012.JPG",
+    "author": "Stefan Fussan",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "데사 캐틀 목장",
+   "name_local": "Desa Cattle Dairy Farm",
+   "type": "leisure",
+   "area": "쿤다상",
+   "tags": [
+    "kids"
+   ],
+   "one_liner": "키나발루 산이 보이는 젖소 목장",
+   "pros": [
+    "송아지 우유 주기",
+    "산 배경 목초지",
+    "우유 간식"
+   ],
+   "con": "회차별 인원 제한이 있어 예약해야 해요",
+   "tip": "공식 예약 사이트에서 회차를 미리 잡으세요",
+   "hours": "08:00~11:00, 11:00~14:00, 14:00~17:00 (3회차, 예약제)",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/desa-cattle-dairy-farm/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Desa_Dairy_Farm%2C_Kundasang_01052026_-_13.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Desa_Dairy_Farm,_Kundasang_01052026_-_13.jpg",
+    "author": "Wiki Asmah",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "name": "쿤다상 전쟁기념공원",
+   "name_local": "Kundasang War Memorial",
+   "type": "culture",
+   "area": "쿤다상",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "2차대전 희생자를 기리는 정원",
+   "pros": [
+    "나라별 정원",
+    "키나발루 산 전망",
+    "조용한 산책"
+   ],
+   "con": "시내에서 멀어요",
+   "tip": "데사 목장과 같은 날 묶으면 동선이 맞아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/kundasang-war-memorial/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Kundasang_Sabah_WarMemorial-01.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kundasang_Sabah_WarMemorial-01.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "사바 차 농장",
+   "name_local": "Sabah Tea Garden",
+   "type": "nature",
+   "area": "라나우(시내에서 차로 약 2시간)",
+   "tags": [
+    "nature-walk"
+   ],
+   "one_liner": "언덕에 펼쳐진 유기농 차밭",
+   "pros": [
+    "차밭 풍경",
+    "차 시음·기념품",
+    "고원 산책"
+   ],
+   "con": "시내에서 멀어 당일치기는 일정이 빠듯해요",
+   "tip": "라나우 쪽 일정과 함께 묶으세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/sabah-tea-garden/"
+   ]
+  },
+  {
+   "name": "수리아 사바",
+   "name_local": "Suria Sabah Shopping Mall",
+   "type": "shopping",
+   "area": "시내 제셀톤 포인트 근처",
+   "tags": [
+    "shopping",
+    "rainy-day"
+   ],
+   "one_liner": "시내 중심 대형 쇼핑몰",
+   "pros": [
+    "비 오는 날 실내 일정",
+    "선착장과 가까움",
+    "식당가"
+   ],
+   "con": "주말 오후에는 붐벼요",
+   "tip": "섬 투어 전후로 들르기 좋아요",
+   "hours": "매일 10:00~22:00",
+   "fee": "",
+   "official_url": "https://www.suriasabah.com.my/",
+   "sources": [
+    "https://www.suriasabah.com.my/"
+   ],
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/KotaKinabalu_Sabah_SuriaSabah-09.jpg",
+    "file_page": "https://commons.wikimedia.org/wiki/File:KotaKinabalu_Sabah_SuriaSabah-09.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "name": "이마고 쇼핑몰",
+   "name_local": "Imago Shopping Mall",
+   "type": "shopping",
+   "area": "시내 남쪽 KK 타임스 스퀘어",
+   "tags": [
+    "shopping",
+    "rainy-day",
+    "kids"
+   ],
+   "one_liner": "브랜드와 식당이 많은 대형 몰",
+   "pros": [
+    "실내에서 오래 머물기 좋음",
+    "어린이 놀이 매장",
+    "식당 선택지"
+   ],
+   "con": "시내 중심에서 차로 이동해야 해요",
+   "tip": "비 오는 오후 일정으로 넣기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://www.imago.my/",
+   "sources": [
+    "https://www.imago.my/"
+   ]
+  },
+  {
+   "name": "웰컴 시푸드 레스토랑",
+   "name_local": "Welcome Seafood Restaurant",
+   "type": "restaurant",
+   "area": "시내 아시아 시티",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "현지인과 여행자가 붐비는 해산물집",
+   "pros": [
+    "깜흥 크랩",
+    "버터 새우",
+    "시내 지점"
+   ],
+   "con": "저녁 피크 시간엔 대기가 길어요",
+   "tip": "저녁 5시 전에 가면 덜 기다려요",
+   "hours": "",
+   "fee": "",
+   "official_url": "https://wsr.com.my/",
+   "sources": [
+    "https://wsr.com.my/",
+    "https://sabahtourism.com/article/kota-kinabalu-ten-things-to-do-for-first-time-visitors"
+   ]
+  },
+  {
+   "name": "이 펑 락사",
+   "name_local": "Yee Fung Laksa",
+   "type": "restaurant",
+   "area": "시내 가야 스트리트",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "가야 스트리트의 락사 노포",
+   "pros": [
+    "락사",
+    "클레이팟 치킨라이스",
+    "아침 식사"
+   ],
+   "con": "아침·점심 장사라 오후에 닫아요",
+   "tip": "일요 시장 구경 전후로 아침을 먹기 좋아요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://www.sabahtravel.com/articles/post/top-restaurants-in-kk-that-you-should-try"
+   ]
+  },
+  {
+   "name": "킴 힝 리 커피숍",
+   "name_local": "Kim Hing Lee Coffee Shop",
+   "type": "restaurant",
+   "area": "시내 신수란 콤플렉스",
+   "tags": [
+    "food"
+   ],
+   "one_liner": "사바식 돼지고기 국수 생육면 식당",
+   "pros": [
+    "생육면",
+    "현지 아침 식사",
+    "시내 중심"
+   ],
+   "con": "돼지고기 요리 전문이에요",
+   "tip": "국물 대신 비빔(꼰로우)식으로도 주문할 수 있어요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabaheats.com/10-foods-must-eat-kota-kinabalu-city-centre"
+   ]
+  },
+  {
+   "name": "보르네오 스파이스",
+   "name_local": "Borneo Spice, Penampang",
+   "type": "restaurant",
+   "area": "페남팡 포구논(시내에서 차로 약 30분)",
+   "tags": [
+    "food",
+    "indoor-date"
+   ],
+   "one_liner": "사바 전통 요리를 내는 대나무 식당",
+   "pros": [
+    "사바 전통 요리",
+    "대나무 2층 좌석",
+    "조용한 마을 분위기"
+   ],
+   "con": "시내에서 차로 가야 해요",
+   "tip": "히나바(생선 초무침) 같은 사바 음식을 맛보세요",
+   "hours": "",
+   "fee": "",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/article/gastronomical-adventure-with-sabahs-traditional-food"
+   ]
+  },
+  {
+   "name": "페트로사인스 플레이스마트",
+   "name_local": "Petrosains PlaySmart Kota Kinabalu",
+   "type": "culture",
+   "area": "시내 남쪽 사바 아트 갤러리 근처",
+   "tags": [
+    "kids",
+    "rainy-day",
+    "free-admission"
+   ],
+   "one_liner": "아이들이 놀며 배우는 과학 체험관",
+   "pros": [
+    "체험형 과학 전시",
+    "무료 입장",
+    "사바 아트 갤러리와 가까움"
+   ],
+   "con": "주말은 14시에 닫고 공휴일은 쉬어요",
+   "tip": "주말엔 오전에 가세요",
+   "hours": "월~금 09:00~17:00, 토·일 09:00~14:00 (공휴일 휴관)",
+   "fee": "무료",
+   "official_url": "",
+   "sources": [
+    "https://sabahtourism.com/destination/petrosains-playsmart-kota-kinabalu/"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "title": "반나절: 시내 노을과 야시장",
+   "stops": [
+    "시그널 힐 트레일",
+    "코타키나발루 워터프런트",
+    "필리피노 마켓 야시장"
+   ],
+   "note": "앳킨슨 시계탑에서 트레일을 걷고 해안으로 내려와 노을을 본 뒤 야시장에서 저녁을 먹어요"
+  },
+  {
+   "title": "하루: 키나발루 고원 코스",
+   "stops": [
+    "키나발루 국립공원",
+    "데사 캐틀 목장",
+    "쿤다상 전쟁기념공원"
+   ],
+   "note": "아침 일찍 출발해 공원 본부를 보고 쿤다상 목장(예약 회차)과 기념공원을 돌아오는 동선이에요"
+  }
+ ],
+ "faq": [
+  [
+   "코타키나발루는 비자가 필요한가요?",
+   "대한민국 일반여권은 무비자로 90일까지 머물 수 있어요 (협정). 2026-12 외교부 해외안전여행 기준이며 출국 전 재확인하세요."
+  ],
+  [
+   "MDAC(디지털 입국카드)는 언제 등록하나요?",
+   "도착일을 포함해 3일 이내에 말레이시아 이민국 공식 사이트(imigresen-online.imi.gov.my)에서 등록해요. 비용은 없어요. 수수료를 받는 대행 사이트는 공식이 아니에요."
+  ],
+  [
+   "섬 투어 배는 어디서 타나요?",
+   "툰쿠 압둘 라만 해양공원으로 가는 배는 제셀톤 포인트 선착장, DBKK 선착장, 수트라 하버 마리나 선착장에서 매일 떠요 (사바관광청 안내)."
+  ],
+  [
+   "비 오는 날 갈 만한 곳은요?",
+   "사바 주립 박물관(매일 09:00~17:00), 무료 과학 체험관 페트로사인스 플레이스마트, 수리아 사바, 이마고 쇼핑몰처럼 실내에서 오래 머물 수 있는 곳이 있어요."
+  ],
+  [
+   "시티 모스크 관람 때 주의할 점은요?",
+   "금요일은 관람이 닫히고, 입장료 RM 5가 있어요. 노출이 있는 옷이면 현장에서 가리개 옷을 RM 5~10에 빌려 입어야 해요 (사바관광청 안내, 변동 가능)."
+  ]
+ ],
+ "hero": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Kota_Kinabalu_panorama_from_the_air.jpg",
+  "file_page": "https://commons.wikimedia.org/wiki/File:Kota_Kinabalu_panorama_from_the_air.jpg",
+  "author": "Jason Thien",
+  "license": "CC BY 2.0"
+ },
+ "sources": [
+  "https://www.0404.go.kr/bbs/contsPst/MST0000000000113/13/detail",
+  "https://www.mofa.go.kr/my-ko/brd/m_1923/view.do?seq=1346611",
+  "https://imigresen-online.imi.gov.my/mdac/main",
+  "https://sabahtourism.com/"
+ ]
+}

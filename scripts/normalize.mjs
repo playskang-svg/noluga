@@ -1,7 +1,10 @@
 // raw TourAPI → data/places/{region}.json (PRD places 스키마 + 상황 태그)
 import fs from 'node:fs';
 import { romanize } from './romanize.mjs';
-const REG = ['gangneung', 'sokcho', 'cheonan'];
+// 대상 지역: NOLUGA_REGIONS=jeju,busan (없으면 config/regions.json 에서 파일이 있는 지역 전부)
+const REGION_CFG = JSON.parse(fs.readFileSync('config/regions.json', 'utf8')).regions;
+const PICK = (process.env.NOLUGA_REGIONS || '').split(',').map(s => s.trim()).filter(Boolean);
+const REG = REGION_CFG.map(r => r.slug).filter(s => (PICK.length ? PICK.includes(s) : true) && fs.existsSync(`data/raw/${s}.json`));
 const strip = s => (s || '').replace(/<br\s*\/?>/gi, ' / ').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const pick = (o, ...ks) => { for (const k of ks) { const v = strip(o?.[k]); if (v && v !== '0') return v; } return ''; };
 function shortId(cid) { let h = 2166136261; for (const c of 'nlg' + cid) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36).slice(0, 6).padStart(6, '0'); }
@@ -47,7 +50,8 @@ for (const region of REG) {
     if (t === '39' && !isCafe) tags.add('food');
     if (isCafe) tags.add('cafe');
     if (t === '38') tags.add('shopping');
-    if (/야경|전망대|스카이|타워|불빛|빛축제/.test(text)) tags.add('night-view');
+    // 야경: 밤 풍경 근거가 있는 문장만(전망대·타워라는 이름만으로는 붙이지 않음, 2026-12-12)
+    if (t !== '39' && t !== '32' && /야경|불빛|빛축제|야간\s*(개장|조명|관람|운영)|조명이 (켜|들어|밝)|밤바다|밤이 되면|밤에는/.test(text)) tags.add('night-view');
     const images = [x.firstimage, ...(x.images || []).map(m => m.url)].filter(Boolean).filter((u, k, a) => a.indexOf(u) === k).slice(0, 7).map(u => u.replace(/^http:/, 'https:'));
     out.push({
       external_source: 'tourapi', external_id: x.contentid, short_id: shortId(x.contentid),
