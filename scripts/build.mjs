@@ -26,7 +26,7 @@ const ANALYTICS = VERIFY + `<script async src="https://www.googletagmanager.com/
 // 원본 데이터끼리 모순이 있어 공개하지 않는 장소(external_id). 사유는 config/exclude.json 참고
 const EXCLUDE = new Set((exists('config/exclude.json') ? read('config/exclude.json').ids : []).map(x => String(x.id || x)));
 
-const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const esc = s => String(s ?? '').replace(/\u00a0/g, ' ').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const cut = (s, n) => { s = String(s || ''); return s.length > n ? s.slice(0, n - 1).trim() + '…' : s; };
 const imgOr = (p, fb) => (exists(path.join(OUT, p)) ? '/' + p.replace(/\\/g, '/') : fb);
 const write = (url, html) => {
