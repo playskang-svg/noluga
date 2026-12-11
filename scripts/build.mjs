@@ -12,7 +12,9 @@ const exists = f => fs.existsSync(f);
 const { regions: REGIONS } = read('config/regions.json');
 const { categories: CATS } = read('config/categories.json');
 const REL = exists('config/related-links.json') ? read('config/related-links.json') : {};
-const LODGING = exists('data/affiliate/3ha-lodging.json') ? read('data/affiliate/3ha-lodging.json') : [];
+// 제휴 숙소 제목 정리(내부 메모·플랫폼명 제거): '상요_천안_녹스호텔' → '천안 녹스호텔', '호텔 모텔' → '호텔'
+const cleanStay = t => String(t).replace(/^상요_/, '').replace(/_/g, ' ').replace(/\s*야놀자$/, '').replace(/\s*호텔\/리조트$/, '').replace(/호텔 모텔$/, '호텔').replace(/\s+/g, ' ').trim();
+const LODGING = (exists('data/affiliate/3ha-lodging.json') ? read('data/affiliate/3ha-lodging.json') : []).map(l => ({ ...l, title: cleanStay(l.title) }));
 const IMG_MANIFEST = exists('public/img/manifest.json') ? read('public/img/manifest.json') : [];
 const MIN_INDEX = 5;
 // 분석 도구: 티스토리 시절 noluga.com 에 쓰던 GA4·Clarity 속성을 그대로 이어 씁니다(dashboard/data/*-ids-tistory.json)
@@ -88,12 +90,17 @@ const pagesOf = slug => PAGES.filter(p => p.region.slug === slug);
 const fill = (s, r, top3 = '') => String(s).replace(/\{city\}/g, r.name).replace(/\{top3\}/g, top3);
 
 // ---------- 제휴 ----------
+// 제휴 숙소 사진 매칭(config/stay-images.json 키워드)
+const STAY_IMG = exists('config/stay-images.json') ? Object.entries(read('config/stay-images.json')).filter(([k]) => !k.startsWith('_')) : [];
+function stayImg(l) { const hit = STAY_IMG.find(([f, kws]) => exists(path.join(OUT, 'img', f)) && kws.some(k => l.title.includes(k))); return hit ? '/img/' + hit[0] : null; }
 function lodgingFor(region, n = 2, near = '') {
   const list = LODGING.filter(l => l.region === region);
   const specific = list.filter(l => !/^(천안|강릉|속초|양양) 숙소$/.test(l.title));
-  const seen = new Set(); const uniq = specific.filter(l => { const k = l.title.replace(/\s|호텔|천안|_/g, '').slice(0, 6); if (seen.has(k)) return false; seen.add(k); return true; });
+  // 사진 있는 숙소 먼저, 같은 숙소(같은 사진 또는 같은 이름 앞부분)는 한 번만
+  const ranked = specific.map(l => ({ l, img: stayImg(l) })).sort((a, b) => (b.img ? 1 : 0) - (a.img ? 1 : 0));
+  const seen = new Set(); const uniq = ranked.filter(({ l, img }) => { const k = img || l.title.replace(/\s|호텔|천안|아산|_/g, '').slice(0, 4); if (seen.has(k)) return false; seen.add(k); return true; }).map(x => x.l);
   const generic = list.find(l => /숙소$/.test(l.title));
-  const img = l => { const m = IMG_MANIFEST.find(x => x.kind === 'stay' && x.title && (x.title === l.title || l.title.includes(x.title) || x.title.includes(l.title))); return m ? '/img/' + m.file.replace(/^\/?img\//, '') : null; };
+  const img = stayImg;
   const picked = uniq.slice(0, n).map(l => ({ ...l, img: img(l) }));
   return { picked, generic };
 }
@@ -128,7 +135,7 @@ function feats(p) {
 }
 const fmtDate = s => String(s || '').slice(0, 8).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3');
 const ymDot = BUILD_DATE.slice(0, 7).replace('-', '.');
-const stayImg = l => { const m = IMG_MANIFEST.find(x => x.kind === 'stay' && x.title && (x.title === l.title || l.title.includes(x.title) || x.title.includes(l.title))); return m ? '/img/' + m.file.replace(/^\/?img\//, '') : null; };
+
 function matchStayFor(p, r) { return p.type === 'stay' ? LODGING.find(l => l.region === r.slug && (l.title.includes(p.name) || p.name.includes(l.title.replace(/^(천안|강릉|속초)\s*/, '')))) : null; }
 const pageOf = (rs, cs) => PAGES.find(p => p.region.slug === rs && p.cat.slug === cs);
 
