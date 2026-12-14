@@ -485,3 +485,18 @@
     });
   });
 })();
+
+// ---- 공유 (카카오톡/네이티브 공유 + 링크 복사) ----
+(function () {
+  document.querySelectorAll('[data-share]').forEach(function (bt) {
+    bt.addEventListener('click', function () {
+      var url = bt.dataset.shareUrl || location.href, title = bt.dataset.shareTitle || document.title;
+      if (bt.dataset.share === 'copy') {
+        if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { bt.textContent = '링크 복사됨 ✓'; setTimeout(function () { bt.textContent = '링크 복사'; }, 2000); });
+        return;
+      }
+      if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); }
+      else if (navigator.clipboard) { navigator.clipboard.writeText(url).then(function () { bt.textContent = '링크 복사됨 ✓'; }); }
+    });
+  });
+})();
