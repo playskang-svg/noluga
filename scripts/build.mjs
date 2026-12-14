@@ -304,6 +304,18 @@ function platformBar(region, generic, pos) {
   const yeogi = generic ? `<a class="plat plat-aff" ${affLink(generic.affiliate_url, pos + '_yeogi', { region: region.slug })}>여기어때 할인 가격보기 ›</a>` : `<a class="plat" href="https://www.yeogi.com/" target="_blank" rel="noopener">여기어때에서 찾기 ›</a>`;
   return `<div class="plat-bar"><strong>${esc(region.name)} 숙소, 플랫폼별로 비교해 보세요</strong><div class="plat-links">${yeogi}<a class="plat" href="https://kr.trip.com/hotels/list?cityName=${q}" target="_blank" rel="noopener">트립닷컴 생생리뷰 보기 ›</a><a class="plat" href="https://www.agoda.com/ko-kr/" target="_blank" rel="noopener">아고다에서 ${esc(region.name)} 숙소 찾기 ›</a></div><small>여기어때 링크는 제휴 링크예요. 트립닷컴·아고다는 일반 링크로, 가격과 리뷰는 각 플랫폼에서 확인하세요.</small></div>`;
 }
+// 결제혜택·할인정보: 금액·조건은 공식 페이지에서 확인 (지어내기 금지), 확인일 표기
+function benefitBar(region) {
+  const cityCoupon = COUPON_CITY[region.slug] || COUPON_URL;
+  const items = [
+    [`🎟 ${region.name} 숙소 할인쿠폰`, '핀다여행쿠폰에서 지역 쿠폰과 호텔별 조건 확인', cityCoupon],
+    ['여기어때 이벤트·쿠폰', '공식 이벤트 페이지에서 쿠폰·카드 결제 혜택 확인', 'https://www.yeogi.com/event'],
+    ['아고다 특가·프로모션', '공식 특가 페이지에서 할인 숙소와 프로모션 확인', 'https://www.agoda.com/ko-kr/deals'],
+    ['트립닷컴 호텔 특가', '도시 검색 결과에서 특가·리뷰 함께 확인', `https://kr.trip.com/hotels/list?cityName=${encodeURIComponent(region.name)}`],
+    ['쿠폰 이용법', '예약 전에 쿠폰 적용 순서와 취소 조건 체크', '/coupon-guide'],
+  ];
+  return `<div class="benefit-bar"><strong>💳 결제혜택·할인정보 모아보기</strong><div class="benefit-grid">${items.map(([t, d, u]) => `<a class="benefit-card" href="${esc(u)}"${u.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}><b>${esc(t)}</b><span>${esc(d)}</span><em>혜택 확인하기 ›</em></a>`).join('')}</div><small>혜택 금액·조건은 각 공식 페이지 기준이며 ${BUILD_DATE}에 링크를 확인했어요. 카드사 결제 할인과 쿠폰은 기간·수량에 따라 달라질 수 있어요.</small></div>`;
+}
 function lodgingRow(region, pos, n = 4, id = '') {
   const { picked, generic } = lodgingFor(region.slug, n);
   if (!picked.length && !generic) return '';
@@ -312,7 +324,7 @@ function lodgingRow(region, pos, n = 4, id = '') {
   const how = popular ? `<p class="note">여기어때 추천순과 후기 수로 고른 ${esc(region.name)} 인기 숙소예요(${esc(chk)} 확인, 광고 노출 숙소 제외). 객실 요금과 후기는 날짜마다 달라 예약처에서 확인하세요.</p>` : '';
   const chipsOf = l => [l.kind, ...String(l.grade || '').split('·').map(t => t.trim()).filter(t => t && !String(l.kind || '').includes(t))].filter(Boolean).slice(0, 3).map(x => `<span>${esc(cut(x, 14))}</span>`).join('') || '<span class="on">무료취소 여부 확인</span>';
   return `<section class="sec"${id ? ` id="${id}"` : ''}>${secHd(popular ? `${esc(region.name)} 인기 숙소, 예약 전에 가격부터` : `${esc(region.name)} 숙소, 예약 전에 가격부터`)}${generic || pageOf(region.slug, 'stay') ? `<p class="sec-sub">${pageOf(region.slug, 'stay') ? `<a class="more" href="/${region.slug}/stay">${esc(region.name)} 숙소 ${pageOf(region.slug, 'stay').places.length}곳 정보 정리 ›</a>` : ''}${generic ? `<a class="more" ${affLink(generic.affiliate_url, pos, { region: region.slug })}>${esc(region.name)} 숙소 전체 할인 가격보기 ›</a>` : ''}</p>` : ''}
-<div class="hscroll">${picked.map((l, k) => `<a class="stay-card" ${affLink(l.affiliate_url, pos, { region: region.slug })}><div class="stay-img">${pic(l.img || `/img/hero/${region.slug}.jpg`, { alt: l.img ? l.title : '', w: 400, h: 250, want: 400, sizes: '(max-width:767px) 72vw, 260px', defer: k >= 2 })}<span class="badge-ad">제휴</span></div><div class="stay-body"><strong>${esc(l.title)}</strong><span class="chips-s">${chipsOf(l)}</span>${l.area ? `<small class="stay-area">${esc(cut(l.area, 26))}</small>` : ''}<span class="stay-cta">할인 가격보기 ›</span></div></a>`).join('')}</div>${how}${platformBar(region, generic, pos)}<p class="disc">${DISCLOSURE}</p></section>`;
+<div class="hscroll">${picked.map((l, k) => `<a class="stay-card" ${affLink(l.affiliate_url, pos, { region: region.slug })}><div class="stay-img">${pic(l.img || `/img/hero/${region.slug}.jpg`, { alt: l.img ? l.title : '', w: 400, h: 250, want: 400, sizes: '(max-width:767px) 72vw, 260px', defer: k >= 2 })}<span class="badge-ad">제휴</span></div><div class="stay-body"><strong>${esc(l.title)}</strong><span class="chips-s">${chipsOf(l)}</span>${l.area ? `<small class="stay-area">${esc(cut(l.area, 26))}</small>` : ''}<span class="stay-cta">할인 가격보기 ›</span></div></a>`).join('')}</div>${how}${platformBar(region, generic, pos)}${benefitBar(region)}<p class="disc">${DISCLOSURE}</p></section>`;
 }
 
 // 여행 준비물 이미지카드 (config/prep-items.json 누적형, 처음 3개 + 더보기)
@@ -556,7 +568,7 @@ function lodgingPage(r) {
 <p class="stat">숙소 ${n}곳 · 가격·등급 확인 ${esc(checked)}${off ? ' · 권역·교통·대표 명소는 공식 안내로 정리했어요' : ' · 지역 명소·맛집 정보는 준비 중이에요'}</p>
 <p class="hub-intro">${esc(introTxt)} 이 페이지에서는 ${esc(r.name)} 숙소 ${n}곳을 사진·등급·위치로 정리하고${off ? ', 도착 교통과 숙소를 고를 권역, 대표 명소 3곳을 공식 안내로 함께 붙였어요.' : ' 정리했어요.'}</p>
 <section class="sec" id="stay">${secHd(`${esc(r.name)} 숙소·호텔 ${n}곳`)}<p class="note">여기어때 추천순과 후기 수로 고른 ${esc(r.name)} 숙소예요(${esc(checked)} 확인, 광고 노출 숙소 제외). 객실 요금과 후기는 날짜마다 달라 예약처에서 확인하세요.</p>
-<div class="grid4">${list.map(card).join('')}</div>
+<div class="grid4">${list.map(card).join('')}</div>${platformBar(r, lodgingFor(r.slug, 1).generic, 'stay_list')}${benefitBar(r)}
 <p class="disc">${DISCLOSURE}</p></section>
 <section class="sec" id="compare">${secHd('숙소 한눈에 비교')}<div class="tbl-wrap"><table class="cmp"><caption>${esc(r.name)} 숙소 ${n}곳 타입·등급·위치</caption><thead><tr><th>숙소</th><th>타입</th><th>등급</th><th>위치</th><th>예약</th></tr></thead><tbody>${list.map(l => `<tr><th scope="row"><a ${affLink(l.affiliate_url, 'stay_table', { region: r.slug })}>${esc(l.title)}</a></th><td>${esc(l.kind || '정보 없음')}</td><td>${esc(l.grade || '정보 없음')}</td><td>${esc(l.area || '정보 없음')}</td><td><a ${affLink(l.affiliate_url, 'stay_table_btn', { region: r.slug })}>할인 가격보기 ›</a></td></tr>`).join('')}</tbody></table></div></section>
 ${offAreas}
@@ -847,7 +859,7 @@ fs.writeFileSync(path.join(OUT, 'search-data.json'), JSON.stringify(SEARCH_ENTRI
   const stays = ALL.filter(p => p.type === 'stay' && p.lat && p.lng).map(p => {
     const r = REGIONS.find(x => x.slug === p.region_slug) || {};
     const m = matchStayFor(p, r);
-    return { n: p.name, r: p.region_name, rs: p.region_slug, lat: p.lat, lng: p.lng, u: placeUrl(p), aff: m ? m.affiliate_url : '' };
+    return { n: p.name, r: p.region_name, rs: p.region_slug, lat: p.lat, lng: p.lng, u: placeUrl(p), aff: m ? m.affiliate_url : '', img: (p.images || [])[0] || '' };
   });
   const cities = active.filter(r => (PLACES[r.slug] || []).length).map(r => {
     const ps = (PLACES[r.slug] || []).filter(p => p.lat && p.lng);
