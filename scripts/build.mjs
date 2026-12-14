@@ -511,7 +511,7 @@ function lodgingPage(r) {
   const introTxt = String(r.intro || '').split(/(?<=[.?!])\s+/).filter(s => !/정리했|골랐|모았/.test(s)).join(' ').trim() || r.tagline;
   const hero = stayThumb(r.slug);
   const off = OFFICIAL.regions ? OFFICIAL.regions[r.slug] : null;
-  const offSrc = it => (it.links || []).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener nofollow">${esc(l.label)} 안내 ↗</a>`).join('');
+  const offSrc = it => (it.links || []).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener nofollow">${esc(l.label)} ↗</a>`).join('');
   const offAreas = off ? `<section class="sec" id="area">${secHd(`${esc(r.name)} 숙소, 어디에 묵을지`)}<p class="note">${esc(off.areas.intro)}</p><div class="off-cards">${off.areas.items.map(a => `<article class="off-card"><h3>${esc(a.name)}</h3><p>${esc(a.text)}</p><p class="off-src">${offSrc(a)}</p></article>`).join('')}</div></section>` : '';
   const offAccess = off ? `<section class="sec" id="access">${secHd(`${esc(r.name)} 도착과 이동`)}<p class="note">${esc(off.access.intro)}</p><dl class="off-list">${off.access.items.map(a => `<div><dt>${esc(a.name)}</dt><dd><p>${esc(a.text)}</p><p class="off-src">${offSrc(a)}</p></dd></div>`).join('')}</dl></section>` : '';
   const offSights = off ? `<section class="sec" id="sights">${secHd(`${esc(r.name)} 대표 명소 3곳`)}<div class="off-cards">${off.sights.items.map((a, i) => `<article class="off-card"><span class="off-no">${i + 1}</span><h3>${esc(a.name)}</h3><p>${esc(a.text)}</p><p class="off-src">${offSrc(a)}</p></article>`).join('')}</div><p class="note">명소 정보는 아래 자료 출처의 공식 안내를 그대로 옮겼어요. 운영시간·요금은 바뀔 수 있으니 방문 전에 확인하세요.</p></section>` : '';
