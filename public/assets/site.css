@@ -665,3 +665,6 @@ main [id]{scroll-margin-top:170px}
 .benefit-card em{font-style:normal;font-weight:700;color:#ff5a3c;font-size:13px;margin-top:auto}
 .benefit-bar small{color:var(--sub);font-size:12px;line-height:1.5;display:block}
 .near-img{width:calc(100% + 32px);margin:-16px -16px 4px;aspect-ratio:8/5;object-fit:cover;display:block;border-radius:var(--r) var(--r) 0 0}
+.food-filters{margin:12px 0 4px}
+.food-filter{padding:10px 16px;border:1px solid var(--line);border-radius:var(--r-pill);background:#fff;font-weight:700;font-size:14px;color:var(--ink);min-height:44px;cursor:pointer}
+.food-filter.on{background:var(--brand);border-color:var(--brand);color:#fff}
