@@ -294,8 +294,11 @@
   if (!('IntersectionObserver' in window)) { boxes.forEach(draw); return; }
   var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !hidden(e.target)) { io.unobserve(e.target); draw(e.target); } }); }, { rootMargin: '300px 0px' });
   boxes.forEach(function (b) { io.observe(b); });
+})();
 
-  // ---- 햄버거 메뉴 ----
+// ---- 햄버거 메뉴 (지도 유무와 무관하게 항상 동작) ----
+(function () {
+  function $(s, r) { return (r || document).querySelector(s); }
   var burger = $('#burgerBtn'), drawer = $('#drawer');
   if (burger && drawer) {
     var setDrawer = function (open) {
@@ -305,6 +308,7 @@
     };
     burger.addEventListener('click', function () { setDrawer(drawer.hidden); });
     drawer.addEventListener('click', function (e) { if (e.target.closest('a')) setDrawer(false); });
+    document.addEventListener('click', function (e) { if (!drawer.hidden && !e.target.closest('#drawer') && !e.target.closest('#burgerBtn')) setDrawer(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !drawer.hidden) { setDrawer(false); burger.focus(); } });
   }
 
@@ -354,5 +358,69 @@
     document.querySelectorAll('.prep-more').forEach(function (el) { el.hidden = !open; });
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     btn.textContent = open ? '접기' : '+ 더보기';
+  });
+})();
+
+// ---- 근처 맛집 지도 (OpenStreetMap + Leaflet, 데이터는 정적 nearby.json) ----
+(function () {
+  var mapEl = document.getElementById('foodMap');
+  if (!mapEl) return;
+  var msg = document.getElementById('foodMsg'), grid = document.getElementById('foodGrid');
+  var escH = function (x) { return String(x).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var distKm = function (a, b, c, d) { var R = 6371, t = Math.PI / 180, x = Math.sin((c - a) * t / 2), y = Math.sin((d - b) * t / 2); return 2 * R * Math.asin(Math.sqrt(x * x + Math.cos(a * t) * Math.cos(c * t) * y * y)); };
+  var fmtD = function (km) { return km < 1 ? Math.round(km * 1000) + 'm' : km.toFixed(1) + 'km'; };
+  var DATA = null, map = null, layer = null;
+  function initMap(lat, lng) {
+    if (!window.L) return false;
+    if (!map) {
+      map = L.map(mapEl).setView([lat, lng], 13);
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
+      layer = L.layerGroup().addTo(map);
+    } else map.setView([lat, lng], 13);
+    return true;
+  }
+  function render(lat, lng, label) {
+    if (!DATA) return;
+    var foods = (DATA.foods || []).map(function (f) { return Object.assign({}, f, { km: distKm(lat, lng, f.lat, f.lng) }); }).sort(function (a, b) { return a.km - b.km; }).slice(0, 30);
+    msg.textContent = label + ' 가까운 맛집·카페 ' + foods.length + '곳이에요. (직선거리순)';
+    grid.innerHTML = foods.map(function (f) {
+      return '<div class="near-card"><strong>' + escH(f.n) + '</strong><span>' + escH(f.r) + (f.cafe ? ' · 카페' : ' · 맛집') + '</span><em>약 ' + fmtD(f.km) + '</em><a href="' + escH(f.u) + '">장소 정보 보기 ›</a></div>';
+    }).join('') || '<p>가까운 맛집 데이터가 없어요. 도시를 골라 보세요.</p>';
+    if (initMap(lat, lng) && layer) {
+      layer.clearLayers();
+      L.circleMarker([lat, lng], { radius: 8, color: '#ff5a3c', weight: 3, fillColor: '#ff5a3c', fillOpacity: .5 }).addTo(layer).bindPopup(label);
+      foods.forEach(function (f) {
+        L.marker([f.lat, f.lng]).addTo(layer).bindPopup('<strong>' + escH(f.n) + '</strong><br>' + escH(f.r) + ' · 약 ' + fmtD(f.km) + '<br><a href="' + escH(f.u) + '">장소 정보 보기</a>');
+      });
+    }
+    var q = encodeURIComponent(label.replace(/ 중심$/, '') + ' 맛집');
+    var k = document.getElementById('foodKakao'), n = document.getElementById('foodNaver');
+    if (k) k.href = 'https://map.kakao.com/link/search/' + q;
+    if (n) n.href = 'https://map.naver.com/p/search/' + q;
+  }
+  function load() {
+    if (DATA) return Promise.resolve(DATA);
+    return fetch('/nearby.json').then(function (r) { return r.json(); }).then(function (d) { DATA = d; return d; });
+  }
+  var tries = 0;
+  (function waitLeaflet() {
+    if (window.L || ++tries > 40) { load().then(function (d) { var c = (d.cities || [])[0]; if (c) render(c.lat, c.lng, c.n + ' 중심'); }).catch(function () { msg.textContent = '맛집 데이터를 불러오지 못했어요.'; }); return; }
+    setTimeout(waitLeaflet, 150);
+  })();
+  document.getElementById('foodLocate').addEventListener('click', function () {
+    if (!navigator.geolocation) { msg.textContent = '이 브라우저에서는 위치를 사용할 수 없어요. 도시를 골라 보세요.'; return; }
+    msg.textContent = '현재 위치를 확인하는 중이에요…';
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      load().then(function () { render(pos.coords.latitude, pos.coords.longitude, '현재 위치에서'); });
+    }, function () { msg.textContent = '위치 권한이 꺼져 있어요. 아래에서 도시를 골라 맛집을 보세요.'; }, { timeout: 10000, maximumAge: 300000 });
+  });
+  document.querySelectorAll('.food-city').forEach(function (b) {
+    b.addEventListener('click', function () {
+      load().then(function (d) {
+        var c = (d.cities || []).filter(function (x) { return x.rs === b.dataset.rs; })[0];
+        if (c) render(c.lat, c.lng, c.n + ' 중심');
+        else msg.textContent = '이 도시는 아직 맛집 데이터가 없어요.';
+      });
+    });
   });
 })();
