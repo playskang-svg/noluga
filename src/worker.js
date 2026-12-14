@@ -4,6 +4,9 @@ import { EmailMessage } from 'cloudflare:email';
 
 const TISTORY = 'https://noluga.tistory.com';
 const LEGACY = [/^\/\d+\/?$/, /^\/entry\//, /^\/category(\/|$)/, /^\/tag(\/|$)/, /^\/pages?\//, /^\/notice(\/|$)/, /^\/guestbook\/?$/, /^\/m\//, /^\/archive(\/|$)/, /^\/rss\/?$/];
+// 예전 티스토리 번호 중, 새 사이트에 검색 의도가 같은 대응 페이지가 확인된 것만 새 페이지로 보냅니다.
+// 여기 없는 번호는 지금처럼 티스토리 원주소로 301(대응 페이지가 없거나 의도가 어긋나는 글).
+const LEGACY_MAP = { '/6': '/jeju/kids' };
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const clean = (v, n) => String(v ?? '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
 
@@ -139,7 +142,10 @@ export default {
     if (p.startsWith('/api/')) return json({ error: 'not found' }, 404);
     // 검색 결과 페이지: 서버 렌더, noindex(검색 결과는 색인하지 않음)
     if (p === '/search') return searchPage(env, url);
-    // 예전 티스토리 글 주소는 티스토리 원주소로 영구 이동
+    // 예전 티스토리 번호 → 새 사이트 대응 페이지(확인된 번호만)
+    const legacyBare = p.length > 1 ? p.replace(/\/+$/, '') : p;
+    if (LEGACY_MAP[legacyBare]) return Response.redirect(url.origin + LEGACY_MAP[legacyBare] + url.search, 301);
+    // 그 밖의 예전 티스토리 글 주소는 티스토리 원주소로 영구 이동
     if (LEGACY.some(re => re.test(p))) return Response.redirect(TISTORY + p + url.search, 301);
     // 끝 슬래시 정리(/cheonan/ → /cheonan)
     if (p.length > 1 && p.endsWith('/')) { url.pathname = p.replace(/\/+$/, ''); return Response.redirect(url.toString(), 301); }
