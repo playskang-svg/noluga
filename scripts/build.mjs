@@ -671,6 +671,7 @@ ${partnerBanner(url)}</div>`;
 <p class="region-line">곧 열려요: ${REGIONS.filter(r => !r.active).map(r => esc(r.name)).join(' · ')}</p></section>
 <section class="sec">${secHd('전국 관광지 더 보기', '/regions', `전체 ${active.length + GEO_REGIONS.length}개 지역`)}<div class="food-search"><label class="sr" for="homeRegionInput">지역 이름 검색</label><input id="homeRegionInput" type="search" placeholder="지역 이름을 입력하세요 (예: 단양, 통영, 순천)" autocomplete="off" data-region-filter></div><div class="drawer-grid" id="geoRegionGrid">${GEO_REGIONS.map(r => `<a href="/${r.slug}" data-region-name="${esc(r.name)} ${esc(r.province)}">${esc(r.name)}</a>`).join('')}</div></section>
 <section class="sec">${secHd('해외 나라별 여행', '/overseas', `전체 ${OVERSEAS.length}개 도시`)}<div class="city-grid">${Object.entries(byCountry).map(countryCard).join('')}<div class="city-card"><a class="city-main" href="https://japan.noluga.com/">${J.cities?.[0]?.img ? `<img src="${esc(httpsU(J.cities[0].img))}" alt="일본 여행" width="480" height="320" loading="lazy" decoding="async">` : ''}<span class="city-txt"><strong>일본</strong><small>도쿄 · 오사카 · 교토 · 후쿠오카 · 삿포로 · 오키나와</small><em>일본 여행 놀러가</em></span></a><p class="city-links">${(J.cities || []).slice(0, 6).map(c => `<a href="${esc(c.url)}">${esc(c.title.replace(/\s*가볼만한곳.*$/, ''))}</a>`).join('')}</p></div></div></section>
+<section class="sec">${secHd('틈새 정보 한눈에', '/niche', '무료주차·실내·애견동반·물때')}<div class="drawer-grid"><a href="/niche">🅿️ 무료주차</a><a href="/niche">☔ 비 올 때 실내</a><a href="/theme/pet">🐶 애견동반</a><a href="/cctv">📹 실시간 CCTV</a><a href="/near-food">🍽️ 근처 맛집</a><a href="/coupon-guide">🎟️ 쿠폰·혜택</a></div></section>
 <section class="sec">${secHd('누구와 가세요? 동반자별 테마', '/themes', '테마 전체 보기')}<div class="drawer-grid">${THEMES.map(([slug, name, icon]) => `<a href="/theme/${slug}">${icon} ${name}</a>`).join('')}</div></section>
 ${prepSection()}
 ${cctvSection()}
@@ -986,6 +987,26 @@ ${platformBar(r, null, 'blog_hotel')}${benefitBar(r)}<p class="disc">${DISCLOSUR
   globalThis.__BLOG_POSTS = posts;
 }
 
+// ---------- 틈새 정보 허브 ----------
+{
+  const niches = [
+    ['free-parking', '무료주차 되는 곳', '🅿️'], ['rainy-day', '비 올 때 실내', '☔'], ['pet', '반려견 동반 가능', '🐶'],
+    ['kids-chair', '아기의자 있는 식당', '🍼'], ['free-admission', '무료 입장 명소', '🎟️'], ['easy-parking-cafe', '주차 편한 카페', '☕'],
+    ['breakfast', '아침 일찍 여는 곳', '🌅'], ['night-view', '야경 명소', '🌙'],
+  ];
+  const body = `<div class="wrap"><section class="sec"><h1>대형 플랫폼이 안 알려주는 틈새 정보</h1><p class="lead">무료주차, 비 올 때 실내, 반려견 동반, 아기의자처럼 실제 여행에서 막히는 조건만 모아 지역별로 정리했어요.</p></section>
+${niches.map(([cs, name, icon]) => `<section class="sec">${secHd(`${icon} ${name}`)}<div class="drawer-grid">${active.filter(r => pageOf(r.slug, cs)).map(r => `<a href="/${r.slug}/${cs}">${esc(r.name)} ${pageOf(r.slug, cs).places.length}곳</a>`).join('')}</div></section>`).join('')}
+<section class="sec">${secHd('실시간·공식 정보 바로가기')}<div class="off-cards">
+<article class="off-card"><h3>📹 실시간 CCTV</h3><p>해변·바다 날씨를 지금 바로 확인</p><p class="off-src"><a href="/cctv">CCTV 보기 ›</a></p></article>
+<article class="off-card"><h3>🌊 물때·조석 정보</h3><p>국립해양조사원 공식 조석 예보</p><p class="off-src"><a href="https://www.khoa.go.kr/oceangrid/khoa/tide/predict.do" target="_blank" rel="noopener">공식 페이지 ↗</a></p></article>
+<article class="off-card"><h3>🌅 일출·일몰</h3><p>한국천문연구원 생활천문관</p><p class="off-src"><a href="https://astro.kasi.re.kr/life/pageView/6" target="_blank" rel="noopener">공식 페이지 ↗</a></p></article>
+<article class="off-card"><h3>🎪 축제 일정</h3><p>한국관광공사 대한민국 구석구석 축제</p><p class="off-src"><a href="https://korean.visitkorea.or.kr/kfes/list/festivalList.do" target="_blank" rel="noopener">공식 페이지 ↗</a></p></article>
+<article class="off-card"><h3>🎟️ 지역 쿠폰·카드 혜택</h3><p>숙소 할인쿠폰과 결제혜택 모아보기</p><p class="off-src"><a href="/coupon-guide">쿠폰 이용법 ›</a></p></article>
+<article class="off-card"><h3>🍽️ 근처 맛집 지도</h3><p>현재 위치·지역명 검색, 한식·중식·일식 필터</p><p class="off-src"><a href="/near-food">맛집 지도 ›</a></p></article>
+</div><p class="note">조식 시간·새벽 체크인 같은 숙소별 조건은 예약 플랫폼 상세에서 최종 확인하세요. 놀러가는 확인되지 않은 조건을 단정하지 않아요.</p></section></div>`;
+  write('/niche', layout({ title: '틈새 여행 정보 - 무료주차·실내·애견동반·물때·축제 | 놀러가', desc: '무료주차, 비 올 때 실내, 반려견 동반, 아기의자, 물때와 일출, 축제 일정까지 지역별로 모아 드려요.', canonical: '/niche', crumbs: [['홈', '/'], ['틈새 정보', '/niche']], body }));
+}
+
 // ---------- Geoapify 확장 지역·유럽 도시 (정적 데이터, 출처 표기) ----------
 {
   const poiCard = (x, regionName) => `<article class="off-card"><h3>${esc(x.n)}</h3><p>${esc(x.addr || regionName)}</p><p class="off-src"><a href="https://map.kakao.com/link/search/${encodeURIComponent(regionName + ' ' + x.n)}" target="_blank" rel="noopener">카카오맵에서 보기 ↗</a><a href="https://map.naver.com/p/search/${encodeURIComponent(regionName + ' ' + x.n)}" target="_blank" rel="noopener">네이버지도 ↗</a></p></article>`;
@@ -1012,7 +1033,7 @@ ${prepSection()}
 }
 
 // ---------- sitemap / robots ----------
-const urls = [['/', BUILD_DATE], ['/regions', BUILD_DATE], ...(OVERSEAS.length ? [['/overseas', BUILD_DATE], ...OVERSEAS.map(c => [`/overseas/${c.slug}`, c.checked || BUILD_DATE])] : []), ...active.map(r => [`/${r.slug}`, BUILD_DATE]), ...PAGES.filter(p => p.indexable).map(p => [`/${p.region.slug}/${p.cat.slug}`, BUILD_DATE]), ...GUIDES.map(g => [g.url, g.updated || BUILD_DATE]), ...(GUIDES.length ? [['/guides', BUILD_DATE]] : []), ...ALL.map(p => [placeUrl(p), String(p.modified || '').slice(0, 8).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3') || BUILD_DATE]), ...GEO_REGIONS.filter(r => !active.some(a => a.slug === r.slug)).map(r => [`/${r.slug}`, BUILD_DATE]), ...GEO_EUROPE.map(c => [`/overseas/${c.slug}`, BUILD_DATE]), ['/blog', BUILD_DATE], ...(globalThis.__BLOG_POSTS || []).map(p => [`/blog/${p[0]}`, BUILD_DATE]), ['/themes', BUILD_DATE], ...THEMES.map(t => [`/theme/${t[0]}`, BUILD_DATE]), ['/coupon-guide', BUILD_DATE], ['/near-food', BUILD_DATE], ['/cctv', BUILD_DATE], ['/transport', BUILD_DATE], ['/partner', BUILD_DATE], ['/about', BUILD_DATE], ['/editorial-policy', BUILD_DATE], ['/contact', BUILD_DATE], ['/affiliate-policy', BUILD_DATE], ['/terms', BUILD_DATE], ['/privacy', BUILD_DATE]];
+const urls = [['/', BUILD_DATE], ['/regions', BUILD_DATE], ...(OVERSEAS.length ? [['/overseas', BUILD_DATE], ...OVERSEAS.map(c => [`/overseas/${c.slug}`, c.checked || BUILD_DATE])] : []), ...active.map(r => [`/${r.slug}`, BUILD_DATE]), ...PAGES.filter(p => p.indexable).map(p => [`/${p.region.slug}/${p.cat.slug}`, BUILD_DATE]), ...GUIDES.map(g => [g.url, g.updated || BUILD_DATE]), ...(GUIDES.length ? [['/guides', BUILD_DATE]] : []), ...ALL.map(p => [placeUrl(p), String(p.modified || '').slice(0, 8).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3') || BUILD_DATE]), ...GEO_REGIONS.filter(r => !active.some(a => a.slug === r.slug)).map(r => [`/${r.slug}`, BUILD_DATE]), ...GEO_EUROPE.map(c => [`/overseas/${c.slug}`, BUILD_DATE]), ['/niche', BUILD_DATE], ['/blog', BUILD_DATE], ...(globalThis.__BLOG_POSTS || []).map(p => [`/blog/${p[0]}`, BUILD_DATE]), ['/themes', BUILD_DATE], ...THEMES.map(t => [`/theme/${t[0]}`, BUILD_DATE]), ['/coupon-guide', BUILD_DATE], ['/near-food', BUILD_DATE], ['/cctv', BUILD_DATE], ['/transport', BUILD_DATE], ['/partner', BUILD_DATE], ['/about', BUILD_DATE], ['/editorial-policy', BUILD_DATE], ['/contact', BUILD_DATE], ['/affiliate-policy', BUILD_DATE], ['/terms', BUILD_DATE], ['/privacy', BUILD_DATE]];
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${SITE}${encodeURI(u)}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 // 검색엔진·AI 검색(답변 인용)은 허용, AI 학습용 수집기는 차단(Cloudflare 관리형 robots.txt 와 같은 목록. 비표준 Content-Signal 줄은 주석으로만)
 const AI_TRAIN_BOTS = ['Amazonbot', 'Applebot-Extended', 'Bytespider', 'CCBot', 'ClaudeBot', 'Diffbot', 'Google-Extended', 'GPTBot', 'omgili', 'anthropic-ai', 'Claude-Web', 'cohere-ai', 'MistralAI-Training', 'meta-externalagent', 'GoogleOther', 'Google-CloudVertexBot', 'Baiduspider', 'PetalBot', 'AwarioSmartBot', 'AwarioRssBot', 'QualifiedBot', 'Cotoyogi', 'ICC-Crawler', 'atlassian-bot', 'FishBot', 'BorderxBot', 'NavuBot', 'SemrushBot-SWA', 'WARDBot', 'magpie-crawler', 'KimiBot', 'CitibotSiteCrawler'];
