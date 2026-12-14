@@ -294,4 +294,17 @@
   if (!('IntersectionObserver' in window)) { boxes.forEach(draw); return; }
   var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && !hidden(e.target)) { io.unobserve(e.target); draw(e.target); } }); }, { rootMargin: '300px 0px' });
   boxes.forEach(function (b) { io.observe(b); });
+
+  // ---- 햄버거 메뉴 ----
+  var burger = $('#burgerBtn'), drawer = $('#drawer');
+  if (burger && drawer) {
+    var setDrawer = function (open) {
+      drawer.hidden = !open;
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    };
+    burger.addEventListener('click', function () { setDrawer(drawer.hidden); });
+    drawer.addEventListener('click', function (e) { if (e.target.closest('a')) setDrawer(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !drawer.hidden) { setDrawer(false); burger.focus(); } });
+  }
 })();
