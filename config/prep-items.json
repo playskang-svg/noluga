@@ -57,6 +57,36 @@
       "tag": "출발 전",
       "internal": true,
       "alt": "강릉 바다"
+    },
+    {
+      "title": "근처 맛집 지도에서 찾기",
+      "desc": "현재 위치·지역명으로 한식·중식·일식·양식·카페 필터",
+      "href": "/near-food",
+      "cta": "맛집 지도 보기",
+      "img": "img/situ/food.jpg",
+      "tag": "맛집",
+      "internal": true,
+      "alt": "맛집 음식"
+    },
+    {
+      "title": "유럽 도시 여행 준비",
+      "desc": "파리·로마·바르셀로나 등 명소·맛집·숙소 한 번에",
+      "href": "/overseas",
+      "cta": "유럽 보기",
+      "img": "img/hero/home.jpg",
+      "tag": "해외",
+      "internal": true,
+      "alt": "여행 풍경"
+    },
+    {
+      "title": "전국 관광지 한눈에",
+      "desc": "단양·통영·순천 등 전국 지역 검색해서 바로 이동",
+      "href": "/regions",
+      "cta": "지역 찾기",
+      "img": "img/situ/nature-walk.jpg",
+      "tag": "국내",
+      "internal": true,
+      "alt": "자연 산책"
     }
   ]
 }
