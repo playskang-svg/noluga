@@ -501,3 +501,20 @@
     });
   });
 })();
+// ---- 계절/월 선택 (홈) ----
+(function () {
+  var btns = document.querySelectorAll('[data-season-btn]');
+  if (!btns.length) return;
+  var monthSeason = {1:'winter',2:'winter',3:'spring',4:'spring',5:'spring',6:'summer',7:'summer',8:'summer',9:'autumn',10:'autumn',11:'autumn',12:'winter'};
+  function show(k) {
+    btns.forEach(function (b) { var on = b.getAttribute('data-season-btn') === k; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+    document.querySelectorAll('[data-season-panel]').forEach(function (pn) { pn.hidden = pn.getAttribute('data-season-panel') !== k; });
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { show(b.getAttribute('data-season-btn')); }); });
+  document.querySelectorAll('[data-month-btn]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('[data-month-btn]').forEach(function (x) { x.classList.toggle('on', x === b); });
+      show(monthSeason[b.getAttribute('data-month-btn')]);
+    });
+  });
+})();

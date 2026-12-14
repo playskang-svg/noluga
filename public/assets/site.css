@@ -693,3 +693,16 @@ main [id]{scroll-margin-top:170px}
   .city-grid>.city-card:last-child:nth-child(2n+1){grid-column:span 2}
   .city-grid>.city-card:last-child:nth-child(2n+1) .city-main img,.city-grid>.city-card:last-child:nth-child(2n+1) .geo-thumb{aspect-ratio:3/1}
 }
+/* 해외 명소 카드 모바일 2열 + 교통 이미지카드 + 숙소 동네 카드 본문 */
+@media (max-width:767px){.ov-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ov-body{padding:10px}.ov-body h3{font-size:15px}}
+.trans-group{padding:0;overflow:hidden}
+.trans-img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.trans-body{padding:16px}
+.ov-area-txt{padding:10px 12px 0;font-size:13px;color:var(--body)}
+.ov-area-txt p{margin:4px 0}
+/* 계절/월 선택 UI */
+.season-ui,.month-ui{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.season-btn,.month-btn{min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:22px;background:#fff;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
+.month-btn{min-height:38px;padding:0 13px;font-size:14px}
+.season-btn.on,.month-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.season-panel .sub-h{margin:14px 0 10px}
