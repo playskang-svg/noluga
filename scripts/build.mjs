@@ -510,7 +510,7 @@ function lodgingPage(r) {
   const hero = stayThumb(r.slug);
   const chipOf = l => [l.kind, ...String(l.grade || '').split('·').map(s => s.trim()).filter(t => t && !String(l.kind || '').includes(t))].filter(Boolean).slice(0, 3).map(x => `<span>${esc(cut(x, 14))}</span>`).join('');
   const card = l => `<a class="stay-card" ${affLink(l.affiliate_url, 'stay_list', { region: r.slug })}><div class="stay-img">${l.img ? pic('/img/' + l.img, { alt: l.title, w: 400, h: 250, want: 400, sizes: '(max-width:767px) 46vw, 270px' }) : ''}<span class="badge-ad">제휴</span></div><div class="stay-body"><strong>${l.rank ? `${l.rank}. ` : ''}${esc(l.title)}</strong><span class="chips-s">${chipOf(l)}</span>${l.area ? `<small class="stay-area">📍 ${esc(cut(l.area, 26))}</small>` : ''}<span class="stay-cta">객실·가격 보기 ›</span></div></a>`;
-  const body = `<section class="hub-hero">${hero ? heroPic(hero, `${r.name} 숙소`) : ''}<div class="wrap"><p class="eyebrow">${esc(r.province || '국내')} 숙소</p><h1>${esc(r.name)} 숙소·호텔</h1><p>${esc(r.tagline)}</p></div></section>
+  const body = `<section class="hub-hero">${hero ? heroPic(hero, `${r.name} 숙소`) : ''}<div class="wrap"><p class="eyebrow" style="color:#bfeee2">${esc(r.province || '국내')} 숙소</p><h1>${esc(r.name)} 숙소·호텔</h1><p>${esc(r.tagline)}</p></div></section>
 <nav class="htabs"><div class="wrap"><a href="#stay">숙소 ${n}곳</a><a href="#compare">한눈에 비교</a><a href="#how">고르는 법</a><a href="#more">다른 지역</a></div></nav>
 <div class="wrap">
 <p class="stat">숙소 ${n}곳 · 가격·등급 확인 ${esc(checked)} · 지역 명소·맛집 정보는 준비 중이에요</p>
