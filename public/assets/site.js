@@ -307,4 +307,39 @@
     drawer.addEventListener('click', function (e) { if (e.target.closest('a')) setDrawer(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !drawer.hidden) { setDrawer(false); burger.focus(); } });
   }
+
+  // ---- 내 근처 숙소 (위치는 클라이언트에서만 사용, 서버 저장 없음) ----
+  var nearBtn = $('#nearBtn');
+  if (nearBtn) {
+    var nearSec = $('#nearSec'), nearMsg = $('#nearMsg'), nearGrid = $('#nearGrid'), nearFb = $('#nearFallback');
+    var escH = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var distKm = function (a, b, c, d) { var R = 6371, t = Math.PI / 180, x = Math.sin((c - a) * t / 2), y = Math.sin((d - b) * t / 2); return 2 * R * Math.asin(Math.sqrt(x * x + Math.cos(a * t) * Math.cos(c * t) * y * y)); };
+    var fmtD = function (km) { return km < 1 ? Math.round(km * 1000) + 'm' : km.toFixed(1) + 'km'; };
+    var showFallback = function (msg) { nearSec.hidden = false; nearMsg.textContent = msg; nearGrid.innerHTML = ''; nearFb.hidden = false; nearSec.scrollIntoView({ behavior: 'smooth' }); };
+    nearBtn.addEventListener('click', function () {
+      if (!navigator.geolocation) { showFallback('이 브라우저에서는 위치를 사용할 수 없어요.'); return; }
+      nearSec.hidden = false; nearFb.hidden = true; nearMsg.textContent = '현재 위치를 확인하는 중이에요…'; nearGrid.innerHTML = '';
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        var lat = pos.coords.latitude, lng = pos.coords.longitude;
+        fetch('/nearby.json').then(function (r) { return r.json(); }).then(function (d) {
+          var stays = d.stays.map(function (x) { return Object.assign({}, x, { km: distKm(lat, lng, x.lat, x.lng) }); }).sort(function (a, b) { return a.km - b.km; });
+          var near = stays.filter(function (x) { return x.km <= 50; }).slice(0, 8);
+          if (near.length) {
+            nearMsg.textContent = '현재 위치에서 가까운 숙소예요.';
+            nearGrid.innerHTML = near.map(function (x) {
+              return '<div class="near-card"><strong>' + escH(x.n) + '</strong><span>' + escH(x.r) + '</span><em>약 ' + fmtD(x.km) + '</em><a href="' + escH(x.u) + '">숙소 정보 보기 ›</a>' + (x.aff ? '<a href="' + escH(x.aff) + '" target="_blank" rel="sponsored nofollow noopener">객실·가격 보기 ›</a>' : '<a href="/' + escH(x.rs) + '#stay">이 지역 숙소 더 보기 ›</a>') + '</div>';
+            }).join('');
+          } else {
+            var city = d.cities.map(function (c) { return Object.assign({}, c, { km: distKm(lat, lng, c.lat, c.lng) }); }).sort(function (a, b) { return a.km - b.km; })[0];
+            nearMsg.textContent = '가까운 숙소 데이터가 없어, 가장 가까운 ' + city.n + '(약 ' + fmtD(city.km) + ') 숙소를 보여드려요.';
+            nearGrid.innerHTML = city.lod.map(function (l) {
+              return '<div class="near-card"><strong>' + escH(l.n) + '</strong><span>' + escH(city.n) + '</span><a href="' + escH(l.aff) + '" target="_blank" rel="sponsored nofollow noopener">객실·가격 보기 ›</a><a href="/' + escH(city.rs) + '#stay">지역 숙소 목록 ›</a></div>';
+            }).join('') || '';
+            if (!city.lod.length) showFallback('가장 가까운 지역은 ' + city.n + '이에요. 도시를 골라 숙소를 보세요.');
+          }
+          nearSec.scrollIntoView({ behavior: 'smooth' });
+        }).catch(function () { showFallback('숙소 데이터를 불러오지 못했어요.'); });
+      }, function () { showFallback('위치 권한이 꺼져 있어요.'); }, { timeout: 10000, maximumAge: 300000 });
+    });
+  }
 })();

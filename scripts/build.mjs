@@ -529,9 +529,9 @@ ${partnerBanner(url)}</div>`;
   const cityCard = r => `<div class="city-card"><a class="city-main" href="/${r.slug}">${pic(imgOr(`img/hero/${r.slug}.jpg`, (PLACES[r.slug][0] || {}).images?.[0] || ''), { alt: `${r.name} 여행`, w: 480, h: 320, want: 480, sizes: '(max-width:767px) 46vw, 360px' })}<span class="city-txt"><strong>${esc(r.name)}</strong><small>${esc(r.tagline)}</small><em>장소 ${(PLACES[r.slug] || []).length}곳 · 가이드 ${pagesOf(r.slug).length}개</em></span></a><p class="city-links"><a href="/${r.slug}">가볼만한곳</a>${pageOf(r.slug, 'stay') ? `<a href="/${r.slug}/stay">숙소</a>` : ''}${COUPON_CITY[r.slug] ? `<a class="city-coupon" href="${COUPON_CITY[r.slug]}">🎟 숙소 할인쿠폰</a>` : ''}</p></div>`;
   const countryCard = ([k, l]) => { const c0 = l.find(c => wikiOk0(c.hero, 500)) || l[0]; return `<div class="city-card"><a class="city-main" href="/overseas/${c0.slug}">${wikiOk0(c0.hero, 500) ? `<img src="${esc(wikiImg0(c0.hero.url, 500))}" alt="${esc(k)} 여행" width="480" height="320" loading="lazy" decoding="async">` : ''}<span class="city-txt"><strong>${esc(k)}</strong><small>${l.map(c => esc(c.name)).join(' · ')}</small><em>도시 ${l.length}곳 · 명소 ${l.reduce((a, c) => a + c.places.length, 0)}곳</em></span></a><p class="city-links">${l.map(c => `<a href="/overseas/${c.slug}">${esc(c.name)}</a>`).join('')}</p></div>`; };
   const body = `<section class="home-hero">${heroPic(homeHero)}${homeHero ? AI_BADGE : ''}<div class="wrap"><h1>오늘 어디 놀러가?<br><span>상황만 고르면 갈 곳이 나와요</span></h1>
-<p class="hero-cta"><a class="hero-coupon" href="${COUPON_URL}">🎟 할인쿠폰 바로가기</a><a class="hero-ov" href="/overseas">✈️ 해외여행 보기</a></p>
+<p class="hero-cta"><a class="hero-coupon" href="${COUPON_URL}">🎟 할인쿠폰 바로가기</a><a class="hero-ov" href="/overseas">✈️ 해외여행 보기</a><button class="hero-near" id="nearBtn" type="button">📍 내 근처 숙소 찾기</button></p>
 <form class="hero-search" onsubmit="return false"><label class="sr" for="hsRegion">지역</label><select id="hsRegion">${active.map(r => `<option value="${r.slug}">${r.name}</option>`).join('')}</select><label class="sr" for="hsCat">상황</label><select id="hsCat">${popular.map(s => `<option value="${s}">${(catBy[s] || HALF).name}</option>`).join('')}</select><button type="button" class="btn btn-aff" id="hsGo">찾기</button></form></div></section>
-<div class="wrap">
+<div class="wrap"><section class="sec near-sec" id="nearSec" hidden><div class="sec-hd"><h2>내 근처 숙소</h2></div><p class="near-msg" id="nearMsg"></p><div class="near-grid" id="nearGrid"></div><div class="near-fallback" id="nearFallback" hidden><p>위치를 확인할 수 없어요. 도시를 골라 숙소를 보세요.</p><div class="drawer-grid">${active.map(r => `<a href="/${r.slug}#stay">${esc(r.name)} 숙소</a>`).join('')}</div></div><p class="disc">위치 정보는 이 기기에서만 사용하고 서버에 저장하지 않아요. 예약 링크는 제휴 링크로, 예약 시 놀러가가 수수료를 받을 수 있어요.</p></section>
 <section class="sec">${secHd('국내 주요도시', '/regions', `전체 ${active.length}개 지역`)}<div class="city-grid">${active.map(cityCard).join('')}</div>
 <p class="region-line">곧 열려요: ${REGIONS.filter(r => !r.active).map(r => esc(r.name)).join(' · ')}</p></section>
 <section class="sec">${secHd('해외 나라별 여행', '/overseas', `전체 ${OVERSEAS.length}개 도시`)}<div class="city-grid">${Object.entries(byCountry).map(countryCard).join('')}<div class="city-card"><a class="city-main" href="https://japan.noluga.com/">${J.cities?.[0]?.img ? `<img src="${esc(httpsU(J.cities[0].img))}" alt="일본 여행" width="480" height="320" loading="lazy" decoding="async">` : ''}<span class="city-txt"><strong>일본</strong><small>도쿄 · 오사카 · 교토 · 후쿠오카 · 삿포로 · 오키나와</small><em>일본 여행 놀러가</em></span></a><p class="city-links">${(J.cities || []).slice(0, 6).map(c => `<a href="${esc(c.url)}">${esc(c.title.replace(/\s*가볼만한곳.*$/, ''))}</a>`).join('')}</p></div></div></section>
@@ -726,6 +726,23 @@ fs.writeFileSync(path.join(OUT, 'search-data.json'), JSON.stringify(SEARCH_ENTRI
   const catWords = [...new Set([...CATS.flatMap(c => [c.name, ...(c.kw || '').replace(/\{city\}/g, ' ').split(/\s+/), ...(c.subs || []).flatMap(s => String(s).replace(/\{city\}/g, ' ').split(/\s+/))]), ...Object.values(ALIAS.categories || {}).flatMap(v => String(v).split(/\s+/))]
     .map(w => w.replace(/[^0-9a-z\uac00-\ud7a3]/g, '')).filter(w => w.length >= 2))];
   fs.writeFileSync(path.join(OUT, 'search-shell.json'), JSON.stringify({ head, foot, regions: active.map(r => ({ n: r.name, u: `/${r.slug}` })), sits: popularSit, cats: catWords }));
+}
+
+// ---------- 내 근처 숙소 데이터 ----------
+{
+  const stays = ALL.filter(p => p.type === 'stay' && p.lat && p.lng).map(p => {
+    const r = REGIONS.find(x => x.slug === p.region_slug) || {};
+    const m = matchStayFor(p, r);
+    return { n: p.name, r: p.region_name, rs: p.region_slug, lat: p.lat, lng: p.lng, u: placeUrl(p), aff: m ? m.affiliate_url : '' };
+  });
+  const cities = active.map(r => {
+    const ps = (PLACES[r.slug] || []).filter(p => p.lat && p.lng);
+    const lat = ps.reduce((a, p) => a + p.lat, 0) / (ps.length || 1);
+    const lng = ps.reduce((a, p) => a + p.lng, 0) / (ps.length || 1);
+    const lod = lodgingFor(r.slug, 4).picked.map(l => ({ n: l.title, aff: l.affiliate_url }));
+    return { n: r.name, rs: r.slug, lat, lng, lod };
+  });
+  fs.writeFileSync(path.join(OUT, 'nearby.json'), JSON.stringify({ stays, cities }));
 }
 
 // ---------- sitemap / robots ----------
