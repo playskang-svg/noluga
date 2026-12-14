@@ -682,3 +682,14 @@ main [id]{scroll-margin-top:170px}
 .geo-thumb{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0f766e,#2563eb);color:#fff;font-size:34px;font-weight:800;letter-spacing:2px}
 .region-more{margin-top:16px}
 .region-more summary{cursor:pointer;font-weight:800;min-height:48px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:24px;background:#fff;color:var(--brand)}
+/* 도시 카드 그리드 마지막 줄 빈칸 채우기: 남은 카드가 열을 다 못 채우면 가로로 넓혀 꽉 채움 */
+@media (min-width:768px){
+  .city-grid>.city-card:last-child:nth-child(3n+1){grid-column:span 3}
+  .city-grid>.city-card:last-child:nth-child(3n+1) .city-main img,.city-grid>.city-card:last-child:nth-child(3n+1) .geo-thumb{aspect-ratio:9/2}
+  .city-grid>.city-card:nth-last-child(2):nth-child(3n+1){grid-column:span 2}
+  .city-grid>.city-card:nth-last-child(2):nth-child(3n+1) .city-main img,.city-grid>.city-card:nth-last-child(2):nth-child(3n+1) .geo-thumb{aspect-ratio:3/1}
+}
+@media (min-width:381px) and (max-width:767px){
+  .city-grid>.city-card:last-child:nth-child(2n+1){grid-column:span 2}
+  .city-grid>.city-card:last-child:nth-child(2n+1) .city-main img,.city-grid>.city-card:last-child:nth-child(2n+1) .geo-thumb{aspect-ratio:3/1}
+}
