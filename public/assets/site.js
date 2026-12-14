@@ -19,8 +19,16 @@
   function loadIdx() { if (IDX) return Promise.resolve(IDX); return fetch('/search-index.json').then(function (r) { return r.json(); }).then(function (j) { IDX = j; return j; }); }
   function norm(s) { return String(s || '').replace(/\s+/g, '').toLowerCase(); }
   function search(q, onlyPlaces) {
-    var t = norm(q); if (!t) return [];
-    var res = IDX.filter(function (x) { if (onlyPlaces && ['지역', '가이드', '해외', '숙소'].indexOf(x.k) >= 0) return false; return norm(x.t + x.r + (x.d || '') + (x.a || '') + (x.k || '')).indexOf(t) >= 0; });
+    // 띄어쓰기가 달라도 찾도록 낱말마다 모두 들어 있는 항목을 고른다(서버 검색과 같은 기준)
+    var toks = String(q).trim().split(/\s+/).map(norm).filter(Boolean);
+    if (!toks.length) return [];
+    var t = toks.join('');
+    var res = IDX.filter(function (x) {
+      if (onlyPlaces && ['지역', '가이드', '해외', '숙소'].indexOf(x.k) >= 0) return false;
+      var hay = norm(x.t + x.r + (x.d || '') + (x.a || '') + (x.k || ''));
+      for (var i = 0; i < toks.length; i++) if (hay.indexOf(toks[i]) < 0) return false;
+      return true;
+    });
     var rank = { '지역': 0, '가이드': 1 };
     res.sort(function (a, c) { var ra = rank[a.k] == null ? 2 : rank[a.k], rc = rank[c.k] == null ? 2 : rank[c.k]; if (norm(a.t).indexOf(t) === 0) ra -= .5; if (norm(c.t).indexOf(t) === 0) rc -= .5; return ra - rc; });
     return res.slice(0, 8);
