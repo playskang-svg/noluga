@@ -214,7 +214,18 @@ const CSS_VER = crypto.createHash('md5').update(fs.readFileSync('public/assets/s
 function layout({ title, desc, canonical, body, jsonld = [], noindex = false, og = '/img/og/default.jpg', crumbs = null, back = null, regionSlug = '', catSlug = '', placeId = '', mbar = '', bodyClass = '' }) {
   const ogImg = og.startsWith('http') ? og : SITE + og;
   const reg = active.find(r => r.slug === regionSlug);
-  const tabbar = reg ? `<nav class="rtabs" aria-label="${esc(reg.name)} 상황"><div class="wrap rtabs-in"><a href="/${reg.slug}"${!catSlug ? ' aria-current="page"' : ''}>📍${esc(reg.name)}</a>${pagesOf(reg.slug).map(pg => `<a href="/${reg.slug}/${pg.cat.slug}"${pg.cat.slug === catSlug ? ' aria-current="page"' : ''}>${esc(pg.cat.name)}</a>`).join('')}</div></nav>` : '';
+  const CAT_GROUPS = [['관광지', ['nature-walk', 'night-view', 'free-admission', 'activity', 'shopping', 'half-day-course']], ['실내', ['rainy-day', 'indoor-date']], ['맛집', ['food', 'breakfast']], ['카페', ['cafe', 'easy-parking-cafe']], ['주차', ['free-parking', 'easy-parking-cafe']], ['아이와', ['kids', 'kids-chair']], ['애견동반', ['pet']], ['숙소', ['stay']]];
+  const groupedTabbar = () => {
+    const pgs = pagesOf(reg.slug); const bySlug = Object.fromEntries(pgs.map(pg => [pg.cat.slug, pg]));
+    const used = new Set();
+    const groups = CAT_GROUPS.map(([g, slugs]) => [g, slugs.map(x => bySlug[x]).filter(Boolean)]).filter(([, l]) => l.length);
+    groups.forEach(([, l]) => l.forEach(pg => used.add(pg.cat.slug)));
+    const rest = pgs.filter(pg => !used.has(pg.cat.slug));
+    if (rest.length) groups.push(['그 밖의 조건', rest]);
+    const link = pg => `<a href="/${reg.slug}/${pg.cat.slug}"${pg.cat.slug === catSlug ? ' aria-current="page"' : ''}>${esc(pg.cat.name)}</a>`;
+    return `<nav class="rtabs" aria-label="${esc(reg.name)} 카테고리"><div class="wrap rtabs-in"><a class="rtab-home" href="/${reg.slug}"${!catSlug ? ' aria-current="page"' : ''}>📍${esc(reg.name)}</a>${groups.map(([g, l]) => l.length === 1 ? link(l[0]).replace('>', ` data-group="${esc(g)}">`) : `<details class="rtab-group"${l.some(pg => pg.cat.slug === catSlug) ? ' open' : ''}><summary${l.some(pg => pg.cat.slug === catSlug) ? ' class="on"' : ''}>${esc(g)}<span aria-hidden="true">▾</span></summary><div class="rtab-sub">${l.map(link).join('')}</div></details>`).join('')}</div></nav>`;
+  };
+  const tabbar = reg ? groupedTabbar() : '';
   return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE}${canonical}">
 ${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow,max-image-preview:large">'}
