@@ -26,6 +26,8 @@ const KIND_ORDER = {
   overseas: { '해외': 5, '가이드': 3, '장소': 2, '지역': 1, '숙소': 1 },
 };
 const escH = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// 페이지 번호 스타일은 검색 HTML 안에 넣는다(다른 작업이 site.css 를 덮어써도 페이지 나누기가 그대로 보이게)
+const SEARCH_CSS = '<style>.pg-search .pager{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:28px 0 0;padding:0;list-style:none}.pg-search .pager a,.pg-search .pager span{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:14px;font-weight:600;color:var(--ink)}.pg-search .pager a:hover{border-color:var(--brand);color:var(--brand)}.pg-search .pager .on{background:var(--brand);border-color:var(--brand);color:#fff}.pg-search .pager .step{font-weight:600}.pg-search .pager .gap{min-width:16px;padding:0;border:0;background:none;color:var(--sub)}@media (max-width:767px){.pg-search .pager a,.pg-search .pager span{min-width:36px;height:36px;padding:0 9px;font-size:13px}}</style>';
 const nrm = s => String(s ?? '').toLowerCase().replace(/[^0-9a-z\uac00-\ud7a3\u3131-\u314e]/g, '');
 const chosung = s => { let o = ''; for (const ch of String(s ?? '').replace(/\s+/g, '')) { const c = ch.charCodeAt(0); if (c >= 0xac00 && c <= 0xd7a3) o += CHOSUNG[Math.floor((c - 0xac00) / 588)]; } return o; };
 const allCho = s => /^[\u3131-\u314e]+$/.test(s);
@@ -48,7 +50,15 @@ async function searchIndex(env, origin) {
     else if (x.e.r) push(rt, x.e.r, x.e.r); // 아직 허브가 없는 지역의 장소도 지역 이름으로 찾을 수 있게
   }
   rt.sort((a, b) => b[0].length - a[0].length); // 긴 낱말(제주도)을 먼저 걷어 내야 제주만 남는다
-  SR = { at: Date.now(), list, shell, rt, ot };
+  // 상황·카테고리 낱말: 가이드 제목·별칭에서 지역 이름을 뺀 낱말들(비올때·아이와·무료주차·애견동반·카페·숙소…).
+  // 빌드 산출물(shell.cats)이 있으면 그것을 쓰고, 없으면 여기서 만든 것으로 판단한다
+  const catSet = new Set();
+  const regionWords = new Set(rt.map(([t]) => t));
+  for (const x of list) {
+    if (x.e.k !== '가이드') continue;
+    for (const w of `${x.e.t} ${x.e.a || ''}`.split(/\s+/)) { const t = nrm(w); if (t.length >= 2 && !regionWords.has(t)) catSet.add(t); }
+  }
+  SR = { at: Date.now(), list, shell, rt, ot, cats: (shell.cats && shell.cats.length ? shell.cats : [...catSet]) };
   return SR;
 }
 // 검색 의도: 지역 이름이 들어 있으면 그 지역, 해외 도시면 overseas, 상황·카테고리 낱말이면 guide, 나머지는 장소 이름 검색
@@ -61,7 +71,7 @@ function searchIntent(idx, q) {
   const intent = regions.size ? (nrm(rest) ? 'guide' : 'region')
     : toks.length && toks.every(allCho) ? 'region' // 초성 검색(ㄱㄹ)은 지역 허브·가이드를 먼저
       : idx.ot.some(([t]) => nq.includes(t)) ? 'overseas'
-        : (idx.shell.cats || []).some(t => nq.includes(t)) ? 'guide'
+        : (idx.cats || []).some(t => nq.includes(t)) ? 'guide'
           : 'place';
   return { intent, regions };
 }
@@ -120,7 +130,7 @@ function sresHtml(shell, q, res, page = 1, other = 0) {
 ${pg === 1 && guides.length ? `<section class="sec"><div class="sec-hd"><h2>가이드·숙소</h2></div><div class="chips">${guides.map(sresChip).join('')}</div></section>` : ''}
 ${places.length ? `<section class="sec"><div class="sec-hd"><h2>장소 ${places.length}곳</h2></div><div class="grid4">${places.slice(from, to).map(sresCard).join('')}</div>${other && res.length > other ? `<p class="note">검색어에 있는 지역이 아닌 다른 지역의 장소 ${other}곳은 목록 뒤쪽에 모았어요.</p>` : ''}${maxPage > 1 && pg === 1 ? '<p class="note">지역 이름을 함께 넣으면 더 좁혀 볼 수 있어요. 예: 강릉 카페</p>' : ''}${sresPager(q, pg, maxPage)}</section>` : ''}`;
   }
-  return shell.head.replaceAll('__Q__', q ? `${escH(q)} ` : '') + '<div class="wrap">' + body + '</div>' + shell.foot;
+  return shell.head.replace('</head>', SEARCH_CSS + '</head>').replaceAll('__Q__', q ? `${escH(q)} ` : '') + '<div class="wrap">' + body + '</div>' + shell.foot;
 }
 async function searchPage(env, url) {
   const q = clean(url.searchParams.get('q'), 60).replace(/\s+/g, ' ').trim();
