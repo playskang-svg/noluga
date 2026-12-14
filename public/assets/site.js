@@ -343,3 +343,16 @@
     });
   }
 })();
+
+// 여행 준비물 +더보기
+(function () {
+  var btn = document.querySelector('[data-prep-toggle]');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var hidden = document.querySelectorAll('.prep-more[hidden]');
+    var open = hidden.length > 0;
+    document.querySelectorAll('.prep-more').forEach(function (el) { el.hidden = !open; });
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? '접기' : '+ 더보기';
+  });
+})();
