@@ -549,3 +549,24 @@ main [id]{scroll-margin-top:170px}
   .rtabs a{font-size:14px}
 }
 .qline{font-weight:700;color:var(--brand);margin:0 0 6px}
+/* 숙소 페이지 공식 정보 블록(권역·교통·대표 명소·첫날 동선) */
+.off-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.off-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.off-card h3{font-size:16px;font-weight:700;margin:0 0 6px}
+.off-card p{font-size:14px;line-height:1.65;color:var(--sub);margin:0}
+.off-no{display:inline-flex;width:22px;height:22px;align-items:center;justify-content:center;border-radius:50%;background:var(--brand);color:#fff;font-size:12px;font-weight:700;margin-bottom:6px}
+.off-src{margin:8px 0 0;font-size:12px;display:flex;flex-wrap:wrap;gap:4px 10px}
+.off-src a{color:var(--brand);font-weight:600}
+.off-list{margin:12px 0 0;display:grid;gap:10px}
+.off-list>div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.off-list dt{font-weight:700;font-size:15px}
+.off-list dd{margin:4px 0 0}
+.off-list dd p{font-size:14px;line-height:1.65;color:var(--sub);margin:0}
+.off-steps{margin:12px 0 0;padding-left:20px;display:grid;gap:8px}
+.off-steps li{font-size:14px;line-height:1.65;color:#333}
+.off-srcs{margin:14px 0 0;font-size:13px;color:var(--sub)}
+.off-srcs summary{cursor:pointer;font-weight:600}
+.off-srcs ul{margin:8px 0 0;padding-left:18px}
+.off-srcs li{margin:3px 0}
+.off-srcs p{margin:8px 0 0;font-size:12px}
+@media(max-width:767px){.off-cards{grid-template-columns:minmax(0,1fr)}}

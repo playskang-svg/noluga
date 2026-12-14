@@ -1,0 +1,672 @@
+{
+  "_note": "장소 DB(TourAPI)가 없는 4개 지역의 숙소 페이지에 붙이는 공식 관광 자료. 모든 문장은 sources 에 적은 공식 페이지에서 확인한 내용만 쓴다. 소요 시간·거리는 그 공식 페이지가 밝힌 값만 적는다. checked 는 확인일(링크 응답 200 확인).",
+  "checked": "2026-12-14",
+  "regions": {
+    "gyeongju": {
+      "titleTail": "KTX 경주역·보문·황리단 권역",
+      "access": {
+        "heading": "경주 도착과 이동",
+        "intro": "도착하는 역·터미널마다 이어지는 곳이 달라요. 시내버스 10번이 터미널–경주역–첨성대·대릉원–보문관광단지–불국사를 한 줄로 이어요(배차 약 20분, 터미널→불국사 35~45분).",
+        "items": [
+          {
+            "name": "경주역 (KTX·ITX-마음·무궁화호)",
+            "text": "10번 버스가 경주역을 지나 시내(첨성대·대릉원)와 보문관광단지, 불국사까지 이어져요. 경주역 관광안내소 054-771-1336.",
+            "links": [
+              {
+                "label": "경주시 문화관광",
+                "url": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4726"
+              },
+              {
+                "label": "경주시 문화관광(관광안내소)",
+                "url": "https://www.gyeongju.go.kr/tour/index.do"
+              }
+            ]
+          },
+          {
+            "name": "경주 고속·시외버스터미널",
+            "text": "시내에 있어 10번 버스가 여기서 출발해요. 첫차 06:00·막차 21:40, 터미널 관광안내소 054-774-9289.",
+            "links": [
+              {
+                "label": "경주시 문화관광",
+                "url": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4726"
+              }
+            ]
+          },
+          {
+            "name": "시내버스 요금·환승",
+            "text": "일반 1,500원(교통카드 50원 할인), 하차 후 30분 안에 다른 노선으로 1회 환승돼요. 거리와 상관없이 같은 요금이에요.",
+            "links": [
+              {
+                "label": "경주시 문화관광",
+                "url": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4726"
+              }
+            ]
+          },
+          {
+            "name": "기차 예매·역 안내",
+            "text": "코레일에서 경주역 출발·도착 열차 시간과 운임을 조회해 예매해요.",
+            "links": [
+              {
+                "label": "코레일",
+                "url": "https://www.korail.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "areas": {
+        "heading": "경주 숙소, 어느 권역에 묵을까",
+        "intro": "숙소 위치에 따라 첫날 동선이 크게 갈려요. 보문 쪽은 호텔·리조트가 모여 있고, 시내권은 유적이 도보 거리에 있어요.",
+        "items": [
+          {
+            "name": "보문관광단지",
+            "text": "1975년 지정된 국내 1호 관광단지로 경상북도문화관광공사가 운영해요. 보문호 둘레에 특급호텔 5곳·콘도 5곳 등 숙박시설과 경주월드, 경주엑스포대공원, 경주화백컨벤션센터가 모여 있어요. 10번 버스가 단지 안 숙박업소 대부분에 정차해요.",
+            "links": [
+              {
+                "label": "경상북도문화관광공사",
+                "url": "https://www.gtc.co.kr/page/10105/10024.tc"
+              },
+              {
+                "label": "경상북도문화관광공사(개발현황)",
+                "url": "https://www.gtc.co.kr/page/10106/10057.tc"
+              },
+              {
+                "label": "경주시 문화관광",
+                "url": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4726"
+              }
+            ]
+          },
+          {
+            "name": "시내권 (황리단길·대릉원·첨성대·동궁과 월지)",
+            "text": "핵심 유적이 반경 3km 안에 모여 있어 도보나 자전거로 이어 볼 수 있어요. 대릉원·동궁과 월지는 22:00까지(매표 마감 21:30), 첨성대는 동절기 21:00까지예요.",
+            "links": [
+              {
+                "label": "경주시 문화관광",
+                "url": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4722"
+              }
+            ]
+          },
+          {
+            "name": "불국사·토함산권",
+            "text": "불국사와 석굴암이 있는 토함산 자락이에요. 10번 버스 회차지점이 불국사이고, 정류장에서 도보 3~5분이에요.",
+            "links": [
+              {
+                "label": "경주시 문화관광",
+                "url": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4726"
+              },
+              {
+                "label": "국가유산청",
+                "url": "https://www.heritage.go.kr/heri/unesco/selectWorldCultureDetail.do?recordNo=190694"
+              }
+            ]
+          }
+        ]
+      },
+      "sights": {
+        "heading": "경주 대표 명소 3곳 공식 안내",
+        "items": [
+          {
+            "name": "불국사·석굴암",
+            "text": "1995년 유네스코 세계유산에 등재됐어요. 석굴암은 751년 창건을 시작해 774년 완공했고, 본존불 높이는 350cm예요.",
+            "links": [
+              {
+                "label": "국가유산청 국가유산포털",
+                "url": "https://www.heritage.go.kr/heri/unesco/selectWorldCultureDetail.do?recordNo=190694"
+              }
+            ]
+          },
+          {
+            "name": "대릉원",
+            "text": "황남동 일원에 23기 고분이 모인 고분공원이에요. 천마총은 내부를 볼 수 있는 무덤이고, 09:00~22:00(매표 마감 21:30) 관람할 수 있어요.",
+            "links": [
+              {
+                "label": "경주시 문화관광",
+                "url": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4722"
+              }
+            ]
+          },
+          {
+            "name": "동궁과 월지",
+            "text": "신라 태자의 별궁터와 연못을 복원한 곳이에요. 09:00~22:00(매표 마감 21:30), 관람료는 성인 3,000원이고 해가 진 뒤 조명이 켜져요.",
+            "links": [
+              {
+                "label": "경주시 문화관광",
+                "url": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4859"
+              }
+            ]
+          }
+        ]
+      },
+      "firstDay": {
+        "heading": "첫날 이동 순서",
+        "items": [
+          "도착한 역·터미널 관광안내소에서 지도와 버스 시간을 먼저 확인해요(경주역 054-771-1336·터미널 054-774-9289).",
+          "숙소 권역을 정해요. 보문 쪽 숙소면 10번 버스가 단지 안 숙소 앞까지 들어가고, 시내권 숙소면 유적이 도보 거리예요.",
+          "해 지기 전에 시내권(대릉원 → 첨성대)을 걷고, 해가 진 뒤 동궁과 월지로 마무리해요(22:00까지).",
+          "다음 날은 10번 버스를 타고 불국사로 가요(터미널에서 35~45분). 가는 길에 보문관광단지를 지나고, 돌아오는 길에 통일전·국립경주박물관·첨성대를 지나요."
+        ]
+      },
+      "sources": [
+        {
+          "label": "경주시 문화관광 — 10번 버스 경주여행",
+          "url": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4726"
+        },
+        {
+          "label": "경주시 문화관광 — 시내권 핵심 바이블",
+          "url": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4722"
+        },
+        {
+          "label": "경주시 문화관광 — 야경 10Pick",
+          "url": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4859"
+        },
+        {
+          "label": "경상북도문화관광공사 — 보문관광단지 소개",
+          "url": "https://www.gtc.co.kr/page/10105/10024.tc"
+        },
+        {
+          "label": "국가유산청 국가유산포털 — 석굴암과 불국사",
+          "url": "https://www.heritage.go.kr/heri/unesco/selectWorldCultureDetail.do?recordNo=190694"
+        },
+        {
+          "label": "코레일",
+          "url": "https://www.korail.com/"
+        }
+      ]
+    },
+    "yeosu": {
+      "titleTail": "여수엑스포역·오동도·돌산 권역",
+      "access": {
+        "heading": "여수 도착과 이동",
+        "intro": "KTX는 여수엑스포역에 내려요. 역에서 오동도·여수해양공원까지 버스로 약 20분·택시로 약 5분이고, 돌산·향일암 쪽은 버스 편이 적어 시간을 미리 봐야 해요.",
+        "items": [
+          {
+            "name": "여수엑스포역 (KTX·ITX-마음·무궁화호)",
+            "text": "여수시 안내 기준 서울역에서 3시간10분(1일 4회), 용산역에서 2시간40분(1일 10회), 광명역에서 2시간30분(1일 14회)이에요. 역에 여수엑스포역 관광여행자센터(061-659-5696)가 있어요.",
+            "links": [
+              {
+                "label": "여수시 문화관광",
+                "url": "https://yeosu.go.kr/mice/info/tour_traffic"
+              },
+              {
+                "label": "추가 안내",
+                "url": "https://www.yeosu.go.kr/tour/leisure/walk/marine_park/map"
+              }
+            ]
+          },
+          {
+            "name": "여수엑스포역 → 오동도·여수해양공원",
+            "text": "시내버스 2·7·6·111번으로 약 20분, 택시로 약 5분 걸려요.",
+            "links": [
+              {
+                "label": "여수시 문화관광",
+                "url": "https://www.yeosu.go.kr/tour/leisure/walk/marine_park/map"
+              }
+            ]
+          },
+          {
+            "name": "여수종합버스터미널",
+            "text": "시내버스 113·708·807번, 터미널에서 오동도 쪽까지 택시로 약 10분이에요(터미널 1666-6977).",
+            "links": [
+              {
+                "label": "여수시 문화관광",
+                "url": "https://www.yeosu.go.kr/tour/leisure/walk/marine_park/map"
+              }
+            ]
+          },
+          {
+            "name": "여수공항",
+            "text": "31·33·35·330번으로 약 50분, 택시로 약 25분이에요.",
+            "links": [
+              {
+                "label": "여수시 문화관광",
+                "url": "https://www.yeosu.go.kr/tour/leisure/walk/marine_park/map"
+              }
+            ]
+          },
+          {
+            "name": "돌산·향일암 방면 버스",
+            "text": "여수엑스포역에서는 111번이 1일 2회, 111-1번이 1일 3회 서고, 시외버스터미널에서는 111번 8회·111-1번 12회·116번 3회 있어요.",
+            "links": [
+              {
+                "label": "여수시 문화관광",
+                "url": "https://www.yeosu.go.kr/tour/travel/10tour/hyangilam"
+              }
+            ]
+          }
+        ]
+      },
+      "areas": {
+        "heading": "여수 숙소, 어느 권역에 묵을까",
+        "intro": "바다를 따라 권역이 나뉘어요. 오동도·자산공원 쪽은 도심 명소와 가깝고, 돌산 쪽은 일출 명소 향일암과 이어져요.",
+        "items": [
+          {
+            "name": "오동도·자산공원 (해상케이블카)",
+            "text": "오동도는 여수 도심에서 차로 약 10분이고, 방파제 768m를 따라 걸어 들어가요. 해상케이블카는 돌산과 자산공원을 잇는 1.5km 구간에 일반·크리스탈 캐빈 50대가 운행해요.",
+            "links": [
+              {
+                "label": "여수시 문화관광",
+                "url": "https://www.yeosu.go.kr/tour/travel/10tour/odongdo"
+              },
+              {
+                "label": "추가 안내",
+                "url": "https://www.yeosu.go.kr/tour/travel/10tour/cablecar"
+              }
+            ]
+          },
+          {
+            "name": "돌산·향일암",
+            "text": "돌산도 끝자락 절벽 위 암자로 일출과 일몰을 함께 볼 수 있어요. 돌산대교를 건너 버스 111·111-1·116번으로 가요.",
+            "links": [
+              {
+                "label": "여수시 문화관광",
+                "url": "https://www.yeosu.go.kr/tour/travel/10tour/hyangilam"
+              }
+            ]
+          },
+          {
+            "name": "여수세계박람회장",
+            "text": "2012년 여수세계박람회가 열린 곳으로, 67m 스카이타워 전망대에서 엑스포장을 내려다볼 수 있어요. 빅오쇼와 아쿠아플라넷, 바다에 맞닿은 수변공원이 있어요.",
+            "links": [
+              {
+                "label": "여수시 문화관광",
+                "url": "https://www.yeosu.go.kr/tour/travel/10tour/yeosu_expo"
+              }
+            ]
+          }
+        ]
+      },
+      "sights": {
+        "heading": "여수 대표 명소 3곳 공식 안내",
+        "items": [
+          {
+            "name": "오동도",
+            "text": "섬 전체에 동백나무 3,000여 그루가 자라는 한려해상국립공원의 섬이에요. 입구 주차장에서 방파제 길을 따라 약 15분 걸으면 도착해요.",
+            "links": [
+              {
+                "label": "여수시 문화관광",
+                "url": "https://www.yeosu.go.kr/tour/travel/10tour/odongdo"
+              }
+            ]
+          },
+          {
+            "name": "여수해상케이블카",
+            "text": "돌산과 자산공원을 잇는 1.5km 구간의 국내 첫 해상케이블카예요. 박람회장과 오동도를 중심으로 다도해를 내려다볼 수 있어요.",
+            "links": [
+              {
+                "label": "여수시 문화관광",
+                "url": "https://www.yeosu.go.kr/tour/travel/10tour/cablecar"
+              }
+            ]
+          },
+          {
+            "name": "향일암",
+            "text": "신라 원효대사가 창건한 암자로, 1715년 향일암이라는 이름을 얻었어요. 기암절벽 위에서 일출을 보려는 사람이 해마다 모여요.",
+            "links": [
+              {
+                "label": "여수시 문화관광",
+                "url": "https://www.yeosu.go.kr/tour/travel/10tour/hyangilam"
+              }
+            ]
+          }
+        ]
+      },
+      "firstDay": {
+        "heading": "첫날 이동 순서",
+        "items": [
+          "여수엑스포역 관광여행자센터(061-659-5696)에서 시내버스 시간과 짐 보관을 확인해요.",
+          "숙소를 오동도·자산공원 쪽에 두면 도심 명소가 버스 20분·택시 5분 거리예요.",
+          "오동도 방파제를 걸어 섬에 들어갔다가, 해상케이블카로 자산공원에 올라 저녁 바다를 봐요.",
+          "다음 날 향일암은 버스 편이 적어요. 여수엑스포역 111번은 1일 2회뿐이라 시외버스터미널 출발편(111번 8회·111-1번 12회)을 먼저 확인해요."
+        ]
+      },
+      "sources": [
+        {
+          "label": "여수시 문화관광 — 오동도",
+          "url": "https://www.yeosu.go.kr/tour/travel/10tour/odongdo"
+        },
+        {
+          "label": "여수시 문화관광 — 여수 해상 케이블카",
+          "url": "https://www.yeosu.go.kr/tour/travel/10tour/cablecar"
+        },
+        {
+          "label": "여수시 문화관광 — 향일암",
+          "url": "https://www.yeosu.go.kr/tour/travel/10tour/hyangilam"
+        },
+        {
+          "label": "여수시 문화관광 — 여수세계박람회장",
+          "url": "https://www.yeosu.go.kr/tour/travel/10tour/yeosu_expo"
+        },
+        {
+          "label": "여수시 문화관광 — 여수해양공원 오시는길(대중교통)",
+          "url": "https://www.yeosu.go.kr/tour/leisure/walk/marine_park/map"
+        },
+        {
+          "label": "여수시 — 교통정보(KTX 소요시간)",
+          "url": "https://yeosu.go.kr/mice/info/tour_traffic"
+        },
+        {
+          "label": "코레일",
+          "url": "https://www.korail.com/"
+        }
+      ]
+    },
+    "jeonju": {
+      "titleTail": "전주역·한옥마을·남부시장 권역",
+      "access": {
+        "heading": "전주 도착과 이동",
+        "intro": "전주역과 터미널 모두 한옥마을까지 버스로 15~25분이에요. 한옥마을 안은 차가 들어가기 어려워 공영주차장에 대고 셔틀버스를 쓰는 편이에요.",
+        "items": [
+          {
+            "name": "전주역 (KTX·ITX-새마을·무궁화호)",
+            "text": "용산역에서 오는 열차가 서요. 전주역에서 한옥마을까지 버스 112·79·508·536·542·545·546·101·119·999번으로 약 25분, 택시로 6~7천원이에요(전주역 063-243-7788).",
+            "links": [
+              {
+                "label": "전주한옥마을 공식",
+                "url": "https://hanok.jeonju.go.kr/contents/ch_map"
+              }
+            ]
+          },
+          {
+            "name": "전주고속버스터미널·시외버스터미널",
+            "text": "터미널에서 한옥마을까지 버스 79·999·1994번으로 약 15분, 택시로 5~6천원이에요.",
+            "links": [
+              {
+                "label": "전주한옥마을 공식",
+                "url": "https://hanok.jeonju.go.kr/contents/ch_map"
+              }
+            ]
+          },
+          {
+            "name": "공항버스",
+            "text": "인천공항에서 약 3시간50분, 김포공항에서 약 3시간20분 걸리는 리무진이 있어요.",
+            "links": [
+              {
+                "label": "전주한옥마을 공식",
+                "url": "https://hanok.jeonju.go.kr/contents/ch_map"
+              }
+            ]
+          },
+          {
+            "name": "셔틀버스·주차",
+            "text": "한옥마을 셔틀버스가 10:00~19:00 운행하고, 대성공영주차장은 무료예요. 한옥마을 공영주차장과 전주교육대학교 주차장은 유료예요.",
+            "links": [
+              {
+                "label": "전주한옥마을 공식",
+                "url": "https://hanok.jeonju.go.kr/contents/ch_map"
+              }
+            ]
+          }
+        ]
+      },
+      "areas": {
+        "heading": "전주 숙소, 어느 권역에 묵을까",
+        "intro": "한옥마을 안에 묵으면 새벽·밤의 한옥 골목을 걸을 수 있고, 풍남문·남부시장 쪽은 시장 먹거리와 가까워요.",
+        "items": [
+          {
+            "name": "한옥마을 안 (풍남동·교동)",
+            "text": "한옥 735동이 모인 국내 최대 전통 한옥촌이에요. 마을 안에 숙박업체 203개소가 있어 한옥 숙박을 하려면 이 권역이에요.",
+            "links": [
+              {
+                "label": "전주한옥마을 공식",
+                "url": "https://hanok.jeonju.go.kr/tour/info"
+              }
+            ]
+          },
+          {
+            "name": "풍남문·남부시장권",
+            "text": "풍남문이 한옥마을과 남부시장을 잇는 자리에 있어요. 남부시장 야시장은 금·토 17:00~23:00에 열려요.",
+            "links": [
+              {
+                "label": "전주한옥마을 공식",
+                "url": "https://hanok.jeonju.go.kr/contents/place"
+              },
+              {
+                "label": "전주시",
+                "url": "https://daum.jeonju.go.kr/main/menu?do=view&gc=GROUP&s_wyear=2026&webzine_code=yq5vjPUmY8v6a601a77&wgroup_code=qWvK1I-dLGo6a6008f3"
+              }
+            ]
+          },
+          {
+            "name": "전주역·터미널권",
+            "text": "역과 터미널에서 한옥마을까지 버스로 15~25분이에요. 셔틀버스는 10:00~19:00만 다녀서 늦은 시간에는 버스·택시를 이용해요.",
+            "links": [
+              {
+                "label": "전주한옥마을 공식",
+                "url": "https://hanok.jeonju.go.kr/contents/ch_map"
+              }
+            ]
+          }
+        ]
+      },
+      "sights": {
+        "heading": "전주 대표 명소 3곳 공식 안내",
+        "items": [
+          {
+            "name": "경기전",
+            "text": "태조 어진을 모신 사적 제339호예요. 11~2월 09:00~18:00 관람하고, 일반권 어른 3,000원이에요.",
+            "links": [
+              {
+                "label": "전주한옥마을 공식",
+                "url": "https://hanok.jeonju.go.kr/contents/place"
+              }
+            ]
+          },
+          {
+            "name": "전동성당",
+            "text": "1907~1914년에 지은 호남 첫 로마네스크 양식 성당으로 사적 제288호예요. 09:00~17:00(미사 시간 제외) 개방하고 관람료는 없어요.",
+            "links": [
+              {
+                "label": "전주한옥마을 공식",
+                "url": "https://hanok.jeonju.go.kr/contents/place"
+              }
+            ]
+          },
+          {
+            "name": "오목대·이목대",
+            "text": "이성계가 왜구를 물리치고 승전 잔치를 베푼 곳이에요. 전라북도 기념물 제16호로, 고종 친필비가 서 있어요.",
+            "links": [
+              {
+                "label": "전주한옥마을 공식",
+                "url": "https://hanok.jeonju.go.kr/contents/place"
+              }
+            ]
+          }
+        ]
+      },
+      "firstDay": {
+        "heading": "첫날 이동 순서",
+        "items": [
+          "전주역이나 터미널에서 버스로 한옥마을로 들어와요(역 25분·터미널 15분).",
+          "숙소에 짐을 맡기고 경기전 → 전동성당 → 오목대 순서로 걸어요. 셋 다 한옥마을 안에 있어요.",
+          "저녁은 남부시장으로. 야시장이 열리는 금·토 17:00~23:00에 맞추면 시장 골목을 제대로 볼 수 있어요.",
+          "차로 왔다면 대성공영주차장(무료)에 대고 셔틀버스(10:00~19:00)로 마을에 들어가요."
+        ]
+      },
+      "sources": [
+        {
+          "label": "전주한옥마을 — 한옥마을 소개·현황",
+          "url": "https://hanok.jeonju.go.kr/tour/info"
+        },
+        {
+          "label": "전주한옥마을 — 오시는 길·주차·셔틀버스",
+          "url": "https://hanok.jeonju.go.kr/contents/ch_map"
+        },
+        {
+          "label": "전주한옥마을 — 문화유적지(경기전·전동성당·오목대)",
+          "url": "https://hanok.jeonju.go.kr/contents/place"
+        },
+        {
+          "label": "전주시 — 남부시장 야시장 안내",
+          "url": "https://daum.jeonju.go.kr/main/menu?do=view&gc=GROUP&s_wyear=2026&webzine_code=yq5vjPUmY8v6a601a77&wgroup_code=qWvK1I-dLGo6a6008f3"
+        },
+        {
+          "label": "코레일",
+          "url": "https://www.korail.com/"
+        }
+      ]
+    },
+    "suwon": {
+      "titleTail": "수원역·화성행궁·행궁동 권역",
+      "access": {
+        "heading": "수원 도착과 이동",
+        "intro": "수원역에서 화성행궁까지 버스로 한 번에 가고, 내려서 도보 약 5분이에요. 서울 잠실·강남·사당에서 직행버스도 있어요.",
+        "items": [
+          {
+            "name": "수원역 (1호선·분당선)",
+            "text": "4번 출구 노보텔 앞에서 11·13번을 타고 화성행궁·수원성지에서 내려 도보 약 5분이에요. 7번 출구 건너편에서는 60·7-2번이 화성행궁에 서요.",
+            "links": [
+              {
+                "label": "수원문화재단 수원화성관광",
+                "url": "https://www.swcf.or.kr/?p=68"
+              }
+            ]
+          },
+          {
+            "name": "수원역 관광안내소",
+            "text": "수원역 4번 출구 근처 수원 종합관광안내소(031-5191-4672)가 09:00~18:00 문을 열고 영어·중국어·일본어 통역을 해요.",
+            "links": [
+              {
+                "label": "수원문화재단 수원화성관광",
+                "url": "https://www.swcf.or.kr/?p=65"
+              }
+            ]
+          },
+          {
+            "name": "수원고속버스터미널",
+            "text": "일반시내버스 64·112번을 타고 화성행궁·수원성지에서 내려요.",
+            "links": [
+              {
+                "label": "수원문화재단 수원화성관광",
+                "url": "https://www.swcf.or.kr/?p=68"
+              }
+            ]
+          },
+          {
+            "name": "서울에서 오는 직행버스",
+            "text": "잠실역 1007번은 화성행궁·여민각에서 내려 도보 약 5분, 강남역 3000번은 팔달문에서 내려 도보 약 5분이에요. 사당역 7000·7001번은 경기대 후문에서 시내버스로 갈아타요.",
+            "links": [
+              {
+                "label": "수원문화재단 수원화성관광",
+                "url": "https://www.swcf.or.kr/?p=68"
+              }
+            ]
+          },
+          {
+            "name": "기차 예매·역 안내",
+            "text": "코레일에서 수원역 출발·도착 열차를 조회해 예매해요.",
+            "links": [
+              {
+                "label": "코레일",
+                "url": "https://www.korail.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "areas": {
+        "heading": "수원 숙소, 어느 권역에 묵을까",
+        "intro": "수원화성 성곽 안쪽에 묵으면 아침·밤에 성곽을 걸을 수 있고, 수원역 쪽은 이동이 편해요.",
+        "items": [
+          {
+            "name": "화성행궁·행궁동 (팔달구)",
+            "text": "화성행궁(사적 제478호)과 수원화성 성곽이 있는 팔달구 쪽이에요. 행궁은 09:00~18:00(입장 마감 17:00)이고, 성곽은 개방형이라 야간에도 걸을 수 있어요.",
+            "links": [
+              {
+                "label": "수원문화재단 수원화성관광",
+                "url": "https://www.swcf.or.kr/?p=65"
+              },
+              {
+                "label": "추가 안내",
+                "url": "https://www.swcf.or.kr/?p=62"
+              },
+              {
+                "label": "수원시 관광",
+                "url": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-02/sw-visitsuwon-01-02-01.jsp"
+              }
+            ]
+          },
+          {
+            "name": "수원역·매산동",
+            "text": "수원역 4번 출구 근처에 종합관광안내소와 AK플라자, 수원역환승센터가 있어요. 화성행궁까지 버스로 이동한 뒤 도보 약 5분이에요.",
+            "links": [
+              {
+                "label": "수원문화재단 수원화성관광",
+                "url": "https://www.swcf.or.kr/?p=68"
+              }
+            ]
+          }
+        ]
+      },
+      "sights": {
+        "heading": "수원 대표 명소 3곳 공식 안내",
+        "items": [
+          {
+            "name": "수원화성",
+            "text": "정조가 축성한 성곽으로 사적이에요. 개방형이라 연중무휴로 열려 있고 관람료는 무료이며 야간 관람도 할 수 있어요.",
+            "links": [
+              {
+                "label": "수원문화재단 수원화성관광",
+                "url": "https://www.swcf.or.kr/?p=65"
+              }
+            ]
+          },
+          {
+            "name": "화성행궁",
+            "text": "사적 제478호로 1796년 600여 칸 규모로 완공됐어요. 09:00~18:00(입장 마감 17:00) 관람하고, 화성(행궁·화령전) 관람권은 어른 2,000원이에요.",
+            "links": [
+              {
+                "label": "수원문화재단 수원화성관광",
+                "url": "https://www.swcf.or.kr/?p=62"
+              },
+              {
+                "label": "추가 안내",
+                "url": "https://www.swcf.or.kr/?p=65"
+              }
+            ]
+          },
+          {
+            "name": "수원화성박물관",
+            "text": "화성 축성 과정과 정조의 8일 행차를 모형과 유물로 보여줘요. 09:00~18:00(입장 마감 17:00), 월요일 휴관, 어른 2,000원이에요.",
+            "links": [
+              {
+                "label": "수원시 관광",
+                "url": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-04/sw-visitsuwon-01-04-02.jsp"
+              }
+            ]
+          }
+        ]
+      },
+      "firstDay": {
+        "heading": "첫날 이동 순서",
+        "items": [
+          "수원역 4번 출구 근처 종합관광안내소에서 지도와 버스 정류장을 확인해요(09:00~18:00).",
+          "버스로 화성행궁에 내려 짐을 맡기고, 화성행궁 관람은 17:00 입장 마감 전에 들어가요.",
+          "행궁에서 나와 성곽을 따라 걸어요. 성곽은 개방형이어서 해가 진 뒤에도 걸을 수 있어요.",
+          "다음 날 오전에는 수원화성박물관(월요일 휴관)을 보고, 수원역으로 돌아가요."
+        ]
+      },
+      "sources": [
+        {
+          "label": "수원문화재단 — 수원화성관광 관람안내",
+          "url": "https://www.swcf.or.kr/?p=65"
+        },
+        {
+          "label": "수원문화재단 — 주요 지점 가는 방법",
+          "url": "https://www.swcf.or.kr/?p=68"
+        },
+        {
+          "label": "수원문화재단 — 화성행궁 소개",
+          "url": "https://www.swcf.or.kr/?p=62"
+        },
+        {
+          "label": "수원시 관광 — 수원화성박물관",
+          "url": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-04/sw-visitsuwon-01-04-02.jsp"
+        },
+        {
+          "label": "코레일",
+          "url": "https://www.korail.com/"
+        }
+      ]
+    }
+  }
+}
