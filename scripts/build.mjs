@@ -18,6 +18,8 @@ const REL = exists('config/related-links.json') ? read('config/related-links.jso
 // 제휴 숙소 제목 정리(내부 메모·플랫폼명 제거): '상요_천안_녹스호텔' → '천안 녹스호텔', '호텔 모텔' → '호텔'
 const cleanStay = t => String(t).replace(/^상요_/, '').replace(/_/g, ' ').replace(/\s*야놀자$/, '').replace(/\s*호텔\/리조트$/, '').replace(/호텔 모텔$/, '호텔').replace(/\s+/g, ' ').trim();
 const LODGING = (exists('data/affiliate/3ha-lodging.json') ? read('data/affiliate/3ha-lodging.json') : []).map(l => ({ ...l, title: cleanStay(l.title) }));
+// 세시간전 투어·입장권 제휴 상품(마이리얼트립, 상품별 발급 링크)
+const TOURS = exists('data/affiliate/3ha-tours.json') ? read('data/affiliate/3ha-tours.json') : [];
 const IMG_MANIFEST = exists('public/img/manifest.json') ? read('public/img/manifest.json') : [];
 // 사이트 설정: 카카오맵 JavaScript 키(공개용 키, 카카오디벨로퍼스 앱 '놀러가' 1690450, noluga.com 도메인에서만 동작)
 const SITE_CFG = exists('config/site.json') ? read('config/site.json') : {};
@@ -202,7 +204,7 @@ function lodgingFor(region, n = 2, near = '') {
   const specific = list.filter(l => !isGenericStay(l));
   const rname = (REGIONS.find(r => r.slug === region) || {}).name || '';
   // 인기 숙소 순위(rank)가 있으면 그 순서, 없으면 사진 있는 숙소 먼저. 같은 숙소(같은 사진 또는 같은 이름 앞부분)는 한 번만
-  const ranked = specific.map(l => ({ l, img: stayPhoto(l) })).sort((a, b) => ((a.l.rank || 99) - (b.l.rank || 99)) || ((b.img ? 1 : 0) - (a.img ? 1 : 0)));
+  const ranked = specific.map(l => ({ l, img: stayPhoto(l) })).sort((a, b) => ((b.l.featured ? 1 : 0) - (a.l.featured ? 1 : 0)) || ((a.l.rank || 99) - (b.l.rank || 99)) || ((b.img ? 1 : 0) - (a.img ? 1 : 0)));
   const nameKey = t => t.replace(/\s|호텔|천안|아산|_/g, '').replace(rname, '').slice(0, 4);
   const seen = new Set(); const uniq = ranked.filter(({ l, img }) => { const k = img || nameKey(l.title); if (seen.has(k)) return false; seen.add(k); return true; }).map(x => x.l);
   const generic = list.find(isGenericStay);
@@ -390,6 +392,12 @@ function lodgingRow(region, pos, n = 4, id = '') {
 <div class="hscroll">${picked.map((l, k) => `<a class="stay-card" ${affLink(l.affiliate_url, pos, { region: region.slug })}><div class="stay-img">${pic(l.img || `/img/hero/${region.slug}.jpg`, { alt: l.img ? l.title : '', w: 400, h: 250, want: 400, sizes: '(max-width:767px) 72vw, 260px', defer: k >= 2 })}<span class="badge-ad">제휴</span></div><div class="stay-body"><strong>${esc(l.title)}</strong><span class="chips-s">${chipsOf(l)}</span>${l.area ? `<small class="stay-area">${esc(cut(l.area, 26))}</small>` : ''}<span class="stay-cta">할인 가격보기 ›</span></div></a>`).join('')}</div>${how}${platformBar(region, generic, pos)}${benefitBar(region)}<p class="disc">${DISCLOSURE}</p></section>`;
 }
 
+// 세시간전 투어·입장권 제휴 카드 (지역별 상품 링크)
+function tourSection(region, pos = 'tour') {
+  const list = TOURS.filter(t => t.region === region.slug);
+  if (!list.length) return '';
+  return `<section class="sec" id="tour">${secHd(`${esc(region.name)} 투어·입장권, 미리 예약해 두세요`)}<div class="stay-grid">${list.map(t => `<a class="stay-card" ${affLink(t.affiliate_url, pos, { region: region.slug })}><div class="stay-img">${pic(`/img/hero/${region.slug}.jpg`, { alt: `${esc(region.name)} 지역 예시 사진`, w: 400, h: 250, want: 400, sizes: '(max-width:767px) 46vw, 270px' })}<span class="badge-ad">제휴</span></div><div class="stay-body"><strong>${esc(t.title)}</strong><span class="stay-meta">마이리얼트립 투어·입장권</span><span class="stay-cta">할인 가격·생생리뷰 보기 ›</span></div></a>`).join('')}</div><p class="disc">${DISCLOSURE}</p></section>`;
+}
 // 여행 준비물 이미지카드 (config/prep-items.json 누적형, 처음 3개 + 더보기)
 function prepSection() {
   if (!PREP.length) return '';
@@ -480,6 +488,7 @@ ${courses ? '' : `<div class="fbar" id="fbar"><div class="chips-f"><button type=
 ${relatedPosts(r.slug, c.slug)}
 ${c.slug !== 'stay' ? lodgingRow(r, 'cat_lodging', 4) : ''}
 ${pageOf(r.slug, 'activity') && c.slug !== 'activity' ? `<section class="sec">${secHd(`${esc(r.name)} 즐길거리·체험`, `/${r.slug}/activity`, '전체 보기')}<p class="lead">입장권이 필요한 곳은 방문 전에 운영시간과 요금을 확인하세요. 체험·액티비티 목록에서 골라 보세요.</p><div class="chips">${pageOf(r.slug, 'activity').places.slice(0, 6).map(p => `<a class="chip" href="${placeUrl(p)}">${esc(p.name)}</a>`).join('')}</div></section>` : ''}
+${tourSection(r, 'cat_tour')}
 <section class="sec coupon-sec">${secHd('관련 쿠폰·할인 챙기기')}<div class="prep-grid">
 <a class="prep-card" href="${COUPON_CITY[r.slug] || COUPON_URL}"><strong>🎟 ${esc(r.name)} 숙소 할인쿠폰</strong><span>핀다여행쿠폰에서 지금 받을 수 있는 쿠폰과 호텔별 조건 확인</span><em>쿠폰 보러 가기 ›</em></a>
 <a class="prep-card" href="https://link.coupang.com/a/jr7jVTSkkC" target="_blank" rel="sponsored nofollow noopener"><strong>🔋 여행 보조배터리</strong><span>이동 중 충전 걱정 없이, 케이블 일체형 앤커 나노 파워뱅크</span><em>특가 보기 ›</em></a>
@@ -595,7 +604,7 @@ fs.writeFileSync('src/place-map.json', JSON.stringify(placeMap));
 // 장소 데이터(공공데이터)가 아직 없는 지역은 검증된 제휴 숙소 정보만으로 '숙소·호텔' 페이지를 만든다.
 // URL(/지역)은 지역 허브와 같게 두어, data/places/{지역}.json 이 들어오면 이 페이지가 자동으로 지역 허브로 바뀐다.
 const staysOf = slug => LODGING.filter(l => l.region === slug);
-const realStays = slug => staysOf(slug).filter(l => !isGenericStay(l)).sort((a, b) => (a.rank || 99) - (b.rank || 99));
+const realStays = slug => staysOf(slug).filter(l => !isGenericStay(l)).sort((a, b) => ((b.featured ? 1 : 0) - (a.featured ? 1 : 0)) || ((a.rank || 99) - (b.rank || 99)));
 const hasPlaces = slug => (PLACES[slug] || []).length > 0;
 const stayChecked = slug => { const c = staysOf(slug).map(l => l.checked).filter(Boolean).sort(); return c.length ? c[c.length - 1] : BUILD_DATE; };
 const stayThumb = slug => { const l = realStays(slug)[0]; return l && l.img ? '/img/' + l.img : ''; };
@@ -683,6 +692,7 @@ ${top3.length ? `<section class="sec" id="top">${secHd(`${esc(r.name)} 대표 �
 ${hubMap}
 ${featured.map((pg, k) => `<section class="sec">${secHd(`${pg.cat.icon} ${esc(fill(pg.cat.kw, r))}`, `/${r.slug}/${pg.cat.slug}`, `전체 ${pg.places.length}곳 보기`)}<div class="hscroll">${pg.places.slice(0, 8).map((p, j) => pcCard(p, { square: true, sizes: '(max-width:767px) 72vw, 260px', defer: j >= 2 })).join('')}</div></section>${k === 1 ? lodgingRow(r, 'hub_lodging', 10, 'stay') : ''}`).join('')}
 ${featured.length < 2 ? lodgingRow(r, 'hub_lodging', 10, 'stay') : ''}
+${tourSection(r, 'hub_tour')}
 ${sights.length ? `<section class="sec" id="sights">${secHd(`${esc(r.name)} 볼거리`)}<div class="grid4">${sights.map(p => pcCard(p)).join('')}</div></section>` : ''}
 ${eats.length ? `<section class="sec" id="eats">${secHd(`${esc(r.name)} 맛집·카페`, pageOf(r.slug, 'food') ? `/${r.slug}/food` : '', '맛집 가이드')}<div class="grid4">${eats.map(p => pcCard(p)).join('')}</div></section>` : ''}
 ${courses.length ? `<section class="sec">${secHd(`${esc(r.name)} 반나절 코스`, `/${r.slug}/half-day-course`, '코스 전체 보기')}<div class="bundles">${courses.map((co, k) => bundleCard(r, co, k)).join('')}</div></section>` : ''}
@@ -1041,6 +1051,7 @@ ${lodgingRow(r, 'blog_' + slug, 4)}
     const body = `<div class="wrap"><article class="sec"><p class="eyebrow">${esc(r.name)} 숙소 블로그</p><h1>${esc(title)}</h1><p class="lead">${esc(title)}를 검색했다면, 실제 숙소 ${stays.length}곳을 사진·등급·위치로 먼저 비교해 보세요. 가격은 날짜와 쿠폰에 따라 달라져서, 할인 가격보기에서 플랫폼 최종 가격과 생생리뷰를 확인하는 방식이 정확해요. (${BUILD_DATE} 확인)</p>
 <div class="stay-grid">${stays.map(l => stayCard(l, r, 'blog_hotel')).join('')}</div>
 <h2>숙소 비교표 — 이런 분께 추천 / 아쉬운 점</h2>${stayCompareTable(r, stays, 'blog_hotel_cmp')}${platformBar(r, null, 'blog_hotel')}${benefitBar(r)}<p class="disc">${DISCLOSURE}</p>
+${tourSection(r, 'blog_tour')}
 <h2>고르기 전에 체크</h2><ul><li>쿠폰 적용 후 최종 가격과 무료 취소 기한을 함께 비교하세요. <a href="/coupon-guide">쿠폰 이용법</a></li><li><a href="/${r.slug}#stay">${esc(r.name)} 숙소 전체 보기</a> · <a href="/near-food">근처 맛집 지도</a> · <a href="/cctv">실시간 CCTV</a></li></ul></article></div>`;
     write(`/blog/${slug}`, layout({ title: `${title} - 할인 가격·리뷰 확인 | 놀러가 블로그`, desc: cut(`${title} 실제 숙소 ${stays.length}곳 비교와 할인 가격보기, 결제혜택 모음을 정리했어요.`, 155), canonical: `/blog/${slug}`, crumbs: [['홈', '/'], ['블로그', '/blog'], [title, `/blog/${slug}`]], body, og: imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'), bodyClass: 'pg-hub' }));
     posts.push([slug, title, r.name]);
