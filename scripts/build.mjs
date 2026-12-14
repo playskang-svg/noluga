@@ -643,6 +643,7 @@ function lodgingPage(r) {
 <div class="grid4">${list.map(card).join('')}</div>${platformBar(r, lodgingFor(r.slug, 1).generic, 'stay_list')}${benefitBar(r)}
 <p class="disc">${DISCLOSURE}</p></section>
 <section class="sec" id="compare">${secHd('숙소 한눈에 비교')}${stayCompareTable(r, list, 'stay_table')}</section>
+${tourSection(r, 'stay_tour')}
 ${offAreas}
 ${offAccess}
 ${offSights}
