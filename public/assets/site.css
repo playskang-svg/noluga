@@ -518,3 +518,9 @@ main [id]{scroll-margin-top:170px}
   .region-card{padding:12px}
 }
 @media (max-width:380px){.city-grid{grid-template-columns:1fr}}
+.prep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.prep-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:6px}
+.prep-card strong{color:var(--ink);font-size:16px}
+.prep-card span{font-size:13px;color:var(--body)}
+.prep-card em{font-style:normal;font-weight:700;color:var(--brand);font-size:14px;margin-top:auto}
+@media (max-width:767px){.prep-grid{grid-template-columns:1fr}.prep-card{padding:14px}}
