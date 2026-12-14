@@ -1,0 +1,51 @@
+{
+  "_note": "검색 별칭: 화면에 보이는 이름 외에 사람들이 실제로 치는 말과 로마자 표기를 더한다. build.mjs 가 search-index.json·search-data.json 의 a(별칭) 필드에 합쳐 넣는다. 여기에 없는 이름은 원래 이름만으로 검색된다.",
+  "regions": {
+    "gangneung": "강릉시 gangneung 경포 안목",
+    "sokcho": "속초시 sokcho 설악산",
+    "cheonan": "천안시 cheonan 독립기념관",
+    "jeju": "제주도 jeju 제주시 서귀포 한라산",
+    "busan": "부산광역시 busan 해운대 광안리",
+    "seoul": "서울특별시 seoul 한강",
+    "incheon": "인천광역시 incheon 송도 월미도",
+    "daegu": "대구광역시 daegu 동성로",
+    "daejeon": "대전광역시 daejeon 유성"
+  },
+  "categories": {
+    "rainy-day": "비오는날 장마 실내",
+    "indoor-date": "실내데이트 데이트",
+    "kids": "아이랑 애기 유아 가족",
+    "kids-chair": "아기의자 유아의자",
+    "pet": "강아지 반려견 애견",
+    "free-parking": "주차무료 주차",
+    "easy-parking-cafe": "주차카페 대형카페",
+    "breakfast": "아침 조식 해장",
+    "food": "맛집 식당",
+    "cafe": "커피 디저트",
+    "free-admission": "무료입장 입장료무료",
+    "nature-walk": "산책 자연 공원",
+    "activity": "체험 액티비티 놀거리",
+    "night-view": "야경 밤",
+    "shopping": "시장 쇼핑 전통시장",
+    "stay": "숙소 호텔 모텔 펜션",
+    "half-day-course": "반나절 당일치기 코스"
+  },
+  "overseas": {
+    "bali": "인도네시아 bali 우붓",
+    "bangkok": "태국 bangkok 방콕",
+    "cebu": "필리핀 cebu",
+    "chiangmai": "태국 chiangmai",
+    "danang": "베트남 danang",
+    "guam": "미국령 guam",
+    "hanoi": "베트남 hanoi",
+    "hochiminh": "베트남 hochiminh 호찌민",
+    "hongkong": "중국 hongkong 홍콩",
+    "kotakinabalu": "말레이시아 kotakinabalu",
+    "nhatrang": "베트남 nhatrang 나짱",
+    "phuket": "태국 phuket",
+    "phuquoc": "베트남 phuquoc",
+    "shanghai": "중국 shanghai 상해",
+    "singapore": "singapore",
+    "taipei": "대만 taipei 타이페이"
+  }
+}

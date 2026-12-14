@@ -20,7 +20,7 @@
   function norm(s) { return String(s || '').replace(/\s+/g, '').toLowerCase(); }
   function search(q, onlyPlaces) {
     var t = norm(q); if (!t) return [];
-    var res = IDX.filter(function (x) { if (onlyPlaces && (x.k === '지역' || x.k === '가이드')) return false; return norm(x.t + x.r + (x.d || '')).indexOf(t) >= 0; });
+    var res = IDX.filter(function (x) { if (onlyPlaces && ['지역', '가이드', '해외', '숙소'].indexOf(x.k) >= 0) return false; return norm(x.t + x.r + (x.d || '') + (x.a || '') + (x.k || '')).indexOf(t) >= 0; });
     var rank = { '지역': 0, '가이드': 1 };
     res.sort(function (a, c) { var ra = rank[a.k] == null ? 2 : rank[a.k], rc = rank[c.k] == null ? 2 : rank[c.k]; if (norm(a.t).indexOf(t) === 0) ra -= .5; if (norm(c.t).indexOf(t) === 0) rc -= .5; return ra - rc; });
     return res.slice(0, 8);
@@ -33,8 +33,9 @@
       var q = input.value.trim(); if (!q) { pop.hidden = true; return; }
       loadIdx().then(function () {
         var r = search(q, !!onPick); cur = -1;
-        if (!r.length) { pop.innerHTML = '<p class="empty">' + (onPick ? '목록에 없는 가게예요. 아래 문의서에 직접 적어 주세요.' : '검색 결과가 없어요. 지역명이나 상황(비올때, 아이와)으로 찾아보세요.') + '</p>'; pop.hidden = false; return; }
-        pop.innerHTML = r.map(function (x) { var meta = esc(x.r + ' · ' + x.k + (x.n ? ' ' + x.n + '곳' : '')); return onPick ? '<button type="button" data-u="' + esc(x.u) + '" data-t="' + esc(x.t) + '" data-r="' + esc(x.r + ' ' + (x.d || '')) + '" data-k="' + esc(x.k) + '"><span>' + esc(x.t) + '</span><small>' + meta + '</small></button>' : '<a href="' + esc(x.u) + '"><span>' + esc(x.t) + '</span><small>' + meta + '</small></a>'; }).join('');
+        var all = onPick ? '' : '<a class="hs-all" href="/search?q=' + encodeURIComponent(q) + '"><span>“' + esc(q) + '” 검색 결과 전체 보기</span><small>›</small></a>';
+        if (!r.length) { pop.innerHTML = '<p class="empty">' + (onPick ? '목록에 없는 가게예요. 아래 문의서에 직접 적어 주세요.' : '검색 결과가 없어요. 지역명이나 상황(비올때, 아이와)으로 찾아보세요.') + '</p>' + all; pop.hidden = false; return; }
+        pop.innerHTML = r.map(function (x) { var meta = esc(x.r + ' · ' + x.k + (x.n ? ' ' + x.n + '곳' : '')); return onPick ? '<button type="button" data-u="' + esc(x.u) + '" data-t="' + esc(x.t) + '" data-r="' + esc(x.r + ' ' + (x.d || '')) + '" data-k="' + esc(x.k) + '"><span>' + esc(x.t) + '</span><small>' + meta + '</small></button>' : '<a href="' + esc(x.u) + '"><span>' + esc(x.t) + '</span><small>' + meta + '</small></a>'; }).join('') + all;
         pop.hidden = false;
       });
     }
@@ -43,13 +44,22 @@
     input.addEventListener('keydown', function (e) {
       var items = $$('a,button', pop); if (!items.length) return;
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); cur = (cur + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length; items.forEach(function (x, i) { x.classList.toggle('on', i === cur); }); }
-      if (e.key === 'Enter') { e.preventDefault(); (items[cur] || items[0]).click(); }
+      if (e.key === 'Enter') {
+        // 고른 제안이 있으면 그리로, 없으면 검색 결과 페이지(/search?q=)로 보낸다
+        if (onPick) { e.preventDefault(); (items[cur] || items[0]).click(); }
+        else if (cur >= 0 && items[cur]) { e.preventDefault(); items[cur].click(); }
+      }
       if (e.key === 'Escape') pop.hidden = true;
     });
     pop.addEventListener('click', function (e) { var bt = e.target.closest('button'); if (bt && onPick) { onPick(bt.dataset); pop.hidden = true; } });
     document.addEventListener('click', function (e) { if (!input.parentNode.contains(e.target)) pop.hidden = true; });
   }
   bindSearch($('#hq'));
+  // 검색 결과 페이지: 주소의 q 를 검색창에 채워 두고 바로 고칠 수 있게
+  if (location.pathname === '/search') {
+    var hq0 = $('#hq');
+    if (hq0) { hq0.value = new URLSearchParams(location.search).get('q') || ''; hq0.addEventListener('focus', function () { try { hq0.select(); } catch (e) {} }); }
+  }
 
   // 홈 히어로 검색
   var go = $('#hsGo');
