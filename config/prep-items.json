@@ -1,11 +1,62 @@
 {
-  "_comment": "여행 준비물 카드 데이터. 항목을 추가하면 홈에 카드가 늘어나고, 처음 3개만 보이다가 '+더보기'로 펼쳐진다. href는 실제 발급된 제휴링크만 사용. img는 사이트 기존 이미지 경로(public/ 기준).",
+  "_comment": "여행 준비물 카드 데이터. 항목을 추가하면 홈에 카드가 늘어나고, 처음 3개만 보이다가 '+더보기'로 펼쳐진다. href는 실제 발급된 제휴링크만 사용. img는 제품과 맞는 사진(외부 CC 라이선스 URL 가능, 출처는 docs/image-sources.md 기록).",
   "items": [
-    {"title":"앤커 나노 파워뱅크 10000mAh","desc":"케이블 일체형이라 국내·해외 이동 중 충전 걱정 없이","href":"https://link.coupang.com/a/jr7jVTSkkC","cta":"특가 보기","img":"img/situ/activity.jpg","tag":"충전"},
-    {"title":"보바 휴대용 보조배터리 20000mAh","desc":"장거리 이동·사진 많이 찍는 날 대용량으로","href":"https://link.coupang.com/a/jr7jBlLzxI","cta":"리뷰 더 보기","img":"img/situ/half-day-course.jpg","tag":"충전"},
-    {"title":"휴대용 손선풍기","desc":"동남아·여름 여행 야외 일정에 챙기기 좋은 접이식","href":"https://link.coupang.com/a/jr6DjuE4c0","cta":"특가 보기","img":"img/situ/nature-walk.jpg","tag":"여름"},
-    {"title":"숙소 할인쿠폰 먼저 받기","desc":"예약 전에 핀다여행쿠폰에서 받을 수 있는 쿠폰 확인","href":"https://trip.pinda.kr","cta":"쿠폰 보러 가기","img":"img/situ/stay.jpg","tag":"숙소","internal":true},
-    {"title":"쿠폰 이용법 한 번에 보기","desc":"숙소 할인쿠폰 받는 법과 예약 전 확인할 조건","href":"/coupon-guide","cta":"이용법 보기","img":"img/situ/free-admission.jpg","tag":"쿠폰","internal":true},
-    {"title":"실시간 CCTV로 바다 확인","desc":"출발 전에 강릉·부산·제주 바다와 날씨를 눈으로 확인","href":"/cctv","cta":"실시간 보기","img":"img/hero/gangneung.jpg","tag":"출발 전","internal":true}
+    {
+      "title": "앤커 나노 파워뱅크 10000mAh",
+      "desc": "케이블 일체형이라 국내·해외 이동 중 충전 걱정 없이",
+      "href": "https://link.coupang.com/a/jr7jVTSkkC",
+      "cta": "특가 보기",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Anker_power_bank_and_cable.jpg/960px-Anker_power_bank_and_cable.jpg",
+      "tag": "충전",
+      "alt": "앤커 보조배터리와 케이블"
+    },
+    {
+      "title": "보바 휴대용 보조배터리 20000mAh",
+      "desc": "장거리 이동·사진 많이 찍는 날 대용량으로",
+      "href": "https://link.coupang.com/a/jr7jBlLzxI",
+      "cta": "리뷰 더 보기",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Portable_power_bank.jpg/960px-Portable_power_bank.jpg",
+      "tag": "충전",
+      "alt": "휴대용 보조배터리와 케이블"
+    },
+    {
+      "title": "휴대용 손선풍기",
+      "desc": "동남아·여름 여행 야외 일정에 챙기기 좋은 접이식",
+      "href": "https://link.coupang.com/a/jr6DjuE4c0",
+      "cta": "특가 보기",
+      "img": "https://pd.w.org/2025/08/99768a2dffa915a38.76755837-1536x2048.jpg",
+      "tag": "여름",
+      "alt": "휴대용 손선풍기"
+    },
+    {
+      "title": "숙소 할인쿠폰 먼저 받기",
+      "desc": "예약 전에 핀다여행쿠폰에서 받을 수 있는 쿠폰 확인",
+      "href": "https://trip.pinda.kr",
+      "cta": "쿠폰 보러 가기",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Bed_in_hotel_room_2.jpg/960px-Bed_in_hotel_room_2.jpg",
+      "tag": "숙소",
+      "internal": true,
+      "alt": "호텔 객실 침대"
+    },
+    {
+      "title": "쿠폰 이용법 한 번에 보기",
+      "desc": "숙소 할인쿠폰 받는 법과 예약 전 확인할 조건",
+      "href": "/coupon-guide",
+      "cta": "이용법 보기",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Coupon_Pile_%2810865752156%29.jpg/960px-Coupon_Pile_%2810865752156%29.jpg",
+      "tag": "쿠폰",
+      "internal": true,
+      "alt": "할인 쿠폰 뭉치"
+    },
+    {
+      "title": "실시간 CCTV로 바다 확인",
+      "desc": "출발 전에 강릉·부산·제주 바다와 날씨를 눈으로 확인",
+      "href": "/cctv",
+      "cta": "실시간 보기",
+      "img": "img/hero/gangneung.jpg",
+      "tag": "출발 전",
+      "internal": true,
+      "alt": "강릉 바다"
+    }
   ]
 }

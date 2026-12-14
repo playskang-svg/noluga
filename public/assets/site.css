@@ -613,3 +613,25 @@ main [id]{scroll-margin-top:170px}
   .situ-grid{grid-template-columns:repeat(2,1fr)}
   .grid4,.grid3{grid-template-columns:1fr}
 }
+
+/* 햄버거 오른쪽 끝 고정 + 근처 맛집 */
+@media (max-width:1135px){.burger{margin-left:auto;order:99;position:relative;z-index:61}}
+.hero-food{text-decoration:none}
+.food-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 8px}
+.food-ext{font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.food-cities{margin:12px 0}
+.food-city{padding:10px 14px;border:1px solid var(--line);border-radius:var(--r-pill);background:#fff;font-weight:600;font-size:14px;color:var(--ink);min-height:44px;cursor:pointer}
+.food-map{height:420px;border-radius:var(--r);border:1px solid var(--line);margin:12px 0 16px;z-index:0}
+.food-grid{margin-top:8px}
+@media (max-width:767px){.food-map{height:320px}.food-grid{grid-template-columns:1fr}.food-actions .btn{width:100%}}
+
+/* CCTV 미리보기 + 준비물 사진 초점 */
+.cctv-card{padding:0;overflow:hidden}
+.cctv-card strong,.cctv-card span,.cctv-card em{padding-left:16px;padding-right:16px}
+.cctv-card strong{padding-top:12px}
+.cctv-card em{padding-bottom:14px}
+.cctv-view{position:relative;display:block;padding:0!important}
+.cctv-view img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#0b1b2b}
+.cctv-play{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:34px;text-shadow:0 2px 14px rgba(0,0,0,.7);padding:0!important}
+.cctv-live{position:absolute;top:10px;left:10px;background:#e03131;color:#fff;font-size:11px;font-weight:800;padding:3px 8px!important;border-radius:999px}
+.prep-img img{object-position:center}
