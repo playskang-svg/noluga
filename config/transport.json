@@ -1,0 +1,22 @@
+{
+  "_comment": "교통수단 공식 링크 모음. 시간표·요금은 공식 페이지에서 확인. 2026-12-14 확인.",
+  "groups": [
+    {"title":"🚆 철도여행","desc":"KTX·관광열차 예매와 기차여행 상품은 코레일 공식에서","items":[
+      {"name":"코레일 승차권 예매","desc":"KTX·ITX·새마을·무궁화 시간표 조회와 예매","href":"https://www.korail.com/ticket","regions":["gangneung","sokcho","busan","daegu","daejeon","cheonan","seoul","incheon"]},
+      {"name":"코레일 기차여행·관광열차","desc":"남도해양·동해산타·서해금빛·정선아리랑 등 관광열차와 패키지","href":"https://www.korail.com/tour","regions":["gangneung","busan","jeju"]}
+    ]},
+    {"title":"⛴️ 페리·여객선","desc":"울릉도·제주 배편은 운항 여부가 날씨에 따라 바뀌니 출발 전 확인","items":[
+      {"name":"KSA 여객선예매 (제주·섬 항로)","desc":"완도·목포·진도발 제주행 등 전국 연안 여객선 통합 예매","href":"https://island.theksa.co.kr/","regions":["jeju","incheon"]},
+      {"name":"울릉도 배편 운항 확인","desc":"포항·묵호발 울릉도 항로 시간표와 운항 현황 (계절별 휴항 확인)","href":"https://island.theksa.co.kr/","regions":["gangneung","sokcho"]}
+    ]},
+    {"title":"🛳️ 유람선·체험","desc":"해상 유람과 입장권은 지역 가이드의 체험·액티비티에서","items":[
+      {"name":"부산 체험·액티비티","desc":"요트·유람선 등 부산 즐길거리 모음","href":"/busan/activity","regions":["busan"],"internal":true},
+      {"name":"제주 체험·액티비티","desc":"제주 바다 체험과 입장권 모음","href":"/jeju/activity","regions":["jeju"],"internal":true},
+      {"name":"강릉 체험·액티비티","desc":"강릉 바다·자연 체험 모음","href":"/gangneung/activity","regions":["gangneung"],"internal":true}
+    ]},
+    {"title":"🧳 패키지여행","desc":"숙소+교통 묶음은 쿠폰과 함께 비교","items":[
+      {"name":"숙소 할인쿠폰","desc":"핀다여행쿠폰에서 지역별 숙소 쿠폰 확인","href":"https://trip.pinda.kr","regions":[],"internal":true},
+      {"name":"쿠폰 이용법","desc":"쿠폰 받는 법과 예약 전 확인할 조건","href":"/coupon-guide","regions":[],"internal":true}
+    ]}
+  ]
+}
