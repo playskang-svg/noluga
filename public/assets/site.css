@@ -654,3 +654,14 @@ main [id]{scroll-margin-top:170px}
 .plat-aff{background:var(--brand);color:#fff}
 .plat-bar small{color:var(--sub);font-size:12px;line-height:1.5;display:block}
 @media (max-width:767px){.plat{flex:1 1 100%;justify-content:center}}
+
+/* 혜택 바 + 근처 숙소 사진 */
+.benefit-bar{margin:14px 0;padding:16px;background:#fff7f2;border:1px solid #ffd9c7;border-radius:var(--r)}
+.benefit-bar>strong{color:var(--ink)}
+.benefit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:12px 0 8px}
+.benefit-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:5px;min-height:44px}
+.benefit-card b{color:var(--ink);font-size:14px}
+.benefit-card span{font-size:13px;color:var(--body);line-height:1.5}
+.benefit-card em{font-style:normal;font-weight:700;color:#ff5a3c;font-size:13px;margin-top:auto}
+.benefit-bar small{color:var(--sub);font-size:12px;line-height:1.5;display:block}
+.near-img{width:calc(100% + 32px);margin:-16px -16px 4px;aspect-ratio:8/5;object-fit:cover;display:block;border-radius:var(--r) var(--r) 0 0}
