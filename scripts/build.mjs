@@ -64,7 +64,7 @@ function pic(u, o = {}) {
   return o.defer ? `<img src="${BLANK}" data-src="${esc(src)}"${ss} ${at}${extra}>` : `<img src="${esc(src)}"${ss} ${at}${extra}>`;
 }
 // 히어로 사진: CSS 배경 대신 <img>(가장 큰 콘텐츠를 일찍 발견하도록)
-const heroPic = (u, alt = '') => u ? pic(u, { alt, w: 1600, h: 900, cls: 'hero-img', prio: true, want: 1024, sizes: '100vw' }) : '';
+const heroPic = (u, alt = '') => u ? pic(u, { alt, w: 1600, h: 900, cls: 'hero-img', prio: true, want: 1600, sizes: '(max-width:767px) 100vw, 1600px' }) : '';
 const licOf = u => IMG_LIC[httpsU(u)] || '';
 const AI_BADGE = '<span class="ai-badge">AI 생성 이미지</span>';
 // FAQ 합치기: 앞 목록(편집 원고) 우선, 비슷한 질문은 하나만
@@ -526,8 +526,8 @@ ${partnerBanner(url)}</div>`;
   const situImg = s => imgOr(`img/situ/${s}.jpg`, (PAGES.find(p => p.cat.slug === s)?.places[0]?.images[0]) || '');
   const homeHero = imgOr('img/hero/home.jpg', '');
   const byCountry = {}; for (const c of OVERSEAS) (byCountry[c.country] = byCountry[c.country] || []).push(c);
-  const cityCard = r => `<div class="city-card"><a class="city-main" href="/${r.slug}">${pic(imgOr(`img/hero/${r.slug}.jpg`, (PLACES[r.slug][0] || {}).images?.[0] || ''), { alt: `${r.name} 여행`, w: 480, h: 320, want: 480, sizes: '(max-width:767px) 46vw, 360px' })}<span class="city-txt"><strong>${esc(r.name)}</strong><small>${esc(r.tagline)}</small><em>장소 ${(PLACES[r.slug] || []).length}곳 · 가이드 ${pagesOf(r.slug).length}개</em></span></a><p class="city-links"><a href="/${r.slug}">가볼만한곳</a>${pageOf(r.slug, 'stay') ? `<a href="/${r.slug}/stay">숙소</a>` : ''}${COUPON_CITY[r.slug] ? `<a class="city-coupon" href="${COUPON_CITY[r.slug]}">🎟 숙소 할인쿠폰</a>` : ''}</p></div>`;
-  const countryCard = ([k, l]) => { const c0 = l.find(c => wikiOk0(c.hero, 500)) || l[0]; return `<div class="city-card"><a class="city-main" href="/overseas/${c0.slug}">${wikiOk0(c0.hero, 500) ? `<img src="${esc(wikiImg0(c0.hero.url, 500))}" alt="${esc(k)} 여행" width="480" height="320" loading="lazy" decoding="async">` : ''}<span class="city-txt"><strong>${esc(k)}</strong><small>${l.map(c => esc(c.name)).join(' · ')}</small><em>도시 ${l.length}곳 · 명소 ${l.reduce((a, c) => a + c.places.length, 0)}곳</em></span></a><p class="city-links">${l.map(c => `<a href="/overseas/${c.slug}">${esc(c.name)}</a>`).join('')}</p></div>`; };
+  const cityCard = r => `<div class="city-card"><a class="city-main" href="/${r.slug}">${pic(imgOr(`img/hero/${r.slug}.jpg`, (PLACES[r.slug][0] || {}).images?.[0] || ''), { alt: `${r.name} 여행`, w: 800, h: 533, want: 800, sizes: '(max-width:767px) 50vw, (max-width:1135px) 33vw, 720px' })}<span class="city-txt"><strong>${esc(r.name)}</strong><small>${esc(r.tagline)}</small><em>장소 ${(PLACES[r.slug] || []).length}곳 · 가이드 ${pagesOf(r.slug).length}개</em></span></a><p class="city-links"><a href="/${r.slug}">가볼만한곳</a>${pageOf(r.slug, 'stay') ? `<a href="/${r.slug}/stay">숙소</a>` : ''}${COUPON_CITY[r.slug] ? `<a class="city-coupon" href="${COUPON_CITY[r.slug]}">🎟 숙소 할인쿠폰</a>` : ''}</p></div>`;
+  const countryCard = ([k, l]) => { const c0 = l.find(c => wikiOk0(c.hero, 500)) || l[0]; return `<div class="city-card"><a class="city-main" href="/overseas/${c0.slug}">${wikiOk0(c0.hero, 800) ? `<img src="${esc(wikiImg0(c0.hero.url, 800))}" srcset="${esc(wikiImg0(c0.hero.url, 500))} 500w, ${esc(wikiImg0(c0.hero.url, 800))} 800w, ${esc(wikiImg0(c0.hero.url, 1280))} 1280w" sizes="(max-width:767px) 50vw, (max-width:1135px) 33vw, 720px" alt="${esc(k)} 여행" width="800" height="533" loading="lazy" decoding="async">` : ''}<span class="city-txt"><strong>${esc(k)}</strong><small>${l.map(c => esc(c.name)).join(' · ')}</small><em>도시 ${l.length}곳 · 명소 ${l.reduce((a, c) => a + c.places.length, 0)}곳</em></span></a><p class="city-links">${l.map(c => `<a href="/overseas/${c.slug}">${esc(c.name)}</a>`).join('')}</p></div>`; };
   const body = `<section class="home-hero">${heroPic(homeHero)}${homeHero ? AI_BADGE : ''}<div class="wrap"><h1>오늘 어디 놀러가?<br><span>상황만 고르면 갈 곳이 나와요</span></h1>
 <p class="hero-cta"><a class="hero-coupon" href="${COUPON_URL}">🎟 할인쿠폰 바로가기</a><a class="hero-ov" href="/overseas">✈️ 해외여행 보기</a><button class="hero-near" id="nearBtn" type="button">📍 내 근처 숙소 찾기</button></p>
 <form class="hero-search" onsubmit="return false"><label class="sr" for="hsRegion">지역</label><select id="hsRegion">${active.map(r => `<option value="${r.slug}">${r.name}</option>`).join('')}</select><label class="sr" for="hsCat">상황</label><select id="hsCat">${popular.map(s => `<option value="${s}">${(catBy[s] || HALF).name}</option>`).join('')}</select><button type="button" class="btn btn-aff" id="hsGo">찾기</button></form></div></section>
@@ -722,10 +722,7 @@ fs.writeFileSync(path.join(OUT, 'search-data.json'), JSON.stringify(SEARCH_ENTRI
     .map(s => { const c = catBy[s] || HALF; const r = active.find(x => pageOf(x.slug, s)) || active[0]; return { n: c.name, icon: c.icon, u: `/${r.slug}/${s}` }; }).slice(0, 12);
   const shellHtml = layout({ title: '__Q__검색 결과 | 놀러가', desc: '놀러가에서 지역·상황 가이드와 장소를 검색한 결과예요. 검색 결과 페이지는 검색엔진에 색인하지 않아요.', canonical: '/search', noindex: true, body: '<!--SEARCH-->', crumbs: [['홈', '/'], ['검색', '/search']], bodyClass: 'pg-search' });
   const [head, foot] = shellHtml.split('<!--SEARCH-->');
-  // 검색 의도 판단용 상황·카테고리 낱말(워커가 검색어에 이 낱말이 있으면 가이드를 먼저 보여 준다). 지역 이름({city})은 빼고 남긴다
-  const catWords = [...new Set([...CATS.flatMap(c => [c.name, ...(c.kw || '').replace(/\{city\}/g, ' ').split(/\s+/), ...(c.subs || []).flatMap(s => String(s).replace(/\{city\}/g, ' ').split(/\s+/))]), ...Object.values(ALIAS.categories || {}).flatMap(v => String(v).split(/\s+/))]
-    .map(w => w.replace(/[^0-9a-z\uac00-\ud7a3]/g, '')).filter(w => w.length >= 2))];
-  fs.writeFileSync(path.join(OUT, 'search-shell.json'), JSON.stringify({ head, foot, regions: active.map(r => ({ n: r.name, u: `/${r.slug}` })), sits: popularSit, cats: catWords }));
+  fs.writeFileSync(path.join(OUT, 'search-shell.json'), JSON.stringify({ head, foot, regions: active.map(r => ({ n: r.name, u: `/${r.slug}` })), sits: popularSit }));
 }
 
 // ---------- 내 근처 숙소 데이터 ----------
