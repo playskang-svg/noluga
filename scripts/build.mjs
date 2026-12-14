@@ -404,7 +404,7 @@ ${pageOf(r.slug, 'activity') && c.slug !== 'activity' ? `<section class="sec">${
 <a class="prep-card" href="https://link.coupang.com/a/jr7jVTSkkC" target="_blank" rel="sponsored nofollow noopener"><strong>🔋 여행 보조배터리</strong><span>이동 중 충전 걱정 없이, 케이블 일체형 앤커 나노 파워뱅크</span><em>특가 보기 ›</em></a>
 <a class="prep-card" href="/coupon-guide"><strong>🧾 쿠폰 이용법</strong><span>숙소 할인쿠폰 받는 법과 예약 전 확인할 조건</span><em>이용법 보기 ›</em></a>
 </div><p class="disc">이 페이지의 링크에는 제휴 링크가 포함되어 있어, 구매 시 크리에이터에게 수익이 발생할 수 있지만 구매가격에는 전혀 영향이 없습니다. 쿠폰 적용 여부와 조건은 예약처에서 최종 확인하세요.</p></section>
-<section class="sec">${secHd(`${esc(r.name)} 다른 상황도 볼까요?`)}<div class="chips">${others.map(x => tagChip(r, x.cat.slug)).join('')}</div>${nearSame.length ? `<h3 class="sub-h">다른 지역 ${esc(c.name)}</h3><div class="chips">${nearSame.map(x => `<a class="chip" href="/${x.region.slug}/${c.slug}">${esc(fill(c.kw, x.region))}<em>${x.places.length}</em></a>`).join('')}</div>` : ''}</section>
+<section class="sec">${secHd(`${esc(r.name)} 다른 상황도 볼까요?`)}<div class="chips">${others.map(x => tagChip(r, x.cat.slug)).join('')}</div>${nearSame.length ? `<h3 class="sub-h">주변 지역 ${esc(c.name)}</h3><div class="chips">${nearSame.map(x => `<a class="chip" href="/${x.region.slug}/${c.slug}">${esc(fill(c.kw, x.region))}<em>${x.places.length}</em></a>`).join('')}</div>` : ''}</section>
 ${faqBlock(faqs)}
 </div><aside class="lp-side">
 <div class="side-box"><h2>상황 바꾸기</h2><ul class="side-links">${pagesOf(r.slug).map(x => `<li><a href="/${r.slug}/${x.cat.slug}"${x.cat.slug === c.slug ? ' aria-current="page"' : ''}>${x.cat.icon} ${esc(x.cat.name)}<em>${x.places.length}</em></a></li>`).join('')}</ul></div>
@@ -545,7 +545,7 @@ function lodgingPage(r) {
   const chipOf = l => [l.kind, ...String(l.grade || '').split('·').map(s => s.trim()).filter(t => t && !String(l.kind || '').includes(t))].filter(Boolean).slice(0, 3).map(x => `<span>${esc(cut(x, 14))}</span>`).join('');
   const card = l => `<a class="stay-card" ${affLink(l.affiliate_url, 'stay_list', { region: r.slug })}><div class="stay-img">${l.img ? pic('/img/' + l.img, { alt: l.title, w: 400, h: 250, want: 400, sizes: '(max-width:767px) 46vw, 270px' }) : ''}<span class="badge-ad">제휴</span></div><div class="stay-body"><strong>${l.rank ? `${l.rank}. ` : ''}${esc(l.title)}</strong><span class="chips-s">${chipOf(l)}</span>${l.area ? `<small class="stay-area">📍 ${esc(cut(l.area, 26))}</small>` : ''}<span class="stay-cta">객실·가격 보기 ›</span></div></a>`;
   const body = `<section class="hub-hero">${hero ? heroPic(hero, `${r.name} 숙소`) : ''}<div class="wrap"><p class="eyebrow" style="color:#bfeee2">${esc(r.province || '국내')} 숙소</p><h1>${esc(r.name)} 숙소·호텔</h1><p>${esc(r.tagline)}</p></div></section>
-<nav class="htabs"><div class="wrap"><a href="#stay">숙소 ${n}곳</a><a href="#compare">한눈에 비교</a>${off ? '<a href="#area">권역</a><a href="#access">교통</a><a href="#sights">대표 명소</a><a href="#firstday">첫날 동선</a>' : ''}<a href="#how">어디에 묵을까</a><a href="#more">다른 지역</a></div></nav>
+<nav class="htabs"><div class="wrap"><a href="#stay">숙소 ${n}곳</a><a href="#compare">한눈에 비교</a>${off ? '<a href="#area">권역</a><a href="#access">교통</a><a href="#sights">대표 명소</a><a href="#firstday">첫날 동선</a>' : ''}<a href="#how">어디에 묵을까</a><a href="#more">주변 지역</a></div></nav>
 <div class="wrap">
 <p class="stat">숙소 ${n}곳 · 가격·등급 확인 ${esc(checked)}${off ? ' · 권역·교통·대표 명소는 공식 안내로 정리했어요' : ' · 지역 명소·맛집 정보는 준비 중이에요'}</p>
 <p class="hub-intro">${esc(introTxt)} 이 페이지에서는 ${esc(r.name)} 숙소 ${n}곳을 사진·등급·위치로 정리하고${off ? ', 도착 교통과 숙소를 고를 권역, 대표 명소 3곳을 공식 안내로 함께 붙였어요.' : ' 정리했어요.'}</p>
@@ -560,7 +560,7 @@ ${offFirst}
 ${offSources}
 <section class="sec" id="how">${secHd(`${esc(r.name)} 숙소, 어디에 묵을까?`)}<div class="g-how"><h3>실패 없이 고르는 체크 포인트</h3><ul><li>타입: ${esc(kindTxt || '정보 없음')}. 예약처 분류를 그대로 적었어요.${kindTip ? ` ${esc(kindTip)}를 예약 전에 확인하세요.` : ''}</li><li>등급: ${esc(gradeTxt || '정보 없음')}. 등급은 예약처 표기를 그대로 적었어요.</li><li>위치: 숙소에서 가까운 기준지를 적어 두었어요. ${esc(areas.join(' / '))}.</li><li>가격·후기: ${esc(checked)}에 확인한 뒤로 바뀔 수 있어요. 결제 화면에서 최종 금액을 확인하세요.</li><li>결제 전에 <a href="${COUPON_URL}">🎟 숙소 할인쿠폰</a>도 확인해 보세요. 쿠폰 조건은 예약처마다 달라요.</li></ul></div>
 <p class="note">${off ? '맛집·장소 목록은 한국관광공사 TourAPI 공공데이터를 받아 순서대로 채우고 있어요. 대표 명소 3곳과 교통·권역 정보는 위에 공식 안내로 연결했어요.' : '이 지역의 명소·맛집 정보는 한국관광공사 TourAPI 공공데이터를 받아 순서대로 채우고 있어요. 지금은 숙소만 정리되어 있어요.'}</p></section>
-<section class="sec cluster" id="more"><h2>다른 지역 보기</h2><ol>${active.filter(x => x !== r).map(x => `<li><a href="/${x.slug}">${esc(x.name)} ${hasPlaces(x.slug) ? '가볼만한곳' : '숙소·호텔'}</a> <small>${hasPlaces(x.slug) ? `장소 ${(PLACES[x.slug] || []).length}곳` : `숙소 ${realStays(x.slug).length}곳`}</small></li>`).join('')}</ol>
+<section class="sec cluster" id="more"><h2>주변 지역 보기</h2><ol>${active.filter(x => x !== r).map(x => `<li><a href="/${x.slug}">${esc(x.name)} ${hasPlaces(x.slug) ? '가볼만한곳' : '숙소·호텔'}</a> <small>${hasPlaces(x.slug) ? `장소 ${(PLACES[x.slug] || []).length}곳` : `숙소 ${realStays(x.slug).length}곳`}</small></li>`).join('')}</ol>
 <h3 class="sub-h">여행 가이드</h3><ol><li><a href="/guides">놀러가 여행 가이드 전체</a></li></ol></section>
 ${partnerBanner(url)}</div>`;
   const jl = [crumbLd([['홈', '/'], ['전체 지역', '/regions'], [r.name, url]]), { '@context': 'https://schema.org', '@type': 'ItemList', name: `${r.name} 숙소·호텔`, itemListElement: list.map((l, i) => ({ '@type': 'ListItem', position: i + 1, name: l.title })) }];
@@ -610,7 +610,7 @@ ${cctvSection(r.slug)}
 ${transportSection(r.slug)}
 ${faqBlock(faqs)}
 <section class="sec cluster" id="guide"><h2>${esc(r.name)} 조건별 가이드 전체</h2><ol>${pgs.map(x => `<li><a href="/${r.slug}/${x.cat.slug}">${esc(fill(x.cat.kw, r))}</a> <small>${x.places.length}곳</small></li>`).join('')}</ol>
-<h3 class="sub-h">다른 지역</h3><ol>${active.filter(x => x !== r).map(x => `<li><a href="/${x.slug}">${esc(x.name)} 가볼만한곳</a></li>`).join('')}</ol></section>
+<h3 class="sub-h">주변 지역</h3><ol>${active.filter(x => x !== r).map(x => `<li><a href="/${x.slug}">${esc(x.name)} 가볼만한곳</a></li>`).join('')}</ol></section>
 ${partnerBanner(url)}</div>`;
   const jl = [crumbLd([['홈', '/'], [r.name, url]]), { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
   write(url, layout({ title: `${r.name} 가볼만한곳 상황별 정리 - 비올때·아이와·무료주차 | 놀러가`, desc: cut(`${r.name} 여행지 ${total}곳을 비 올 때, 아이와, 무료주차, 애견동반 같은 상황별로 나눴어요. 주차·휴무·예약 팁까지 한 번에 확인하세요.`, 155), canonical: url, body, jsonld: jl, crumbs: [['홈', '/'], [r.name, url]], regionSlug: r.slug, og: imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'), bodyClass: 'pg-hub' }));
