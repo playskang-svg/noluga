@@ -1,0 +1,58 @@
+[
+ {
+  "id": 1082796,
+  "region": "jeju",
+  "title": "제주 9.81 파크",
+  "provider": "myrealtrip",
+  "affiliate_url": "https://3ha.in/r/1082796",
+  "checked": "2026-12-15"
+ },
+ {
+  "id": 1082799,
+  "region": "busan",
+  "title": "부산 송도해상케이블카",
+  "provider": "myrealtrip",
+  "affiliate_url": "https://3ha.in/r/1082799",
+  "checked": "2026-12-15"
+ },
+ {
+  "id": 1082803,
+  "region": "gangneung",
+  "title": "강릉 아르떼뮤지엄",
+  "provider": "myrealtrip",
+  "affiliate_url": "https://3ha.in/r/1082803",
+  "checked": "2026-12-15"
+ },
+ {
+  "id": 1082804,
+  "region": "yeosu",
+  "title": "여수 해상 케이블카",
+  "provider": "myrealtrip",
+  "affiliate_url": "https://3ha.in/r/1082804",
+  "checked": "2026-12-15"
+ },
+ {
+  "id": 1082806,
+  "region": "sokcho",
+  "title": "속초 속초프리패스",
+  "provider": "myrealtrip",
+  "affiliate_url": "https://3ha.in/r/1082806",
+  "checked": "2026-12-15"
+ },
+ {
+  "id": 1082809,
+  "region": "gyeongju",
+  "title": "경주 경주월드",
+  "provider": "myrealtrip",
+  "affiliate_url": "https://3ha.in/r/1082809",
+  "checked": "2026-12-15"
+ },
+ {
+  "id": 1082814,
+  "region": "jeonju",
+  "title": "전주 전북투어패스",
+  "provider": "myrealtrip",
+  "affiliate_url": "https://3ha.in/r/1082814",
+  "checked": "2026-12-15"
+ }
+]

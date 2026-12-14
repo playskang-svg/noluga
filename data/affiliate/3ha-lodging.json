@@ -63,11 +63,13 @@
   "affiliate_url": "https://3ha.in/r/854879"
  },
  {
-  "id": 854878,
+  "id": 1082763,
   "region": "gangneung",
   "title": "스카이베이호텔 경포",
   "provider": "yeogi",
-  "affiliate_url": "https://3ha.in/r/854878"
+  "affiliate_url": "https://3ha.in/r/1082763",
+  "checked": "2026-12-15",
+  "featured": true
  },
  {
   "id": 687229,
@@ -798,32 +800,34 @@
   "checked": "2026-12-12"
  },
  {
-  "id": 1062217,
+  "id": 1082785,
   "region": "gyeongju",
   "title": "힐튼 경주",
   "provider": "yeogi",
-  "affiliate_url": "https://3ha.in/r/1062217",
+  "affiliate_url": "https://3ha.in/r/1082785",
   "rank": 2,
   "kind": "호텔·리조트",
   "grade": "5성급 · 호텔",
   "area": "보문관광단지 부근",
   "img": "stay/gyeongju-y9854.jpg",
   "yeogi_id": 9854,
-  "checked": "2026-12-12"
+  "checked": "2026-12-15",
+  "featured": true
  },
  {
-  "id": 1062218,
+  "id": 1082788,
   "region": "gyeongju",
   "title": "라한셀렉트 경주",
   "provider": "yeogi",
-  "affiliate_url": "https://3ha.in/r/1062218",
+  "affiliate_url": "https://3ha.in/r/1082788",
   "rank": 3,
   "kind": "호텔·리조트",
   "grade": "5성급 · 호텔",
   "area": "경주보문관광단지 내",
   "img": "stay/gyeongju-y6900.jpg",
   "yeogi_id": 6900,
-  "checked": "2026-12-12"
+  "checked": "2026-12-15",
+  "featured": true
  },
  {
   "id": 1062219,
@@ -966,32 +970,34 @@
   "checked": "2026-12-12"
  },
  {
-  "id": 1062231,
+  "id": 1082775,
   "region": "yeosu",
   "title": "여수 라마다 프라자 호텔",
   "provider": "yeogi",
-  "affiliate_url": "https://3ha.in/r/1062231",
+  "affiliate_url": "https://3ha.in/r/1082775",
   "rank": 4,
   "kind": "호텔·리조트",
   "grade": "특1급 · 호텔",
   "area": "여수엑스포역, 낭만포차 차량 7분",
   "img": "stay/yeosu-y65762.jpg",
   "yeogi_id": 65762,
-  "checked": "2026-12-12"
+  "checked": "2026-12-15",
+  "featured": true
  },
  {
-  "id": 1062232,
+  "id": 1082777,
   "region": "yeosu",
   "title": "신라스테이 여수 엑스포역",
   "provider": "yeogi",
-  "affiliate_url": "https://3ha.in/r/1062232",
+  "affiliate_url": "https://3ha.in/r/1082777",
   "rank": 5,
   "kind": "호텔·리조트",
   "grade": "4성급 · 호텔",
   "area": "여수 엑스포역 차량 3분",
   "img": "stay/yeosu-y72450.jpg",
   "yeogi_id": 72450,
-  "checked": "2026-12-12"
+  "checked": "2026-12-15",
+  "featured": true
  },
  {
   "id": 1062233,
@@ -1078,32 +1084,34 @@
   "checked": "2026-12-12"
  },
  {
-  "id": 1062243,
+  "id": 1082792,
   "region": "jeonju",
   "title": "베스트웨스턴 플러스 전주",
   "provider": "yeogi",
-  "affiliate_url": "https://3ha.in/r/1062243",
+  "affiliate_url": "https://3ha.in/r/1082792",
   "rank": 2,
   "kind": "호텔·리조트",
   "grade": "특급 · 호텔",
   "area": "한옥마을 도보 10분",
   "img": "stay/jeonju-y66268.jpg",
   "yeogi_id": 66268,
-  "checked": "2026-12-12"
+  "checked": "2026-12-15",
+  "featured": true
  },
  {
-  "id": 1062245,
+  "id": 1082790,
   "region": "jeonju",
   "title": "라한호텔 전주",
   "provider": "yeogi",
-  "affiliate_url": "https://3ha.in/r/1062245",
+  "affiliate_url": "https://3ha.in/r/1082790",
   "rank": 3,
   "kind": "호텔·리조트",
   "grade": "4성급 · 호텔",
   "area": "전주한옥마을 도보 3분",
   "img": "stay/jeonju-y64806.jpg",
   "yeogi_id": 64806,
-  "checked": "2026-12-12"
+  "checked": "2026-12-15",
+  "featured": true
  },
  {
   "id": 1062246,
@@ -1701,5 +1709,75 @@
   "affiliate_url": "https://3ha.in/r/1062267",
   "generic": true,
   "checked": "2026-12-12"
+ },
+ {
+  "id": 1082741,
+  "region": "jeju",
+  "title": "메종 글래드 제주",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1082741",
+  "kind": "호텔·리조트",
+  "checked": "2026-12-15",
+  "featured": true
+ },
+ {
+  "id": 1082746,
+  "region": "jeju",
+  "title": "애월 다인오세아노 호텔",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1082746",
+  "kind": "호텔·리조트",
+  "checked": "2026-12-15",
+  "featured": true
+ },
+ {
+  "id": 1082749,
+  "region": "busan",
+  "title": "베이몬드호텔 해운대",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1082749",
+  "kind": "호텔·리조트",
+  "checked": "2026-12-15",
+  "featured": true
+ },
+ {
+  "id": 1082757,
+  "region": "busan",
+  "title": "소노문 해운대",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1082757",
+  "kind": "호텔·리조트",
+  "checked": "2026-12-15",
+  "featured": true
+ },
+ {
+  "id": 1082768,
+  "region": "gangneung",
+  "title": "경포비치호텔",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1082768",
+  "kind": "호텔·리조트",
+  "checked": "2026-12-15",
+  "featured": true
+ },
+ {
+  "id": 1082780,
+  "region": "sokcho",
+  "title": "마레몬스 호텔",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1082780",
+  "kind": "호텔·리조트",
+  "checked": "2026-12-15",
+  "featured": true
+ },
+ {
+  "id": 1082782,
+  "region": "sokcho",
+  "title": "켄싱턴호텔 설악",
+  "provider": "yeogi",
+  "affiliate_url": "https://3ha.in/r/1082782",
+  "kind": "호텔·리조트",
+  "checked": "2026-12-15",
+  "featured": true
  }
 ]
