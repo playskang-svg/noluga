@@ -369,7 +369,7 @@
   var escH = function (x) { return String(x).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var distKm = function (a, b, c, d) { var R = 6371, t = Math.PI / 180, x = Math.sin((c - a) * t / 2), y = Math.sin((d - b) * t / 2); return 2 * R * Math.asin(Math.sqrt(x * x + Math.cos(a * t) * Math.cos(c * t) * y * y)); };
   var fmtD = function (km) { return km < 1 ? Math.round(km * 1000) + 'm' : km.toFixed(1) + 'km'; };
-  var DATA = null, map = null, layer = null;
+  var DATA = null, map = null, layer = null, curCat = '전체', lastCenter = null;
   function initMap(lat, lng) {
     if (!window.L) return false;
     if (!map) {
@@ -381,10 +381,12 @@
   }
   function render(lat, lng, label) {
     if (!DATA) return;
-    var foods = (DATA.foods || []).map(function (f) { return Object.assign({}, f, { km: distKm(lat, lng, f.lat, f.lng) }); }).sort(function (a, b) { return a.km - b.km; }).slice(0, 30);
-    msg.textContent = label + ' 가까운 맛집·카페 ' + foods.length + '곳이에요. (직선거리순)';
+    lastCenter = [lat, lng, label];
+    var pool = (DATA.foods || []).filter(function (f) { return curCat === '전체' || f.cat === curCat; });
+    var foods = pool.map(function (f) { return Object.assign({}, f, { km: distKm(lat, lng, f.lat, f.lng) }); }).sort(function (a, b) { return a.km - b.km; }).slice(0, 30);
+    msg.textContent = label + ' 가까운 ' + (curCat === '전체' ? '맛집·카페' : curCat) + ' ' + foods.length + '곳이에요. (직선거리순)';
     grid.innerHTML = foods.map(function (f) {
-      return '<div class="near-card"><strong>' + escH(f.n) + '</strong><span>' + escH(f.r) + (f.cafe ? ' · 카페' : ' · 맛집') + '</span><em>약 ' + fmtD(f.km) + '</em><a href="' + escH(f.u) + '">장소 정보 보기 ›</a></div>';
+      return '<div class="near-card"><strong>' + escH(f.n) + '</strong><span>' + escH(f.r) + ' · ' + escH(f.cat || '맛집') + '</span><em>약 ' + fmtD(f.km) + '</em><a href="' + escH(f.u) + '">장소 정보 보기 ›</a></div>';
     }).join('') || '<p>가까운 맛집 데이터가 없어요. 도시를 골라 보세요.</p>';
     if (initMap(lat, lng) && layer) {
       layer.clearLayers();
@@ -421,6 +423,13 @@
         if (c) render(c.lat, c.lng, c.n + ' 중심');
         else msg.textContent = '이 도시는 아직 맛집 데이터가 없어요.';
       });
+    });
+  });
+  document.querySelectorAll('.food-filter').forEach(function (b) {
+    b.addEventListener('click', function () {
+      curCat = b.dataset.cat;
+      document.querySelectorAll('.food-filter').forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      if (lastCenter) render(lastCenter[0], lastCenter[1], lastCenter[2]);
     });
   });
 })();
