@@ -678,3 +678,7 @@ main [id]{scroll-margin-top:170px}
 .sharebar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:18px 0 28px}
 .share-btn{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:#fff;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
 .share-btn[data-share="native"]{background:#fee500;border-color:#fee500}
+.city-main img,.geo-thumb{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.geo-thumb{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0f766e,#2563eb);color:#fff;font-size:34px;font-weight:800;letter-spacing:2px}
+.region-more{margin-top:16px}
+.region-more summary{cursor:pointer;font-weight:800;min-height:48px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:24px;background:#fff;color:var(--brand)}
