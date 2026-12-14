@@ -335,13 +335,14 @@ function platformBar(region, generic, pos) {
 function benefitBar(region) {
   const cityCoupon = COUPON_CITY[region.slug] || COUPON_URL;
   const items = [
-    [`🎟 ${region.name} 숙소 할인쿠폰`, '핀다여행쿠폰에서 지역 쿠폰과 호텔별 조건 확인', cityCoupon],
-    ['여기어때 이벤트·쿠폰', '공식 이벤트 페이지에서 쿠폰·카드 결제 혜택 확인', 'https://www.yeogi.com/event'],
-    ['아고다 특가·프로모션', '공식 특가 페이지에서 할인 숙소와 프로모션 확인', 'https://www.agoda.com/ko-kr/deals'],
-    ['트립닷컴 호텔 특가', '도시 검색 결과에서 특가·리뷰 함께 확인', `https://kr.trip.com/hotels/list?cityName=${encodeURIComponent(region.name)}`],
-    ['쿠폰 이용법', '예약 전에 쿠폰 적용 순서와 취소 조건 체크', '/coupon-guide'],
+    [`🎟 ${region.name} 숙소 할인쿠폰`, '핀다여행쿠폰에서 지역 쿠폰과 호텔별 조건 확인', cityCoupon, '쿠폰'],
+    ['여기어때 이벤트·쿠폰', '공식 이벤트 페이지에서 쿠폰·카드 결제 혜택 확인', 'https://www.yeogi.com/event', '이벤트'],
+    ['아고다 특가·프로모션', '공식 특가 페이지에서 할인 숙소와 프로모션 확인', 'https://www.agoda.com/ko-kr/deals', '특가'],
+    ['트립닷컴 호텔 특가', '도시 검색 결과에서 특가·리뷰 함께 확인', `https://kr.trip.com/hotels/list?cityName=${encodeURIComponent(region.name)}`, '특가'],
+    ['쿠폰 이용법', '예약 전에 쿠폰 적용 순서와 취소 조건 체크', '/coupon-guide', '가이드'],
+    ['결제혜택 모아보기', '카드사 결제 할인과 플랫폼 혜택 한 번에 비교', '/coupon-guide', '혜택'],
   ];
-  return `<div class="benefit-bar"><strong>💳 결제혜택·할인정보 모아보기</strong><div class="benefit-grid">${items.map(([t, d, u]) => `<a class="benefit-card" href="${esc(u)}"${u.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}><b>${esc(t)}</b><span>${esc(d)}</span><em>혜택 확인하기 ›</em></a>`).join('')}</div><small>혜택 금액·조건은 각 공식 페이지 기준이며 ${BUILD_DATE}에 링크를 확인했어요. 카드사 결제 할인과 쿠폰은 기간·수량에 따라 달라질 수 있어요.</small></div>`;
+  return `<div class="benefit-bar"><div class="benefit-hd"><strong>💳 결제혜택·할인정보 모아보기</strong><span>예약 전에 쿠폰부터 챙기세요</span></div><div class="benefit-grid">${items.map(([t, d, u, badge]) => `<a class="benefit-card" href="${esc(u)}"${u.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}><span class="benefit-badge">${badge}</span><b>${esc(t)}</b><span>${esc(d)}</span><em>혜택 확인하기 ›</em></a>`).join('')}</div><small>혜택 금액·조건은 각 공식 페이지 기준이며 ${BUILD_DATE}에 링크를 확인했어요. 카드사 결제 할인과 쿠폰은 기간·수량에 따라 달라질 수 있어요.</small></div>`;
 }
 // 주변 지역: 좌표 거리순 (활성 지역은 장소 중심, 확장 지역은 Geoapify 중심)
 function regionCenter(r) {
@@ -730,6 +731,7 @@ ${partnerBanner(url)}</div>`;
 <p class="hero-cta"><a class="hero-coupon" href="${COUPON_URL}">🎟 할인쿠폰 바로가기</a><a class="hero-ov" href="/overseas">✈️ 해외여행 보기</a><button class="hero-near" id="nearBtn" type="button">📍 내 근처 숙소 찾기</button><a class="hero-near hero-food" href="/near-food">🍽 근처 맛집 찾기</a></p>
 <form class="hero-search" onsubmit="return false"><label class="sr" for="hsRegion">지역</label><select id="hsRegion">${active.map(r => `<option value="${r.slug}">${r.name}</option>`).join('')}</select><label class="sr" for="hsCat">상황</label><select id="hsCat">${popular.map(s => `<option value="${s}">${(catBy[s] || HALF).name}</option>`).join('')}</select><button type="button" class="btn btn-aff" id="hsGo">찾기</button></form></div></section>
 <div class="wrap"><section class="sec near-sec" id="nearSec" hidden><div class="sec-hd"><h2>내 근처 숙소</h2></div><p class="near-msg" id="nearMsg"></p><div class="near-grid" id="nearGrid"></div><div class="near-fallback" id="nearFallback" hidden><p>위치를 확인할 수 없어요. 도시를 골라 숙소를 보세요.</p><div class="drawer-grid">${active.map(r => `<a href="/${r.slug}#stay">${esc(r.name)} 숙소</a>`).join('')}</div></div><p class="disc">위치 정보는 이 기기에서만 사용하고 서버에 저장하지 않아요. 이 페이지의 링크에는 제휴 링크가 포함되어 있어, 구매 시 크리에이터에게 수익이 발생할 수 있지만 구매가격에는 전혀 영향이 없으며, 할인 받을 수 있는 정보가 많습니다.</p></section>
+${benefitBar({ name: '전국', slug: '' })}
 <section class="sec">${secHd('국내 여행지', '/regions', `전체 ${homeDomestic.length}개 지역`)}<div class="food-search"><label class="sr" for="homeRegionInput">지역 이름 검색</label><input id="homeRegionInput" type="search" placeholder="지역 이름을 입력하세요 (예: 단양, 통영, 순천)" autocomplete="off" data-region-filter></div><div class="city-grid">${homeTop.map(domesticCard).join('')}</div>
 <details class="region-more"><summary>+ 더보기 — 전국 ${homeDomestic.length}개 지역 인기순으로 보기</summary>
 <div class="city-grid">${homeRest.map(domesticCard).join('')}</div>
