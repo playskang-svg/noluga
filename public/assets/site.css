@@ -645,3 +645,12 @@ main [id]{scroll-margin-top:170px}
 .off-view img{width:100%;aspect-ratio:8/5;object-fit:cover;display:block}
 .off-view .off-no{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.65);color:#fff;font-weight:800;width:28px;height:28px;border-radius:50%;display:grid;place-items:center}
 .img-credit{display:block;font-size:11px;color:var(--sub);margin-top:4px}
+
+/* 예약 플랫폼 비교 바 */
+.plat-bar{margin:14px 0;padding:16px;background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+.plat-bar strong{color:var(--ink)}
+.plat-links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 8px}
+.plat{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--brand);border-radius:var(--r-pill);color:var(--brand);font-weight:700;font-size:14px}
+.plat-aff{background:var(--brand);color:#fff}
+.plat-bar small{color:var(--sub);font-size:12px;line-height:1.5;display:block}
+@media (max-width:767px){.plat{flex:1 1 100%;justify-content:center}}

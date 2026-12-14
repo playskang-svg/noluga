@@ -331,13 +331,13 @@
           if (near.length) {
             nearMsg.textContent = '현재 위치에서 가까운 숙소예요.';
             nearGrid.innerHTML = near.map(function (x) {
-              return '<div class="near-card"><strong>' + escH(x.n) + '</strong><span>' + escH(x.r) + '</span><em>약 ' + fmtD(x.km) + '</em><a href="' + escH(x.u) + '">숙소 정보 보기 ›</a>' + (x.aff ? '<a href="' + escH(x.aff) + '" target="_blank" rel="sponsored nofollow noopener">객실·가격 보기 ›</a>' : '<a href="/' + escH(x.rs) + '#stay">이 지역 숙소 더 보기 ›</a>') + '</div>';
+              return '<div class="near-card"><strong>' + escH(x.n) + '</strong><span>' + escH(x.r) + '</span><em>약 ' + fmtD(x.km) + '</em><a href="' + escH(x.u) + '">숙소 정보 보기 ›</a>' + (x.aff ? '<a href="' + escH(x.aff) + '" target="_blank" rel="sponsored nofollow noopener">할인 가격보기 ›</a>' : '<a href="/' + escH(x.rs) + '#stay">이 지역 숙소 더 보기 ›</a>') + '</div>';
             }).join('');
           } else {
             var city = d.cities.map(function (c) { return Object.assign({}, c, { km: distKm(lat, lng, c.lat, c.lng) }); }).sort(function (a, b) { return a.km - b.km; })[0];
             nearMsg.textContent = '가까운 숙소 데이터가 없어, 가장 가까운 ' + city.n + '(약 ' + fmtD(city.km) + ') 숙소를 보여드려요.';
             nearGrid.innerHTML = city.lod.map(function (l) {
-              return '<div class="near-card"><strong>' + escH(l.n) + '</strong><span>' + escH(city.n) + '</span><a href="' + escH(l.aff) + '" target="_blank" rel="sponsored nofollow noopener">객실·가격 보기 ›</a><a href="/' + escH(city.rs) + '#stay">지역 숙소 목록 ›</a></div>';
+              return '<div class="near-card"><strong>' + escH(l.n) + '</strong><span>' + escH(city.n) + '</span><a href="' + escH(l.aff) + '" target="_blank" rel="sponsored nofollow noopener">할인 가격보기 ›</a><a href="/' + escH(city.rs) + '#stay">지역 숙소 목록 ›</a></div>';
             }).join('') || '';
             if (!city.lod.length) showFallback('가장 가까운 지역은 ' + city.n + '이에요. 도시를 골라 숙소를 보세요.');
           }
