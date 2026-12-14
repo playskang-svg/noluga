@@ -61,7 +61,7 @@ function sresHtml(shell, q, res) {
 ${guides.length ? `<section class="sec"><div class="sec-hd"><h2>가이드·숙소</h2></div><div class="chips">${guides.map(sresChip).join('')}</div></section>` : ''}
 ${places.length ? `<section class="sec"><div class="sec-hd"><h2>장소 ${places.length}곳</h2></div><div class="grid4">${places.slice(0, LIMIT).map(sresCard).join('')}</div>${places.length > LIMIT ? '<p class="note">지역 이름을 함께 넣으면 더 좁혀 볼 수 있어요. 예: 강릉 카페</p>' : ''}</section>` : ''}`;
   }
-  return shell.head.replaceAll('__Q__', q ? `${escH(q)} ` : '') + body + shell.foot;
+  return shell.head.replaceAll('__Q__', q ? `${escH(q)} ` : '') + '<div class="wrap">' + body + '</div>' + shell.foot;
 }
 async function searchPage(env, url) {
   const q = clean(url.searchParams.get('q'), 60).replace(/\s+/g, ' ').trim();
