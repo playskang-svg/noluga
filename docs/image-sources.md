@@ -10,3 +10,8 @@
 - 대표 명소 카드(2026-12-14): config/sight-images.json — 오동도·여수해상케이블카·향일암·불국사·대릉원·동궁과 월지·경기전·전동성당·오목대·수원화성·화성행궁·수원화성박물관. 전부 Wikimedia Commons CC BY/BY-SA/CC0 또는 공공누리 제1유형, 작가·라이선스는 파일과 카드 하단에 표기.
 - 확장 지역·유럽 도시 데이터: Geoapify Places API(OpenStreetMap contributors) 2026-12-14 수집, config/geoapify-regions.json·geoapify-europe.json 정적 반영. 키는 클라이언트에 노출하지 않음.
 - 교통수단·패키지 카드(2026-12-15): 철도여행 — Minseong Kim, "KTX-1", CC BY-SA 4.0, Wikimedia Commons. 페리·여객선 — "Ship New-Camellia", Wikimedia Commons CC 라이선스. 유람선·체험 — "Panstar cruise", Wikimedia Commons CC 라이선스. 패키지여행 — Billy Hathorn, "Luggage awaiting loading at airport", CC BY, Wikimedia Commons. 전부 Special:FilePath 800px 썸네일로 제공.
+
+
+## 지역·도시 카드 대표 사진 (2026-12-15)
+
+- 국내 확장 50개 지역·유럽 26개 도시·일본 카드 사진: `config/region-images.json`에 지역별 URL·설명·출처 기록. Wikimedia Commons(CC 라이선스) 사진, 동해(무릉계곡)는 한국관광공사 TourAPI 공공데이터.
