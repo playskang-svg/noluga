@@ -6,6 +6,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const SITE = 'https://noluga.com';
+// IndexNow(네이버·빙 등 참여 검색엔진에 URL 변경을 알리는 프로토콜) 키. 루트 /<key>.txt 로 공개해 소유를 증명해요.
+const INDEXNOW_KEY = 'a28ea97462da47c199fec7b846338788';
 const OUT = 'public';
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 const read = f => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -1113,6 +1115,7 @@ ${prepSection()}
 
 // ---------- sitemap / robots ----------
 const urls = [['/', BUILD_DATE], ['/regions', BUILD_DATE], ...(OVERSEAS.length ? [['/overseas', BUILD_DATE], ...OVERSEAS.map(c => [`/overseas/${c.slug}`, c.checked || BUILD_DATE])] : []), ...active.map(r => [`/${r.slug}`, BUILD_DATE]), ...PAGES.filter(p => p.indexable).map(p => [`/${p.region.slug}/${p.cat.slug}`, BUILD_DATE]), ...GUIDES.map(g => [g.url, g.updated || BUILD_DATE]), ...(GUIDES.length ? [['/guides', BUILD_DATE]] : []), ...ALL.map(p => [placeUrl(p), String(p.modified || '').slice(0, 8).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3') || BUILD_DATE]), ...GEO_REGIONS.filter(r => !active.some(a => a.slug === r.slug)).map(r => [`/${r.slug}`, BUILD_DATE]), ...GEO_EUROPE.map(c => [`/overseas/${c.slug}`, BUILD_DATE]), ['/niche', BUILD_DATE], ['/blog', BUILD_DATE], ...(globalThis.__BLOG_POSTS || []).map(p => [`/blog/${p[0]}`, BUILD_DATE]), ['/themes', BUILD_DATE], ...THEMES.map(t => [`/theme/${t[0]}`, BUILD_DATE]), ['/coupon-guide', BUILD_DATE], ['/near-food', BUILD_DATE], ['/cctv', BUILD_DATE], ['/transport', BUILD_DATE], ['/partner', BUILD_DATE], ['/about', BUILD_DATE], ['/editorial-policy', BUILD_DATE], ['/contact', BUILD_DATE], ['/affiliate-policy', BUILD_DATE], ['/terms', BUILD_DATE], ['/privacy', BUILD_DATE]];
+fs.writeFileSync(path.join(OUT, INDEXNOW_KEY + '.txt'), INDEXNOW_KEY + '\n');
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${SITE}${encodeURI(u)}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 // 검색엔진·AI 검색(답변 인용)은 허용, AI 학습용 수집기는 차단(Cloudflare 관리형 robots.txt 와 같은 목록. 비표준 Content-Signal 줄은 주석으로만)
 const AI_TRAIN_BOTS = ['Amazonbot', 'Applebot-Extended', 'Bytespider', 'CCBot', 'ClaudeBot', 'Diffbot', 'Google-Extended', 'GPTBot', 'omgili', 'anthropic-ai', 'Claude-Web', 'cohere-ai', 'MistralAI-Training', 'meta-externalagent', 'GoogleOther', 'Google-CloudVertexBot', 'Baiduspider', 'PetalBot', 'AwarioSmartBot', 'AwarioRssBot', 'QualifiedBot', 'Cotoyogi', 'ICC-Crawler', 'atlassian-bot', 'FishBot', 'BorderxBot', 'NavuBot', 'SemrushBot-SWA', 'WARDBot', 'magpie-crawler', 'KimiBot', 'CitibotSiteCrawler'];
@@ -1122,7 +1125,8 @@ fs.writeFileSync(path.join(OUT, 'robots.txt'), `# 놀러가 robots.txt\n# 검색
   const pub = new Date(BUILD_DATE + 'T09:00:00+09:00').toUTCString();
   const items = [
     ...active.map(r => { const h = (EDITORIAL[r.slug] || {})._hub || {}; const st = realStays(r.slug).length; return { t: !hasPlaces(r.slug) && st ? `${r.name} 숙소·호텔 ${st}곳` : `${r.name} 가볼만한곳 상황별 정리`, u: `/${r.slug}`, d: h.intro || `${r.tagline}. ${r.intro}` }; }),
-    ...PAGES.filter(p => p.indexable && p.meta).map(p => { const e = (EDITORIAL[p.region.slug] || {})[p.cat.slug]; return { t: p.meta.title.replace(/ \| 놀러가$/, ''), u: p.meta.url, d: e?.lead?.length ? e.lead.map(s => String(s).replace(/\{n\}/g, p.places.length)).join(' ') : p.meta.intro }; })
+    ...PAGES.filter(p => p.indexable && p.meta).map(p => { const e = (EDITORIAL[p.region.slug] || {})[p.cat.slug]; return { t: p.meta.title.replace(/ \| 놀러가$/, ''), u: p.meta.url, d: e?.lead?.length ? e.lead.map(s => String(s).replace(/\{n\}/g, p.places.length)).join(' ') : p.meta.intro }; }),
+    ...(globalThis.__BLOG_POSTS || []).map(([slug, title]) => ({ t: title, u: `/blog/${slug}`, d: `${title} — 장소·숙소 할인·쿠폰까지 정리한 놀러가 블로그 글이에요.` }))
   ];
   fs.writeFileSync(path.join(OUT, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>놀러가 - 상황별 국내 여행 가이드</title><link>${SITE}/</link><atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/><description>강릉·속초·천안 여행지를 비 올 때, 아이와, 무료주차 같은 상황별로 정리해요.</description><language>ko</language><lastBuildDate>${pub}</lastBuildDate>\n${items.map(x => `<item><title>${esc(x.t)}</title><link>${SITE}${x.u}</link><guid isPermaLink="true">${SITE}${x.u}</guid><pubDate>${pub}</pubDate><description>${esc(x.d)}</description></item>`).join('\n')}\n</channel></rss>\n`);
 }
