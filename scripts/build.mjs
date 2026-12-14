@@ -228,7 +228,7 @@ ${crumbs ? `<nav class="crumbs wrap" aria-label="경로">${crumbs.map((c, i) => 
 <div><a class="logo" href="/"><span class="logo-mark">놀</span><span class="logo-t">놀러가</span></a><p class="ft-tag">상황에 맞는 국내 여행지를 고르는 가이드. 비 올 때, 아이와, 주차 편한 곳처럼 조건으로 찾아요.</p></div>
 <div><strong>지역</strong>${NAV_TOP.map(r => `<a href="/${r.slug}">${r.name} 가볼만한곳</a>`).join('')}<a href="/regions">전체 지역 보기</a>${OVERSEAS.length ? '<a href="/overseas">해외 도시 가이드</a>' : ''}</div>
 <div><strong>놀러가 네트워크</strong><a href="https://cheonan.noluga.com/">천안 놀러가</a><a href="https://japan.noluga.com/">일본 여행 놀러가</a></div>
-<div><strong>안내</strong><a href="/about">소개</a><a href="/editorial-policy">편집 원칙</a><a href="/contact">문의하기</a><a href="/partner">입점·광고 문의</a><a href="/affiliate-policy">제휴·광고 정책</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a></div>
+<div><strong>안내</strong><a href="/about">소개</a><a href="/guides">여행 가이드</a><a href="/editorial-policy">편집 원칙</a><a href="/contact">문의하기</a><a href="/partner">입점·광고 문의</a><a href="/affiliate-policy">제휴·광고 정책</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a></div>
 </div><p class="wrap ft-small">장소 기본 정보와 장소 사진은 한국관광공사 TourAPI(공공누리 제1유형·제3유형)를 활용했어요. 제3유형 사진은 원본 그대로 보여 드려요. 상황별 대표 이미지는 AI로 만든 이미지예요. 운영 정보는 바뀔 수 있으니 방문 전 확인하세요. <a href="/feed.xml">RSS</a> © ${new Date().getFullYear()} 놀러가</p></footer>
 ${mbar || '<div class="sticky-cta" id="stickyCta" hidden></div>'}
 <script src="/assets/site.js?v=${CSS_VER}" defer></script></body></html>`;
@@ -641,6 +641,37 @@ simple('/editorial-policy', '편집 원칙', '편집 원칙', `<p>놀러가가 �
 // 404
 fs.writeFileSync(path.join(OUT, '404.html'), layout({ title: '페이지를 찾을 수 없어요 | 놀러가', desc: '요청한 페이지가 없어요.', canonical: '/404', noindex: true, body: `<div class="wrap prose"><h1>페이지를 찾을 수 없어요</h1><p>주소가 바뀌었거나 지워진 페이지예요.</p><div class="chips">${active.map(r => `<a class="chip" href="/${r.slug}">${r.name} 가이드</a>`).join('')}</div></div>` }));
 
+// ---------- 가이드 페이지(data/guides/*.json) ----------
+// 공식 자료(정부·공공기관)와 놀러가 장소 데이터를 근거로 쓴 주제 가이드. 장소 카드·내부링크·출처·확인일을 함께 담는다.
+const GUIDES = exists('data/guides') ? fs.readdirSync('data/guides').filter(f => f.endsWith('.json')).sort().map(f => read(path.join('data/guides', f))).filter(g => g && g.url && g.h1) : [];
+for (const g of GUIDES) {
+  const parts = [];
+  if (g.lead) parts.push(`<p class="lead">${esc(g.lead)}</p>`);
+  for (const b of (g.blocks || [])) {
+    if (b.h2) parts.push(`<h2>${esc(b.h2)}</h2>`);
+    for (const t of (b.p || [])) parts.push(`<p>${esc(t)}</p>`);
+    if (b.ul) parts.push(`<ul>${b.ul.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`);
+    if (b.places) {
+      const ps = b.places.map(n => ALL.find(p => p.name === n)).filter(Boolean);
+      if (ps.length) parts.push(`<div class="hscroll">${ps.map(p => pcCard(p)).join('')}</div>`);
+      const miss = b.places.filter(n => !ALL.find(p => p.name === n));
+      if (miss.length) console.log('guide place missing', g.url, miss.join(', '));
+    }
+    if (b.note) parts.push(`<p class="note">${esc(b.note)}</p>`);
+  }
+  if ((g.links || []).length) parts.push(`<section class="sec"><div class="sec-hd"><h2>이어서 보기</h2></div><div class="chips">${g.links.map(l => `<a class="chip" href="${esc(l.href)}">${esc(l.title)}</a>`).join('')}</div></section>`);
+  if ((g.sources || []).length) parts.push(`<section class="sec"><h2>출처와 확인일</h2><ul class="rel-list">${g.sources.map(s => `<li>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)}${s.checked ? ` — 확인 ${esc(s.checked)}` : ''}</li>`).join('')}</ul></section>`);
+  if ((g.faq || []).length) parts.push(faqBlock(g.faq));
+  const gBody = `<div class="wrap prose"><h1>${esc(g.h1)}</h1>${parts.join('')}<p class="muted">최종 확인 ${esc(g.updated || BUILD_DATE)}</p></div>`;
+  const gCrumbs = [['홈', '/'], ['여행 가이드', '/guides'], [g.h1, g.url]];
+  write(g.url, layout({ title: `${g.title} | 놀러가`, desc: g.desc || cut(g.lead || '', 150), canonical: g.url, body: gBody, crumbs: gCrumbs,
+    jsonld: [crumbLd(gCrumbs), ...((g.faq || []).length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])] }));
+}
+if (GUIDES.length) {
+  const gIndex = `<div class="wrap"><section class="sec"><h1>놀러가 여행 가이드</h1><p class="lead">시기·요금·일정처럼 확인이 필요한 주제를 공식 자료로 대조해 정리했어요. 장소 정보는 한국관광공사 데이터를 씁니다.</p></section><div class="region-grid">${GUIDES.map(g => `<a class="region-card" href="${esc(g.url)}"><div><strong>${esc(g.h1)}</strong><span>${esc(cut(g.desc || g.lead || '', 80))}</span><em>${esc(g.updated || BUILD_DATE)} 확인</em></div></a>`).join('')}</div></div>`;
+  write('/guides', layout({ title: '여행 가이드 - 시기·요금·일정 공식 자료 정리 | 놀러가', desc: '제주 동백꽃 시기, 수도권 글램핑 요금, 2027 겨울 축제처럼 시기와 요금이 중요한 주제를 공식 자료로 확인해 정리했어요.', canonical: '/guides', body: gIndex, crumbs: [['홈', '/'], ['여행 가이드', '/guides']], jsonld: [crumbLd([['홈', '/'], ['여행 가이드', '/guides']])] }));
+}
+
 // ---------- 검색 인덱스 ----------
 // 검색 결과(/search?q=)는 워커가 search-data.json 을 한 번만 읽어 메모리에 두고 서버에서 그린다.
 // search-index.json 은 헤더 검색 드롭다운(site.js)용으로 사진 없이 가볍게 둔다.
@@ -654,6 +685,7 @@ const SEARCH_ENTRIES = [
     a: [aliasC(p.cat.slug), ...(p.cat.subs || []).slice(0, 2).map(s => fill(s, p.region))].filter(Boolean).join(' ') })),
   ...OVERSEAS.map(c => ({ t: `${c.name} 가볼만한곳`, u: `/overseas/${c.slug}`, k: '해외', r: c.country, n: (c.places || []).length,
     a: [(ALIAS.overseas || {})[c.slug] || '', c.name_local || ''].filter(Boolean).join(' ') })),
+  ...GUIDES.map(g => ({ t: g.h1, u: g.url, k: '가이드', r: '', n: 0, a: g.keywords || '' })),
   // 제휴 숙소(여기어때·야놀자): 예약 링크 대신 지역 허브의 숙소 섹션으로 보낸다
   ...(() => { const seen = new Set(); return LODGING.filter(l => !isGenericStay(l)).filter(l => { const k = l.region + '|' + l.title; if (seen.has(k)) return false; seen.add(k); return true; })
     .map(l => ({ t: l.title, u: `/${l.region}#stay`, k: '숙소', r: (REGIONS.find(x => x.slug === l.region) || {}).name || '', a: aliasR(l.region) })); })(),
@@ -673,7 +705,7 @@ fs.writeFileSync(path.join(OUT, 'search-data.json'), JSON.stringify(SEARCH_ENTRI
 }
 
 // ---------- sitemap / robots ----------
-const urls = [['/', BUILD_DATE], ['/regions', BUILD_DATE], ...(OVERSEAS.length ? [['/overseas', BUILD_DATE], ...OVERSEAS.map(c => [`/overseas/${c.slug}`, c.checked || BUILD_DATE])] : []), ...active.map(r => [`/${r.slug}`, BUILD_DATE]), ...PAGES.filter(p => p.indexable).map(p => [`/${p.region.slug}/${p.cat.slug}`, BUILD_DATE]), ...ALL.map(p => [placeUrl(p), String(p.modified || '').slice(0, 8).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3') || BUILD_DATE]), ['/partner', BUILD_DATE], ['/about', BUILD_DATE], ['/editorial-policy', BUILD_DATE], ['/contact', BUILD_DATE], ['/affiliate-policy', BUILD_DATE], ['/terms', BUILD_DATE], ['/privacy', BUILD_DATE]];
+const urls = [['/', BUILD_DATE], ['/regions', BUILD_DATE], ...(OVERSEAS.length ? [['/overseas', BUILD_DATE], ...OVERSEAS.map(c => [`/overseas/${c.slug}`, c.checked || BUILD_DATE])] : []), ...active.map(r => [`/${r.slug}`, BUILD_DATE]), ...PAGES.filter(p => p.indexable).map(p => [`/${p.region.slug}/${p.cat.slug}`, BUILD_DATE]), ...GUIDES.map(g => [g.url, g.updated || BUILD_DATE]), ...(GUIDES.length ? [['/guides', BUILD_DATE]] : []), ...ALL.map(p => [placeUrl(p), String(p.modified || '').slice(0, 8).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3') || BUILD_DATE]), ['/partner', BUILD_DATE], ['/about', BUILD_DATE], ['/editorial-policy', BUILD_DATE], ['/contact', BUILD_DATE], ['/affiliate-policy', BUILD_DATE], ['/terms', BUILD_DATE], ['/privacy', BUILD_DATE]];
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${SITE}${encodeURI(u)}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 // 검색엔진·AI 검색(답변 인용)은 허용, AI 학습용 수집기는 차단(Cloudflare 관리형 robots.txt 와 같은 목록. 비표준 Content-Signal 줄은 주석으로만)
 const AI_TRAIN_BOTS = ['Amazonbot', 'Applebot-Extended', 'Bytespider', 'CCBot', 'ClaudeBot', 'Diffbot', 'Google-Extended', 'GPTBot', 'omgili', 'anthropic-ai', 'Claude-Web', 'cohere-ai', 'MistralAI-Training', 'meta-externalagent', 'GoogleOther', 'Google-CloudVertexBot', 'Baiduspider', 'PetalBot', 'AwarioSmartBot', 'AwarioRssBot', 'QualifiedBot', 'Cotoyogi', 'ICC-Crawler', 'atlassian-bot', 'FishBot', 'BorderxBot', 'NavuBot', 'SemrushBot-SWA', 'WARDBot', 'magpie-crawler', 'KimiBot', 'CitibotSiteCrawler'];
