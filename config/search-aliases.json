@@ -9,7 +9,11 @@
     "seoul": "서울특별시 seoul 한강",
     "incheon": "인천광역시 incheon 송도 월미도",
     "daegu": "대구광역시 daegu 동성로",
-    "daejeon": "대전광역시 daejeon 유성"
+    "daejeon": "대전광역시 daejeon 유성",
+    "gyeongju": "경주시 gyeongju",
+    "yeosu": "여수시 yeosu",
+    "jeonju": "전주시 jeonju",
+    "suwon": "수원시 suwon"
   },
   "categories": {
     "rainy-day": "비오는날 장마 실내",

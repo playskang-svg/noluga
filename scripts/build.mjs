@@ -484,7 +484,51 @@ fs.mkdirSync('src', { recursive: true });
 fs.writeFileSync('src/place-map.json', JSON.stringify(placeMap));
 
 // ---------- 페이지: 지역 허브 ----------
+// 장소 데이터(공공데이터)가 아직 없는 지역은 검증된 제휴 숙소 정보만으로 '숙소·호텔' 페이지를 만든다.
+// URL(/지역)은 지역 허브와 같게 두어, data/places/{지역}.json 이 들어오면 이 페이지가 자동으로 지역 허브로 바뀐다.
+const staysOf = slug => LODGING.filter(l => l.region === slug);
+const realStays = slug => staysOf(slug).filter(l => !isGenericStay(l)).sort((a, b) => (a.rank || 99) - (b.rank || 99));
+const hasPlaces = slug => (PLACES[slug] || []).length > 0;
+const stayChecked = slug => { const c = staysOf(slug).map(l => l.checked).filter(Boolean).sort(); return c.length ? c[c.length - 1] : BUILD_DATE; };
+const stayThumb = slug => { const l = realStays(slug)[0]; return l && l.img ? '/img/' + l.img : ''; };
+const regionThumb = r => imgOr(`img/hero/${r.slug}.jpg`, (PLACES[r.slug] || [])[0]?.images?.[0] || '') || stayThumb(r.slug);
+function lodgingPage(r) {
+  const list = realStays(r.slug);
+  const n = list.length;
+  const checked = stayChecked(r.slug);
+  const url = `/${r.slug}`;
+  const crumbs = [['홈', '/'], ['전체 지역', '/regions'], [`${r.name} 숙소`, url]];
+  const kinds = {}; for (const l of list) if (l.kind) kinds[l.kind] = (kinds[l.kind] || 0) + 1;
+  const kindTxt = Object.entries(kinds).map(([k, v]) => `${k} ${v}곳`).join(' · ');
+  const grades = {};
+  for (const l of list) { const g = String(l.grade || '').trim(); if (g) grades[g] = (grades[g] || 0) + 1; }
+  const gradeTxt = Object.entries(grades).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([g, v]) => `${g} ${v}곳`).join(' / ');
+  const kindTip = [...new Set(Object.keys(kinds).map(k => /한옥|게스트/.test(k) ? '한옥·게스트하우스는 화장실·샤워실 공용 여부' : /펜션|풀빌라/.test(k) ? '펜션·풀빌라는 인원 기준과 독채 여부' : /호텔|리조트/.test(k) ? '호텔·리조트는 조식·주차·부대시설 제공 여부' : ''))].filter(Boolean).join(', ');
+  const areas = [...new Set(list.map(l => l.area).filter(Boolean))].slice(0, 6);
+  // 지역 소개는 확인된 일반 정보(설정에 적힌 소개) 중 '정리했어요' 같은 이 페이지에 없는 주장을 뺀 문장만 쓴다
+  const introTxt = String(r.intro || '').split(/(?<=[.?!])\s+/).filter(s => !/정리했|골랐|모았/.test(s)).join(' ').trim() || r.tagline;
+  const hero = stayThumb(r.slug);
+  const chipOf = l => [l.kind, ...String(l.grade || '').split('·').map(s => s.trim()).filter(t => t && !String(l.kind || '').includes(t))].filter(Boolean).slice(0, 3).map(x => `<span>${esc(cut(x, 14))}</span>`).join('');
+  const card = l => `<a class="stay-card" ${affLink(l.affiliate_url, 'stay_list', { region: r.slug })}><div class="stay-img">${l.img ? pic('/img/' + l.img, { alt: l.title, w: 400, h: 250, want: 400, sizes: '(max-width:767px) 46vw, 270px' }) : ''}<span class="badge-ad">제휴</span></div><div class="stay-body"><strong>${l.rank ? `${l.rank}. ` : ''}${esc(l.title)}</strong><span class="chips-s">${chipOf(l)}</span>${l.area ? `<small class="stay-area">📍 ${esc(cut(l.area, 26))}</small>` : ''}<span class="stay-cta">객실·가격 보기 ›</span></div></a>`;
+  const body = `<section class="hub-hero">${hero ? heroPic(hero, `${r.name} 숙소`) : ''}<div class="wrap"><p class="eyebrow">${esc(r.province || '국내')} 숙소</p><h1>${esc(r.name)} 숙소·호텔</h1><p>${esc(r.tagline)}</p></div></section>
+<nav class="htabs"><div class="wrap"><a href="#stay">숙소 ${n}곳</a><a href="#compare">한눈에 비교</a><a href="#how">고르는 법</a><a href="#more">다른 지역</a></div></nav>
+<div class="wrap">
+<p class="stat">숙소 ${n}곳 · 가격·등급 확인 ${esc(checked)} · 지역 명소·맛집 정보는 준비 중이에요</p>
+<p class="hub-intro">${esc(introTxt)} 이 페이지에서는 ${esc(r.name)} 숙소 ${n}곳만 사진·등급·위치로 정리했어요.</p>
+<section class="sec" id="stay">${secHd(`${esc(r.name)} 숙소·호텔 ${n}곳`)}<p class="note">여기어때 추천순과 후기 수로 고른 ${esc(r.name)} 숙소예요(${esc(checked)} 확인, 광고 노출 숙소 제외). 객실 요금과 후기는 날짜마다 달라 예약처에서 확인하세요.</p>
+<div class="grid4">${list.map(card).join('')}</div>
+<p class="disc">${DISCLOSURE}</p></section>
+<section class="sec" id="compare">${secHd('숙소 한눈에 비교')}<div class="tbl-wrap"><table class="cmp"><caption>${esc(r.name)} 숙소 ${n}곳 타입·등급·위치</caption><thead><tr><th>숙소</th><th>타입</th><th>등급</th><th>위치</th><th>예약</th></tr></thead><tbody>${list.map(l => `<tr><th scope="row"><a ${affLink(l.affiliate_url, 'stay_table', { region: r.slug })}>${esc(l.title)}</a></th><td>${esc(l.kind || '정보 없음')}</td><td>${esc(l.grade || '정보 없음')}</td><td>${esc(l.area || '정보 없음')}</td><td><a ${affLink(l.affiliate_url, 'stay_table_btn', { region: r.slug })}>가격 보기 ›</a></td></tr>`).join('')}</tbody></table></div></section>
+<section class="sec" id="how">${secHd(`${esc(r.name)} 숙소 고르는 법`)}<div class="g-how"><h3>이 순서로 보면 편해요</h3><ul><li>타입: ${esc(kindTxt || '정보 없음')}. 예약처 분류를 그대로 적었어요.${kindTip ? ` ${esc(kindTip)}를 예약 전에 확인하세요.` : ''}</li><li>등급: ${esc(gradeTxt || '정보 없음')}. 등급은 예약처 표기를 그대로 적었어요.</li><li>위치: 숙소에서 가까운 기준지를 적어 두었어요. ${esc(areas.join(' / '))}.</li><li>가격·후기: ${esc(checked)}에 확인한 뒤로 바뀔 수 있어요. 결제 화면에서 최종 금액을 확인하세요.</li><li>결제 전에 <a href="${COUPON_URL}">🎟 숙소 할인쿠폰</a>도 확인해 보세요. 쿠폰 조건은 예약처마다 달라요.</li></ul></div>
+<p class="note">이 지역의 명소·맛집 정보는 한국관광공사 TourAPI 공공데이터를 받아 순서대로 채우고 있어요. 지금은 숙소만 정리되어 있어요.</p></section>
+<section class="sec cluster" id="more"><h2>다른 지역 보기</h2><ol>${active.filter(x => x !== r).map(x => `<li><a href="/${x.slug}">${esc(x.name)} ${hasPlaces(x.slug) ? '가볼만한곳' : '숙소·호텔'}</a> <small>${hasPlaces(x.slug) ? `장소 ${(PLACES[x.slug] || []).length}곳` : `숙소 ${realStays(x.slug).length}곳`}</small></li>`).join('')}</ol>
+<h3 class="sub-h">여행 가이드</h3><ol><li><a href="/guides">놀러가 여행 가이드 전체</a></li></ol></section>
+${partnerBanner(url)}</div>`;
+  const jl = [crumbLd([['홈', '/'], ['전체 지역', '/regions'], [r.name, url]]), { '@context': 'https://schema.org', '@type': 'ItemList', name: `${r.name} 숙소·호텔`, itemListElement: list.map((l, i) => ({ '@type': 'ListItem', position: i + 1, name: l.title })) }];
+  write(url, layout({ title: `${r.name} 숙소·호텔 ${n}곳 - 등급·위치·사진과 가격 확인 | 놀러가`, desc: cut(`${r.name} 숙소·호텔 ${n}곳을 사진·등급·위치로 비교했어요. ${checked} 기준 확인. 명소 정보는 준비 중이고, 객실 요금은 예약처에서 확인하세요.`, 155), canonical: url, body, jsonld: jl, crumbs, og: hero || '/img/og/default.jpg', regionSlug: r.slug, bodyClass: 'pg-hub' }));
+}
 for (const r of active) {
+  if (!hasPlaces(r.slug)) { lodgingPage(r); continue; }
   const pgs = pagesOf(r.slug);
   const url = `/${r.slug}`;
   const crumbs = [['홈', '/'], [r.province || '국내', url], [r.name, url]];
@@ -544,7 +588,7 @@ ${partnerBanner(url)}</div>`;
   const situImg = s => imgOr(`img/situ/${s}.jpg`, (PAGES.find(p => p.cat.slug === s)?.places[0]?.images[0]) || '');
   const homeHero = imgOr('img/hero/home.jpg', '');
   const byCountry = {}; for (const c of OVERSEAS) (byCountry[c.country] = byCountry[c.country] || []).push(c);
-  const cityCard = r => `<div class="city-card"><a class="city-main" href="/${r.slug}">${pic(imgOr(`img/hero/${r.slug}.jpg`, (PLACES[r.slug][0] || {}).images?.[0] || ''), { alt: `${r.name} 여행`, w: 800, h: 533, want: 800, sizes: '(max-width:767px) 50vw, (max-width:1135px) 33vw, 720px' })}<span class="city-txt"><strong>${esc(r.name)}</strong><small>${esc(r.tagline)}</small><em>장소 ${(PLACES[r.slug] || []).length}곳 · 가이드 ${pagesOf(r.slug).length}개</em></span></a><p class="city-links"><a href="/${r.slug}">가볼만한곳</a>${pageOf(r.slug, 'stay') ? `<a href="/${r.slug}/stay">숙소</a>` : ''}${COUPON_CITY[r.slug] ? `<a class="city-coupon" href="${COUPON_CITY[r.slug]}">🎟 숙소 할인쿠폰</a>` : ''}</p></div>`;
+  const cityCard = r => `<div class="city-card"><a class="city-main" href="/${r.slug}">${pic(regionThumb(r), { alt: `${r.name} 여행`, w: 800, h: 533, want: 800, sizes: '(max-width:767px) 50vw, (max-width:1135px) 33vw, 720px' })}<span class="city-txt"><strong>${esc(r.name)}</strong><small>${esc(r.tagline)}</small><em>${hasPlaces(r.slug) ? `장소 ${(PLACES[r.slug] || []).length}곳 · 가이드 ${pagesOf(r.slug).length}개` : `숙소 ${realStays(r.slug).length}곳 · 지역 명소 준비 중`}</em></span></a><p class="city-links"><a href="/${r.slug}">${hasPlaces(r.slug) ? '가볼만한곳' : '숙소·호텔'}</a>${pageOf(r.slug, 'stay') ? `<a href="/${r.slug}/stay">숙소</a>` : ''}${COUPON_CITY[r.slug] ? `<a class="city-coupon" href="${COUPON_CITY[r.slug]}">🎟 숙소 할인쿠폰</a>` : ''}</p></div>`;
   const countryCard = ([k, l]) => { const c0 = l.find(c => wikiOk0(c.hero, 500)) || l[0]; return `<div class="city-card"><a class="city-main" href="/overseas/${c0.slug}">${wikiOk0(c0.hero, 800) ? `<img src="${esc(wikiImg0(c0.hero.url, 800))}" srcset="${esc(wikiImg0(c0.hero.url, 500))} 500w, ${esc(wikiImg0(c0.hero.url, 800))} 800w, ${esc(wikiImg0(c0.hero.url, 1280))} 1280w" sizes="(max-width:767px) 50vw, (max-width:1135px) 33vw, 720px" alt="${esc(k)} 여행" width="800" height="533" loading="lazy" decoding="async">` : ''}<span class="city-txt"><strong>${esc(k)}</strong><small>${l.map(c => esc(c.name)).join(' · ')}</small><em>도시 ${l.length}곳 · 명소 ${l.reduce((a, c) => a + c.places.length, 0)}곳</em></span></a><p class="city-links">${l.map(c => `<a href="/overseas/${c.slug}">${esc(c.name)}</a>`).join('')}</p></div>`; };
   const body = `<section class="home-hero">${heroPic(homeHero)}${homeHero ? AI_BADGE : ''}<div class="wrap"><h1>오늘 어디 놀러가?<br><span>상황만 고르면 갈 곳이 나와요</span></h1>
 <p class="hero-cta"><a class="hero-coupon" href="${COUPON_URL}">🎟 할인쿠폰 바로가기</a><a class="hero-ov" href="/overseas">✈️ 해외여행 보기</a><button class="hero-near" id="nearBtn" type="button">📍 내 근처 숙소 찾기</button></p>
@@ -633,12 +677,13 @@ ${Object.entries(byC).map(([k, l]) => `<section class="sec rg-group">${secHd(esc
 // ---------- 전체 지역 ----------
 {
   const GROUPS = [['서울·수도권', ['서울', '인천', '경기']], ['강원', ['강원']], ['충청', ['충남', '충북', '대전', '세종']], ['경상', ['부산', '대구', '울산', '경북', '경남']], ['전라', ['전남', '전북', '광주']], ['제주', ['제주']]];
-  const card = r => `<a class="region-card" href="/${r.slug}">${pic(imgOr(`img/hero/${r.slug}.jpg`, (PLACES[r.slug][0] || {}).images?.[0] || ''), { alt: `${r.name} 여행`, w: 72, h: 72, want: 320, sizes: '72px' })}<div><strong>${esc(r.name)}</strong><span>${esc(r.tagline)}</span><em>장소 ${(PLACES[r.slug] || []).length}곳 · 가이드 ${pagesOf(r.slug).length}개</em></div></a>`;
+  const card = r => `<a class="region-card" href="/${r.slug}">${pic(regionThumb(r), { alt: `${r.name} 여행`, w: 72, h: 72, want: 320, sizes: '72px' })}<div><strong>${esc(r.name)}</strong><span>${esc(r.tagline)}</span><em>${hasPlaces(r.slug) ? `장소 ${(PLACES[r.slug] || []).length}곳 · 가이드 ${pagesOf(r.slug).length}개` : `숙소 ${realStays(r.slug).length}곳 · 지역 명소 준비 중`}</em></div></a>`;
   const groups = GROUPS.map(([g, provs]) => [g, active.filter(r => provs.includes(r.province))]).filter(([, l]) => l.length);
   const rest = active.filter(r => !GROUPS.some(([, p]) => p.includes(r.province)));
   if (rest.length) groups.push(['그 밖의 지역', rest]);
   const soon = REGIONS.filter(r => !r.active);
-  const body = `<div class="wrap"><section class="sec"><h1>전체 지역 가볼만한곳</h1><p class="lead">국내 ${active.length}개 지역의 가볼만한곳을 비 올 때, 아이와, 무료주차 같은 상황별로 정리했어요. 지역마다 인기 숙소도 함께 골라 두었어요.</p></section>
+  const stayOnly = active.filter(r => !hasPlaces(r.slug));
+  const body = `<div class="wrap"><section class="sec"><h1>전체 지역 가볼만한곳</h1><p class="lead">국내 ${active.length}개 지역의 가볼만한곳을 비 올 때, 아이와, 무료주차 같은 상황별로 정리했어요. 지역마다 인기 숙소도 함께 골라 두었어요.${stayOnly.length ? ` ${stayOnly.map(r => esc(r.name)).join('·')} ${stayOnly.length}곳은 숙소·호텔 정보를 먼저 정리했어요(지역 명소는 준비 중).` : ''}</p></section>
 ${groups.map(([g, l]) => `<section class="sec rg-group">${secHd(esc(g))}<div class="region-grid">${l.map(card).join('')}</div></section>`).join('')}
 ${soon.length ? `<p class="region-line">준비 중: ${soon.map(r => esc(r.name)).join(' · ')}</p>` : ''}
 ${OVERSEAS.length ? `<section class="sec rg-group">${secHd('해외 도시', '/overseas', `전체 ${OVERSEAS.length}개 도시`)}<div class="region-grid">${OVERSEAS.map(c => `<a class="region-card" href="/overseas/${c.slug}"><div><strong>${esc(c.name)}</strong><span>${esc(c.country)} · ${esc(c.tagline)}</span><em>명소 ${c.places.length}곳</em></div></a>`).join('')}<a class="region-card" href="https://japan.noluga.com/"><div><strong>일본</strong><span>도쿄·오사카·후쿠오카 등 도시별 가이드</span><em>일본 여행 놀러가</em></div></a></div></section>` : ''}
@@ -721,7 +766,9 @@ const aliasC = slug => (ALIAS.categories || {})[slug] || '';
 // 카드 사진: 자체 WebP 변형이 있으면 480px, 없으면 공사 원본
 const thumbOf = u => { const v = vOf(u); if (v && v.b) { const f = `${v.b}-480.webp`.replace(/^\//, ''); if (exists(path.join(OUT, f))) return '/' + f; } return httpsU(u); };
 const SEARCH_ENTRIES = [
-  ...active.map(r => ({ t: `${r.name} 가볼만한곳`, u: `/${r.slug}`, k: '지역', r: r.name, n: (PLACES[r.slug] || []).length, a: aliasR(r.slug) })),
+  ...active.map(r => (hasPlaces(r.slug)
+    ? { t: `${r.name} 가볼만한곳`, u: `/${r.slug}`, k: '지역', r: r.name, n: (PLACES[r.slug] || []).length, a: aliasR(r.slug) }
+    : { t: `${r.name} 숙소·호텔`, u: `/${r.slug}`, k: '지역', r: r.name, n: realStays(r.slug).length, a: aliasR(r.slug) })),
   ...PAGES.map(p => ({ t: fill(p.cat.kw, p.region), u: `/${p.region.slug}/${p.cat.slug}`, k: '가이드', r: p.region.name, n: p.places.length,
     a: [aliasC(p.cat.slug), ...(p.cat.subs || []).slice(0, 2).map(s => fill(s, p.region))].filter(Boolean).join(' ') })),
   ...OVERSEAS.map(c => ({ t: `${c.name} 가볼만한곳`, u: `/overseas/${c.slug}`, k: '해외', r: c.country, n: (c.places || []).length,
@@ -752,7 +799,7 @@ fs.writeFileSync(path.join(OUT, 'search-data.json'), JSON.stringify(SEARCH_ENTRI
     const m = matchStayFor(p, r);
     return { n: p.name, r: p.region_name, rs: p.region_slug, lat: p.lat, lng: p.lng, u: placeUrl(p), aff: m ? m.affiliate_url : '' };
   });
-  const cities = active.map(r => {
+  const cities = active.filter(r => (PLACES[r.slug] || []).length).map(r => {
     const ps = (PLACES[r.slug] || []).filter(p => p.lat && p.lng);
     const lat = ps.reduce((a, p) => a + p.lat, 0) / (ps.length || 1);
     const lng = ps.reduce((a, p) => a + p.lng, 0) / (ps.length || 1);
@@ -772,7 +819,7 @@ fs.writeFileSync(path.join(OUT, 'robots.txt'), `# 놀러가 robots.txt\n# 검색
 {
   const pub = new Date(BUILD_DATE + 'T09:00:00+09:00').toUTCString();
   const items = [
-    ...active.map(r => { const h = (EDITORIAL[r.slug] || {})._hub || {}; return { t: `${r.name} 가볼만한곳 상황별 정리`, u: `/${r.slug}`, d: h.intro || `${r.tagline}. ${r.intro}` }; }),
+    ...active.map(r => { const h = (EDITORIAL[r.slug] || {})._hub || {}; const st = realStays(r.slug).length; return { t: !hasPlaces(r.slug) && st ? `${r.name} 숙소·호텔 ${st}곳` : `${r.name} 가볼만한곳 상황별 정리`, u: `/${r.slug}`, d: h.intro || `${r.tagline}. ${r.intro}` }; }),
     ...PAGES.filter(p => p.indexable && p.meta).map(p => { const e = (EDITORIAL[p.region.slug] || {})[p.cat.slug]; return { t: p.meta.title.replace(/ \| 놀러가$/, ''), u: p.meta.url, d: e?.lead?.length ? e.lead.map(s => String(s).replace(/\{n\}/g, p.places.length)).join(' ') : p.meta.intro }; })
   ];
   fs.writeFileSync(path.join(OUT, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>놀러가 - 상황별 국내 여행 가이드</title><link>${SITE}/</link><atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/><description>강릉·속초·천안 여행지를 비 올 때, 아이와, 무료주차 같은 상황별로 정리해요.</description><language>ko</language><lastBuildDate>${pub}</lastBuildDate>\n${items.map(x => `<item><title>${esc(x.t)}</title><link>${SITE}${x.u}</link><guid isPermaLink="true">${SITE}${x.u}</guid><pubDate>${pub}</pubDate><description>${esc(x.d)}</description></item>`).join('\n')}\n</channel></rss>\n`);

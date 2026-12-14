@@ -123,8 +123,8 @@
       "name": "경주",
       "province": "경북",
       "wave": 2,
-      "active": false,
-      "priority": 7,
+      "active": true,
+      "priority": 30,
       "tagline": "천년 고도의 유적과 야경",
       "intro": "불국사와 대릉원, 동궁과 월지, 황리단길이 가까이 모여 있어요. 유적 관람 시간과 주차, 아이와 갈 곳을 상황별로 정리했어요.",
       "lodging_query": "경주 숙소",
@@ -134,15 +134,15 @@
           "130"
         ]
       ],
-      "nav": 6
+      "nav": 13
     },
     {
       "slug": "yeosu",
       "name": "여수",
       "province": "전남",
       "wave": 2,
-      "active": false,
-      "priority": 8,
+      "active": true,
+      "priority": 31,
       "tagline": "밤바다와 섬, 해산물의 도시",
       "intro": "오동도와 돌산공원, 해상케이블카, 낭만포차 거리까지 바다를 따라 볼거리가 이어져요. 야경과 비 오는 날 코스를 상황별로 골랐어요.",
       "lodging_query": "여수 숙소",
@@ -152,15 +152,15 @@
           "130"
         ]
       ],
-      "nav": 7
+      "nav": 14
     },
     {
       "slug": "jeonju",
       "name": "전주",
       "province": "전북",
       "wave": 2,
-      "active": false,
-      "priority": 9,
+      "active": true,
+      "priority": 32,
       "tagline": "한옥마을과 맛의 도시",
       "intro": "전주한옥마을과 경기전, 남부시장, 덕진공원을 걸어서 묶기 좋아요. 아침 식사, 비 올 때 실내, 주차 편한 곳을 상황별로 정리했어요.",
       "lodging_query": "전주 숙소",
@@ -174,7 +174,7 @@
           "113"
         ]
       ],
-      "nav": 8
+      "nav": 15
     },
     {
       "slug": "incheon",
@@ -230,8 +230,8 @@
       "name": "수원",
       "province": "경기",
       "wave": 3,
-      "active": false,
-      "priority": 13,
+      "active": true,
+      "priority": 33,
       "tagline": "화성 성곽과 행궁, 통닭거리",
       "intro": "수원화성과 화성행궁, 행리단길, 광교호수공원을 하루에 묶기 좋아요. 무료 주차와 비 오는 날 실내를 상황별로 정리했어요.",
       "lodging_query": "수원 숙소",
@@ -252,7 +252,8 @@
           "41",
           "117"
         ]
-      ]
+      ],
+      "nav": 16
     },
     {
       "slug": "gapyeong",
