@@ -675,3 +675,6 @@ main [id]{scroll-margin-top:170px}
 .food-suggest-item{display:block;width:100%;text-align:left;background:none;border:0;padding:13px 16px;font:inherit;font-weight:600;color:var(--ink);cursor:pointer;min-height:44px}
 .food-suggest-item:hover{background:var(--soft)}
 .food-suggest-empty{padding:13px 16px;margin:0;color:var(--sub);font-size:14px}
+.sharebar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:18px 0 28px}
+.share-btn{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:#fff;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
+.share-btn[data-share="native"]{background:#fee500;border-color:#fee500}
