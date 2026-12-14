@@ -479,6 +479,7 @@
   document.querySelectorAll('[data-region-filter]').forEach(function (input) {
     input.addEventListener('input', function () {
       var q = input.value.trim();
+      if (q) document.querySelectorAll('.region-more').forEach(function (d) { d.open = true; });
       document.querySelectorAll('[data-region-name]').forEach(function (el) {
         el.style.display = !q || el.getAttribute('data-region-name').indexOf(q) >= 0 ? '' : 'none';
       });
