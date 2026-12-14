@@ -1,0 +1,17 @@
+{
+  "_comment": "대표 명소 카드 사진. Wikimedia Commons CC/KOGL 라이선스, 출처는 docs/image-sources.md와 카드 하단 표기.",
+  "images": {
+    "오동도": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Yeosu_Odongdo_20180929_001.jpg/960px-Yeosu_Odongdo_20180929_001.jpg", "credit": "Mobius6 · CC BY-SA 4.0"},
+    "여수해상케이블카": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Yeosu_cablecar_station_2.jpg/960px-Yeosu_cablecar_station_2.jpg", "credit": "Altostratus · CC BY-SA 4.0"},
+    "향일암": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Hyangiram_hermitage_03.jpg/960px-Hyangiram_hermitage_03.jpg", "credit": "한국관광공사 · 공공누리 제1유형"},
+    "불국사·석굴암": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/%EA%B2%BD%EC%A3%BC_%EB%B6%88%EA%B5%AD%EC%82%AC_%EC%A0%84%EA%B2%BD_%28%EC%B4%AC%EC%98%81%EB%85%84%EB%8F%84_2015%EB%85%84%29.jpg/960px-%EA%B2%BD%EC%A3%BC_%EB%B6%88%EA%B5%AD%EC%82%AC_%EC%A0%84%EA%B2%BD_%28%EC%B4%AC%EC%98%81%EB%85%84%EB%8F%84_2015%EB%85%84%29.jpg", "credit": "문화재청 · 공공누리 제1유형"},
+    "대릉원": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Trees_surrounded_by_grassy_tumuli_at_sunset_in_Daereungwon_Tomb_Complex_of_Gyeongju_in_South_Korea.jpg/960px-Trees_surrounded_by_grassy_tumuli_at_sunset_in_Daereungwon_Tomb_Complex_of_Gyeongju_in_South_Korea.jpg", "credit": "Basile Morin · CC BY-SA 4.0"},
+    "동궁과 월지": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/%EB%8F%99%EA%B6%81%EA%B3%BC_%EC%9B%94%EC%A7%80.jpg/960px-%EB%8F%99%EA%B6%81%EA%B3%BC_%EC%9B%94%EC%A7%80.jpg", "credit": "문화재청 · CC BY-SA 4.0"},
+    "경기전": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/%EC%A0%84%EC%A3%BC_%EA%B2%BD%EA%B8%B0%EC%A0%84_%ED%99%8D%EC%82%B4%EB%AC%B8_1.jpg/960px-%EC%A0%84%EC%A3%BC_%EA%B2%BD%EA%B8%B0%EC%A0%84_%ED%99%8D%EC%82%B4%EB%AC%B8_1.jpg", "credit": "Motoko C. K. · CC BY 4.0"},
+    "전동성당": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Jeondong_Catholic_Cathedral_20230408_004.jpg/960px-Jeondong_Catholic_Cathedral_20230408_004.jpg", "credit": "Mobius6 · CC BY-SA 4.0"},
+    "오목대·이목대": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Omokdae_20230408_009.jpg/960px-Omokdae_20230408_009.jpg", "credit": "Mobius6 · CC BY-SA 4.0"},
+    "수원화성": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Hwaseong_Fortress_01.jpg/960px-Hwaseong_Fortress_01.jpg", "credit": "Bernard Gagnon · CC0"},
+    "화성행궁": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Hwaseong_Haenggung_Palace.jpg/960px-Hwaseong_Haenggung_Palace.jpg", "credit": "Adil · CC BY-SA 4.0"},
+    "수원화성박물관": {"img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Suwon_Hwaseong_Museum_20240929_001.jpg/960px-Suwon_Hwaseong_Museum_20240929_001.jpg", "credit": "Mobius6 · CC BY-SA 4.0"}
+  }
+}
