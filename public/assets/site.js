@@ -416,15 +416,34 @@
       load().then(function () { render(pos.coords.latitude, pos.coords.longitude, '현재 위치에서'); });
     }, function () { msg.textContent = '위치 권한이 꺼져 있어요. 아래에서 도시를 골라 맛집을 보세요.'; }, { timeout: 10000, maximumAge: 300000 });
   });
-  document.querySelectorAll('.food-city').forEach(function (b) {
-    b.addEventListener('click', function () {
+  var regionInput = document.getElementById('foodRegionInput'), suggest = document.getElementById('foodSuggest');
+  if (regionInput && suggest) {
+    var pickCity = function (c) { suggest.hidden = true; regionInput.value = c.n; render(c.lat, c.lng, c.n + ' 중심'); };
+    regionInput.addEventListener('input', function () {
+      var q = regionInput.value.trim();
+      if (!q) { suggest.hidden = true; return; }
       load().then(function (d) {
-        var c = (d.cities || []).filter(function (x) { return x.rs === b.dataset.rs; })[0];
-        if (c) render(c.lat, c.lng, c.n + ' 중심');
-        else msg.textContent = '이 도시는 아직 맛집 데이터가 없어요.';
+        var hits = (d.cities || []).filter(function (c) { return c.n.indexOf(q) >= 0; }).slice(0, 8);
+        suggest.innerHTML = hits.length ? hits.map(function (c) { return '<button type="button" class="food-suggest-item" data-rs="' + escH(c.rs) + '">' + escH(c.n) + ' 맛집 지도 보기</button>'; }).join('') : '<p class="food-suggest-empty">찾는 지역이 없어요. 다른 지역 이름을 입력해 보세요.</p>';
+        suggest.hidden = false;
+        suggest.querySelectorAll('.food-suggest-item').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var c = (d.cities || []).filter(function (x) { return x.rs === b.dataset.rs; })[0];
+            if (c) pickCity(c);
+          });
+        });
       });
     });
-  });
+    regionInput.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter') return;
+      e.preventDefault();
+      load().then(function (d) {
+        var q = regionInput.value.trim();
+        var c = (d.cities || []).filter(function (x) { return x.n === q; })[0] || (d.cities || []).filter(function (x) { return x.n.indexOf(q) >= 0; })[0];
+        if (c) pickCity(c); else msg.textContent = '찾는 지역이 없어요. 지역 이름을 다시 입력해 보세요.';
+      });
+    });
+  }
   document.querySelectorAll('.food-filter').forEach(function (b) {
     b.addEventListener('click', function () {
       curCat = b.dataset.cat;
@@ -452,4 +471,17 @@
       if (r.bottom > 0 && r.top < window.innerHeight) refresh(img);
     });
   }, 10000);
+})();
+
+
+// ---- 지역 이름 검색 필터 (홈·전체 지역) ----
+(function () {
+  document.querySelectorAll('[data-region-filter]').forEach(function (input) {
+    input.addEventListener('input', function () {
+      var q = input.value.trim();
+      document.querySelectorAll('[data-region-name]').forEach(function (el) {
+        el.style.display = !q || el.getAttribute('data-region-name').indexOf(q) >= 0 ? '' : 'none';
+      });
+    });
+  });
 })();
