@@ -635,3 +635,13 @@ main [id]{scroll-margin-top:170px}
 .cctv-play{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:34px;text-shadow:0 2px 14px rgba(0,0,0,.7);padding:0!important}
 .cctv-live{position:absolute;top:10px;left:10px;background:#e03131;color:#fff;font-size:11px;font-weight:800;padding:3px 8px!important;border-radius:999px}
 .prep-img img{object-position:center}
+
+/* 명소·권역 이미지카드 */
+.off-img-card{padding:0;overflow:hidden}
+.off-img-card h3,.off-img-card p{padding-left:16px;padding-right:16px}
+.off-img-card h3{padding-top:12px}
+.off-img-card .off-src{padding-bottom:14px}
+.off-view{position:relative;display:block}
+.off-view img{width:100%;aspect-ratio:8/5;object-fit:cover;display:block}
+.off-view .off-no{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.65);color:#fff;font-weight:800;width:28px;height:28px;border-radius:50%;display:grid;place-items:center}
+.img-credit{display:block;font-size:11px;color:var(--sub);margin-top:4px}

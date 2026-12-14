@@ -7,3 +7,4 @@
 - Unsplash/Pexels 신규 사진은 키·핫링크 정책 확인 후 도입 검토(임의 핫링크 금지).
 - 여행 준비물 카드(2026-12-14 교체): 앤커 보조배터리 — Saucy, "Anker power bank and cable", CC BY 4.0, Wikimedia Commons. 보조배터리 예시 — Santeri Viinamäki, "Portable power bank", CC BY-SA 4.0, Wikimedia Commons. 휴대용 손선풍기 — Alina Kakshapati, CC0, WordPress Photo Directory. 호텔 객실 — "Bed in hotel room 2", CC0, Wikimedia Commons. 쿠폰 — Carol Pyles, "Coupon Pile", CC BY 2.0, Wikimedia Commons.
 - CCTV 미리보기: 해양수산부 연안포털 모니터링 영상 스냅샷(경포·해운대·영랑·중문 지점, 출처 표기, 10초 갱신).
+- 대표 명소 카드(2026-12-14): config/sight-images.json — 오동도·여수해상케이블카·향일암·불국사·대릉원·동궁과 월지·경기전·전동성당·오목대·수원화성·화성행궁·수원화성박물관. 전부 Wikimedia Commons CC BY/BY-SA/CC0 또는 공공누리 제1유형, 작가·라이선스는 파일과 카드 하단에 표기.
