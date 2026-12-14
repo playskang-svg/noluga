@@ -959,6 +959,29 @@ ${lodgingRow(r, 'blog_' + slug, 4)}
     write(`/blog/${slug}`, layout({ title: `${title} | 놀러가 블로그`, desc: cut(`${title} 추천 장소 ${places.length}곳과 숙소 할인, 쿠폰 이용법까지 정리했어요.`, 155), canonical: `/blog/${slug}`, crumbs: [['홈', '/'], ['블로그', '/blog'], [title, `/blog/${slug}`]], body, og: imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'), bodyClass: 'pg-hub' }));
     posts.push([slug, title, r.name]);
   }
+  const hotelCombos = [
+    ['gangneung', '강릉 가성비 호텔 추천'],
+    ['yeosu', '여수 오션뷰 숙소 추천'],
+    ['busan', '부산 아이와 가기 좋은 호텔'],
+    ['jeju', '제주 가성비 호텔 추천'],
+    ['sokcho', '속초 바다 근처 숙소 추천'],
+    ['gyeongju', '경주 한옥·감성 숙소 추천'],
+    ['seoul', '서울 가성비 호텔 추천'],
+    ['jeonju', '전주 한옥마을 숙소 추천'],
+    ['incheon', '인천 공항·바다 숙소 추천'],
+    ['suwon', '수원 행궁동 숙소 추천'],
+  ];
+  for (const [rs, title] of hotelCombos) {
+    const r = active.find(x => x.slug === rs); if (!r) continue;
+    const stays = realStays(rs).slice(0, 10);
+    const slug = `${rs}-hotel-guide`;
+    const body = `<div class="wrap"><article class="sec"><p class="eyebrow">${esc(r.name)} 숙소 블로그</p><h1>${esc(title)}</h1><p class="lead">${esc(title)}를 검색했다면, 실제 숙소 ${stays.length}곳을 사진·등급·위치로 먼저 비교해 보세요. 가격은 날짜와 쿠폰에 따라 달라져서, 할인 가격보기에서 플랫폼 최종 가격과 생생리뷰를 확인하는 방식이 정확해요. (${BUILD_DATE} 확인)</p>
+<div class="stay-grid">${stays.map(l => stayCard(l, r, 'blog_hotel')).join('')}</div>
+${platformBar(r, null, 'blog_hotel')}${benefitBar(r)}<p class="disc">${DISCLOSURE}</p>
+<h2>고르기 전에 체크</h2><ul><li>쿠폰 적용 후 최종 가격과 무료 취소 기한을 함께 비교하세요. <a href="/coupon-guide">쿠폰 이용법</a></li><li><a href="/${r.slug}#stay">${esc(r.name)} 숙소 전체 보기</a> · <a href="/near-food">근처 맛집 지도</a> · <a href="/cctv">실시간 CCTV</a></li></ul></article></div>`;
+    write(`/blog/${slug}`, layout({ title: `${title} - 할인 가격·리뷰 확인 | 놀러가 블로그`, desc: cut(`${title} 실제 숙소 ${stays.length}곳 비교와 할인 가격보기, 결제혜택 모음을 정리했어요.`, 155), canonical: `/blog/${slug}`, crumbs: [['홈', '/'], ['블로그', '/blog'], [title, `/blog/${slug}`]], body, og: imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'), bodyClass: 'pg-hub' }));
+    posts.push([slug, title, r.name]);
+  }
   write('/blog', layout({ title: '여행 블로그 - 지역·상황·동반자 세부 키워드 가이드 | 놀러가', desc: '지역과 상황, 동반자 조합으로 찾는 여행 질문에 실제 장소 데이터로 답하는 놀러가 블로그예요.', canonical: '/blog', crumbs: [['홈', '/'], ['블로그', '/blog']], body: `<div class="wrap"><section class="sec"><h1>놀러가 여행 블로그</h1><p class="lead">지역+상황+동반자 조합 질문에 실제 장소로 답해요.</p></section><div class="region-grid">${posts.map(([slug, title, rn]) => `<a class="region-card" href="/blog/${slug}"><div><strong>${esc(title)}</strong><span>${esc(rn)} · 장소·숙소·쿠폰 연결</span><em>글 읽기 ›</em></div></a>`).join('')}</div></div>` }));
   globalThis.__BLOG_POSTS = posts;
 }
