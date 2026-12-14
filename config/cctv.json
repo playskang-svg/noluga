@@ -1,11 +1,65 @@
 {
-  "_comment": "실시간 CCTV 공식 링크 모음. 스트림 임베드 없이 공식 페이지로 연결. 2026-12-14 확인.",
+  "_comment": "실시간 CCTV. img가 연안포털 스냅샷이면 10초마다 자동 갱신(출처 표기). 공식 페이지 링크 병행. 2026-12-14 로드 확인.",
   "spots": [
-    {"name":"강릉 경포해변","region":"gangneung","desc":"해양수산부 연안포털 '모니터링 영상'에서 경포 선택 — 몇 초마다 바뀌는 바다 사진","href":"https://coast.mof.go.kr/","provider":"해양수산부 연안포털"},
-    {"name":"강릉 경포 도로","region":"gangneung","desc":"경찰청 UTIC CCTV에서 센터명 '자치단체', CCTV명 '경포' 검색","href":"https://www.utic.go.kr/","provider":"경찰청 도시교통정보센터"},
-    {"name":"부산 해운대해수욕장","region":"busan","desc":"UTIC 센터명 '부산재난안전(도시침수)'에서 '해운대' 검색, (재난)해운대해수욕장 영상","href":"https://www.utic.go.kr/","provider":"경찰청 도시교통정보센터"},
-    {"name":"전국 해변 바다 사진","region":"","desc":"연안포털 모니터링 영상에서 해변 이름 선택 (속초·제주 등 해변별 지점)","href":"https://coast.mof.go.kr/","provider":"해양수산부 연안포털"},
-    {"name":"전국 재난·날씨 현장 CCTV","region":"","desc":"KBS 재난포털 '이 시각 현장 CCTV' 지도에서 지점 선택","href":"https://d.kbs.co.kr/","provider":"KBS 재난포털"},
-    {"name":"설악산·국립공원 실시간 영상","region":"sokcho","desc":"국립공원공단 실시간 영상으로 산 날씨와 탐방로 상태 확인","href":"https://www.knps.or.kr/","provider":"국립공원공단"}
+    {
+      "name": "강릉 경포해변",
+      "region": "gangneung",
+      "desc": "지금 경포 바다 모습 — 10초마다 새 사진으로 갱신돼요",
+      "href": "https://coast.mof.go.kr/coastScene/coastMediaService.do",
+      "provider": "해양수산부 연안포털",
+      "img": "https://coast.mof.go.kr/serviceGateway.jsp?http://10.176.62.134:9001/tilemapApi.do?url=http://220.95.232.18:8080/img/52_0.jpg",
+      "live": true
+    },
+    {
+      "name": "부산 해운대해수욕장",
+      "region": "busan",
+      "desc": "지금 해운대 백사장·파도 모습 — 10초마다 갱신",
+      "href": "https://coast.mof.go.kr/coastScene/coastMediaService.do",
+      "provider": "해양수산부 연안포털",
+      "img": "https://coast.mof.go.kr/serviceGateway.jsp?http://10.176.62.134:9001/tilemapApi.do?url=http://220.95.232.18:8080/img/81_0.jpg",
+      "live": true
+    },
+    {
+      "name": "속초 영랑해변",
+      "region": "sokcho",
+      "desc": "지금 속초 영랑해변 바다 모습 — 10초마다 갱신",
+      "href": "https://coast.mof.go.kr/coastScene/coastMediaService.do",
+      "provider": "해양수산부 연안포털",
+      "img": "https://coast.mof.go.kr/serviceGateway.jsp?http://10.176.62.134:9001/tilemapApi.do?url=http://220.95.232.18:8080/img/69_0.jpg",
+      "live": true
+    },
+    {
+      "name": "제주 중문해수욕장",
+      "region": "jeju",
+      "desc": "지금 제주 중문 바다 모습 — 10초마다 갱신",
+      "href": "https://coast.mof.go.kr/coastScene/coastMediaService.do",
+      "provider": "해양수산부 연안포털",
+      "img": "https://coast.mof.go.kr/serviceGateway.jsp?http://10.176.62.134:9001/tilemapApi.do?url=http://220.95.232.18:8080/img/67_0.jpg",
+      "live": true
+    },
+    {
+      "name": "강릉 경포 도로·해운대 영상",
+      "region": "",
+      "desc": "움직이는 영상은 경찰청 UTIC에서 센터명 '자치단체'·'부산재난안전'으로 검색",
+      "href": "https://www.utic.go.kr/",
+      "provider": "경찰청 도시교통정보센터",
+      "img": "img/hero/busan.jpg"
+    },
+    {
+      "name": "설악산·국립공원 실시간 영상",
+      "region": "sokcho",
+      "desc": "국립공원공단 실시간 영상으로 대청봉 날씨와 탐방로 상태 확인",
+      "href": "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000168",
+      "provider": "국립공원공단",
+      "img": "img/hero/sokcho.jpg"
+    },
+    {
+      "name": "전국 재난·날씨 현장 CCTV",
+      "region": "",
+      "desc": "KBS 재난포털 '이 시각 현장 CCTV' 지도에서 지점 선택",
+      "href": "https://d.kbs.co.kr/",
+      "provider": "KBS 재난포털",
+      "img": "img/hero/home.jpg"
+    }
   ]
 }

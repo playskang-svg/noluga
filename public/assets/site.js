@@ -424,3 +424,23 @@
     });
   });
 })();
+
+// ---- CCTV 미리보기 자동 갱신 (연안포털 스냅샷, 화면에 보일 때만) ----
+(function () {
+  var imgs = document.querySelectorAll('img[data-cctv-img]');
+  if (!imgs.length) return;
+  function refresh(img) {
+    var base = img.getAttribute('data-cctv-img');
+    var url = base + (base.indexOf('?') >= 0 ? '&' : '?') + 't=' + Date.now();
+    var pre = new Image();
+    pre.onload = function () { img.src = url; };
+    pre.src = url;
+  }
+  setInterval(function () {
+    if (document.hidden) return;
+    imgs.forEach(function (img) {
+      var r = img.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < window.innerHeight) refresh(img);
+    });
+  }, 10000);
+})();

@@ -624,3 +624,14 @@ main [id]{scroll-margin-top:170px}
 .food-map{height:420px;border-radius:var(--r);border:1px solid var(--line);margin:12px 0 16px;z-index:0}
 .food-grid{margin-top:8px}
 @media (max-width:767px){.food-map{height:320px}.food-grid{grid-template-columns:1fr}.food-actions .btn{width:100%}}
+
+/* CCTV 미리보기 + 준비물 사진 초점 */
+.cctv-card{padding:0;overflow:hidden}
+.cctv-card strong,.cctv-card span,.cctv-card em{padding-left:16px;padding-right:16px}
+.cctv-card strong{padding-top:12px}
+.cctv-card em{padding-bottom:14px}
+.cctv-view{position:relative;display:block;padding:0!important}
+.cctv-view img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#0b1b2b}
+.cctv-play{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:34px;text-shadow:0 2px 14px rgba(0,0,0,.7);padding:0!important}
+.cctv-live{position:absolute;top:10px;left:10px;background:#e03131;color:#fff;font-size:11px;font-weight:800;padding:3px 8px!important;border-radius:999px}
+.prep-img img{object-position:center}
