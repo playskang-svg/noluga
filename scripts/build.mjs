@@ -50,6 +50,19 @@ const TRANSPORT = exists('config/transport.json') ? (read('config/transport.json
 const SIGHT_IMG = exists('config/sight-images.json') ? (read('config/sight-images.json').images || {}) : {};
 const GEO_REGIONS = exists('config/geoapify-regions.json') ? (read('config/geoapify-regions.json').regions || []) : [];
 const GEO_EUROPE = exists('config/geoapify-europe.json') ? (read('config/geoapify-europe.json').cities || []) : [];
+const THEMES = [
+  ['family', '가족여행', '👨‍👩‍👧', '아이와 부모가 함께 편한 곳', p => p.tags.includes('kids') || p.tags.includes('kids-chair')],
+  ['couple', '연인 데이트', '💑', '둘이서 분위기 있게', p => p.tags.includes('indoor-date') || p.tags.includes('night-view') || p.is_cafe],
+  ['parents', '부모님 효도여행', '🌸', '부모님 모시고 무리 없이', p => p.tags.includes('nature-walk') || p.tags.includes('free-admission')],
+  ['friends', '친구끼리 여행', '🎉', '친구들과 신나게', p => p.tags.includes('activity') || p.type === 'restaurant'],
+  ['solo', '혼자 여행', '🧳', '혼자서도 편한 카페·산책', p => p.is_cafe || p.tags.includes('nature-walk')],
+  ['pet', '애견동반 여행', '🐶', '반려견과 함께 갈 수 있는 곳', p => p.tags.includes('pet')],
+  ['senior', '어르신·무장애 여행', '♿', '걷기 부담 적은 실내·무료 명소', p => p.tags.includes('rainy-day') || p.tags.includes('free-admission')],
+  ['anniversary', '기념일 여행', '🎂', '특별한 날 야경·카페', p => p.tags.includes('night-view') || p.is_cafe],
+  ['friendship', '우정여행', '📸', '사진 찍고 먹고 즐기는 코스', p => p.tags.includes('activity') || p.tags.includes('shopping')],
+  ['prenatal', '태교여행', '🤰', '편안한 실내·가벼운 산책 위주', p => p.tags.includes('rainy-day') || p.tags.includes('nature-walk')],
+];
+
 const PRETENDARD = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css';
 
 const esc = s => String(s ?? '').replace(/\u00a0/g, ' ').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -330,6 +343,21 @@ function nearbyRegions(r, n = 8) {
   const all = [...active, ...GEO_REGIONS.filter(g => !active.some(a => a.slug === g.slug))];
   return all.filter(x => x.slug !== r.slug).map(x => { const cc = regionCenter(x); return { x, d: cc ? dist({ lat: c.lat, lng: c.lng }, cc) : 1e9 }; }).sort((a, b) => a.d - b.d).slice(0, n).map(o => o.x);
 }
+// 속성 기반 장단점 (리뷰·평점 지어내기 금지, 데이터 속성만)
+function stayProsCons(l) {
+  const pros = [], cons = [];
+  if (l.area) pros.push(`${l.area} 위치`);
+  if (l.grade) pros.push(l.grade);
+  if (l.kind) pros.push(l.kind);
+  if (l.img) pros.push('사진으로 객실 분위기 확인 가능');
+  if (!l.grade) cons.push('등급 정보 없음 — 플랫폼에서 확인');
+  if (!l.area) cons.push('위치 정보 부족 — 지도에서 확인');
+  cons.push('조식·주차·취소 조건은 날짜별로 달라 예약 화면에서 확인');
+  return [pros.slice(0, 3).join(' · ') || '플랫폼에서 상세 확인', cons.slice(0, 2).join(' · ')];
+}
+function stayCompareTable(r, list, pos) {
+  return `<div class="tbl-wrap"><table class="cmp"><caption>${esc(r.name)} 숙소 비교 — 타입·등급·위치·이런 분께 추천·아쉬운 점</caption><thead><tr><th>숙소</th><th>타입·등급</th><th>위치</th><th>이런 분께 추천</th><th>아쉬운 점</th><th>예약</th></tr></thead><tbody>${list.map(l => { const [pr, co] = stayProsCons(l); return `<tr><th scope="row"><a ${affLink(l.affiliate_url, pos, { region: r.slug })}>${esc(l.title)}</a></th><td>${esc([l.kind, l.grade].filter(Boolean).join(' · ') || '정보 없음')}</td><td>${esc(l.area || '정보 없음')}</td><td>${esc(pr)}</td><td>${esc(co)}</td><td><a ${affLink(l.affiliate_url, pos + '_btn', { region: r.slug })}>할인 가격·생생리뷰 보기 ›</a></td></tr>`; }).join('')}</tbody></table></div><p class="note">장단점은 위치·등급·타입 등 데이터 속성 기준이에요. 실제 후기와 평점은 플랫폼 생생리뷰에서 확인하세요.</p>`;
+}
 function lodgingRow(region, pos, n = 4, id = '') {
   const { picked, generic } = lodgingFor(region.slug, n);
   if (!picked.length && !generic) return '';
@@ -584,7 +612,7 @@ function lodgingPage(r) {
 <section class="sec" id="stay">${secHd(`${esc(r.name)} 숙소·호텔 ${n}곳`)}<p class="note">여기어때 추천순과 후기 수로 고른 ${esc(r.name)} 숙소예요(${esc(checked)} 확인, 광고 노출 숙소 제외). 객실 요금과 후기는 날짜마다 달라 예약처에서 확인하세요.</p>
 <div class="grid4">${list.map(card).join('')}</div>${platformBar(r, lodgingFor(r.slug, 1).generic, 'stay_list')}${benefitBar(r)}
 <p class="disc">${DISCLOSURE}</p></section>
-<section class="sec" id="compare">${secHd('숙소 한눈에 비교')}<div class="tbl-wrap"><table class="cmp"><caption>${esc(r.name)} 숙소 ${n}곳 타입·등급·위치</caption><thead><tr><th>숙소</th><th>타입</th><th>등급</th><th>위치</th><th>예약</th></tr></thead><tbody>${list.map(l => `<tr><th scope="row"><a ${affLink(l.affiliate_url, 'stay_table', { region: r.slug })}>${esc(l.title)}</a></th><td>${esc(l.kind || '정보 없음')}</td><td>${esc(l.grade || '정보 없음')}</td><td>${esc(l.area || '정보 없음')}</td><td><a ${affLink(l.affiliate_url, 'stay_table_btn', { region: r.slug })}>할인 가격보기 ›</a></td></tr>`).join('')}</tbody></table></div></section>
+<section class="sec" id="compare">${secHd('숙소 한눈에 비교')}${stayCompareTable(r, list, 'stay_table')}</section>
 ${offAreas}
 ${offAccess}
 ${offSights}
@@ -903,18 +931,6 @@ fs.writeFileSync(path.join(OUT, 'search-data.json'), JSON.stringify(SEARCH_ENTRI
 }
 
 // ---------- 동반자·상황 테마 ----------
-const THEMES = [
-  ['family', '가족여행', '👨‍👩‍👧', '아이와 부모가 함께 편한 곳', p => p.tags.includes('kids') || p.tags.includes('kids-chair')],
-  ['couple', '연인 데이트', '💑', '둘이서 분위기 있게', p => p.tags.includes('indoor-date') || p.tags.includes('night-view') || p.is_cafe],
-  ['parents', '부모님 효도여행', '🌸', '부모님 모시고 무리 없이', p => p.tags.includes('nature-walk') || p.tags.includes('free-admission')],
-  ['friends', '친구끼리 여행', '🎉', '친구들과 신나게', p => p.tags.includes('activity') || p.type === 'restaurant'],
-  ['solo', '혼자 여행', '🧳', '혼자서도 편한 카페·산책', p => p.is_cafe || p.tags.includes('nature-walk')],
-  ['pet', '애견동반 여행', '🐶', '반려견과 함께 갈 수 있는 곳', p => p.tags.includes('pet')],
-  ['senior', '어르신·무장애 여행', '♿', '걷기 부담 적은 실내·무료 명소', p => p.tags.includes('rainy-day') || p.tags.includes('free-admission')],
-  ['anniversary', '기념일 여행', '🎂', '특별한 날 야경·카페', p => p.tags.includes('night-view') || p.is_cafe],
-  ['friendship', '우정여행', '📸', '사진 찍고 먹고 즐기는 코스', p => p.tags.includes('activity') || p.tags.includes('shopping')],
-  ['prenatal', '태교여행', '🤰', '편안한 실내·가벼운 산책 위주', p => p.tags.includes('rainy-day') || p.tags.includes('nature-walk')],
-];
 {
   const themeCard = ([slug, name, icon, desc]) => `<a class="region-card" href="/theme/${slug}"><div><strong>${icon} ${name}</strong><span>${desc}</span><em>지역별 장소 보기 ›</em></div></a>`;
   write('/themes', layout({ title: '동반자별 여행 테마 - 가족·연인·부모님·애견동반 | 놀러가', desc: '가족여행, 연인 데이트, 부모님 효도여행, 애견동반, 혼자 여행까지 동반자별로 지역 장소를 골라 드려요.', canonical: '/themes', crumbs: [['홈', '/'], ['여행 테마', '/themes']], body: `<div class="wrap"><section class="sec"><h1>누구와 가세요?</h1><p class="lead">동반자와 상황에 맞는 장소를 지역별로 골라 드려요. 비 올 때, 무료주차, 실시간 CCTV까지 함께 확인하세요.</p></section><div class="region-grid">${THEMES.map(themeCard).join('')}</div>${prepSection()}</div>` }));
@@ -978,7 +994,7 @@ ${lodgingRow(r, 'blog_' + slug, 4)}
     const slug = `${rs}-hotel-guide`;
     const body = `<div class="wrap"><article class="sec"><p class="eyebrow">${esc(r.name)} 숙소 블로그</p><h1>${esc(title)}</h1><p class="lead">${esc(title)}를 검색했다면, 실제 숙소 ${stays.length}곳을 사진·등급·위치로 먼저 비교해 보세요. 가격은 날짜와 쿠폰에 따라 달라져서, 할인 가격보기에서 플랫폼 최종 가격과 생생리뷰를 확인하는 방식이 정확해요. (${BUILD_DATE} 확인)</p>
 <div class="stay-grid">${stays.map(l => stayCard(l, r, 'blog_hotel')).join('')}</div>
-${platformBar(r, null, 'blog_hotel')}${benefitBar(r)}<p class="disc">${DISCLOSURE}</p>
+<h2>숙소 비교표 — 이런 분께 추천 / 아쉬운 점</h2>${stayCompareTable(r, stays, 'blog_hotel_cmp')}${platformBar(r, null, 'blog_hotel')}${benefitBar(r)}<p class="disc">${DISCLOSURE}</p>
 <h2>고르기 전에 체크</h2><ul><li>쿠폰 적용 후 최종 가격과 무료 취소 기한을 함께 비교하세요. <a href="/coupon-guide">쿠폰 이용법</a></li><li><a href="/${r.slug}#stay">${esc(r.name)} 숙소 전체 보기</a> · <a href="/near-food">근처 맛집 지도</a> · <a href="/cctv">실시간 CCTV</a></li></ul></article></div>`;
     write(`/blog/${slug}`, layout({ title: `${title} - 할인 가격·리뷰 확인 | 놀러가 블로그`, desc: cut(`${title} 실제 숙소 ${stays.length}곳 비교와 할인 가격보기, 결제혜택 모음을 정리했어요.`, 155), canonical: `/blog/${slug}`, crumbs: [['홈', '/'], ['블로그', '/blog'], [title, `/blog/${slug}`]], body, og: imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'), bodyClass: 'pg-hub' }));
     posts.push([slug, title, r.name]);
