@@ -6,7 +6,7 @@ const TISTORY = 'https://noluga.tistory.com';
 const LEGACY = [/^\/\d+\/?$/, /^\/entry\//, /^\/category(\/|$)/, /^\/tag(\/|$)/, /^\/pages?\//, /^\/notice(\/|$)/, /^\/guestbook\/?$/, /^\/m\//, /^\/archive(\/|$)/, /^\/rss\/?$/];
 // 예전 티스토리 번호 중, 새 사이트에 검색 의도가 같은 대응 페이지가 확인된 것만 새 페이지로 보냅니다.
 // 여기 없는 번호는 지금처럼 티스토리 원주소로 301(대응 페이지가 없거나 의도가 어긋나는 글).
-const LEGACY_MAP = { '/6': '/jeju/kids' };
+const LEGACY_MAP = { '/6': '/jeju/kids', '/52': '/guide/jeju-camellia' };
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const clean = (v, n) => String(v ?? '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
 
