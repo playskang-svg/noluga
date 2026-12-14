@@ -722,7 +722,10 @@ fs.writeFileSync(path.join(OUT, 'search-data.json'), JSON.stringify(SEARCH_ENTRI
     .map(s => { const c = catBy[s] || HALF; const r = active.find(x => pageOf(x.slug, s)) || active[0]; return { n: c.name, icon: c.icon, u: `/${r.slug}/${s}` }; }).slice(0, 12);
   const shellHtml = layout({ title: '__Q__검색 결과 | 놀러가', desc: '놀러가에서 지역·상황 가이드와 장소를 검색한 결과예요. 검색 결과 페이지는 검색엔진에 색인하지 않아요.', canonical: '/search', noindex: true, body: '<!--SEARCH-->', crumbs: [['홈', '/'], ['검색', '/search']], bodyClass: 'pg-search' });
   const [head, foot] = shellHtml.split('<!--SEARCH-->');
-  fs.writeFileSync(path.join(OUT, 'search-shell.json'), JSON.stringify({ head, foot, regions: active.map(r => ({ n: r.name, u: `/${r.slug}` })), sits: popularSit }));
+  // 검색 의도 판단용 상황·카테고리 낱말(워커가 검색어에 이 낱말이 있으면 가이드를 먼저 보여 준다). 지역 이름({city})은 빼고 남긴다
+  const catWords = [...new Set([...CATS.flatMap(c => [c.name, ...(c.kw || '').replace(/\{city\}/g, ' ').split(/\s+/), ...(c.subs || []).flatMap(s => String(s).replace(/\{city\}/g, ' ').split(/\s+/))]), ...Object.values(ALIAS.categories || {}).flatMap(v => String(v).split(/\s+/))]
+    .map(w => w.replace(/[^0-9a-z\uac00-\ud7a3]/g, '')).filter(w => w.length >= 2))];
+  fs.writeFileSync(path.join(OUT, 'search-shell.json'), JSON.stringify({ head, foot, regions: active.map(r => ({ n: r.name, u: `/${r.slug}` })), sits: popularSit, cats: catWords }));
 }
 
 // ---------- sitemap / robots ----------
