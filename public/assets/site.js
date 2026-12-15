@@ -526,6 +526,8 @@
     var href = a.getAttribute('href') || '';
     if (!href || href.charAt(0) === '#' || href.indexOf('javascript:') === 0) return;
     a.target = '_blank';
-    a.rel = 'noopener';
+    var rel = (a.getAttribute('rel') || '').split(/\s+/).filter(Boolean);
+    if (rel.indexOf('noopener') < 0) rel.push('noopener');
+    a.rel = rel.join(' ');
   });
 })();
