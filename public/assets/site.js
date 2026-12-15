@@ -518,3 +518,14 @@
     });
   });
 })();
+
+// ---- 메인 버튼/카드 새 탭 ----
+(function () {
+  if (location.pathname !== '/' && location.pathname !== '/index.html') return;
+  document.querySelectorAll('main a[href]').forEach(function (a) {
+    var href = a.getAttribute('href') || '';
+    if (!href || href.charAt(0) === '#' || href.indexOf('javascript:') === 0) return;
+    a.target = '_blank';
+    a.rel = 'noopener';
+  });
+})();
