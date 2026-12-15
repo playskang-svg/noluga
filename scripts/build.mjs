@@ -192,6 +192,17 @@ for (const r of active) {
     PAGES.push({ region: r, cat: c, places, courses, indexable: places.length >= MIN_INDEX });
   }
 }
+// 상황 목록은 상위 15곳까지만 보여서, 모든 분류에서 순위 밖인 장소는 내부링크가 끊긴다.
+// 그런 장소는 첫 번째 태그의 상황 목록 끝에 붙여 최소 한 곳에서는 닿게 한다.
+{
+  const linked = new Set(PAGES.flatMap(pg => pg.places));
+  for (const p of ALL) {
+    if (linked.has(p)) continue;
+    const pg = p.tags.map(t => PAGES.find(x => x.region.slug === p.region_slug && x.cat.slug === t)).find(Boolean)
+      || PAGES.find(x => x.region.slug === p.region_slug);
+    if (pg) { pg.places.push(p); pg.indexable = pg.places.length >= MIN_INDEX; linked.add(p); }
+  }
+}
 const pagesOf = slug => PAGES.filter(p => p.region.slug === slug);
 const fill = (s, r, top3 = '') => String(s).replace(/\{city\}/g, r.name).replace(/\{top3\}/g, top3);
 
@@ -256,8 +267,11 @@ const pageOf = (rs, cs) => PAGES.find(p => p.region.slug === rs && p.cat.slug ==
 
 // ---------- 공통 레이아웃 ----------
 const CSS_VER = crypto.createHash('md5').update(fs.readFileSync('public/assets/site.css')).update(fs.readFileSync('public/assets/site.js')).digest('hex').slice(0, 8);
-function layout({ title, desc, canonical, body, jsonld = [], noindex = false, og = '/img/og/default.jpg', crumbs = null, back = null, regionSlug = '', catSlug = '', placeId = '', mbar = '', bodyClass = '' }) {
+function layout({ title, desc, canonical, body, jsonld = [], noindex = false, og = '/img/og/default.jpg', ogType = 'website', crumbs = null, back = null, regionSlug = '', catSlug = '', placeId = '', mbar = '', bodyClass = '' }) {
   const ogImg = og.startsWith('http') ? og : SITE + og;
+  // 경로가 있으면 BreadcrumbList 구조화 데이터를 자동으로 붙인다(페이지마다 빠뜨리지 않게)
+  if (crumbs && !jsonld.some(j => j['@type'] === 'BreadcrumbList')) jsonld = [crumbLd(crumbs), ...jsonld];
+  const ogDims = (og.includes('/og/') || og.includes('thumb')) ? '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' : '';
   const reg = active.find(r => r.slug === regionSlug);
   const CAT_GROUPS = [['관광지', ['nature-walk', 'night-view', 'free-admission', 'activity', 'shopping', 'half-day-course']], ['실내', ['rainy-day', 'indoor-date']], ['맛집', ['food', 'breakfast']], ['카페', ['cafe', 'easy-parking-cafe']], ['주차', ['free-parking', 'easy-parking-cafe']], ['아이와', ['kids', 'kids-chair']], ['애견동반', ['pet']], ['숙소', ['stay']]];
   const groupedTabbar = () => {
@@ -274,7 +288,7 @@ function layout({ title, desc, canonical, body, jsonld = [], noindex = false, og
   return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${SITE}${canonical}">
 ${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow,max-image-preview:large">'}
-<meta property="og:type" content="website"><meta property="og:site_name" content="놀러가"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${canonical}"><meta property="og:image" content="${esc(ogImg)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${esc(ogImg)}">
+<meta property="og:type" content="${ogType}"><meta property="og:site_name" content="놀러가"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${SITE}${canonical}"><meta property="og:image" content="${esc(ogImg)}">${ogDims}<meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${esc(ogImg)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="놀러가 상황별 여행 가이드" href="${SITE}/feed.xml"><link rel="stylesheet" href="/assets/site.css?v=${CSS_VER}">${body.includes('tong.visitkorea.or.kr') ? '<link rel="preconnect" href="https://tong.visitkorea.or.kr">' : ''}<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preload" as="style" href="${PRETENDARD}" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="${PRETENDARD}"></noscript>
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('')}
 ${ANALYTICS}
@@ -288,7 +302,7 @@ ${ANALYTICS}
 <strong>국내 주요도시</strong><div class="drawer-grid">${active.map(r => `<a href="/${r.slug}"${r.slug === regionSlug ? ' aria-current="page"' : ''}>${esc(r.name)}</a>`).join('')}<a href="/regions">전체 지역</a></div>
 <strong>해외</strong><div class="drawer-grid"><a href="/overseas">해외 도시 전체</a><a href="https://japan.noluga.com/">일본</a>${[...new Set(OVERSEAS.map(c => c.country))].map(k => `<a href="/overseas">${esc(k)}</a>`).join('')}</div>
 <strong>실시간·교통</strong><div class="drawer-grid"><a href="/near-food">🍽 근처 맛집</a><a href="/cctv">📹 실시간 CCTV</a><a href="/transport">🚆 교통수단·패키지</a><a href="/#prep">여행 준비물</a></div>
-<strong>여행 테마</strong><div class="drawer-grid"><a href="/themes">👨‍👩‍👧 동반자별 테마</a><a href="/theme/family">가족여행</a><a href="/theme/couple">연인 데이트</a><a href="/theme/parents">부모님 효도여행</a><a href="/theme/pet">애견동반</a></div><strong>안내</strong><div class="drawer-grid"><a href="/columns">✍️ 여행칼럼</a><a href="/guides">여행 가이드</a><a href="/partner">입점·광고 문의</a><a href="/about">소개</a><a href="/contact">문의하기</a></div>
+<strong>여행 테마</strong><div class="drawer-grid"><a href="/themes">👨‍👩‍👧 동반자별 테마</a><a href="/theme/family">가족여행</a><a href="/theme/couple">연인 데이트</a><a href="/theme/parents">부모님 효도여행</a><a href="/theme/pet">애견동반</a></div><strong>안내</strong><div class="drawer-grid"><a href="/columns">✍️ 여행칼럼</a><a href="/guides">여행 가이드</a><a href="/blog">여행 블로그</a><a href="/niche">상황별 정보</a><a href="/coupon-guide">쿠폰 이용법</a><a href="/partner">입점·광고 문의</a><a href="/about">소개</a><a href="/contact">문의하기</a></div>
 </nav></div>${tabbar}</header>${canonical !== '/' && (body.includes('3ha.in') || body.includes('link.coupang.com') || body.includes('data-aff')) ? AFF_TOP : ''}
 ${crumbs ? `<nav class="crumbs wrap" aria-label="경로">${crumbs.map((c, i) => i < crumbs.length - 1 ? `<a href="${c[1]}">${esc(c[0])}</a><span>›</span>` : `<span aria-current="page">${esc(c[0])}</span>`).join('')}${back ? `<a class="back" href="${back[1]}">‹ ${esc(back[0])}</a>` : ''}</nav>` : ''}
 <main>${body}${canonical !== '/' && (body.includes('3ha.in') || body.includes('stay-card') || body.includes('link.coupang.com')) ? `<div class="wrap sharebar"><strong>이 페이지 공유하기</strong><button type="button" class="share-btn" data-share="native">카카오톡·공유하기</button><button type="button" class="share-btn" data-share="copy">링크 복사</button></div>` : ''}</main>
@@ -296,12 +310,13 @@ ${crumbs ? `<nav class="crumbs wrap" aria-label="경로">${crumbs.map((c, i) => 
 <div><a class="logo" href="/"><span class="logo-t">놀러가<i class="logo-dot" aria-hidden="true"></i></span></a><p class="ft-tag">상황에 맞는 국내 여행지를 고르는 가이드. 비 올 때, 아이와, 주차 편한 곳처럼 조건으로 찾아요.</p></div>
 <div><strong>지역</strong>${NAV_TOP.map(r => `<a href="/${r.slug}">${r.name} 가볼만한곳</a>`).join('')}<a href="/regions">전체 지역 보기</a>${OVERSEAS.length ? '<a href="/overseas">해외 도시 가이드</a>' : ''}</div>
 <div><strong>놀러가 네트워크</strong><a href="https://cheonan.noluga.com/">천안 놀러가</a><a href="https://japan.noluga.com/">일본 여행 놀러가</a></div>
-<div><strong>안내</strong><a href="/cctv">실시간 CCTV</a><a href="/transport">교통수단</a><a href="/about">소개</a><a href="/columns">여행칼럼</a><a href="/guides">여행 가이드</a><a href="/editorial-policy">편집 원칙</a><a href="/contact">문의하기</a><a href="/partner">입점·광고 문의</a><a href="/affiliate-policy">제휴·광고 정책</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a></div>
+<div><strong>안내</strong><a href="/cctv">실시간 CCTV</a><a href="/transport">교통수단</a><a href="/near-food">근처 맛집</a><a href="/themes">동반자별 테마</a><a href="/niche">상황별 정보</a><a href="/columns">여행칼럼</a><a href="/guides">여행 가이드</a><a href="/blog">여행 블로그</a><a href="/coupon-guide">쿠폰 이용법</a><a href="/about">소개</a><a href="/editorial-policy">편집 원칙</a><a href="/contact">문의하기</a><a href="/partner">입점·광고 문의</a><a href="/affiliate-policy">제휴·광고 정책</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a></div>
 </div><p class="wrap ft-small">장소 기본 정보와 장소 사진은 한국관광공사 TourAPI(공공누리 제1유형·제3유형)를 활용했어요. 제3유형 사진은 원본 그대로 보여 드려요. 상황별 대표 이미지는 AI로 만든 이미지예요. 운영 정보는 바뀔 수 있으니 방문 전 확인하세요. <a href="/feed.xml">RSS</a> © ${new Date().getFullYear()} 놀러가</p></footer>
 ${mbar || '<div class="sticky-cta" id="stickyCta" hidden></div>'}
 <script src="/assets/site.js?v=${CSS_VER}" defer></script></body></html>`;
 }
 const crumbLd = crumbs => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c[0], item: SITE + c[1] })) });
+const articleLd = (headline, description, url, img, date) => ({ '@context': 'https://schema.org', '@type': 'Article', headline, description, datePublished: date || BUILD_DATE, dateModified: date || BUILD_DATE, ...(img ? { image: img.startsWith('http') ? img : SITE + img } : {}), author: { '@type': 'Organization', name: '놀러가' }, publisher: { '@type': 'Organization', name: '놀러가' }, mainEntityOfPage: SITE + url });
 
 // ---------- 컴포넌트 ----------
 const tagChip = (r, slug) => { const pg = pageOf(r.slug, slug); if (!pg) return ''; return `<a class="chip" href="/${r.slug}/${slug}">${pg.cat.icon} ${esc(pg.cat.name)}<em>${pg.places.length}</em></a>`; };
@@ -725,6 +740,7 @@ ${sights.length ? `<section class="sec" id="sights">${secHd(`${esc(r.name)} 볼�
 ${eats.length ? `<section class="sec" id="eats">${secHd(`${esc(r.name)} 맛집·카페`, pageOf(r.slug, 'food') ? `/${r.slug}/food` : '', '맛집 가이드')}<div class="grid4">${eats.map(p => pcCard(p)).join('')}</div></section>` : ''}
 ${courses.length ? `<section class="sec">${secHd(`${esc(r.name)} 반나절 코스`, `/${r.slug}/half-day-course`, '코스 전체 보기')}<div class="bundles">${courses.map((co, k) => bundleCard(r, co, k)).join('')}</div></section>` : ''}
 ${hubRel.length ? `<section class="sec rel">${secHd(`${esc(r.local_site?.name || '')}에서 많이 본 글`, esc(r.local_site?.url || ''), esc(r.local_site?.name || ''))}<ul class="rel-list">${hubRel.filter(x => !seen.has(x.title) && seen.add(x.title)).map(x => `<li><a href="${esc(x.url)}">${esc(x.title)}</a></li>`).join('')}</ul></section>` : ''}
+${(() => { const rel = COLUMNS.filter(g => g.region === r.slug || (g.regions || []).includes(r.slug)); return rel.length ? `<section class="sec rel">${secHd(`${esc(r.name)} 여행칼럼`, '/columns', '칼럼 전체 보기')}<ul class="rel-list">${rel.map(g => `<li><a href="${esc(g.url)}">${esc(g.h1)}</a></li>`).join('')}</ul></section>` : ''; })()}
 ${cctvSection(r.slug)}
 ${transportSection(r.slug)}
 ${faqBlock(faqs)}
@@ -971,10 +987,11 @@ for (const g of [...GUIDES, ...COLUMNS]) {
   if ((g.sources || []).length) parts.push(`<section class="sec"><h2>출처와 확인일</h2><ul class="rel-list">${g.sources.map(s => `<li>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)}${s.checked ? ` — 확인 ${esc(s.checked)}` : ''}</li>`).join('')}</ul></section>`);
   if ((g.faq || []).length) parts.push(faqBlock(g.faq));
   if (g.isCol) { const more = COLUMNS.filter(x => x.url !== g.url).slice(0, 3); if (more.length) parts.push(`<section class="sec">${secHd('다른 여행칼럼', '/columns', '칼럼 전체 보기')}${colGrid(more)}</section>`); }
+  else { const more = GUIDES.filter(x => x.url !== g.url).slice(0, 3); if (more.length) parts.push(`<section class="sec">${secHd('다른 여행 가이드', '/guides', '가이드 전체 보기')}<ul class="rel-list">${more.map(x => `<li><a href="${esc(x.url)}">${esc(x.h1)}</a></li>`).join('')}</ul></section>`); }
   const gBody = `<div class="wrap prose">${g.kicker ? `<p class="col-kicker"><a href="${SEC[1]}">${esc(SEC[0])}</a> · ${esc(g.kicker)}</p>` : ''}<h1>${esc(g.h1)}</h1>${parts.join('')}<p class="muted">최종 확인 ${esc(g.updated || BUILD_DATE)}</p></div>`;
   const gCrumbs = [['홈', '/'], SEC, [g.h1, g.url]];
   write(g.url, layout({ title: `${g.title} | 놀러가`, ...(g.thumb ? { og: '/' + g.thumb } : {}), desc: g.desc || cut(g.lead || '', 150), canonical: g.url, body: gBody, crumbs: gCrumbs,
-    jsonld: [crumbLd(gCrumbs), ...(g.isCol ? [{ '@context': 'https://schema.org', '@type': 'Article', headline: g.h1, description: g.desc, datePublished: g.updated || BUILD_DATE, dateModified: g.updated || BUILD_DATE, ...(g.thumb ? { image: SITE + '/' + g.thumb } : {}), author: { '@type': 'Organization', name: '놀러가' }, publisher: { '@type': 'Organization', name: '놀러가' }, mainEntityOfPage: SITE + g.url }] : []), ...((g.faq || []).length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])] }));
+    ogType: 'article', jsonld: [articleLd(g.h1, g.desc || cut(g.lead || '', 150), g.url, g.thumb ? '/' + g.thumb : '', g.updated), ...((g.faq || []).length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])] }));
 }
 if (COLUMNS.length) {
   const cIndex = `<div class="wrap"><section class="sec"><h1>놀러가 여행칼럼</h1><p class="lead">요즘 여행 영상과 검색에서 많이 찾는 국내 핫플을 골라, 기간·요금·예약 방법을 공식 자료로 확인하고 근처 숙소까지 함께 정리해요.</p>${colGrid(COLUMNS)}</section><section class="sec"><p class="lead">시기·요금 중심 정리는 <a href="/guides">여행 가이드</a>, 지역별 장소는 <a href="/regions">전국 지역</a>에서 이어 볼 수 있어요.</p></section></div>`;
@@ -1093,7 +1110,7 @@ ${coupangStrip('blog_prep')}
 ${lodgingRow(r, 'blog_' + slug, 4)}
 <h2>출발 전에 체크</h2><ul><li><a href="/cctv">실시간 CCTV로 날씨 확인</a></li><li><a href="/near-food">근처 맛집 지도</a></li><li><a href="/${r.slug}">${esc(r.name)} 전체 가볼만한곳</a>${cs ? ` · <a href="/${r.slug}/${cs}">${esc(r.name)} 상황별 목록</a>` : ''}</li></ul>
 <p class="note">장소 정보 출처: 한국관광공사 TourAPI 공공데이터. 방문 전 운영시간과 요금을 확인하세요.</p></article></div>`;
-    write(`/blog/${slug}`, layout({ title: `${title} | 놀러가 블로그`, desc: cut(`${title} 추천 장소 ${places.length}곳과 숙소 할인, 쿠폰 이용법까지 정리했어요.`, 155), canonical: `/blog/${slug}`, crumbs: [['홈', '/'], ['블로그', '/blog'], [title, `/blog/${slug}`]], body, og: imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'), bodyClass: 'pg-hub' }));
+    write(`/blog/${slug}`, layout({ title: `${title} | 놀러가 블로그`, desc: cut(`${title} 추천 장소 ${places.length}곳과 숙소 할인, 쿠폰 이용법까지 정리했어요.`, 155), canonical: `/blog/${slug}`, crumbs: [['홈', '/'], ['블로그', '/blog'], [title, `/blog/${slug}`]], body, og: imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'), ogType: 'article', jsonld: [articleLd(title, cut(`${title} 추천 장소 ${places.length}곳과 숙소 할인, 쿠폰 이용법까지 정리했어요.`, 155), `/blog/${slug}`, imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'))], bodyClass: 'pg-hub' }));
     posts.push([slug, title, r.name]);
   }
   const hotelCombos = [
@@ -1118,7 +1135,7 @@ ${coupangStrip('blog_hotel_prep')}
 <h2>숙소 비교표 — 이런 분께 추천 / 아쉬운 점</h2>${stayCompareTable(r, stays, 'blog_hotel_cmp')}${platformBar(r, null, 'blog_hotel')}${benefitBar(r)}<p class="disc">${DISCLOSURE}</p>
 ${tourSection(r, 'blog_tour')}
 <h2>고르기 전에 체크</h2><ul><li>쿠폰 적용 후 최종 가격과 무료 취소 기한을 함께 비교하세요. <a href="/coupon-guide">쿠폰 이용법</a></li><li><a href="/${r.slug}#stay">${esc(r.name)} 숙소 전체 보기</a> · <a href="/near-food">근처 맛집 지도</a> · <a href="/cctv">실시간 CCTV</a></li></ul></article></div>`;
-    write(`/blog/${slug}`, layout({ title: `${title} - 할인 가격·리뷰 확인 | 놀러가 블로그`, desc: cut(`${title} 실제 숙소 ${stays.length}곳 비교와 할인 가격보기, 결제혜택 모음을 정리했어요.`, 155), canonical: `/blog/${slug}`, crumbs: [['홈', '/'], ['블로그', '/blog'], [title, `/blog/${slug}`]], body, og: imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'), bodyClass: 'pg-hub' }));
+    write(`/blog/${slug}`, layout({ title: `${title} - 할인 가격·리뷰 확인 | 놀러가 블로그`, desc: cut(`${title} 실제 숙소 ${stays.length}곳 비교와 할인 가격보기, 결제혜택 모음을 정리했어요.`, 155), canonical: `/blog/${slug}`, crumbs: [['홈', '/'], ['블로그', '/blog'], [title, `/blog/${slug}`]], body, og: imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'), ogType: 'article', jsonld: [articleLd(title, cut(`${title} 실제 숙소 ${stays.length}곳 비교와 할인 가격보기, 결제혜택 모음을 정리했어요.`, 155), `/blog/${slug}`, imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'))], bodyClass: 'pg-hub' }));
     posts.push([slug, title, r.name]);
   }
 
@@ -1139,10 +1156,10 @@ ${sections.map(([h, t]) => `<h2>${esc(h)}</h2><p>${esc(t)}</p>`).join('')}
 <h2>준비물 상품도 함께 보기</h2><p>보조배터리·손선풍기 같은 여행 준비물은 아래 카드에서 특가와 리뷰를 확인하세요. 숙소 할인쿠폰은 <a href="/coupon-guide">쿠폰 이용법</a>, 나라별 도시는 <a href="/overseas">해외 나라별 여행</a>에서 이어서 볼 수 있어요.</p>
 ${prepSection()}
 <p class="note">입국 조건·안전정보는 외교부 해외안전여행(0404.go.kr) 등 공식 안내에서 출발 전에 최신 기준으로 확인하세요.</p></article></div>`;
-    write(`/blog/${slug}`, layout({ title: `${title} | 놀러가 블로그`, desc: cut(`${title} — ${intro}`, 155), canonical: `/blog/${slug}`, crumbs: [['홈', '/'], ['블로그', '/blog'], [title, `/blog/${slug}`]], body, og: '/img/og/default.jpg', bodyClass: 'pg-hub' }));
+    write(`/blog/${slug}`, layout({ title: `${title} | 놀러가 블로그`, desc: cut(`${title} — ${intro}`, 155), canonical: `/blog/${slug}`, crumbs: [['홈', '/'], ['블로그', '/blog'], [title, `/blog/${slug}`]], body, og: '/img/og/default.jpg', ogType: 'article', jsonld: [articleLd(title, cut(`${title} — ${intro}`, 155), `/blog/${slug}`, '/img/og/default.jpg')], bodyClass: 'pg-hub' }));
     posts.push([slug, title, rn]);
   }
-  write('/blog', layout({ title: '여행 블로그 - 지역·상황·동반자 세부 키워드 가이드 | 놀러가', desc: '지역과 상황, 동반자 조합으로 찾는 여행 질문에 실제 장소 데이터로 답하는 놀러가 블로그예요.', canonical: '/blog', crumbs: [['홈', '/'], ['블로그', '/blog']], body: `<div class="wrap"><section class="sec"><h1>놀러가 여행 블로그</h1><p class="lead">지역+상황+동반자 조합 질문에 실제 장소로 답해요.</p></section>${coupangStrip('blog_hub_prep')}<div class="region-grid">${posts.map(([slug, title, rn]) => `<a class="region-card" href="/blog/${slug}"><div><strong>${esc(title)}</strong><span>${esc(rn)} · 장소·숙소·쿠폰 연결</span><em>글 읽기 ›</em></div></a>`).join('')}</div></div>` }));
+  write('/blog', layout({ title: '여행 블로그 - 지역·상황·동반자 세부 키워드 가이드 | 놀러가', desc: '지역과 상황, 동반자 조합으로 찾는 여행 질문에 실제 장소 데이터로 답하는 놀러가 블로그예요.', canonical: '/blog', crumbs: [['홈', '/'], ['블로그', '/blog']], body: `<div class="wrap"><section class="sec"><h1>놀러가 여행 블로그</h1><p class="lead">지역+상황+동반자 조합 질문에 실제 장소로 답해요. 요즘 핫플은 <a href="/columns">여행칼럼</a>, 시기·요금 정리는 <a href="/guides">여행 가이드</a>, 동반자별 장소는 <a href="/themes">여행 테마</a>에서 이어 볼 수 있어요.</p></section>${coupangStrip('blog_hub_prep')}<div class="region-grid">${posts.map(([slug, title, rn]) => `<a class="region-card" href="/blog/${slug}"><div><strong>${esc(title)}</strong><span>${esc(rn)} · 장소·숙소·쿠폰 연결</span><em>글 읽기 ›</em></div></a>`).join('')}</div></div>` }));
   globalThis.__BLOG_POSTS = posts;
 }
 
@@ -1177,7 +1194,7 @@ ${niches.map(([cs, name, icon]) => `<section class="sec">${secHd(`${icon} ${name
 <section class="sec" id="stay">${secHd(`${esc(r.name)} 숙소, 어디에 묵을까?`)}<div class="off-cards">${(r.stays || []).map(x => poiCard(x, r.name)).join('')}</div>${platformBar(r, null, 'geo_stay')}${benefitBar(r)}<p class="disc">${DISCLOSURE}</p></section>
 ${prepSection()}${cctvSection()}${transportSection()}
 <p class="note">장소 데이터 출처: Geoapify Places (OpenStreetMap contributors), 2026-12-14 확인. 영업시간·요금은 방문 전에 확인하세요.</p></div>`;
-    write(`/${r.slug}`, layout({ title: `${r.name} 가볼만한곳 - 명소·맛집·숙소 | 놀러가`, desc: cut(`${r.province} ${r.name} 명소와 맛집, 숙소 정보를 정리했어요.`, 155), canonical: `/${r.slug}`, noindex: ((r.sights||[]).length + (r.foods||[]).length) < 8, crumbs: [['홈', '/'], ['전체 지역', '/regions'], [r.name, `/${r.slug}`]], body, regionSlug: r.slug, bodyClass: 'pg-hub' }));
+    write(`/${r.slug}`, layout({ title: `${r.name} 가볼만한곳 - 명소·맛집·숙소 | 놀러가`, desc: cut(`${r.province} ${r.name} 명소 ${(r.sights || []).length}곳·맛집·카페 ${(r.foods || []).length}곳·숙소 ${(r.stays || []).length}곳을 정리했어요.${(r.sights || []).length ? ` 대표 명소는 ${(r.sights || []).slice(0, 3).map(x => x.n).join(', ')} 등이에요.` : ''} 숙소 할인 가격과 근처 맛집 지도까지 확인하세요.`, 155), canonical: `/${r.slug}`, noindex: ((r.sights||[]).length + (r.foods||[]).length) < 8, crumbs: [['홈', '/'], ['전체 지역', '/regions'], [r.name, `/${r.slug}`]], body, regionSlug: r.slug, bodyClass: 'pg-hub' }));
   }
   for (const c of GEO_EUROPE) {
     if (OVERSEAS.some(o => o.slug === c.slug)) continue;
@@ -1188,14 +1205,15 @@ ${prepSection()}${cctvSection()}${transportSection()}
 <section class="sec" id="stay">${secHd(`${esc(c.name)} 숙소, 어디에 묵을까?`)}${platformBar(c, null, 'eu_stay')}${benefitBar(c)}<p class="disc">${DISCLOSURE}</p></section>
 ${prepSection()}
 <p class="note">장소 데이터 출처: Geoapify Places (OpenStreetMap contributors), 2026-12-14 확인. 입국 조건·운영시간은 출발 전에 공식 안내로 확인하세요.</p></div>`;
-    write(`/overseas/${c.slug}`, layout({ title: `${c.name} 가볼만한곳 - ${c.country} 명소·맛집·숙소 | 놀러가`, desc: cut(`${c.country} ${c.name} 명소와 맛집, 숙소 정보를 정리했어요.`, 155), canonical: `/overseas/${c.slug}`, noindex: ((c.sights||[]).length + (c.foods||[]).length) < 8, crumbs: [['홈', '/'], ['해외', '/overseas'], [c.name, `/overseas/${c.slug}`]], body, bodyClass: 'pg-hub pg-ov' }));
+    write(`/overseas/${c.slug}`, layout({ title: `${c.name} 가볼만한곳 - ${c.country} 명소·맛집·숙소 | 놀러가`, desc: cut(`${c.country} ${c.name} 명소 ${(c.sights || []).length}곳과 맛집·카페 ${(c.foods || []).length}곳을 정리했어요.${(c.sights || []).length ? ` 대표 명소는 ${(c.sights || []).slice(0, 3).map(x => x.n).join(', ')} 등이에요.` : ''} 숙소 할인 가격과 생생리뷰를 비교해 보세요.`, 155), canonical: `/overseas/${c.slug}`, noindex: ((c.sights||[]).length + (c.foods||[]).length) < 8, crumbs: [['홈', '/'], ['해외', '/overseas'], [c.name, `/overseas/${c.slug}`]], body, bodyClass: 'pg-hub pg-ov' }));
   }
 }
 
 // ---------- sitemap / robots ----------
 const urls = [['/', BUILD_DATE], ['/regions', BUILD_DATE], ...(OVERSEAS.length ? [['/overseas', BUILD_DATE], ...OVERSEAS.map(c => [`/overseas/${c.slug}`, c.checked || BUILD_DATE])] : []), ...active.map(r => [`/${r.slug}`, BUILD_DATE]), ...PAGES.filter(p => p.indexable).map(p => [`/${p.region.slug}/${p.cat.slug}`, BUILD_DATE]), ...GUIDES.map(g => [g.url, g.updated || BUILD_DATE]), ...(GUIDES.length ? [['/guides', BUILD_DATE]] : []), ...COLUMNS.map(g => [g.url, g.updated || BUILD_DATE]), ...(COLUMNS.length ? [['/columns', BUILD_DATE]] : []), ...ALL.map(p => [placeUrl(p), String(p.modified || '').slice(0, 8).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3') || BUILD_DATE]), ...GEO_REGIONS.filter(r => !active.some(a => a.slug === r.slug) && ((r.sights||[]).length + (r.foods||[]).length) >= 8).map(r => [`/${r.slug}`, BUILD_DATE]), ...GEO_EUROPE.filter(c => !OVERSEAS.some(o => o.slug === c.slug) && ((c.sights||[]).length + (c.foods||[]).length) >= 8).map(c => [`/overseas/${c.slug}`, BUILD_DATE]), ['/niche', BUILD_DATE], ['/blog', BUILD_DATE], ...(globalThis.__BLOG_POSTS || []).map(p => [`/blog/${p[0]}`, BUILD_DATE]), ['/themes', BUILD_DATE], ...THEMES.map(t => [`/theme/${t[0]}`, BUILD_DATE]), ['/coupon-guide', BUILD_DATE], ['/near-food', BUILD_DATE], ['/cctv', BUILD_DATE], ['/transport', BUILD_DATE], ['/partner', BUILD_DATE], ['/about', BUILD_DATE], ['/editorial-policy', BUILD_DATE], ['/contact', BUILD_DATE], ['/affiliate-policy', BUILD_DATE], ['/terms', BUILD_DATE], ['/privacy', BUILD_DATE]];
 fs.writeFileSync(path.join(OUT, INDEXNOW_KEY + '.txt'), INDEXNOW_KEY + '\n');
-fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${SITE}${encodeURI(u)}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+const sitemapUrls = [...new Map(urls.map(u => [u[0], u])).values()];
+fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map(([u, d]) => `<url><loc>${SITE}${encodeURI(u)}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 // 검색엔진·AI 검색(답변 인용)은 허용, AI 학습용 수집기는 차단(Cloudflare 관리형 robots.txt 와 같은 목록. 비표준 Content-Signal 줄은 주석으로만)
 const AI_TRAIN_BOTS = ['Amazonbot', 'Applebot-Extended', 'Bytespider', 'CCBot', 'ClaudeBot', 'Diffbot', 'Google-Extended', 'GPTBot', 'omgili', 'anthropic-ai', 'Claude-Web', 'cohere-ai', 'MistralAI-Training', 'meta-externalagent', 'GoogleOther', 'Google-CloudVertexBot', 'Baiduspider', 'PetalBot', 'AwarioSmartBot', 'AwarioRssBot', 'QualifiedBot', 'Cotoyogi', 'ICC-Crawler', 'atlassian-bot', 'FishBot', 'BorderxBot', 'NavuBot', 'SemrushBot-SWA', 'WARDBot', 'magpie-crawler', 'KimiBot', 'CitibotSiteCrawler'];
 fs.writeFileSync(path.join(OUT, 'robots.txt'), `# 놀러가 robots.txt\n# 검색과 AI 검색 답변의 인용은 허용하고, AI 학습용 수집은 허용하지 않아요.\n# Content signals: search=yes, ai-train=no, use=reference\n\nUser-agent: *\nAllow: /\nDisallow: /api/\n\n# AI 학습용 수집기\n${AI_TRAIN_BOTS.map(b => `User-agent: ${b}`).join('\n')}\nDisallow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
@@ -1203,11 +1221,14 @@ fs.writeFileSync(path.join(OUT, 'robots.txt'), `# 놀러가 robots.txt\n# 검색
 {
   const pub = new Date(BUILD_DATE + 'T09:00:00+09:00').toUTCString();
   const items = [
+    ...COLUMNS.map(g => ({ t: g.h1, u: g.url, d: g.desc || cut(g.lead || '', 150), date: g.updated })),
+    ...GUIDES.map(g => ({ t: g.h1, u: g.url, d: g.desc || cut(g.lead || '', 150), date: g.updated })),
+    ...(globalThis.__BLOG_POSTS || []).map(([slug, title]) => ({ t: title, u: `/blog/${slug}`, d: `${title} — 장소·숙소 할인·쿠폰까지 정리한 놀러가 블로그 글이에요.` })),
     ...active.map(r => { const h = (EDITORIAL[r.slug] || {})._hub || {}; const st = realStays(r.slug).length; return { t: !hasPlaces(r.slug) && st ? `${r.name} 숙소·호텔 ${st}곳` : `${r.name} 가볼만한곳 상황별 정리`, u: `/${r.slug}`, d: h.intro || `${r.tagline}. ${r.intro}` }; }),
-    ...PAGES.filter(p => p.indexable && p.meta).map(p => { const e = (EDITORIAL[p.region.slug] || {})[p.cat.slug]; return { t: p.meta.title.replace(/ \| 놀러가$/, ''), u: p.meta.url, d: e?.lead?.length ? e.lead.map(s => String(s).replace(/\{n\}/g, p.places.length)).join(' ') : p.meta.intro }; }),
-    ...(globalThis.__BLOG_POSTS || []).map(([slug, title]) => ({ t: title, u: `/blog/${slug}`, d: `${title} — 장소·숙소 할인·쿠폰까지 정리한 놀러가 블로그 글이에요.` }))
+    ...PAGES.filter(p => p.indexable && p.meta).map(p => { const e = (EDITORIAL[p.region.slug] || {})[p.cat.slug]; return { t: p.meta.title.replace(/ \| 놀러가$/, ''), u: p.meta.url, d: e?.lead?.length ? e.lead.map(s => String(s).replace(/\{n\}/g, p.places.length)).join(' ') : p.meta.intro }; })
   ];
-  fs.writeFileSync(path.join(OUT, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>놀러가 - 상황별 국내 여행 가이드</title><link>${SITE}/</link><atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/><description>강릉·속초·천안 여행지를 비 올 때, 아이와, 무료주차 같은 상황별로 정리해요.</description><language>ko</language><lastBuildDate>${pub}</lastBuildDate>\n${items.map(x => `<item><title>${esc(x.t)}</title><link>${SITE}${x.u}</link><guid isPermaLink="true">${SITE}${x.u}</guid><pubDate>${pub}</pubDate><description>${esc(x.d)}</description></item>`).join('\n')}\n</channel></rss>\n`);
+  const pubOf = x => x.date ? new Date(x.date + 'T09:00:00+09:00').toUTCString() : pub;
+  fs.writeFileSync(path.join(OUT, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>놀러가 - 상황별 국내 여행 가이드</title><link>${SITE}/</link><atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/><description>강릉·속초·천안 여행지를 비 올 때, 아이와, 무료주차 같은 상황별로 정리해요.</description><language>ko</language><lastBuildDate>${pub}</lastBuildDate>\n${items.map(x => `<item><title>${esc(x.t)}</title><link>${SITE}${x.u}</link><guid isPermaLink="true">${SITE}${x.u}</guid><pubDate>${pubOf(x)}</pubDate><description>${esc(x.d)}</description></item>`).join('\n')}\n</channel></rss>\n`);
 }
 // 오래된 페이지 정리: 지역 폴더와 place 폴더에서 이번에 만들지 않은 html 삭제
 let removed = 0;
@@ -1222,7 +1243,7 @@ if (process.env.NOLUGA_DUMP) {
   const slim = p => ({ name: p.name, type: typeKo(p), dong: dong(p), parking: p.parking_info || '', rest_day: p.rest_day || '', hours: cut(p.opening_hours, 80), fee: cut(p.fee, 60), reservation: cut(p.reservation, 60), feats: feats(p).map(k => FEAT_LABEL[k]), tags: p.tags, one_liner: p.ai?.one_liner || '', pros: p.ai?.pros || [], con: p.ai?.con || '', overview: cut(p.overview, 220) });
   fs.writeFileSync(process.env.NOLUGA_DUMP, JSON.stringify({ date: BUILD_DATE, regions: active.map(r => ({ slug: r.slug, name: r.name, tagline: r.tagline, intro: r.intro, total: (PLACES[r.slug] || []).length, top: (PLACES[r.slug] || []).slice().sort((a, b) => score(b) - score(a)).slice(0, 25).map(slim), pages: pagesOf(r.slug).map(pg => ({ slug: pg.cat.slug, name: pg.cat.name, kw: fill(pg.cat.kw, r), lead_template: pg.cat.lead, indexable: pg.indexable, n: pg.places.length, places: pg.places.map(slim) })) })) }, null, 1));
 }
-console.log('places', ALL.length, 'pages', PAGES.length, 'indexable', PAGES.filter(p => p.indexable).length, 'sitemap', urls.length);
+console.log('places', ALL.length, 'pages', PAGES.length, 'indexable', PAGES.filter(p => p.indexable).length, 'sitemap', sitemapUrls.length);
 for (const r of active) console.log(r.slug, pagesOf(r.slug).map(p => `${p.cat.slug}:${p.places.length}`).join(' '));
 
 
