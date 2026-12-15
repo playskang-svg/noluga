@@ -304,9 +304,19 @@ const crumbLd = crumbs => ({ '@context': 'https://schema.org', '@type': 'Breadcr
 const tagChip = (r, slug) => { const pg = pageOf(r.slug, slug); if (!pg) return ''; return `<a class="chip" href="/${r.slug}/${slug}">${pg.cat.icon} ${esc(pg.cat.name)}<em>${pg.places.length}</em></a>`; };
 const secHd = (h, moreHref = '', moreTxt = '', tag = 'h2') => `<div class="sec-hd"><${tag}>${h}</${tag}>${moreHref ? `<a class="more" href="${moreHref}">${moreTxt} ›</a>` : ''}</div>`;
 // 캐러셀·그리드 공용 카드
+// 관광공사 숙소 카드 → 이름이 같은 제휴 숙소가 있으면 카드 자체를 제휴 링크로(같은 지역, 이름 정규화 후 일치)
+const stayKey = (t, rname = '') => String(t).replace(/^상요_/, '').replace(/야놀자|호텔|_|\s/g, '').replace(new RegExp('^(' + [rname, '천안', '강릉', '속초', '해운대', '애월'].filter(Boolean).join('|') + ')'), '').replace(/(EAST동|해운대)$/, '');
+function affOfPlace(p) {
+  if (p.type !== 'stay') return null;
+  const rname = (REGIONS.find(r => r.slug === p.region) || {}).name || '';
+  const k = stayKey(p.name, rname); if (k.length < 3) return null;
+  const hits = LODGING.filter(l => l.region === p.region && !isGenericStay(l) && l.affiliate_url && stayKey(l.title, rname) === k);
+  return hits.sort((a, b) => a.title.length - b.title.length)[0] || null;
+}
 function pcCard(p, opts = {}) {
   const f = feats(p).filter(x => !['food', 'cafe'].includes(x)).slice(0, 2);
-  return `<a class="pc" href="${placeUrl(p)}"><div class="pc-img">${pic(p.images[0], { alt: p.name, w: 400, h: opts.square ? 400 : 300, want: 480, sizes: opts.sizes || '(max-width:767px) 46vw, 270px', defer: opts.defer })}${opts.rank ? `<span class="rank r${opts.rank}">${opts.rank}</span>` : `<span class="b-type">${typeKo(p)}</span>`}<span class="fav" aria-hidden="true">♡</span></div>
+  const aff = affOfPlace(p);
+  return `<a class="pc" ${aff ? affLink(aff.affiliate_url, 'stay_place_card', { region: p.region, place: p.short_id }) : `href="${placeUrl(p)}"`}><div class="pc-img">${pic(p.images[0], { alt: p.name, w: 400, h: opts.square ? 400 : 300, want: 480, sizes: opts.sizes || '(max-width:767px) 46vw, 270px', defer: opts.defer })}${opts.rank ? `<span class="rank r${opts.rank}">${opts.rank}</span>` : `<span class="b-type">${typeKo(p)}</span>`}<span class="fav" aria-hidden="true">♡</span></div>
 <div class="pc-body"><p class="meta">${typeKo(p)} · ${esc(dong(p))}</p><strong>${esc(p.name)}</strong>${p.ai?.one_liner ? `<p class="pc-one">${esc(cut(p.ai.one_liner, 34))}</p>` : ''}${f.length ? `<p class="chips-s">${f.map(x => `<span>${FEAT_LABEL[x]}</span>`).join('')}</p>` : ''}</div></a>`;
 }
 // 목록 카드 (PC 가로형 / 모바일 세로형)
@@ -314,12 +324,13 @@ function listCard(p, i, r, opts = {}) {
   const ai = p.ai || {};
   const f = feats(p);
   const thumbs = p.images.slice(1, 4);
-  const st = matchStayFor(p, r);
+  const st = affOfPlace(p) || matchStayFor(p, r);
+  const stA = affOfPlace(p); const mainHref = stA ? affLink(stA.affiliate_url, 'list_card_main', { region: r.slug, place: p.short_id }) : `href="${placeUrl(p)}"`;
   const specs = [['🅿', p.parking_info ? cut(p.parking_info, 42) : '주차 정보 없음'], ['🗓', p.rest_day ? cut(p.rest_day, 42) : '휴무 정보 없음'], ['₩', p.fee ? cut(p.fee, 42) : (p.menu ? cut(p.menu, 42) : '요금 정보 없음')], ['🕐', p.opening_hours ? cut(p.opening_hours, 42) : '운영시간 확인 필요']];
   return `<article class="lcard" id="p-${p.short_id}" data-f="${f.join(' ')}" data-i="${i}" data-name="${esc(p.name)}" data-idx="${infoIdx(p)}"${p.lat ? ` data-lat="${p.lat}" data-lng="${p.lng}"` : ''}>
-<div class="lcard-media"><a class="lcard-img" href="${placeUrl(p)}">${pic(p.images[0], { alt: p.name, w: 480, h: 360, want: 480, sizes: thumbs.length ? '(max-width:767px) 33vw, 240px' : '(max-width:767px) 100vw, 240px' })}</a>${thumbs.length ? `<div class="lcard-thumbs">${thumbs.map((u, k) => pic(u, { alt: `${p.name} 사진 ${k + 2}`, w: 76, h: 76, want: 200, sizes: '(max-width:767px) 33vw, 76px' })).join('')}</div>` : ''}</div>
+<div class="lcard-media"><a class="lcard-img" ${mainHref}>${pic(p.images[0], { alt: p.name, w: 480, h: 360, want: 480, sizes: thumbs.length ? '(max-width:767px) 33vw, 240px' : '(max-width:767px) 100vw, 240px' })}</a>${thumbs.length ? `<div class="lcard-thumbs">${thumbs.map((u, k) => pic(u, { alt: `${p.name} 사진 ${k + 2}`, w: 76, h: 76, want: 200, sizes: '(max-width:767px) 33vw, 76px' })).join('')}</div>` : ''}</div>
 <div class="lcard-body">
-<h3>${opts.num === false ? '' : `<span class="num">${i + 1}.</span>`}<a href="${placeUrl(p)}">${esc(p.name)}</a><button class="save" type="button" data-save="${p.short_id}" aria-label="저장">♡</button></h3>
+<h3>${opts.num === false ? '' : `<span class="num">${i + 1}.</span>`}<a ${mainHref}>${esc(p.name)}</a><button class="save" type="button" data-save="${p.short_id}" aria-label="저장">♡</button></h3>
 <p class="lcard-meta"><b class="idx" title="공공데이터 항목이 얼마나 채워졌는지 보여 주는 놀러가 자체 지수예요">정보 완성도 ${infoIdx(p)}</b> · ${esc(dong(p))} · ${typeKo(p)}</p>
 ${f.length ? `<p class="chips-s">${f.slice(0, 4).map((x, k) => `<span${k === 0 ? ' class="on"' : ''}>${FEAT_LABEL[x]}</span>`).join('')}</p>` : ''}
 <ul class="specrow">${specs.map(([ic, t]) => `<li><i>${ic}</i>${esc(t)}</li>`).join('')}</ul>
