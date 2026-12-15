@@ -339,7 +339,7 @@ function platformBar(region, generic, pos) {
   // 숙소 링크는 모두 제휴 링크로만: 지역 전체 제휴 링크(generic)가 없으면 그 지역 첫 제휴 숙소 링크, 둘 다 없으면 막대를 그리지 않는다
   const aff = generic || LODGING.find(l => l.region === region.slug && l.affiliate_url);
   if (!aff) return '';
-  return `<div class="plat-bar"><strong>${esc(region.name)} 숙소, 할인 가격부터 비교해 보세요</strong><div class="plat-links"><a class="plat plat-aff" ${affLink(aff.affiliate_url, pos + '_plat', { region: region.slug })}>${esc(region.name)} 숙소 할인 가격보기 ›</a></div><small>가격과 리뷰는 예약 화면에서 확인하세요.</small></div>`;
+  return `<div class="plat-bar"><strong>${esc(region.name)} 숙소, 할인 가격부터 비교해 보세요</strong><div class="plat-links"><a class="plat plat-aff" ${affLink(aff.affiliate_url, pos + '_plat', { region: region.slug })}>${generic ? `${esc(region.name)} 숙소` : esc(cleanStay(aff.title))} 할인 가격보기 ›</a></div><small>가격과 리뷰는 예약 화면에서 확인하세요.</small></div>`;
 }
 // 결제혜택·할인정보: 금액·조건은 공식 페이지에서 확인 (지어내기 금지), 확인일 표기
 function benefitBar(region) {
