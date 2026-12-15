@@ -653,6 +653,10 @@ main [id]{scroll-margin-top:170px}
 .plat{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--brand);border-radius:var(--r-pill);color:var(--brand);font-weight:700;font-size:14px}
 .plat-aff{background:var(--brand);color:#fff}
 .plat-bar small{color:var(--sub);font-size:12px;line-height:1.5;display:block}
+.tc-pick{margin:4px 0 10px;padding-top:10px;border-top:1px dashed var(--line)}
+.tc-name{margin:0 0 8px;font-size:14px;color:var(--ink);line-height:1.5}
+.tc-badge{display:inline-block;margin-right:6px;padding:2px 8px;border-radius:var(--r-pill);background:#03c75a;color:#fff;font-size:12px;font-weight:700}
+.plat-bar .tc-disc{margin-top:6px}
 @media (max-width:767px){.plat{flex:1 1 100%;justify-content:center}}
 
 /* 혜택 바 + 근처 숙소 사진 */

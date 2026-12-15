@@ -1,0 +1,4 @@
+{
+  "_note": "네이버 여행 커넥트(브랜드커넥트) 패키지·투어 제휴 링크. 발급 계정 stillsk. 지역 slug(국내 config/regions.json, 해외 data/overseas/*.json 파일명)별로 1개. href 는 브랜드커넥트에서 발급한 naver.me 단축링크만 넣는다(직접 만든 주소 금지). href 가 비어 있으면 그 지역에는 버튼과 고지가 나오지 않는다. name·duration 은 발급 화면의 상품명·일정을 그대로, checked 는 확인일. 가격은 자주 바뀌어 넣지 않는다.",
+  "picks": {}
+}
