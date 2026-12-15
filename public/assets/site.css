@@ -722,3 +722,9 @@ main [id]{scroll-margin-top:170px}
 .g-thumb{margin:0 0 16px}.g-thumb img{width:100%;height:auto;border-radius:12px;display:block}.g-thumb figcaption{font-size:12px;color:#777;margin-top:4px}
 .g-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.g-gallery figure{margin:0}.g-gallery img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px}.g-gallery .note{grid-column:1/-1;margin:0}
 @media(max-width:767px){.g-gallery{grid-template-columns:repeat(2,1fr)}}
+/* 여행칼럼 */
+.col-kicker{font-size:13px;font-weight:700;color:var(--sub);margin:0 0 6px}.col-kicker a{color:inherit}
+.col-grid>.city-card{grid-column:auto!important}.col-grid .city-main img{aspect-ratio:1200/630!important}
+.col-grid .city-txt strong{font-size:19px;line-height:1.3}
+.col-grid .city-links a{display:block;font-size:13px;color:var(--body);line-height:1.45}
+@media (max-width:767px){.col-grid{grid-template-columns:1fr}.col-grid .city-txt strong{font-size:17px}}
