@@ -895,24 +895,30 @@ function guideProducts(g) {
   const slugs = [...new Set([...(g.regions || []), ...(g.region ? [g.region] : [])])].slice(0, 2);
   const text = JSON.stringify(g.blocks || []) + (g.lead || '') + (g.h1 || '');
   const out = [];
+  const heroOr = slug => exists(path.join(OUT, 'img/hero', slug + '.jpg')) ? `/img/hero/${slug}.jpg` : '/img/situ/stay.jpg';
   for (const slug of slugs) {
     const r = REGIONS.find(x => x.slug === slug); if (!r) continue;
-    const { picked, generic } = lodgingFor(slug, g.stays ?? 3);
+    let { picked, generic } = lodgingFor(slug, g.stays ?? 3);
+    // stay_near: 글 주제 위치(예: 제주공항) 근처 숙소를 먼저
+    if (g.stay_near) { const near = LODGING.filter(l => l.region === slug && !isGenericStay(l) && String(l.area || '').includes(g.stay_near)).map(l => ({ ...l, img: stayPhoto(l) })); picked = [...near, ...picked.filter(l => !near.some(n => n.id === l.id))].slice(0, g.stays ?? 3); }
     const tours = TOURS.filter(t => t.region === slug && text.includes(t.title.replace(r.name, '').trim()));
     if (!picked.length && !tours.length && !generic) continue;
     const pos = `guide_${g.url.split('/').pop()}`;
-    out.push(`<section class="sec guide-aff">${secHd(`${esc(r.name)} 숙소·입장권, 이 글과 함께 보기`)}<div class="hscroll">${[...tours.map(t => `<a class="stay-card" ${affLink(t.affiliate_url, pos + '_tour', { region: slug })}><div class="stay-img">${pic(`/img/hero/${slug}.jpg`, { alt: '', w: 400, h: 250, want: 400, sizes: '(max-width:767px) 72vw, 260px' })}</div><div class="stay-body"><strong>${esc(t.title)}</strong><span class="stay-meta">투어·입장권</span><span class="stay-cta">할인 가격보기 ›</span></div></a>`), ...picked.map((l, k) => `<a class="stay-card" ${affLink(l.affiliate_url, pos + '_stay', { region: slug })}><div class="stay-img">${pic(l.img || `/img/hero/${slug}.jpg`, { alt: l.img ? l.title : '', w: 400, h: 250, want: 400, sizes: '(max-width:767px) 72vw, 260px', defer: k >= 2 })}</div><div class="stay-body"><strong>${esc(l.title)}</strong>${l.area ? `<small class="stay-area">${esc(cut(l.area, 26))}</small>` : ''}<span class="stay-cta">할인 가격보기 ›</span></div></a>`)].join('')}</div>${generic ? `<p class="sec-sub"><a class="more" ${affLink(generic.affiliate_url, pos + '_all', { region: slug })}>${esc(r.name)} 숙소 전체 할인 가격보기 ›</a></p>` : ''}<p class="disc">${DISCLOSURE}</p></section>`);
+    out.push(`<section class="sec guide-aff">${secHd(`${esc(r.name)} 숙소·입장권, 이 글과 함께 보기`)}<div class="hscroll">${[...tours.map(t => `<a class="stay-card" ${affLink(t.affiliate_url, pos + '_tour', { region: slug })}><div class="stay-img">${pic(heroOr(slug), { alt: '', w: 400, h: 250, want: 400, sizes: '(max-width:767px) 72vw, 260px' })}</div><div class="stay-body"><strong>${esc(t.title)}</strong><span class="stay-meta">투어·입장권</span><span class="stay-cta">할인 가격보기 ›</span></div></a>`), ...picked.map((l, k) => `<a class="stay-card" ${affLink(l.affiliate_url, pos + '_stay', { region: slug })}><div class="stay-img">${pic(l.img || heroOr(slug), { alt: l.img ? l.title : '', w: 400, h: 250, want: 400, sizes: '(max-width:767px) 72vw, 260px', defer: k >= 2 })}</div><div class="stay-body"><strong>${esc(l.title)}</strong>${l.area ? `<small class="stay-area">${esc(cut(l.area, 26))}</small>` : ''}<span class="stay-cta">할인 가격보기 ›</span></div></a>`)].join('')}</div>${generic ? `<p class="sec-sub"><a class="more" ${affLink(generic.affiliate_url, pos + '_all', { region: slug })}>${esc(r.name)} 숙소 전체 할인 가격보기 ›</a></p>` : ''}<p class="disc">${DISCLOSURE}</p></section>`);
   }
   return out.join('');
 }
 for (const g of GUIDES) {
   const parts = [];
   const prod = guideProducts(g); let prodPlaced = false;
+  if (g.thumb && exists(path.join('public', g.thumb))) parts.push(`<figure class="g-thumb">${pic('/' + g.thumb, { alt: g.h1, w: 1200, h: 630, eager: true, prio: true, sizes: '(max-width:767px) 100vw, 760px' })}<figcaption>${AI_BADGE} 배경은 AI 생성 이미지, 문구는 놀러가 편집</figcaption></figure>`);
   if (g.lead) parts.push(`<p class="lead">${esc(g.lead)}</p>`);
   for (const b of (g.blocks || [])) {
     if (b.h2) parts.push(`<h2>${esc(b.h2)}</h2>`);
     for (const t of (b.p || [])) parts.push(`<p>${esc(t)}</p>`);
     if (b.ul) parts.push(`<ul>${b.ul.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`);
+    if (b.gallery) { const gp = ALL.find(p => p.name === b.gallery); const imgs = gp && gp.image_license === 'Type1' ? (gp.images || []).slice(0, 3) : []; if (imgs.length) parts.push(`<div class="g-gallery">${imgs.map((u, k) => `<figure>${pic(u, { alt: `${gp.name} 사진 ${k + 1}`, w: 400, h: 267, want: 480, sizes: '(max-width:767px) 50vw, 250px' })}</figure>`).join('')}<p class="note">사진: 한국관광공사(공공누리 제1유형) — ${esc(gp.name)}</p></div>`); }
+    if (b.table) parts.push(`<div class="tbl-wrap"><table class="cmp"><thead><tr>${b.table[0].map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${b.table.slice(1).map(r => `<tr>${r.map((c, k) => k ? `<td>${esc(c)}</td>` : `<th scope="row">${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`);
     if (b.places) {
       const ps = b.places.map(n => ALL.find(p => p.name === n)).filter(Boolean);
       if (ps.length) parts.push(`<div class="hscroll">${ps.map(p => pcCard(p)).join('')}</div>`);
@@ -928,7 +934,7 @@ for (const g of GUIDES) {
   if ((g.faq || []).length) parts.push(faqBlock(g.faq));
   const gBody = `<div class="wrap prose"><h1>${esc(g.h1)}</h1>${parts.join('')}<p class="muted">최종 확인 ${esc(g.updated || BUILD_DATE)}</p></div>`;
   const gCrumbs = [['홈', '/'], ['여행 가이드', '/guides'], [g.h1, g.url]];
-  write(g.url, layout({ title: `${g.title} | 놀러가`, desc: g.desc || cut(g.lead || '', 150), canonical: g.url, body: gBody, crumbs: gCrumbs,
+  write(g.url, layout({ title: `${g.title} | 놀러가`, ...(g.thumb ? { og: '/' + g.thumb } : {}), desc: g.desc || cut(g.lead || '', 150), canonical: g.url, body: gBody, crumbs: gCrumbs,
     jsonld: [crumbLd(gCrumbs), ...((g.faq || []).length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])] }));
 }
 if (GUIDES.length) {

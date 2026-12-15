@@ -719,3 +719,6 @@ main [id]{scroll-margin-top:170px}
 .benefit-card em{font-style:normal;font-weight:800;font-size:13px;color:#e05a2b;margin-top:auto;padding-top:4px}
 .benefit-bar>small{color:var(--sub);font-size:12px;line-height:1.5;display:block}
 @media (max-width:767px){.benefit-bar{padding:12px;margin:12px 0}.benefit-grid{grid-template-columns:repeat(2,1fr);gap:8px}.benefit-hd strong{font-size:16px}.benefit-card{padding:9px 10px}.benefit-card b{font-size:13px}}
+.g-thumb{margin:0 0 16px}.g-thumb img{width:100%;height:auto;border-radius:12px;display:block}.g-thumb figcaption{font-size:12px;color:#777;margin-top:4px}
+.g-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.g-gallery figure{margin:0}.g-gallery img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px}.g-gallery .note{grid-column:1/-1;margin:0}
+@media(max-width:767px){.g-gallery{grid-template-columns:repeat(2,1fr)}}
