@@ -3,31 +3,31 @@
  "images": {
   "danyang": {
    "name": "단양",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Danyang_Bridge.JPG/800px-Danyang_Bridge.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Danyang_Bridge.JPG/960px-Danyang_Bridge.JPG",
    "desc": "남한강 위 붉은 아치교와 산 풍경",
    "source": "Wikimedia Commons"
   },
   "tongyeong": {
    "name": "통영",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Korea-Tongyeong-Cityscape-03.jpg/800px-Korea-Tongyeong-Cityscape-03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Korea-Tongyeong-Cityscape-03.jpg/960px-Korea-Tongyeong-Cityscape-03.jpg",
    "desc": "항구를 둘러싼 통영 해안 도시 전경",
    "source": "Wikimedia Commons"
   },
   "geoje": {
    "name": "거제",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Okpo_mountain_view.jpg/800px-Okpo_mountain_view.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Okpo_mountain_view.jpg/960px-Okpo_mountain_view.jpg.webp",
    "desc": "산과 바다가 어우러진 거제 옥포 전경",
    "source": "Wikimedia Commons"
   },
   "namhae": {
    "name": "남해",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Namhae_Bridge-edit.jpg/800px-Namhae_Bridge-edit.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Namhae_Bridge-edit.jpg/960px-Namhae_Bridge-edit.jpg.webp",
    "desc": "벚꽃과 함께 보이는 붉은 남해대교",
    "source": "Wikimedia Commons"
   },
   "suncheon": {
    "name": "순천",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/20181231_Suncheon_Bay_003.jpg/800px-20181231_Suncheon_Bay_003.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/20181231_Suncheon_Bay_003.jpg/960px-20181231_Suncheon_Bay_003.jpg",
    "desc": "순천만 갯벌과 갈대밭 전경",
    "source": "Wikimedia Commons"
   },
@@ -39,85 +39,85 @@
   },
   "gunsan": {
    "name": "군산",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Gunsan_city_2.jpg/800px-Gunsan_city_2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Gunsan_city_2.jpg/960px-Gunsan_city_2.jpg",
    "desc": "군산 도심 전경",
    "source": "Wikimedia Commons"
   },
   "gongju": {
    "name": "공주",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Geumseoru_Gate_Pavilion_of_Gongsanseong_Fortress_%282%29.jpg/800px-Geumseoru_Gate_Pavilion_of_Gongsanseong_Fortress_%282%29.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Geumseoru_Gate_Pavilion_of_Gongsanseong_Fortress_%282%29.jpg/960px-Geumseoru_Gate_Pavilion_of_Gongsanseong_Fortress_%282%29.jpg.webp",
    "desc": "공산성 금서루와 성벽",
    "source": "Wikimedia Commons"
   },
   "buyeo": {
    "name": "부여",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Baekje_Royal_Tombs_Park.jpg/800px-Baekje_Royal_Tombs_Park.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Baekje_Royal_Tombs_Park.jpg/960px-Baekje_Royal_Tombs_Park.jpg.webp",
    "desc": "부여 능산리 백제왕릉원 고분군",
    "source": "Wikimedia Commons"
   },
   "andong": {
    "name": "안동",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Hahoe_Folk_Village_02.jpg/800px-Hahoe_Folk_Village_02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Hahoe_Folk_Village_02.jpg/960px-Hahoe_Folk_Village_02.jpg",
    "desc": "낙동강변 안동 하회마을 전경",
    "source": "Wikimedia Commons"
   },
   "pohang": {
    "name": "포항",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pohang_spot.jpg/800px-Pohang_spot.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pohang_spot.jpg/960px-Pohang_spot.jpg",
    "desc": "바다 위로 뻗은 포항 해안 산책로",
    "source": "Wikimedia Commons"
   },
   "ulsan": {
    "name": "울산",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Shade_Of_Taehwagang_%2871978891%29.jpeg/800px-Shade_Of_Taehwagang_%2871978891%29.jpeg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Shade_Of_Taehwagang_%2871978891%29.jpeg/960px-Shade_Of_Taehwagang_%2871978891%29.jpeg",
    "desc": "태화강과 울산 도심 야경",
    "source": "Wikimedia Commons"
   },
   "gwangju": {
    "name": "광주",
-   "url": "https://upload.wikimedia.org/wikivoyage/en/thumb/8/84/Asia_culture_center_Gwangju_metropolitan_city_20190521_083502.jpg/800px-Asia_culture_center_Gwangju_metropolitan_city_20190521_083502.jpg",
+   "url": "https://upload.wikimedia.org/wikivoyage/en/thumb/8/84/Asia_culture_center_Gwangju_metropolitan_city_20190521_083502.jpg/960px-Asia_culture_center_Gwangju_metropolitan_city_20190521_083502.jpg",
    "desc": "광주 국립아시아문화전당",
    "source": "Wikimedia Commons"
   },
   "cheongju": {
    "name": "청주",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Cheongju_Sangdangsangseong.jpg/800px-Cheongju_Sangdangsangseong.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Cheongju_Sangdangsangseong.jpg/960px-Cheongju_Sangdangsangseong.jpg",
    "desc": "청주 상당산성 성문과 잔디밭",
    "source": "Wikimedia Commons"
   },
   "chuncheon": {
    "name": "춘천",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Chuncheon-01.jpg/800px-Chuncheon-01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Chuncheon-01.jpg/960px-Chuncheon-01.jpg",
    "desc": "강 위 아치교와 춘천 도심·산 풍경",
    "source": "Wikimedia Commons"
   },
   "gapyeong": {
    "name": "가평",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Gapyeong_Railway_Bridge_October_15%2C_2019_Southward_Gyeonggi-do_Gangwon-do_%2848902273341%29.jpg/800px-Gapyeong_Railway_Bridge_October_15%2C_2019_Southward_Gyeonggi-do_Gangwon-do_%2848902273341%29.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Gapyeong_Railway_Bridge_October_15%2C_2019_Southward_Gyeonggi-do_Gangwon-do_%2848902273341%29.jpg/960px-Gapyeong_Railway_Bridge_October_15%2C_2019_Southward_Gyeonggi-do_Gangwon-do_%2848902273341%29.jpg.webp",
    "desc": "북한강 위 가평 철교와 산 풍경",
    "source": "Wikimedia Commons"
   },
   "yangpyeong": {
    "name": "양평",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Korea_Korail_Temple_Stay_42_%2814593677842%29.jpg/800px-Korea_Korail_Temple_Stay_42_%2814593677842%29.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Korea_Korail_Temple_Stay_42_%2814593677842%29.jpg/960px-Korea_Korail_Temple_Stay_42_%2814593677842%29.jpg",
    "desc": "양평 용문사 전각과 숲",
    "source": "Wikimedia Commons"
   },
   "paju": {
    "name": "파주",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/%ED%8C%8C%EC%A3%BC_%EC%82%BC%EB%A6%89_-_%EA%B3%B5%EB%A6%89_%EC%A0%84%EA%B2%BD.jpg/800px-%ED%8C%8C%EC%A3%BC_%EC%82%BC%EB%A6%89_-_%EA%B3%B5%EB%A6%89_%EC%A0%84%EA%B2%BD.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/%ED%8C%8C%EC%A3%BC_%EC%82%BC%EB%A6%89_-_%EA%B3%B5%EB%A6%89_%EC%A0%84%EA%B2%BD.jpg/960px-%ED%8C%8C%EC%A3%BC_%EC%82%BC%EB%A6%89_-_%EA%B3%B5%EB%A6%89_%EC%A0%84%EA%B2%BD.jpg.webp",
    "desc": "파주 삼릉(공릉) 전경, 전통 왕릉 건축과 잔디·나무 풍경",
    "source": "Wikimedia Commons"
   },
   "hwaseong": {
    "name": "화성",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/%EB%A0%88%EC%9D%B4%ED%81%AC%EA%BC%AC%EB%AA%A8_%EC%A0%84%EA%B2%BD_%285%29.jpg/800px-%EB%A0%88%EC%9D%B4%ED%81%AC%EA%BC%AC%EB%AA%A8_%EC%A0%84%EA%B2%BD_%285%29.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/%EB%A0%88%EC%9D%B4%ED%81%AC%EA%BC%AC%EB%AA%A8_%EC%A0%84%EA%B2%BD_%285%29.jpg/960px-%EB%A0%88%EC%9D%B4%ED%81%AC%EA%BC%AC%EB%AA%A8_%EC%A0%84%EA%B2%BD_%285%29.jpg",
    "desc": "화성시 동탄 레이크꼬모·호수에 비친 고층 아파트 황혼 전경 (수원화성 아님)",
    "source": "Wikimedia Commons"
   },
   "taean": {
    "name": "태안",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Gauido_at_Taeanhaean_National_Park_image_2.jpg/800px-Gauido_at_Taeanhaean_National_Park_image_2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Gauido_at_Taeanhaean_National_Park_image_2.jpg/960px-Gauido_at_Taeanhaean_National_Park_image_2.jpg",
    "desc": "태안해안국립공원 가의도 해안·작은 바위섬 풍경 (500px 썸네일)",
    "source": "Wikimedia Commons"
   },
@@ -129,61 +129,61 @@
   },
   "chungju": {
    "name": "충주",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Chungjuho_Lake_%286%29.jpg/800px-Chungjuho_Lake_%286%29.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Chungjuho_Lake_%286%29.jpg/960px-Chungjuho_Lake_%286%29.jpg",
    "desc": "산 정상에서 본 충주호와 녹색 산줄기·운해 파노라마",
    "source": "Wikimedia Commons"
   },
   "jecheon": {
    "name": "제천",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Mount_Worak_Korea_242.jpg/800px-Mount_Worak_Korea_242.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Mount_Worak_Korea_242.jpg/960px-Mount_Worak_Korea_242.jpg",
    "desc": "월악산국립공원 바위 전망대에서 본 산악 풍경",
    "source": "Wikimedia Commons"
   },
   "yeongwol": {
    "name": "영월",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Miniature_Shape_of_the_Korean_Peninsula%2C_Yeongwol.jpg/800px-Miniature_Shape_of_the_Korean_Peninsula%2C_Yeongwol.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Miniature_Shape_of_the_Korean_Peninsula%2C_Yeongwol.jpg/960px-Miniature_Shape_of_the_Korean_Peninsula%2C_Yeongwol.jpg",
    "desc": "영월 한반도지형, 강이 굽이치는 녹색 언덕 풍경",
    "source": "Wikimedia Commons"
   },
   "pyeongchang": {
    "name": "평창",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Pyeongchang_-_5932599581.jpg/800px-Pyeongchang_-_5932599581.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Pyeongchang_-_5932599581.jpg/960px-Pyeongchang_-_5932599581.jpg",
    "desc": "평창 눈 덮인 스키 슬로프 아래 리조트 황혼 풍경",
    "source": "Wikimedia Commons"
   },
   "jeongseon": {
    "name": "정선",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Jeongseon_banner_Traditional_Market_Train.jpg/800px-Jeongseon_banner_Traditional_Market_Train.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Jeongseon_banner_Traditional_Market_Train.jpg/960px-Jeongseon_banner_Traditional_Market_Train.jpg",
    "desc": "정선 초승달 모양 보행교와 숲이 우거진 산 풍경",
    "source": "Wikimedia Commons"
   },
   "samcheok": {
    "name": "삼척",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Korea-Samcheok-Beach-01.jpg/800px-Korea-Samcheok-Beach-01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Korea-Samcheok-Beach-01.jpg/960px-Korea-Samcheok-Beach-01.jpg",
    "desc": "삼척 해변, 청록빛 바다와 금빛 모래사장",
    "source": "Wikimedia Commons"
   },
   "yangyang": {
    "name": "양양",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Yangyang_Banner.jpg/800px-Yangyang_Banner.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Yangyang_Banner.jpg/960px-Yangyang_Banner.jpg.webp",
    "desc": "양양 해안 방파제 끝 빨간 등대와 바다 풍경",
    "source": "Wikimedia Commons"
   },
   "goseong": {
    "name": "고성",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/DMZ_in_Goseong.jpg/800px-DMZ_in_Goseong.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/DMZ_in_Goseong.jpg/960px-DMZ_in_Goseong.jpg.webp",
    "desc": "강원 고성 DMZ 인근 해안선·해변·먼 산 풍경",
    "source": "Wikimedia Commons"
   },
   "hongcheon": {
    "name": "홍천",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/%ED%99%8D%EC%B2%9C%EC%86%8C%EB%B0%A9%EC%84%9C_%EC%82%B0%EB%B6%88%EC%A7%84%EC%95%95_%EB%B0%8F_%EB%AC%B8%ED%99%94%EC%9E%AC_%ED%95%A9%EB%8F%99_%EC%86%8C%EB%B0%A9%ED%9B%88%EB%A0%A8%28%ED%99%8D%EC%B2%9C%ED%96%A5%EA%B5%90%29_DSC_4292.jpg/800px-%ED%99%8D%EC%B2%9C%EC%86%8C%EB%B0%A9%EC%84%9C_%EC%82%B0%EB%B6%88%EC%A7%84%EC%95%95_%EB%B0%8F_%EB%AC%B8%ED%99%94%EC%9E%AC_%ED%95%A9%EB%8F%99_%EC%86%8C%EB%B0%A9%ED%9B%88%EB%A0%A8%28%ED%99%8D%EC%B2%9C%ED%96%A5%EA%B5%90%29_DSC_4292.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/%ED%99%8D%EC%B2%9C%EC%86%8C%EB%B0%A9%EC%84%9C_%EC%82%B0%EB%B6%88%EC%A7%84%EC%95%95_%EB%B0%8F_%EB%AC%B8%ED%99%94%EC%9E%AC_%ED%95%A9%EB%8F%99_%EC%86%8C%EB%B0%A9%ED%9B%88%EB%A0%A8%28%ED%99%8D%EC%B2%9C%ED%96%A5%EA%B5%90%29_DSC_4292.jpg/960px-%ED%99%8D%EC%B2%9C%EC%86%8C%EB%B0%A9%EC%84%9C_%EC%82%B0%EB%B6%88%EC%A7%84%EC%95%95_%EB%B0%8F_%EB%AC%B8%ED%99%94%EC%9E%AC_%ED%95%A9%EB%8F%99_%EC%86%8C%EB%B0%A9%ED%9B%88%EB%A0%A8%28%ED%99%8D%EC%B2%9C%ED%96%A5%EA%B5%90%29_DSC_4292.jpg.webp",
    "desc": "홍천향교 전통 건축과 마당·뒷산 풍경",
    "source": "Wikimedia Commons"
   },
   "wonju": {
    "name": "원주",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Gangwon_Gamyeong%2C_in_Wonju%2C_Gangwon_Province%2C_South_Korea.jpg/800px-Gangwon_Gamyeong%2C_in_Wonju%2C_Gangwon_Province%2C_South_Korea.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Gangwon_Gamyeong%2C_in_Wonju%2C_Gangwon_Province%2C_South_Korea.jpg/960px-Gangwon_Gamyeong%2C_in_Wonju%2C_Gangwon_Province%2C_South_Korea.webp",
    "desc": "원주 강원감영 연못·정자와 뒤편 도심 풍경",
    "source": "Wikimedia Commons"
   },
@@ -195,25 +195,25 @@
   },
   "changwon": {
    "name": "창원",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Downtown_Changwon_%282010%29.jpg/800px-Downtown_Changwon_%282010%29.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Downtown_Changwon_%282010%29.jpg/960px-Downtown_Changwon_%282010%29.jpg.webp",
    "desc": "창원 도심 항공 파노라마와 배경 산줄기",
    "source": "Wikimedia Commons"
   },
   "gimhae": {
    "name": "김해",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Suro_Tomb.JPG/800px-Suro_Tomb.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Suro_Tomb.JPG/960px-Suro_Tomb.JPG",
    "desc": "김해 수로왕릉",
    "source": "Wikimedia Commons"
   },
   "milyang": {
    "name": "밀양",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Miryang_from_west4.jpg/800px-Miryang_from_west4.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Miryang_from_west4.jpg/960px-Miryang_from_west4.jpg.webp",
    "desc": "밀양강 너머 시가지와 산",
    "source": "Wikimedia Commons"
   },
   "gumi": {
    "name": "구미",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Nakdong_River_seen_from_Gumi_20260216.jpg/800px-Nakdong_River_seen_from_Gumi_20260216.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Nakdong_River_seen_from_Gumi_20260216.jpg/960px-Nakdong_River_seen_from_Gumi_20260216.jpg",
    "desc": "구미에서 본 낙동강",
    "source": "Wikimedia Commons"
   },
@@ -225,7 +225,7 @@
   },
   "mungyeong": {
    "name": "문경",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Saejae_Gyogwijeong.jpg/800px-Saejae_Gyogwijeong.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Saejae_Gyogwijeong.jpg/960px-Saejae_Gyogwijeong.jpg.webp",
    "desc": "문경새재 교귀정",
    "source": "Wikimedia Commons"
   },
@@ -237,61 +237,61 @@
   },
   "wando": {
    "name": "완도",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/%E8%8E%9E%E5%B2%9B%E5%89%8D%E6%99%AF.jpg/800px-%E8%8E%9E%E5%B2%9B%E5%89%8D%E6%99%AF.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/%E8%8E%9E%E5%B2%9B%E5%89%8D%E6%99%AF.jpg/500px-%E8%8E%9E%E5%B2%9B%E5%89%8D%E6%99%AF.jpg",
    "desc": "완도 해안 마을 전경",
    "source": "Wikimedia Commons"
   },
   "haenam": {
    "name": "해남",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/WV_banner_Haenam_Scenery.jpg/800px-WV_banner_Haenam_Scenery.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/WV_banner_Haenam_Scenery.jpg/960px-WV_banner_Haenam_Scenery.jpg.webp",
    "desc": "해남 해안 파노라마",
    "source": "Wikimedia Commons"
   },
   "damyang": {
    "name": "담양",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Korea-Damyang-Hanok_in_the_Bamboo_Forest-01.jpg/800px-Korea-Damyang-Hanok_in_the_Bamboo_Forest-01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Korea-Damyang-Hanok_in_the_Bamboo_Forest-01.jpg/960px-Korea-Damyang-Hanok_in_the_Bamboo_Forest-01.jpg",
    "desc": "담양 대나무숲 한옥",
    "source": "Wikimedia Commons"
   },
   "boseong": {
    "name": "보성",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Boseong_banner_Green_Tea_Plantation.jpg/800px-Boseong_banner_Green_Tea_Plantation.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Boseong_banner_Green_Tea_Plantation.jpg/960px-Boseong_banner_Green_Tea_Plantation.jpg.webp",
    "desc": "보성 녹차밭",
    "source": "Wikimedia Commons"
   },
   "gwangyang": {
    "name": "광양",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Seomjingang_MS3672.JPG/800px-Seomjingang_MS3672.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Seomjingang_MS3672.JPG/960px-Seomjingang_MS3672.JPG",
    "desc": "광양 섬진강 풍경",
    "source": "Wikimedia Commons"
   },
   "naju": {
    "name": "나주",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/2014-12-03_Buildings_in_Naju.jpg/800px-2014-12-03_Buildings_in_Naju.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/2014-12-03_Buildings_in_Naju.jpg/960px-2014-12-03_Buildings_in_Naju.jpg.webp",
    "desc": "나주 시가지 설경",
    "source": "Wikimedia Commons"
   },
   "iksan": {
    "name": "익산",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/%EC%9D%B5%EC%82%B0_%EB%AF%B8%EB%A5%B5%EC%82%AC%EC%A7%80_%EC%84%9D%ED%83%91%282019%EB%85%84%29_%EC%95%BC%EA%B2%BD.jpg/800px-%EC%9D%B5%EC%82%B0_%EB%AF%B8%EB%A5%B5%EC%82%AC%EC%A7%80_%EC%84%9D%ED%83%91%282019%EB%85%84%29_%EC%95%BC%EA%B2%BD.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/%EC%9D%B5%EC%82%B0_%EB%AF%B8%EB%A5%B5%EC%82%AC%EC%A7%80_%EC%84%9D%ED%83%91%282019%EB%85%84%29_%EC%95%BC%EA%B2%BD.jpg/960px-%EC%9D%B5%EC%82%B0_%EB%AF%B8%EB%A5%B5%EC%82%AC%EC%A7%80_%EC%84%9D%ED%83%91%282019%EB%85%84%29_%EC%95%BC%EA%B2%BD.jpg",
    "desc": "익산 미륵사지 석탑 야경",
    "source": "Wikimedia Commons"
   },
   "namwon": {
    "name": "남원",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Namwon6.jpg/800px-Namwon6.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Namwon6.jpg/960px-Namwon6.jpg.webp",
    "desc": "남원 시가지와 지리산 자락",
    "source": "Wikimedia Commons"
   },
   "muju": {
    "name": "무주",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Mujugun_County_01_%2816240154773%29.jpg/800px-Mujugun_County_01_%2816240154773%29.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Mujugun_County_01_%2816240154773%29.jpg/960px-Mujugun_County_01_%2816240154773%29.jpg",
    "desc": "무주 읍내와 산세 항공뷰",
    "source": "Wikimedia Commons"
   },
   "seosan": {
    "name": "서산",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Seosan_Banner.jpg/800px-Seosan_Banner.jpg.webp",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Seosan_Banner.jpg/960px-Seosan_Banner.jpg.webp",
    "desc": "서산 해미읍성",
    "source": "Wikimedia Commons"
   },
@@ -303,37 +303,37 @@
   },
   "rome": {
    "name": "로마",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Colosseum%2C_Rome_-_panoramio_-_Colin_W_%283%29.jpg/800px-Colosseum%2C_Rome_-_panoramio_-_Colin_W_%283%29.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Colosseum%2C_Rome_-_panoramio_-_Colin_W_%283%29.jpg/960px-Colosseum%2C_Rome_-_panoramio_-_Colin_W_%283%29.jpg",
    "desc": "로마 콜로세움",
    "source": "Wikimedia Commons"
   },
   "barcelona": {
    "name": "바르셀로나",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/ES-BCN-sagr-fam-01.jpg/800px-ES-BCN-sagr-fam-01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/ES-BCN-sagr-fam-01.jpg/960px-ES-BCN-sagr-fam-01.jpg",
    "desc": "바르셀로나 사그라다 파밀리아",
    "source": "Wikimedia Commons"
   },
   "london": {
    "name": "런던",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/LondonTowerBridge2004-08-03.jpg/800px-LondonTowerBridge2004-08-03.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/LondonTowerBridge2004-08-03.jpg/960px-LondonTowerBridge2004-08-03.jpg",
    "desc": "런던 타워브리지",
    "source": "Wikimedia Commons"
   },
   "prague": {
    "name": "프라하",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Praha_Charles_Bridge_20170430_01.jpg/800px-Praha_Charles_Bridge_20170430_01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Praha_Charles_Bridge_20170430_01.jpg/960px-Praha_Charles_Bridge_20170430_01.jpg",
    "desc": "프라하 카를교와 블타바강",
    "source": "Wikimedia Commons"
   },
   "vienna": {
    "name": "빈",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Wien_-_Schloss_Sch%C3%B6nbrunn_-_from_Gloriette_-_2018-08-23.jpg/800px-Wien_-_Schloss_Sch%C3%B6nbrunn_-_from_Gloriette_-_2018-08-23.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Wien_-_Schloss_Sch%C3%B6nbrunn_-_from_Gloriette_-_2018-08-23.jpg/960px-Wien_-_Schloss_Sch%C3%B6nbrunn_-_from_Gloriette_-_2018-08-23.jpg",
    "desc": "빈 쇤브룬 궁전",
    "source": "Wikimedia Commons"
   },
   "budapest": {
    "name": "부다페스트",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Hungarian_Parliament_Building_from_across_the_Danube_at_night%2C_Budapest_%2821966605546%29.jpg/800px-Hungarian_Parliament_Building_from_across_the_Danube_at_night%2C_Budapest_%2821966605546%29.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Hungarian_Parliament_Building_from_across_the_Danube_at_night%2C_Budapest_%2821966605546%29.jpg/960px-Hungarian_Parliament_Building_from_across_the_Danube_at_night%2C_Budapest_%2821966605546%29.jpg",
    "desc": "부다페스트 국회의사당 야경",
    "source": "Wikimedia Commons"
   },
@@ -345,19 +345,19 @@
   },
   "lisbon": {
    "name": "리스본",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Lisbon_alfalma.jpg/800px-Lisbon_alfalma.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Lisbon_alfalma.jpg/960px-Lisbon_alfalma.jpg",
    "desc": "리스본 알파마 구시가지",
    "source": "Wikimedia Commons"
   },
   "athens": {
    "name": "아테네",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Acropolis_Athens_Greece.jpg/800px-Acropolis_Athens_Greece.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Acropolis_Athens_Greece.jpg/960px-Acropolis_Athens_Greece.jpg",
    "desc": "아테네 아크로폴리스",
    "source": "Wikimedia Commons"
   },
   "interlaken": {
    "name": "인터라켄",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Interlaken%2C_Zwitserland.jpg/800px-Interlaken%2C_Zwitserland.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Interlaken%2C_Zwitserland.jpg/960px-Interlaken%2C_Zwitserland.jpg",
    "desc": "인터라켄 마을과 알프스",
    "source": "Wikimedia Commons"
   },
@@ -381,7 +381,7 @@
   },
   "venice": {
    "name": "베네치아",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Venecia%2C_Venedig.jpg/800px-Venecia%2C_Venedig.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Venecia%2C_Venedig.jpg/960px-Venecia%2C_Venedig.jpg",
    "desc": "베네치아 대운하",
    "source": "Wikimedia Commons"
   },
@@ -393,7 +393,7 @@
   },
   "reykjavik": {
    "name": "레이캬비크",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Reykjav%C3%ADk_5545_%28cropped%29.JPG/800px-Reykjav%C3%ADk_5545_%28cropped%29.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Reykjav%C3%ADk_5545_%28cropped%29.JPG/960px-Reykjav%C3%ADk_5545_%28cropped%29.JPG",
    "desc": "레이캬비크 시가지 전경",
    "source": "Wikimedia Commons"
   },
@@ -411,19 +411,19 @@
   },
   "copenhagen": {
    "name": "코펜하겐",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Copenhagen_Wikivoyage_banner.jpg/800px-Copenhagen_Wikivoyage_banner.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Copenhagen_Wikivoyage_banner.jpg/960px-Copenhagen_Wikivoyage_banner.jpg",
    "desc": "코펜하겐 항구 스카이라인",
    "source": "Wikimedia Commons"
   },
   "helsinki": {
    "name": "헬싱키",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Helsinki_July_2013-27a.jpg/800px-Helsinki_July_2013-27a.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Helsinki_July_2013-27a.jpg/960px-Helsinki_July_2013-27a.jpg",
    "desc": "헬싱키 대성당",
    "source": "Wikimedia Commons"
   },
   "dublin": {
    "name": "더블린",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/20130807_dublin092.JPG/800px-20130807_dublin092.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/20130807_dublin092.JPG/960px-20130807_dublin092.JPG",
    "desc": "더블린 리피강변",
    "source": "Wikimedia Commons"
   },
@@ -435,13 +435,13 @@
   },
   "istanbul": {
    "name": "이스탄불",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Istanbul_Banner.jpg/800px-Istanbul_Banner.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Istanbul_Banner.jpg/960px-Istanbul_Banner.jpg",
    "desc": "이스탄불 구시가지 스카이라인",
    "source": "Wikimedia Commons"
   },
   "brussels": {
    "name": "브뤼셀",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Grand_place_brussels_WQ3.jpg/800px-Grand_place_brussels_WQ3.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Grand_place_brussels_WQ3.jpg/500px-Grand_place_brussels_WQ3.jpg",
    "desc": "브뤼셀 그랑플라스",
    "source": "Wikimedia Commons"
   },
@@ -459,7 +459,7 @@
   },
   "japan": {
    "name": "일본",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Tokyo_Tower_M4854.jpg/800px-Tokyo_Tower_M4854.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Tokyo_Tower_M4854.jpg/960px-Tokyo_Tower_M4854.jpg",
    "desc": "도쿄타워",
    "source": "Wikimedia Commons"
   }
