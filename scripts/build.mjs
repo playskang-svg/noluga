@@ -459,6 +459,8 @@ function coupangStrip(pos) {
 }
 // 본문 상단 컴팩트 쿠팡 CTA 1개(기존 중단·결론 카드 3개와 합쳐 페이지당 최대 4개, 과반복 방지). 발급 링크만 재사용.
 function coupangCta(pos) {
+  // 2026-12-16 사용자 지시: 본문 상단(_top) 쿠팡 카드는 모든 페이지에서 뺀다.
+  if (/_top$/.test(pos)) return '';
   const items = PREP.filter(isCoupang);
   if (!items.length) return '';
   const it = items[[...pos].reduce((a, c) => a + c.charCodeAt(0), 0) % items.length];
