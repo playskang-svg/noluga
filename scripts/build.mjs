@@ -20,6 +20,9 @@ const cleanStay = t => String(t).replace(/^상요_/, '').replace(/_/g, ' ').repl
 const LODGING = (exists('data/affiliate/3ha-lodging.json') ? read('data/affiliate/3ha-lodging.json') : []).map(l => ({ ...l, title: cleanStay(l.title) }));
 // 세시간전 투어·입장권 제휴 상품(마이리얼트립, 상품별 발급 링크)
 const TOURS = exists('data/affiliate/3ha-tours.json') ? read('data/affiliate/3ha-tours.json') : [];
+// 지역·도시 허브에 붙일 관련 가이드(지식iN 질문 기반 가이드 포함): slug 첫 단어·region·city 로 연결
+const GUIDE_REL = {}; const GUIDE_Q = [];
+if (exists('data/guides')) for (const f of fs.readdirSync('data/guides').filter(f => f.endsWith('.json'))) { const g = read('data/guides/' + f); if (!g || !g.url || !g.h1) continue; if (g.cat) GUIDE_Q.push(g); for (const k of new Set([g.region, g.city, g.url.split('/').pop().split('-')[0]].filter(Boolean))) (GUIDE_REL[k] = GUIDE_REL[k] || []).push(g); }
 const IMG_MANIFEST = exists('public/img/manifest.json') ? read('public/img/manifest.json') : [];
 // 사이트 설정: 카카오맵 JavaScript 키(공개용 키, 카카오디벨로퍼스 앱 '놀러가' 1690450, noluga.com 도메인에서만 동작)
 const SITE_CFG = exists('config/site.json') ? read('config/site.json') : {};
@@ -306,7 +309,7 @@ ${ANALYTICS}
 <strong>여행 테마</strong><div class="drawer-grid"><a href="/themes">👨‍👩‍👧 동반자별 테마</a><a href="/theme/family">가족여행</a><a href="/theme/couple">연인 데이트</a><a href="/theme/parents">부모님 효도여행</a><a href="/theme/pet">애견동반</a></div><strong>안내</strong><div class="drawer-grid"><a href="/columns">✍️ 여행칼럼</a><a href="/guides">여행 가이드</a><a href="/blog">여행 블로그</a><a href="/niche">상황별 정보</a><a href="/coupon-guide">쿠폰 이용법</a><a href="/partner">입점·광고 문의</a><a href="/about">소개</a><a href="/contact">문의하기</a></div>
 </nav></div>${tabbar}</header>${canonical !== '/' && (body.includes('3ha.in') || body.includes('link.coupang.com') || body.includes('data-aff')) ? AFF_TOP : ''}
 ${crumbs ? `<nav class="crumbs wrap" aria-label="경로">${crumbs.map((c, i) => i < crumbs.length - 1 ? `<a href="${c[1]}">${esc(c[0])}</a><span>›</span>` : `<span aria-current="page">${esc(c[0])}</span>`).join('')}${back ? `<a class="back" href="${back[1]}">‹ ${esc(back[0])}</a>` : ''}</nav>` : ''}
-<main>${body}${canonical !== '/' && (body.includes('3ha.in') || body.includes('stay-card') || body.includes('link.coupang.com')) ? `<div class="wrap sharebar"><strong>이 페이지 공유하기</strong><button type="button" class="share-btn" data-share="native">카카오톡·공유하기</button><button type="button" class="share-btn" data-share="copy">링크 복사</button></div>` : ''}</main>
+<main>${body}${relGuideSec(canonical)}${canonical !== '/' && (body.includes('3ha.in') || body.includes('stay-card') || body.includes('link.coupang.com')) ? `<div class="wrap sharebar"><strong>이 페이지 공유하기</strong><button type="button" class="share-btn" data-share="native">카카오톡·공유하기</button><button type="button" class="share-btn" data-share="copy">링크 복사</button></div>` : ''}</main>
 <footer class="ft"><div class="wrap ft-in">
 <div><a class="logo" href="/"><span class="logo-t">놀러가<i class="logo-dot" aria-hidden="true"></i></span></a><p class="ft-tag">상황에 맞는 국내 여행지를 고르는 가이드. 비 올 때, 아이와, 주차 편한 곳처럼 조건으로 찾아요.</p></div>
 <div><strong>지역</strong>${NAV_TOP.map(r => `<a href="/${r.slug}">${r.name} 가볼만한곳</a>`).join('')}<a href="/regions">전체 지역 보기</a><a href="/travel">여행 카테고리</a>${OVERSEAS.length ? '<a href="/overseas">해외 도시 가이드</a>' : ''}</div>
@@ -315,6 +318,19 @@ ${crumbs ? `<nav class="crumbs wrap" aria-label="경로">${crumbs.map((c, i) => 
 </div><p class="wrap ft-small">장소 기본 정보와 장소 사진은 한국관광공사 TourAPI(공공누리 제1유형·제3유형)를 활용했어요. 제3유형 사진은 원본 그대로 보여 드려요. 상황별 대표 이미지는 AI로 만든 이미지예요. 운영 정보는 바뀔 수 있으니 방문 전 확인하세요. <a href="/feed.xml">RSS</a> © ${new Date().getFullYear()} 놀러가</p></footer>
 ${mbar || '<div class="sticky-cta" id="stickyCta" hidden></div>'}
 <script src="/assets/site.js?v=${CSS_VER}" defer></script></body></html>`;
+}
+function qnavHtml() {
+  if (!GUIDE_Q.length) return '';
+  const ORDER = ['국내 숙소', '국내 코스', '국내 교통', '해외 숙소', '해외 항공', '해외 투어', '여권·비자', '통신', '수하물', '국내 기타', '환전'];
+  const cats = ORDER.filter(k => GUIDE_Q.some(g => g.cat === k));
+  const pick = cats.flatMap(k => GUIDE_Q.filter(g => g.cat === k).slice(0, 2)).slice(0, 12);
+  return `<section class="sec" id="qna">${secHd('많이 묻는 여행 질문', '/guides', `질문 가이드 ${GUIDE_Q.length}편 전체`)}<div class="catnav-chips">${cats.map(k => `<a class="chip" href="/guides#g-${encodeURIComponent(k)}">${esc(k)} <em>${GUIDE_Q.filter(g => g.cat === k).length}</em></a>`).join('')}</div><ul class="rel-list qna-list">${pick.map(g => `<li><a href="${esc(g.url)}">${esc(g.h1)}</a></li>`).join('')}</ul></section>`;
+}
+function relGuideSec(canonical) {
+  const m = canonical.match(/^\/(?:overseas\/)?([a-z]+)(?:\/stay)?$/); if (!m) return '';
+  if (![...REGIONS, ...GEO_REGIONS, ...OVERSEAS, ...GEO_EUROPE].some(r => r.slug === m[1])) return '';
+  const list = (GUIDE_REL[m[1]] || []).filter(g => g.url !== canonical).slice(0, 8); if (!list.length) return '';
+  return `<div class="wrap"><section class="sec rel-guides"><h2>자주 묻는 여행 질문 가이드</h2><ul class="rel-list">${list.map(g => `<li><a href="${esc(g.url)}">${esc(g.h1)}</a></li>`).join('')}</ul></section></div>`;
 }
 const crumbLd = crumbs => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c[0], item: SITE + c[1] })) });
 const articleLd = (headline, description, url, img, date) => ({ '@context': 'https://schema.org', '@type': 'Article', headline, description, datePublished: date || BUILD_DATE, dateModified: date || BUILD_DATE, ...(img ? { image: img.startsWith('http') ? img : SITE + img } : {}), author: { '@type': 'Organization', name: '놀러가' }, publisher: { '@type': 'Organization', name: '놀러가' }, mainEntityOfPage: SITE + url });
@@ -875,7 +891,7 @@ ${coupangStrip('world_' + w.slug + '_prep')}
   // 전체 카테고리 허브
   {
     const body = `<div class="wrap"><section class="sec"><h1>여행 카테고리 한눈에 보기</h1><p class="lead">바다·산 같은 테마, 강원도·경상도 같은 권역, 아시아·유럽 같은 대륙으로 여행지를 찾아보세요. 많이 묻는 여행 질문 분류에 맞춰 정리했어요.</p></section>
-${CATNAV_HTML.replace(secHd('카테고리로 찾기', '/travel', '전체 카테고리'), '')}
+${CATNAV_HTML.replace(secHd('카테고리로 찾기', '/travel', '전체 카테고리'), '')}${qnavHtml()}
 ${coupangCta('travel_hub_top')}
 ${CT.map(t => `<section class="sec">${secHd(`${t.icon} ${esc(t.name)} ${t.places.length}곳`, `/travel/${t.slug}`, '전체 보기')}<div class="grid4">${t.places.slice(0, 4).map(p => pcCard(p)).join('')}</div></section>`).join('')}
 <section class="sec">${secHd('권역별 국내여행')}<div class="region-grid">${AREAS.map(a => `<a class="region-card" href="${a.url}"><div><strong>${esc(a.name)}</strong><span>${a.regs.slice(0, 5).map(x => esc(x.r.name)).join('·')}</span><em>지역 ${a.regs.length}곳 ›</em></div></a>`).join('')}</div></section>
@@ -925,6 +941,7 @@ ${CT.map(t => `<section class="sec">${secHd(`${t.icon} ${esc(t.name)} ${t.places
 <div class="wrap"><section class="sec near-sec" id="nearSec" hidden><div class="sec-hd"><h2>내 근처 숙소</h2></div><p class="near-msg" id="nearMsg"></p><div class="near-grid" id="nearGrid"></div><div class="near-fallback" id="nearFallback" hidden><p>위치를 확인할 수 없어요. 도시를 골라 숙소를 보세요.</p><div class="drawer-grid">${active.map(r => `<a href="/${r.slug}#stay">${esc(r.name)} 숙소</a>`).join('')}</div></div><p class="disc">위치 정보는 이 기기에서만 사용해요. ${DISCLOSURE}</p></section>
 ${coupangCta('home_top')}
 ${CATNAV_HTML}
+${qnavHtml()}
 <section class="sec">${secHd('국내 여행지', '/regions', `전체 ${homeDomestic.length}개 지역`)}<div class="food-search"><label class="sr" for="homeRegionInput">지역 이름 검색</label><input id="homeRegionInput" type="search" placeholder="지역 이름을 입력하세요 (예: 단양, 통영, 순천)" autocomplete="off" data-region-filter></div><div class="city-grid">${homeTop.map(domesticCard).join('')}</div>
 <details class="region-more"><summary>+ 더보기 — 전국 ${homeDomestic.length}개 지역 인기순으로 보기</summary>
 <div class="city-grid">${homeRest.map(domesticCard).join('')}</div>
@@ -1149,18 +1166,18 @@ for (const g of [...GUIDES, ...COLUMNS]) {
   if ((g.sources || []).length) parts.push(`<section class="sec"><h2>출처와 확인일</h2><ul class="rel-list">${g.sources.map(s => `<li>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)}${s.checked ? ` — 확인 ${esc(s.checked)}` : ''}</li>`).join('')}</ul></section>`);
   if ((g.faq || []).length) parts.push(faqBlock(g.faq));
   if (g.isCol) { const more = COLUMNS.filter(x => x.url !== g.url).slice(0, 3); if (more.length) parts.push(`<section class="sec">${secHd('다른 여행칼럼', '/columns', '칼럼 전체 보기')}${colGrid(more)}</section>`); }
-  else { const more = GUIDES.filter(x => x.url !== g.url).slice(0, 3); if (more.length) parts.push(`<section class="sec">${secHd('다른 여행 가이드', '/guides', '가이드 전체 보기')}<ul class="rel-list">${more.map(x => `<li><a href="${esc(x.url)}">${esc(x.h1)}</a></li>`).join('')}</ul></section>`); }
-  const gBody = `<div class="wrap prose">${g.kicker ? `<p class="col-kicker"><a href="${SEC[1]}">${esc(SEC[0])}</a> · ${esc(g.kicker)}</p>` : ''}<h1>${esc(g.h1)}</h1>${parts.join('')}<p class="muted">최종 확인 ${esc(g.updated || BUILD_DATE)}</p></div>`;
+  else { const key0 = g.url.split('/').pop().split('-')[0]; const more = [...GUIDES.filter(x => x.url !== g.url && ((g.region && x.region === g.region) || (g.city && x.city === g.city) || x.url.split('/').pop().split('-')[0] === key0)), ...GUIDES.filter(x => x.url !== g.url && g.cat && x.cat === g.cat)].filter((x, i, a) => a.indexOf(x) === i).slice(0, 6); if (more.length < 3) more.push(...GUIDES.filter(x => x.url !== g.url && !more.includes(x)).slice(0, 3 - more.length)); if (more.length) parts.push(`<section class="sec">${secHd('다른 여행 가이드', '/guides', '가이드 전체 보기')}<ul class="rel-list">${more.map(x => `<li><a href="${esc(x.url)}">${esc(x.h1)}</a></li>`).join('')}</ul></section>`); }
+  const gBody = `<div class="wrap prose">${g.kicker ? `<p class="col-kicker"><a href="${SEC[1]}">${esc(SEC[0])}</a> · ${esc(g.kicker)}</p>` : g.cat ? `<p class="col-kicker"><a href="/guides">여행 가이드</a> · ${esc(g.cat)}</p>` : ''}<h1>${esc(g.h1)}</h1>${g.answer ? `<div class="answer-box" id="answer"><strong>핵심 답변</strong><p>${esc(g.answer)}</p><small>최종 확인 ${esc(g.updated || BUILD_DATE)}${(g.sources || []).length ? ` · 출처 ${g.sources.length}곳` : ''}</small></div>` : ''}${parts.join('')}<p class="muted">최종 확인 ${esc(g.updated || BUILD_DATE)}</p></div>`;
   const gCrumbs = [['홈', '/'], SEC, [g.h1, g.url]];
   write(g.url, layout({ title: `${g.title} | 놀러가`, ...(g.thumb ? { og: '/' + g.thumb } : {}), desc: g.desc || cut(g.lead || '', 150), canonical: g.url, body: gBody, crumbs: gCrumbs,
-    ogType: 'article', jsonld: [articleLd(g.h1, g.desc || cut(g.lead || '', 150), g.url, g.thumb ? '/' + g.thumb : '', g.updated), ...((g.faq || []).length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])] }));
+    ogType: 'article', jsonld: [{ ...articleLd(g.h1, g.desc || cut(g.lead || '', 150), g.url, g.thumb ? '/' + g.thumb : '', g.updated), ...(g.kw ? { keywords: [g.kw, ...(g.subkw || [])].join(', '), about: g.kw } : {}), ...((g.sources || []).some(x => x.url) ? { citation: g.sources.filter(x => x.url).map(x => ({ '@type': 'CreativeWork', name: x.name, url: x.url })) } : {}), ...(g.answer ? { abstract: g.answer, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.answer-box p'] } } : {}), inLanguage: 'ko-KR' }, ...((g.faq || []).length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : [])] }));
 }
 if (COLUMNS.length) {
   const cIndex = `<div class="wrap"><section class="sec"><h1>놀러가 여행칼럼</h1><p class="lead">요즘 여행 영상과 검색에서 많이 찾는 국내 핫플을 골라, 기간·요금·예약 방법을 공식 자료로 확인하고 근처 숙소까지 함께 정리해요.</p>${coupangCta('columns_top')}${colGrid(COLUMNS)}${coupangStrip('columns_prep')}</section><section class="sec"><p class="lead">시기·요금 중심 정리는 <a href="/guides">여행 가이드</a>, 지역별 장소는 <a href="/regions">전국 지역</a>에서 이어 볼 수 있어요.</p></section></div>`;
   write('/columns', layout({ title: '여행칼럼 - 요즘 뜨는 국내 핫플, 기간·예약·숙소 정리 | 놀러가', desc: '서울 크리스마스 마켓, 해운대 빛축제, 강릉 크리스마스 축제, 새해 해돋이, 겨울 한라산처럼 요즘 많이 찾는 여행 핫플을 공식 자료로 확인해 정리했어요.', canonical: '/columns', ...(COLUMNS[0].thumb ? { og: '/' + COLUMNS[0].thumb } : {}), body: cIndex, crumbs: [['홈', '/'], ['여행칼럼', '/columns']], jsonld: [crumbLd([['홈', '/'], ['여행칼럼', '/columns']]), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: COLUMNS.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + c.url, name: c.h1 })) }] }));
 }
 if (GUIDES.length) {
-  const gIndex = `<div class="wrap"><section class="sec"><h1>놀러가 여행 가이드</h1><p class="lead">주제별 가이드와 함께 <a href="/near-food">근처 맛집 지도</a> · <a href="/cctv">실시간 CCTV</a> · <a href="/transport">교통·패키지</a> · <a href="/coupon-guide">쿠폰 이용법</a> · <a href="/regions">전국 지역</a> · <a href="/overseas">해외·유럽 도시</a>도 바로 볼 수 있어요.</p>${coupangCta('guides_top')}<p class="lead">시기·요금·일정처럼 확인이 필요한 주제를 공식 자료로 대조해 정리했어요. 장소 정보는 한국관광공사 데이터를 씁니다.</p></section><div class="region-grid">${GUIDES.map(g => `<a class="region-card" href="${esc(g.url)}"><div><strong>${esc(g.h1)}</strong><span>${esc(cut(g.desc || g.lead || '', 80))}</span><em>${esc(g.updated || BUILD_DATE)} 확인</em></div></a>`).join('')}</div>${coupangStrip('guides_prep')}</div>`;
+  const gIndex = `<div class="wrap"><section class="sec"><h1>놀러가 여행 가이드</h1><p class="lead">주제별 가이드와 함께 <a href="/near-food">근처 맛집 지도</a> · <a href="/cctv">실시간 CCTV</a> · <a href="/transport">교통·패키지</a> · <a href="/coupon-guide">쿠폰 이용법</a> · <a href="/regions">전국 지역</a> · <a href="/overseas">해외·유럽 도시</a>도 바로 볼 수 있어요.</p>${coupangCta('guides_top')}<p class="lead">시기·요금·일정처럼 확인이 필요한 주제를 공식 자료로 대조해 정리했어요. 장소 정보는 한국관광공사 데이터를 씁니다.</p></section>${(() => { const ORDER = ['국내 숙소', '국내 코스', '국내 교통', '국내 기타', '해외 숙소', '해외 항공', '해외 투어', '통신', '여권·비자', '수하물', '환전']; const groups = {}; for (const g of GUIDES) (groups[g.cat || '시기·요금 가이드'] = groups[g.cat || '시기·요금 가이드'] || []).push(g); const keys = [...ORDER.filter(k => groups[k]), ...Object.keys(groups).filter(k => !ORDER.includes(k))]; return `<nav class="catnav-chips" aria-label="가이드 분류">${keys.map(k => `<a class="chip" href="#g-${encodeURIComponent(k)}">${esc(k)} <em>${groups[k].length}</em></a>`).join('')}</nav>` + keys.map(k => `<section class="sec" id="g-${encodeURIComponent(k)}">${secHd(`${esc(k)} ${groups[k].length}편`)}<div class="region-grid">${groups[k].map(g => `<a class="region-card" href="${esc(g.url)}"><div><strong>${esc(g.h1)}</strong><span>${esc(cut(g.answer || g.desc || g.lead || '', 80))}</span><em>${esc(g.updated || BUILD_DATE)} 확인</em></div></a>`).join('')}</div></section>`).join(''); })()}${coupangStrip('guides_prep')}</div>`;
   write('/guides', layout({ title: '여행 가이드 - 시기·요금·일정 공식 자료 정리 | 놀러가', desc: '제주 동백꽃 시기, 수도권 글램핑 요금, 2027 겨울 축제처럼 시기와 요금이 중요한 주제를 공식 자료로 확인해 정리했어요.', canonical: '/guides', body: gIndex, crumbs: [['홈', '/'], ['여행 가이드', '/guides']], jsonld: [crumbLd([['홈', '/'], ['여행 가이드', '/guides']])] }));
 }
 

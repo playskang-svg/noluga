@@ -752,3 +752,12 @@ main [id]{scroll-margin-top:170px}
 .catnav-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
 .catnav-sub{display:flex;flex-wrap:wrap;gap:6px 10px;margin:8px 0 12px;font-size:13px;color:var(--sub)}
 @media (max-width:767px){.catnav-grid{grid-template-columns:1fr}.catnav-list,.catnav-box:last-child .catnav-list{grid-template-columns:repeat(2,1fr)}.catnav-list a{font-size:14px;min-height:40px}}
+
+/* 가이드 핵심 답변(AEO) */
+.answer-box{margin:14px 0 18px;padding:16px 18px;border:1px solid var(--brand);border-left:5px solid var(--brand);border-radius:var(--r);background:var(--brand-w)}
+.answer-box strong{display:block;font-size:13px;color:var(--brand);margin-bottom:6px}
+.answer-box p{margin:0;font-size:16px;line-height:1.7;color:var(--ink);font-weight:500}
+.answer-box small{display:block;margin-top:8px;font-size:12px;color:var(--sub)}
+.rel-guides h2{font-size:20px}
+
+.qna-list{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 20px}@media (max-width:767px){.qna-list{grid-template-columns:1fr}}
