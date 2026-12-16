@@ -762,4 +762,4 @@ main [id]{scroll-margin-top:170px}
 
 .qna-list{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 20px}@media (max-width:767px){.qna-list{grid-template-columns:1fr}}
 /* 메인: 내 근처 숙소 섹션이 숨겨져 있을 때 상단 쿠팡 카드가 검색창 아래로 파고들지 않게 */
-.pg-home #nearSec[hidden]+.cp-cta{margin-top:48px}
+.pg-home #nearSec[hidden]+*{margin-top:56px}
