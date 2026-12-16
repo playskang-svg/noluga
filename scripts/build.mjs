@@ -57,6 +57,9 @@ const TRANSPORT = exists('config/transport.json') ? (read('config/transport.json
 const SIGHT_IMG = exists('config/sight-images.json') ? (read('config/sight-images.json').images || {}) : {};
 const GEO_REGIONS = exists('config/geoapify-regions.json') ? (read('config/geoapify-regions.json').regions || []) : [];
 const GEO_EUROPE = exists('config/geoapify-europe.json') ? (read('config/geoapify-europe.json').cities || []) : [];
+// 해외(유럽) 장소 이름 한국어 표기: config/geoapify-europe-ko.json {원어: 한국어}. 원어는 x.o 에 보관(지도 검색·현지 표기용)
+const GEO_EUROPE_KO = exists('config/geoapify-europe-ko.json') ? read('config/geoapify-europe-ko.json') : {};
+for (const c of GEO_EUROPE) for (const x of [...(c.sights || []), ...(c.foods || [])]) { const ko = GEO_EUROPE_KO[x.n]; if (ko && ko !== x.n) { x.o = x.n; x.n = ko; } }
 // 지역·도시 카드 대표 사진(config/region-images.json, Wikimedia Commons CC·TourAPI 공공데이터, 출처는 파일에 기록)
 const REGION_IMG = exists('config/region-images.json') ? (read('config/region-images.json').images || {}) : {};
 const regionImg = slug => REGION_IMG[slug]?.url || '';
@@ -1376,8 +1379,8 @@ ${niches.map(([cs, name, icon]) => `<section class="sec">${secHd(`${icon} ${name
   const geoPlacePage = ({ base, region, x, kind, stays, siblings, sibBase, crumbs }) => {
     const nearStays = (stays || []).map(st => [st, dist(x, st)]).sort((a, b) => a[1] - b[1]).slice(0, 6);
     const nearSibs = (siblings || []).map((y, j) => [y, j, dist(x, y)]).filter(([y]) => y !== x).sort((a, b) => a[2] - b[2]).slice(0, 6);
-    const body = `<div class="wrap"><section class="sec"><p class="eyebrow">${esc(region.province || region.country || '')} · ${esc(region.name)} · ${kind}</p><h1>${esc(x.n)}</h1><p class="lead">${esc(x.addr || region.name)}</p>
-<p class="food-actions"><a class="food-ext" href="https://map.kakao.com/link/search/${encodeURIComponent(region.name + ' ' + x.n)}" target="_blank" rel="noopener">카카오맵에서 보기 ↗</a><a class="food-ext" href="https://map.naver.com/p/search/${encodeURIComponent(region.name + ' ' + x.n)}" target="_blank" rel="noopener">네이버지도 ↗</a><a class="food-ext" href="${base}">${esc(region.name)} 전체 보기 ›</a></p>
+    const body = `<div class="wrap"><section class="sec"><p class="eyebrow">${esc(region.province || region.country || '')} · ${esc(region.name)} · ${kind}</p><h1>${esc(x.n)}</h1><p class="lead">${x.o ? `현지 표기: ${esc(x.o)}${x.addr ? ` · 주소: ${esc(x.addr.startsWith(x.o + ', ') ? x.addr.slice(x.o.length + 2) : x.addr)}` : ''}` : esc(x.addr || region.name)}</p>
+<p class="food-actions"><a class="food-ext" href="https://map.kakao.com/link/search/${encodeURIComponent(region.name + ' ' + (x.o || x.n))}" target="_blank" rel="noopener">카카오맵에서 보기 ↗</a><a class="food-ext" href="https://map.naver.com/p/search/${encodeURIComponent(region.name + ' ' + (x.o || x.n))}" target="_blank" rel="noopener">네이버지도 ↗</a><a class="food-ext" href="${base}">${esc(region.name)} 전체 보기 ›</a></p>
 <p class="note">장소 데이터 출처: Geoapify Places (OpenStreetMap contributors), 2026-12-14 확인. 영업시간·요금은 방문 전에 확인하세요.</p></section>
 ${coupangCta('geo_place_top')}
 <section class="sec" id="stay">${secHd(`${esc(x.n)} 근처 숙소, 어디에 묵을까?`)}${nearStays.length ? `<div class="off-cards">${nearStays.map(([st, d]) => `<article class="off-card"><h3>${esc(st.n)}</h3><p>${esc(st.addr || region.name)}${d < 1e8 ? ` · 여기서 약 ${kmTxt(d)}` : ''}</p><p class="off-src"><a href="https://map.kakao.com/link/search/${encodeURIComponent(region.name + ' ' + st.n)}" target="_blank" rel="noopener">카카오맵에서 보기 ↗</a><a href="${base}#stay">숙소 할인 가격보기 ›</a></p></article>`).join('')}</div>` : ''}${platformBar(region, null, 'geo_place_stay')}${benefitBar(region)}<p class="disc">${DISCLOSURE}</p></section>
@@ -1400,7 +1403,7 @@ ${prepSection()}${cctvSection()}${transportSection()}
   }
   for (const c of GEO_EUROPE) {
     if (OVERSEAS.some(o => o.slug === c.slug)) continue;
-    const poiImgCard = (x, kind, href) => `<div class="city-card"><a class="city-main" href="${href}">${regionImg(c.slug) ? `<img src="${esc(regionImg(c.slug))}" alt="${esc(c.name)} ${esc(x.n)}" width="800" height="533" loading="lazy" decoding="async">` : `<span class="geo-thumb" aria-hidden="true">${esc(c.name.slice(0, 2))}</span>`}<span class="city-txt"><strong>${esc(x.n)}</strong><small>${esc(cut(x.addr || c.name, 44))}</small><em>${kind} · 소개·근처 숙소 보기</em></span></a><p class="city-links"><a href="${href}">소개 보기</a><a href="https://map.kakao.com/link/search/${encodeURIComponent(c.name + ' ' + x.n)}" target="_blank" rel="noopener">카카오맵</a><a href="#stay">숙소 할인·리뷰</a></p></div>`;
+    const poiImgCard = (x, kind, href) => `<div class="city-card"><a class="city-main" href="${href}">${regionImg(c.slug) ? `<img src="${esc(regionImg(c.slug))}" alt="${esc(c.name)} ${esc(x.n)}" width="800" height="533" loading="lazy" decoding="async">` : `<span class="geo-thumb" aria-hidden="true">${esc(c.name.slice(0, 2))}</span>`}<span class="city-txt"><strong>${esc(x.n)}</strong><small>${esc(c.name)}, ${esc(c.country)}</small><em>${kind} · 소개·근처 숙소 보기</em></span></a><p class="city-links"><a href="${href}">소개 보기</a><a href="https://map.kakao.com/link/search/${encodeURIComponent(c.name + ' ' + (x.o || x.n))}" target="_blank" rel="noopener">카카오맵</a><a href="#stay">숙소 할인·리뷰</a></p></div>`;
     const body = `<div class="wrap"><section class="sec"><p class="eyebrow">${esc(c.country)}</p><h1>${esc(c.name)} 가볼만한곳</h1><p class="lead">${esc(c.country)} ${esc(c.name)} 명소 ${(c.sights || []).length}곳과 맛집·카페 ${(c.foods || []).length}곳을 사진 카드로 정리했어요. 숙소는 할인 가격과 생생리뷰를 비교해 보세요.</p></section>
 ${coupangCta('eu_top')}
 <section class="sec" id="places">${secHd(`${esc(c.name)} 대표 명소`)}<div class="city-grid">${(c.sights || []).map((x, i) => poiImgCard(x, '명소', `/overseas/${c.slug}/sight-${i + 1}`)).join('')}</div></section>
