@@ -942,8 +942,6 @@ ${CT.map(t => `<section class="sec">${secHd(`${t.icon} ${esc(t.name)} ${t.places
 <form class="hero-search" onsubmit="return false"><label class="sr" for="hsRegion">지역</label><select id="hsRegion">${active.map(r => `<option value="${r.slug}">${r.name}</option>`).join('')}</select><label class="sr" for="hsCat">상황</label><select id="hsCat">${popular.map(s => `<option value="${s}">${(catBy[s] || HALF).name}</option>`).join('')}</select><button type="button" class="btn btn-aff" id="hsGo">찾기</button></form></div></section>
 <div class="wrap"><section class="sec near-sec" id="nearSec" hidden><div class="sec-hd"><h2>내 근처 숙소</h2></div><p class="near-msg" id="nearMsg"></p><div class="near-grid" id="nearGrid"></div><div class="near-fallback" id="nearFallback" hidden><p>위치를 확인할 수 없어요. 도시를 골라 숙소를 보세요.</p><div class="drawer-grid">${active.map(r => `<a href="/${r.slug}#stay">${esc(r.name)} 숙소</a>`).join('')}</div></div><p class="disc">위치 정보는 이 기기에서만 사용해요. ${DISCLOSURE}</p></section>
 ${coupangCta('home_top')}
-${CATNAV_HTML}
-${qnavHtml()}
 <section class="sec">${secHd('국내 여행지', '/regions', `전체 ${homeDomestic.length}개 지역`)}<div class="food-search"><label class="sr" for="homeRegionInput">지역 이름 검색</label><input id="homeRegionInput" type="search" placeholder="지역 이름을 입력하세요 (예: 단양, 통영, 순천)" autocomplete="off" data-region-filter></div><div class="city-grid">${homeTop.map(domesticCard).join('')}</div>
 <details class="region-more"><summary>+ 더보기 — 전국 ${homeDomestic.length}개 지역 인기순으로 보기</summary>
 <div class="city-grid">${homeRest.map(domesticCard).join('')}</div>
@@ -963,6 +961,8 @@ ${firstCourses.length ? `<section class="sec">${secHd('반나절이면 충분한
 <section class="sec">${secHd('많이 찾는 명소')}<div class="grid4">${popularPlaces.slice(0, 12).map(p => pcCard(p)).join('')}</div></section>
 ${lodgingRow(homeStay, 'home_lodging', 8)}
 ${J.cities?.length ? `<section class="sec">${secHd('해외는 일본부터: 일본 여행 놀러가', 'https://japan.noluga.com/', '전체 보기')}<div class="hscroll">${J.cities.map(c => `<a class="jp-card" href="${esc(c.url)}">${c.img ? `<img src="${esc(httpsU(c.img))}" alt="" loading="lazy" decoding="async" width="400" height="300">` : ''}<strong>${esc(c.title)}</strong></a>`).join('')}</div><ul class="rel-list">${(J.guides || []).slice(0, 6).map(g => `<li><a href="${esc(g.url)}">${esc(g.title)}</a></li>`).join('')}</ul></section>` : ''}
+${CATNAV_HTML}
+${qnavHtml()}
 <section class="sec cluster"><h2>지역별 가볼만한곳</h2><ol>${PAGES.filter(p => p.indexable).sort((a, b) => b.places.length - a.places.length).slice(0, 12).map(p => `<li><a href="/${p.region.slug}/${p.cat.slug}">${esc(fill(p.cat.kw, p.region))}</a></li>`).join('')}</ol></section>
 <section class="sec"><div class="net"><a href="https://cheonan.noluga.com/"><strong>천안 놀러가</strong><span>천안 동네별 맛집·숙소·가볼만한곳</span></a><a href="https://japan.noluga.com/"><strong>일본 여행 놀러가</strong><span>일본 도시별 여행 준비 가이드</span></a></div></section></div>`;
   write('/', layout({ title: '놀러가 - 국내·해외 여행지, 숙소 할인·맛집·CCTV 가이드', desc: cut(`${homeTop.slice(0, 6).map(x => x.r.name).join('·')} 등 ${homeDomestic.length}개 지역 여행지를 비 올 때, 아이와, 무료주차, 애견동반 같은 상황별로 골라 드려요. 지역별 인기 숙소와 주차 팁까지 한 번에.`, 155), canonical: '/', body, jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: '놀러가', url: SITE + '/', publisher: { '@type': 'Organization', name: '놀러가', url: SITE } }], bodyClass: 'pg-home' }));
