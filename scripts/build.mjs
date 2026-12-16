@@ -299,6 +299,7 @@ ${ANALYTICS}
 <a class="hd-cta" href="/partner">입점·광고 문의</a><button class="burger" id="burgerBtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button></div>
 <div class="drawer" id="drawer" hidden><nav class="drawer-in" aria-label="전체 메뉴">
 <a class="drawer-coupon" href="${COUPON_URL}">🎟 할인쿠폰 바로가기<small>핀다여행쿠폰에서 숙소 할인 확인</small></a>
+<strong>여행 카테고리</strong><div class="drawer-grid"><a href="/travel">📂 전체 카테고리</a><a href="/travel/beach">바다·해수욕장</a><a href="/travel/mountain-valley">산·계곡</a><a href="/travel/theme-park">놀이공원·워터파크</a><a href="/travel/stay">숙박시설</a><a href="/area/gangwon">강원도</a><a href="/area/gyeongsang">경상권</a><a href="/world/asia">아시아</a><a href="/world/europe">유럽</a></div>
 <strong>국내 주요도시</strong><div class="drawer-grid">${active.map(r => `<a href="/${r.slug}"${r.slug === regionSlug ? ' aria-current="page"' : ''}>${esc(r.name)}</a>`).join('')}<a href="/regions">전체 지역</a></div>
 <strong>해외</strong><div class="drawer-grid"><a href="/overseas">해외 도시 전체</a><a href="https://japan.noluga.com/">일본</a>${[...new Set(OVERSEAS.map(c => c.country))].map(k => `<a href="/overseas">${esc(k)}</a>`).join('')}</div>
 <strong>실시간·교통</strong><div class="drawer-grid"><a href="/near-food">🍽 근처 맛집</a><a href="/cctv">📹 실시간 CCTV</a><a href="/transport">🚆 교통수단·패키지</a><a href="/#prep">여행 준비물</a></div>
@@ -308,7 +309,7 @@ ${crumbs ? `<nav class="crumbs wrap" aria-label="경로">${crumbs.map((c, i) => 
 <main>${body}${canonical !== '/' && (body.includes('3ha.in') || body.includes('stay-card') || body.includes('link.coupang.com')) ? `<div class="wrap sharebar"><strong>이 페이지 공유하기</strong><button type="button" class="share-btn" data-share="native">카카오톡·공유하기</button><button type="button" class="share-btn" data-share="copy">링크 복사</button></div>` : ''}</main>
 <footer class="ft"><div class="wrap ft-in">
 <div><a class="logo" href="/"><span class="logo-t">놀러가<i class="logo-dot" aria-hidden="true"></i></span></a><p class="ft-tag">상황에 맞는 국내 여행지를 고르는 가이드. 비 올 때, 아이와, 주차 편한 곳처럼 조건으로 찾아요.</p></div>
-<div><strong>지역</strong>${NAV_TOP.map(r => `<a href="/${r.slug}">${r.name} 가볼만한곳</a>`).join('')}<a href="/regions">전체 지역 보기</a>${OVERSEAS.length ? '<a href="/overseas">해외 도시 가이드</a>' : ''}</div>
+<div><strong>지역</strong>${NAV_TOP.map(r => `<a href="/${r.slug}">${r.name} 가볼만한곳</a>`).join('')}<a href="/regions">전체 지역 보기</a><a href="/travel">여행 카테고리</a>${OVERSEAS.length ? '<a href="/overseas">해외 도시 가이드</a>' : ''}</div>
 <div><strong>놀러가 네트워크</strong><a href="https://cheonan.noluga.com/">천안 놀러가</a><a href="https://japan.noluga.com/">일본 여행 놀러가</a></div>
 <div><strong>안내</strong><a href="/cctv">실시간 CCTV</a><a href="/transport">교통수단</a><a href="/near-food">근처 맛집</a><a href="/themes">동반자별 테마</a><a href="/niche">상황별 정보</a><a href="/columns">여행칼럼</a><a href="/guides">여행 가이드</a><a href="/blog">여행 블로그</a><a href="/coupon-guide">쿠폰 이용법</a><a href="/about">소개</a><a href="/editorial-policy">편집 원칙</a><a href="/contact">문의하기</a><a href="/partner">입점·광고 문의</a><a href="/affiliate-policy">제휴·광고 정책</a><a href="/terms">이용약관</a><a href="/privacy">개인정보처리방침</a></div>
 </div><p class="wrap ft-small">장소 기본 정보와 장소 사진은 한국관광공사 TourAPI(공공누리 제1유형·제3유형)를 활용했어요. 제3유형 사진은 원본 그대로 보여 드려요. 상황별 대표 이미지는 AI로 만든 이미지예요. 운영 정보는 바뀔 수 있으니 방문 전 확인하세요. <a href="/feed.xml">RSS</a> © ${new Date().getFullYear()} 놀러가</p></footer>
@@ -762,6 +763,128 @@ ${faqBlock(faqs)}
   write(url, layout({ title: `${r.name} 가볼만한곳 상황별 정리 - 비올때·아이와·무료주차 | 놀러가`, desc: cut(`${r.name} 여행지 ${total}곳을 비 올 때, 아이와, 무료주차, 애견동반 같은 상황별로 나눴어요. 주차·휴무·예약 팁까지 한 번에 확인하세요.`, 155), canonical: url, body, jsonld: jl, crumbs: [['홈', '/'], [r.name, url]], regionSlug: r.slug, og: imgOr(`img/hero/${r.slug}.jpg`, '/img/og/default.jpg'), bodyClass: 'pg-hub' }));
 }
 
+// ---------- 카테고리 구조(네이버 지식iN 여행 분류 기준: 국내 테마·권역, 해외 대륙) ----------
+// 홈 '카테고리로 찾기' + /travel(전체 카테고리) + /travel/{테마} + /area/{권역} + /world/{대륙}
+const POPULAR_ORDER = ['jeju','busan','seoul','gangneung','gyeongju','yeosu','sokcho','jeonju','incheon','daegu','daejeon','suwon','cheonan','tongyeong','geoje','suncheon','danyang','chuncheon','gapyeong','yangyang','pohang','ulsan','gwangju','andong','namhae','mokpo','taean','pyeongchang','goseong','cheongju','yangpyeong','paju','hwaseong','boryeong','damyang','gunsan','gongju','buyeo','samcheok','donghae','jeongseon','yeongwol','hongcheon','wonju','jinju','changwon','gimhae','ulleung','wando','haenam','boseong','gwangyang','naju','iksan','namwon','muju','seosan','chungju','jecheon','milyang','gumi','yeongju','mungyeong'];
+const popRank0 = slug => { const i = POPULAR_ORDER.indexOf(slug); return i < 0 ? 999 : i; };
+const CAT_URLS = [];
+let CATNAV_HTML = '';
+{
+  const lc = p => String(p.lcls || '');
+  const outdoor = p => ['attraction', 'leisure', 'culture'].includes(p.type);
+  const CT = [
+    { slug: 'beach', name: '바다·해수욕장', icon: '🏖️', kw: '국내 바다 여행지 추천', h1: '국내 바다 여행지 추천, 해수욕장·해변 어디가 좋을까?', subs: ['해수욕장 추천', '국내 바다 여행', '바다 보이는 곳', '겨울 바다 여행'], desc: '해수욕장·해변, 섬, 포구, 해안 절경을 지역별로 모았어요',
+      pred: p => outdoor(p) && !['daegu', 'daejeon', 'cheonan', 'seoul', 'asan'].includes(p.region_slug) && (/^NA02(05|07|08|09)|^NA030[35]/.test(lc(p)) || /해수욕장|해변|해안/.test(p.name)) },
+    { slug: 'mountain-valley', name: '산·계곡', icon: '⛰️', kw: '국내 산 여행지·계곡 추천', h1: '국내 산 여행지·계곡 추천, 등산과 물놀이 어디로 갈까?', subs: ['계곡 추천', '국내 산 여행지', '자연휴양림', '폭포 명소'], desc: '산, 계곡, 폭포, 국립공원과 자연휴양림을 지역별로 모았어요',
+      pred: p => outdoor(p) && (/^NA01(01|02|03|04|05)|^NA040[1236]/.test(lc(p)) || /계곡|폭포|휴양림/.test(p.name)) },
+    { slug: 'theme-park', name: '놀이공원·워터파크', icon: '🎢', kw: '놀이공원·워터파크 추천', h1: '놀이공원·워터파크 추천, 아이와 하루 종일 놀 곳', subs: ['놀이공원 추천', '워터파크 추천', '테마파크', '눈썰매장'], desc: '놀이공원, 워터파크, 테마파크, 루지·썰매장을 지역별로 모았어요',
+      pred: p => outdoor(p) && (/^VE020[12]|^LS010[3]|^LS0110|^LS0401/.test(lc(p)) || /워터파크|놀이공원|테마파크|루지|썰매/.test(p.name)) && !/수목원|식물원|아쿠아리움|동물원|러브랜드/.test(p.name) },
+    { slug: 'zoo-garden', name: '동물원·식물원', icon: '🦁', kw: '동물원·식물원·아쿠아리움 추천', h1: '동물원·식물원·아쿠아리움 추천, 비 와도 아이와 가기 좋은 곳', subs: ['국내 아쿠아리움', '수목원 추천', '식물원', '목장 체험'], desc: '동물원, 아쿠아리움, 수목원·식물원, 목장과 생태공원을 모았어요',
+      pred: p => outdoor(p) && (/^NA0407|^VE020[34]|^EX0302/.test(lc(p)) || /동물원|식물원|수목원|아쿠아리움|곤충|생태원|목장/.test(p.name)) && !/식당|카페/.test(p.name) },
+    { slug: 'heritage-experience', name: '체험관광지·유적지', icon: '🏯', kw: '국내 유적지·체험 여행지 추천', h1: '국내 유적지·체험 여행지 추천, 보고 배우는 여행', subs: ['국내 유적지', '체험여행지', '역사 여행', '온천 여행'], desc: '궁궐·성곽·사찰 같은 유적지와 농촌·어촌·온천 체험 관광지를 모았어요',
+      pred: p => outdoor(p) && /^HS|^EX0[1-6]/.test(lc(p)) && !/워터|아쿠아|러브랜드/.test(p.name),
+      split: [['유적지·역사 여행', p => /^HS/.test(lc(p))], ['체험관광지', p => /^EX/.test(lc(p))]] },
+    { slug: 'stay', name: '숙박시설', icon: '🏨', kw: '국내 숙소 추천 - 호텔·펜션·캠핑장', h1: '국내 숙소 추천, 호텔·펜션·리조트·캠핑장 한눈에', subs: ['국내 숙소 추천', '펜션 추천', '캠핑장 추천', '호텔 추천'], desc: '호텔, 리조트·콘도, 펜션·한옥, 캠핑·글램핑장을 지역별로 모았어요',
+      pred: p => p.type === 'stay' || /^AC05/.test(lc(p)),
+      split: [['호텔', p => /^AC01/.test(lc(p))], ['리조트·콘도', p => /^AC02|^VE0502/.test(lc(p))], ['펜션·한옥스테이', p => /^AC03/.test(lc(p))], ['캠핑·글램핑·카라반', p => /^AC05/.test(lc(p))], ['모텔·게스트하우스', p => /^AC0[46]/.test(lc(p))]] },
+  ];
+  for (const t of CT) t.places = ALL.filter(t.pred).sort((a, b) => score(b) - score(a));
+  const allRegs = [...active.map(r => ({ r, geo: false })), ...GEO_REGIONS.filter(g => !active.some(a => a.slug === g.slug)).map(r => ({ r, geo: true }))].sort((a, b) => popRank0(a.r.slug) - popRank0(b.r.slug));
+  const AREAS = [
+    { slug: 'seoul', name: '서울여행', provs: ['서울'], href: '/seoul' },
+    { slug: 'gyeonggi-incheon', name: '인천·경기도 여행', provs: ['인천', '경기'], kw: '경기도 여행지 추천·인천 가볼만한곳', h1: '경기도 여행지 추천, 인천까지 당일치기로 갈 만한 곳' },
+    { slug: 'gangwon', name: '강원도 여행', provs: ['강원'], kw: '강원도 여행지 추천', h1: '강원도 여행지 추천, 바다·산·스키까지 어디로 갈까?' },
+    { slug: 'chungcheong', name: '대전·충청권 여행', provs: ['대전', '세종', '충남', '충북'], kw: '충청도 여행지 추천', h1: '충청도 여행지 추천, 대전·충남·충북 가볼만한곳' },
+    { slug: 'jeolla', name: '광주·전라권 여행', provs: ['광주', '전남', '전북'], kw: '전라도 여행지 추천', h1: '전라도 여행지 추천, 광주·전남·전북 가볼만한곳' },
+    { slug: 'gyeongsang', name: '부산·경상권 여행', provs: ['부산', '대구', '울산', '경북', '경남'], kw: '경상도 여행지 추천', h1: '경상도 여행지 추천, 부산·대구·경북·경남 가볼만한곳' },
+    { slug: 'jeju', name: '제주도여행', provs: ['제주'], href: '/jeju' },
+  ];
+  for (const a of AREAS) { a.regs = allRegs.filter(x => a.provs.includes(x.r.province)); a.url = a.href || `/area/${a.slug}`; }
+  const ovCountries = overseasCountries();
+  const EU = new Set(GEO_EUROPE.map(c => c.country).concat(['터키']));
+  const WORLD = [
+    { slug: 'asia', name: '아시아', icon: '🌏', kw: '동남아·아시아 여행지 추천', h1: '동남아·아시아 여행지 추천, 일본·베트남·태국부터 대만·홍콩까지', countries: ovCountries.filter(c => !EU.has(c.country) && c.country !== '미국령'), japan: true },
+    { slug: 'europe', name: '유럽', icon: '🏰', kw: '유럽여행 도시 추천', h1: '유럽여행 도시 추천, 파리·로마·런던부터 북유럽까지', countries: ovCountries.filter(c => EU.has(c.country)) },
+    { slug: 'america', name: '아메리카(괌)', icon: '🌴', href: '/overseas/guam', countries: ovCountries.filter(c => c.country === '미국령') },
+  ];
+  for (const w of WORLD) { w.url = w.href || `/world/${w.slug}`; w.cities = w.countries.reduce((n, c) => n + c.cities.length, 0) + (w.japan ? 1 : 0); }
+  const PREP = [['/guide/parata-air-promo-code', '✈️ 항공권·항공사 할인'], ['/coupon-guide', '🏨 숙소 할인·쿠폰'], ['/blog/travel-insurance-guide', '🛡️ 여행자보험'], ['/blog/europe-travel-prep', '🧳 해외여행 준비물'], ['https://japan.noluga.com/', '🗾 일본 여행']];
+
+  const li = (href, label, n) => `<li><a href="${href}">${label}${n != null ? ` <em>${n}</em>` : ''}</a></li>`;
+  CATNAV_HTML = `<section class="sec catnav" id="category">${secHd('카테고리로 찾기', '/travel', '전체 카테고리')}<div class="catnav-grid">
+<div class="catnav-box"><h3>🏞️ 국내여행</h3><p class="catnav-label">테마별</p><ul class="catnav-list">${CT.map(t => li(`/travel/${t.slug}`, `${t.icon} ${t.name}`, t.places.length)).join('')}</ul>
+<p class="catnav-label">권역별</p><ul class="catnav-list">${AREAS.map(a => li(a.url, a.name, a.href ? null : `${a.regs.length}곳`)).join('')}</ul></div>
+<div class="catnav-box"><h3>✈️ 해외여행</h3><p class="catnav-label">대륙별</p><ul class="catnav-list">${WORLD.map(w => li(w.url, `${w.icon} ${w.name}`, `${w.cities}도시`)).join('')}</ul>
+<p class="catnav-label">항공·숙박·준비</p><ul class="catnav-list">${PREP.map(([h, n]) => li(h, n)).join('')}</ul></div>
+</div></section>`;
+
+  const placeLd = (name, url, list) => ({ '@context': 'https://schema.org', '@type': 'ItemList', name, url: SITE + url, numberOfItems: list.length, itemListElement: list.slice(0, 10).map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: SITE + placeUrl(p) })) });
+  const themeChips = (cur) => `<div class="catnav-chips">${CT.filter(t => t.slug !== cur).map(t => `<a class="chip" href="/travel/${t.slug}">${t.icon} ${esc(t.name)} <em>${t.places.length}</em></a>`).join('')}</div>`;
+  const areaChips = (cur) => `<div class="catnav-chips">${AREAS.filter(a => a.slug !== cur).map(a => `<a class="chip" href="${a.url}">${esc(a.name)}</a>`).join('')}</div>`;
+  const regCard = ({ r, geo }) => geo
+    ? `<a class="region-card" href="/${r.slug}">${regionImg(r.slug) ? `<img src="${esc(regionImg(r.slug))}" alt="${esc(r.name)} 여행" width="72" height="72" loading="lazy" decoding="async">` : ''}<div><strong>${esc(r.name)}</strong><span>${esc(r.province)} · 명소 ${(r.sights || []).length}곳 · 맛집 ${(r.foods || []).length}곳</span><em>가볼만한곳·숙소 보기 ›</em></div></a>`
+    : `<a class="region-card" href="/${r.slug}">${pic(regionThumb(r), { alt: `${r.name} 여행`, w: 72, h: 72, want: 320, sizes: '72px' })}<div><strong>${esc(r.name)}</strong><span>${esc(r.tagline)}</span><em>${hasPlaces(r.slug) ? `장소 ${(PLACES[r.slug] || []).length}곳 · 가이드 ${pagesOf(r.slug).length}개` : `숙소 ${realStays(r.slug).length}곳`}</em></div></a>`;
+
+  // 테마 페이지
+  for (const t of CT) {
+    const url = `/travel/${t.slug}`;
+    const byRegion = [...active].sort((a, b) => popRank0(a.slug) - popRank0(b.slug)).map(r => [r, t.places.filter(p => p.region_slug === r.slug)]).filter(([, l]) => l.length);
+    const splitSec = t.split ? t.split.map(([nm, f]) => [nm, t.places.filter(f)]).filter(([, l]) => l.length) : [];
+    const top = t.places.slice(0, 8);
+    const body = `<div class="wrap"><section class="sec"><p class="eyebrow">${t.icon} 국내여행 · 테마별</p><h1>${esc(t.h1)}</h1><p class="lead">${esc(t.desc)}. 한국관광공사 공식 정보로 확인되는 ${t.places.length}곳을 ${byRegion.length}개 지역별로 정리했어요. 운영시간·주차·휴무는 장소를 누르면 볼 수 있어요.</p><p class="catnav-sub">${t.subs.map(s => `<span>#${esc(s)}</span>`).join('')}</p><div class="drawer-grid">${byRegion.map(([r, l]) => `<a href="#${r.slug}">${esc(r.name)} ${l.length}곳</a>`).join('')}</div></section>
+${coupangCta('travel_' + t.slug + '_top')}
+<section class="sec">${secHd(`${esc(t.name)} 많이 찾는 곳 TOP ${top.length}`)}<div class="grid4">${top.map(p => pcCard(p)).join('')}</div></section>
+${splitSec.map(([nm, l]) => `<section class="sec">${secHd(`${esc(nm)} ${l.length}곳`)}<div class="grid4">${l.slice(0, 8).map(p => pcCard(p)).join('')}</div></section>`).join('')}
+${byRegion.map(([r, l], i) => `<section class="sec" id="${r.slug}">${secHd(`${esc(r.name)} ${esc(t.name)} ${l.length}곳`, `/${r.slug}${pageOf(r.slug, 'stay') && t.slug === 'stay' ? '/stay' : ''}`, `${esc(r.name)} 전체 보기`)}<div class="grid4">${l.slice(0, 8).map(p => pcCard(p)).join('')}</div>${i < 3 ? lodgingRow(r, `travel_${t.slug}`, 4) : ''}</section>`).join('')}
+${coupangStrip('travel_' + t.slug + '_prep')}
+<section class="sec">${secHd('다른 테마로 찾기', '/travel', '전체 카테고리')}${themeChips(t.slug)}${areaChips('')}</section></div>`;
+    write(url, layout({ title: `${t.kw} ${t.places.length}곳 - 지역별 정리 | 놀러가`, desc: cut(`${t.desc}. ${byRegion.slice(0, 5).map(([r]) => r.name).join('·')} 등 ${t.places.length}곳의 운영시간·주차·근처 숙소 할인까지 확인하세요.`, 155), canonical: url, noindex: t.places.length < 5, crumbs: [['홈', '/'], ['여행 카테고리', '/travel'], [t.name, url]], body, jsonld: [placeLd(t.kw, url, t.places)], bodyClass: 'pg-hub' }));
+    if (t.places.length >= 5) CAT_URLS.push(url);
+  }
+  // 권역 페이지
+  for (const a of AREAS.filter(x => !x.href)) {
+    const url = a.url;
+    const act = a.regs.filter(x => !x.geo).map(x => x.r);
+    const themeSecs = CT.map(t => [t, t.places.filter(p => act.some(r => r.slug === p.region_slug))]).filter(([, l]) => l.length);
+    const names = a.regs.slice(0, 6).map(x => x.r.name).join('·');
+    const body = `<div class="wrap"><section class="sec"><p class="eyebrow">🏞️ 국내여행 · 권역별</p><h1>${esc(a.h1)}</h1><p class="lead">${esc(a.provs.join('·'))} 지역 ${a.regs.length}곳(${esc(names)} 등)을 많이 찾는 순서로 모았어요. 지역을 누르면 상황별 가볼만한곳과 숙소 할인 가격까지 이어져요.</p></section>
+${coupangCta('area_' + a.slug + '_top')}
+<section class="sec">${secHd(`${esc(a.name)} 지역 ${a.regs.length}곳`)}<div class="region-grid">${a.regs.map(regCard).join('')}</div></section>
+${themeSecs.map(([t, l]) => `<section class="sec">${secHd(`${esc(a.name.replace(/ 여행$/, ''))} ${t.icon} ${esc(t.name)}`, `/travel/${t.slug}`, '전국 보기')}<div class="grid4">${l.slice(0, 4).map(p => pcCard(p)).join('')}</div></section>`).join('')}
+${act[0] ? lodgingRow(act[0], 'area_' + a.slug, 4) : ''}
+${coupangStrip('area_' + a.slug + '_prep')}
+<section class="sec">${secHd('다른 권역·테마로 찾기', '/travel', '전체 카테고리')}${areaChips(a.slug)}${themeChips('')}</section></div>`;
+    write(url, layout({ title: `${a.kw} - ${names} 가볼만한곳 | 놀러가`, desc: cut(`${a.provs.join('·')} 여행지 ${a.regs.length}곳(${names} 등)을 인기순으로 정리했어요. 바다·산·유적지 같은 테마별 장소와 숙소 할인 가격까지 한 번에 확인하세요.`, 155), canonical: url, crumbs: [['홈', '/'], ['여행 카테고리', '/travel'], [a.name, url]], body, bodyClass: 'pg-hub' }));
+    CAT_URLS.push(url);
+  }
+  // 대륙 페이지
+  const J0 = REL.japan || {};
+  const ovCard = c => `<a class="region-card" href="/overseas/${c.slug}">${c.hero?.url && wikiOk0(c.hero, 500) ? `<img src="${esc(isRawWiki(c.hero.url) ? wikiImg0(c.hero.url, 500) : c.hero.url)}" alt="${esc(c.name)} 여행" width="72" height="72" loading="lazy" decoding="async">` : ''}<div><strong>${esc(c.name)}</strong><span>${esc(c.tagline || '')}</span><em>명소 ${c.count}곳 · 숙소 할인 ›</em></div></a>`;
+  for (const w of WORLD.filter(x => !x.href)) {
+    const url = w.url;
+    const body = `<div class="wrap"><section class="sec"><p class="eyebrow">✈️ 해외여행 · 대륙별</p><h1>${esc(w.h1)}</h1><p class="lead">${w.countries.length + (w.japan ? 1 : 0)}개 나라 ${w.cities}개 도시를 우리나라 사람이 많이 가는 순서로 정리했어요. 도시를 누르면 명소·맛집과 숙소 할인 가격, 입장권까지 이어져요.</p><div class="drawer-grid">${w.japan ? '<a href="#japan">일본</a>' : ''}${w.countries.map(c => `<a href="#${countryAnchor(c.country)}">${esc(c.country)} ${c.cities.length}</a>`).join('')}</div></section>
+${coupangCta('world_' + w.slug + '_top')}
+${w.japan ? `<section class="sec" id="japan">${secHd('일본', 'https://japan.noluga.com/', '일본 여행 놀러가')}<div class="region-grid">${(J0.cities || []).slice(0, 6).map(c => `<a class="region-card" href="${esc(c.url)}"><div><strong>${esc(c.title.replace(/\s*가볼만한곳.*$/, ''))}</strong><span>일본 도시별 여행 가이드</span><em>일본 여행 놀러가 ›</em></div></a>`).join('') || '<a class="region-card" href="https://japan.noluga.com/"><div><strong>일본</strong><span>도쿄·오사카·후쿠오카 등</span><em>일본 여행 놀러가 ›</em></div></a>'}</div></section>` : ''}
+${w.countries.map(c => `<section class="sec" id="${countryAnchor(c.country)}">${secHd(`${esc(c.country)} 여행 ${c.cities.length}개 도시`, `/overseas#${countryAnchor(c.country)}`, '나라 전체')}<div class="region-grid">${c.cities.map(ovCard).join('')}</div></section>`).join('')}
+<section class="sec">${secHd('출발 전 준비')}<div class="catnav-chips">${PREP.map(([h, n]) => `<a class="chip" href="${h}">${n}</a>`).join('')}</div></section>
+${coupangStrip('world_' + w.slug + '_prep')}
+<section class="sec">${secHd('다른 대륙 보기', '/travel', '전체 카테고리')}<div class="catnav-chips">${WORLD.filter(x => x.slug !== w.slug).map(x => `<a class="chip" href="${x.url}">${x.icon} ${esc(x.name)}</a>`).join('')}<a class="chip" href="/overseas">해외 나라 전체</a></div></section></div>`;
+    write(url, layout({ title: `${w.kw} - ${w.countries.slice(0, 4).map(c => c.country).join('·')} 도시별 | 놀러가`, desc: cut(`${w.countries.map(c => c.country).join('·')} ${w.cities}개 도시의 명소·맛집·숙소 할인 가격을 많이 가는 순서로 정리했어요.`, 155), canonical: url, crumbs: [['홈', '/'], ['여행 카테고리', '/travel'], [w.name, url]], body, bodyClass: 'pg-hub' }));
+    CAT_URLS.push(url);
+  }
+  // 전체 카테고리 허브
+  {
+    const body = `<div class="wrap"><section class="sec"><h1>여행 카테고리 한눈에 보기</h1><p class="lead">바다·산 같은 테마, 강원도·경상도 같은 권역, 아시아·유럽 같은 대륙으로 여행지를 찾아보세요. 많이 묻는 여행 질문 분류에 맞춰 정리했어요.</p></section>
+${CATNAV_HTML.replace(secHd('카테고리로 찾기', '/travel', '전체 카테고리'), '')}
+${coupangCta('travel_hub_top')}
+${CT.map(t => `<section class="sec">${secHd(`${t.icon} ${esc(t.name)} ${t.places.length}곳`, `/travel/${t.slug}`, '전체 보기')}<div class="grid4">${t.places.slice(0, 4).map(p => pcCard(p)).join('')}</div></section>`).join('')}
+<section class="sec">${secHd('권역별 국내여행')}<div class="region-grid">${AREAS.map(a => `<a class="region-card" href="${a.url}"><div><strong>${esc(a.name)}</strong><span>${a.regs.slice(0, 5).map(x => esc(x.r.name)).join('·')}</span><em>지역 ${a.regs.length}곳 ›</em></div></a>`).join('')}</div></section>
+<section class="sec">${secHd('대륙별 해외여행', '/overseas', '해외 나라 전체')}<div class="region-grid">${WORLD.map(w => `<a class="region-card" href="${w.url}"><div><strong>${w.icon} ${esc(w.name)}</strong><span>${(w.japan ? ['일본'] : []).concat(w.countries.map(c => c.country)).slice(0, 6).join('·')}</span><em>${w.cities}개 도시 ›</em></div></a>`).join('')}</div></section></div>`;
+    write('/travel', layout({ title: '여행 카테고리 - 바다·산·놀이공원, 권역별·대륙별 여행지 | 놀러가', desc: cut(`바다·해수욕장, 산·계곡, 놀이공원·워터파크, 숙박시설 같은 테마와 강원도·경상도·전라도 권역, 아시아·유럽 대륙별로 여행지를 찾아보세요.`, 155), canonical: '/travel', crumbs: [['홈', '/'], ['여행 카테고리', '/travel']], body, bodyClass: 'pg-hub' }));
+    CAT_URLS.push('/travel');
+  }
+}
+
 // ---------- 홈 ----------
 {
   const popular = ['rainy-day', 'kids', 'free-parking', 'pet', 'indoor-date', 'half-day-course', 'easy-parking-cafe', 'breakfast', 'nature-walk', 'night-view', 'free-admission', 'food'].filter(s => PAGES.some(p => p.cat.slug === s)).slice(0, 12);
@@ -781,8 +904,7 @@ ${faqBlock(faqs)}
   const japanCard = `<div class="city-card"><a class="city-main" href="https://japan.noluga.com/"><img src="${esc(J.cities?.[0]?.img ? httpsU(J.cities[0].img) : regionImg('japan'))}" alt="일본 여행" width="800" height="533" loading="lazy" decoding="async"><span class="city-txt"><strong>일본</strong><small>도쿄 · 오사카 · 교토 · 후쿠오카 · 삿포로 · 오키나와</small><em>일본 여행 놀러가 · 도시별 가이드</em></span></a><p class="city-links">${(J.cities || []).slice(0, 4).map(c => `<a href="${esc(c.url)}">${esc(c.title.replace(/\s*가볼만한곳.*$/, ''))}</a>`).join('')}<a href="https://japan.noluga.com/">도시 전체</a></p></div>`;
   const ovCountryCards = [japanCard, ...overseasCountries().map(countryCard)];
   // 국내 도시 인기순(방문 수요 기준): 상단 왼쪽부터 인기 도시 순으로 나열, 더보기 펼침도 같은 순서 유지
-  const POPULAR_ORDER = ['jeju','busan','seoul','gangneung','gyeongju','yeosu','sokcho','jeonju','incheon','daegu','daejeon','suwon','cheonan','tongyeong','geoje','suncheon','danyang','chuncheon','gapyeong','yangyang','pohang','ulsan','gwangju','andong','namhae','mokpo','taean','pyeongchang','goseong','cheongju','yangpyeong','paju','hwaseong','boryeong','damyang','gunsan','gongju','buyeo','samcheok','donghae','jeongseon','yeongwol','hongcheon','wonju','jinju','changwon','gimhae','ulleung','wando','haenam','boseong','gwangyang','naju','iksan','namwon','muju','seosan','chungju','jecheon','milyang','gumi','yeongju','mungyeong'];
-  const popRank = slug => { const i = POPULAR_ORDER.indexOf(slug); return i < 0 ? 999 : i; };
+  const popRank = popRank0;
   const homeDomestic = [...active.map(r => ({ r, geo: false })), ...GEO_REGIONS.filter(g => !active.some(a => a.slug === g.slug)).map(r => ({ r, geo: true }))].sort((a, b) => popRank(a.r.slug) - popRank(b.r.slug));
   const domesticCard = ({ r, geo }) => geo ? geoCityCard(r) : cityCard(r);
   // 처음 12개(데스크톱 3열x4줄, 모바일 2열x6줄)로 빈칸 없이 꽉 채우고, 나머지는 더보기에서 같은 인기순으로 이어짐
@@ -802,6 +924,7 @@ ${faqBlock(faqs)}
 <form class="hero-search" onsubmit="return false"><label class="sr" for="hsRegion">지역</label><select id="hsRegion">${active.map(r => `<option value="${r.slug}">${r.name}</option>`).join('')}</select><label class="sr" for="hsCat">상황</label><select id="hsCat">${popular.map(s => `<option value="${s}">${(catBy[s] || HALF).name}</option>`).join('')}</select><button type="button" class="btn btn-aff" id="hsGo">찾기</button></form></div></section>
 <div class="wrap"><section class="sec near-sec" id="nearSec" hidden><div class="sec-hd"><h2>내 근처 숙소</h2></div><p class="near-msg" id="nearMsg"></p><div class="near-grid" id="nearGrid"></div><div class="near-fallback" id="nearFallback" hidden><p>위치를 확인할 수 없어요. 도시를 골라 숙소를 보세요.</p><div class="drawer-grid">${active.map(r => `<a href="/${r.slug}#stay">${esc(r.name)} 숙소</a>`).join('')}</div></div><p class="disc">위치 정보는 이 기기에서만 사용해요. ${DISCLOSURE}</p></section>
 ${coupangCta('home_top')}
+${CATNAV_HTML}
 <section class="sec">${secHd('국내 여행지', '/regions', `전체 ${homeDomestic.length}개 지역`)}<div class="food-search"><label class="sr" for="homeRegionInput">지역 이름 검색</label><input id="homeRegionInput" type="search" placeholder="지역 이름을 입력하세요 (예: 단양, 통영, 순천)" autocomplete="off" data-region-filter></div><div class="city-grid">${homeTop.map(domesticCard).join('')}</div>
 <details class="region-more"><summary>+ 더보기 — 전국 ${homeDomestic.length}개 지역 인기순으로 보기</summary>
 <div class="city-grid">${homeRest.map(domesticCard).join('')}</div>
@@ -1273,7 +1396,7 @@ ${prepSection()}
 }
 
 // ---------- sitemap / robots ----------
-const urls = [['/', BUILD_DATE], ['/regions', BUILD_DATE], ...(OVERSEAS.length ? [['/overseas', BUILD_DATE], ...OVERSEAS.map(c => [`/overseas/${c.slug}`, c.checked || BUILD_DATE]), ...OVERSEAS.flatMap(c => (c.places || []).map((_, k) => [`/overseas/${c.slug}/place-${k + 1}`, c.checked || BUILD_DATE]))] : []), ...active.map(r => [`/${r.slug}`, BUILD_DATE]), ...PAGES.filter(p => p.indexable).map(p => [`/${p.region.slug}/${p.cat.slug}`, BUILD_DATE]), ...GUIDES.map(g => [g.url, g.updated || BUILD_DATE]), ...(GUIDES.length ? [['/guides', BUILD_DATE]] : []), ...COLUMNS.map(g => [g.url, g.updated || BUILD_DATE]), ...(COLUMNS.length ? [['/columns', BUILD_DATE]] : []), ...ALL.map(p => [placeUrl(p), String(p.modified || '').slice(0, 8).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3') || BUILD_DATE]), ...GEO_REGIONS.filter(r => !active.some(a => a.slug === r.slug) && ((r.sights||[]).length + (r.foods||[]).length) >= 8).map(r => [`/${r.slug}`, BUILD_DATE]), ...GEO_EUROPE.filter(c => !OVERSEAS.some(o => o.slug === c.slug) && ((c.sights||[]).length + (c.foods||[]).length) >= 8).map(c => [`/overseas/${c.slug}`, BUILD_DATE]), ['/niche', BUILD_DATE], ['/blog', BUILD_DATE], ...(globalThis.__BLOG_POSTS || []).map(p => [`/blog/${p[0]}`, BUILD_DATE]), ['/themes', BUILD_DATE], ...THEMES.map(t => [`/theme/${t[0]}`, BUILD_DATE]), ['/coupon-guide', BUILD_DATE], ['/near-food', BUILD_DATE], ['/cctv', BUILD_DATE], ['/transport', BUILD_DATE], ['/partner', BUILD_DATE], ['/about', BUILD_DATE], ['/editorial-policy', BUILD_DATE], ['/contact', BUILD_DATE], ['/affiliate-policy', BUILD_DATE], ['/terms', BUILD_DATE], ['/privacy', BUILD_DATE]];
+const urls = [['/', BUILD_DATE], ['/regions', BUILD_DATE], ...(OVERSEAS.length ? [['/overseas', BUILD_DATE], ...OVERSEAS.map(c => [`/overseas/${c.slug}`, c.checked || BUILD_DATE]), ...OVERSEAS.flatMap(c => (c.places || []).map((_, k) => [`/overseas/${c.slug}/place-${k + 1}`, c.checked || BUILD_DATE]))] : []), ...active.map(r => [`/${r.slug}`, BUILD_DATE]), ...PAGES.filter(p => p.indexable).map(p => [`/${p.region.slug}/${p.cat.slug}`, BUILD_DATE]), ...GUIDES.map(g => [g.url, g.updated || BUILD_DATE]), ...(GUIDES.length ? [['/guides', BUILD_DATE]] : []), ...COLUMNS.map(g => [g.url, g.updated || BUILD_DATE]), ...(COLUMNS.length ? [['/columns', BUILD_DATE]] : []), ...ALL.map(p => [placeUrl(p), String(p.modified || '').slice(0, 8).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3') || BUILD_DATE]), ...GEO_REGIONS.filter(r => !active.some(a => a.slug === r.slug) && ((r.sights||[]).length + (r.foods||[]).length) >= 8).map(r => [`/${r.slug}`, BUILD_DATE]), ...GEO_EUROPE.filter(c => !OVERSEAS.some(o => o.slug === c.slug) && ((c.sights||[]).length + (c.foods||[]).length) >= 8).map(c => [`/overseas/${c.slug}`, BUILD_DATE]), ...CAT_URLS.map(u => [u, BUILD_DATE]), ['/niche', BUILD_DATE], ['/blog', BUILD_DATE], ...(globalThis.__BLOG_POSTS || []).map(p => [`/blog/${p[0]}`, BUILD_DATE]), ['/themes', BUILD_DATE], ...THEMES.map(t => [`/theme/${t[0]}`, BUILD_DATE]), ['/coupon-guide', BUILD_DATE], ['/near-food', BUILD_DATE], ['/cctv', BUILD_DATE], ['/transport', BUILD_DATE], ['/partner', BUILD_DATE], ['/about', BUILD_DATE], ['/editorial-policy', BUILD_DATE], ['/contact', BUILD_DATE], ['/affiliate-policy', BUILD_DATE], ['/terms', BUILD_DATE], ['/privacy', BUILD_DATE]];
 fs.writeFileSync(path.join(OUT, INDEXNOW_KEY + '.txt'), INDEXNOW_KEY + '\n');
 const sitemapUrls = [...new Map(urls.map(u => [u[0], u])).values()];
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map(([u, d]) => `<url><loc>${SITE}${encodeURI(u)}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
