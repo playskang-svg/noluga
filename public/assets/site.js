@@ -322,8 +322,22 @@
     var showFallback = function (msg) { nearSec.hidden = false; nearMsg.textContent = msg; nearGrid.innerHTML = ''; nearFb.hidden = false; nearSec.scrollIntoView({ behavior: 'smooth' }); };
     nearBtn.addEventListener('click', function () {
       if (!navigator.geolocation) { showFallback('이 브라우저에서는 위치를 사용할 수 없어요.'); return; }
-      nearSec.hidden = false; nearFb.hidden = true; nearMsg.textContent = '현재 위치를 확인하는 중이에요…'; nearGrid.innerHTML = '';
+      var fbP = nearFb.querySelector('p');
+      // 위치 확인 중에도 도시 목록을 바로 보여줘서 '확인 중'에서 멈춘 것처럼 보이지 않게 한다.
+      nearSec.hidden = false; nearFb.hidden = false; nearGrid.innerHTML = '';
+      nearMsg.textContent = '현재 위치를 확인하는 중이에요… 위치 허용 창이 뜨면 [허용]을 눌러 주세요.';
+      if (fbP) fbP.textContent = '기다리지 않고 아래에서 도시를 바로 골라도 돼요.';
+      nearSec.scrollIntoView({ behavior: 'smooth' });
+      var settled = false;
+      var fail = function (m) { if (settled) return; settled = true; clearTimeout(slowT); clearTimeout(hardT); if (fbP) fbP.textContent = '도시를 골라 숙소를 보세요.'; showFallback(m); };
+      // 권한 창을 무시하거나 PC에 위치 정보가 없으면 브라우저가 응답하지 않을 수 있어 직접 시간 제한을 둔다.
+      var slowT = setTimeout(function () { if (!settled) nearMsg.textContent = '위치 확인이 늦어지고 있어요. 주소창 옆 위치 허용 창을 확인하거나 아래에서 도시를 골라 주세요.'; }, 6000);
+      var hardT = setTimeout(function () { fail('위치를 확인하지 못했어요(시간 초과). 아래에서 도시를 골라 숙소를 보세요.'); }, 20000);
+      if (navigator.permissions && navigator.permissions.query) {
+        navigator.permissions.query({ name: 'geolocation' }).then(function (st) { if (st.state === 'denied') fail('위치 권한이 차단돼 있어요. 주소창 왼쪽 자물쇠 → 위치 허용 후 다시 눌러 주세요.'); }).catch(function () {});
+      }
       navigator.geolocation.getCurrentPosition(function (pos) {
+        if (settled) return; settled = true; clearTimeout(slowT); clearTimeout(hardT); nearFb.hidden = true;
         var lat = pos.coords.latitude, lng = pos.coords.longitude;
         fetch('/nearby.json').then(function (r) { return r.json(); }).then(function (d) {
           var stays = d.stays.map(function (x) { return Object.assign({}, x, { km: distKm(lat, lng, x.lat, x.lng) }); }).sort(function (a, b) { return a.km - b.km; });
@@ -343,7 +357,7 @@
           }
           nearSec.scrollIntoView({ behavior: 'smooth' });
         }).catch(function () { showFallback('숙소 데이터를 불러오지 못했어요.'); });
-      }, function () { showFallback('위치 권한이 꺼져 있어요.'); }, { timeout: 10000, maximumAge: 300000 });
+      }, function (err) { fail(err && err.code === 1 ? '위치 권한이 꺼져 있어요. 주소창 왼쪽 자물쇠 → 위치 허용 후 다시 눌러 주세요.' : '현재 위치를 찾지 못했어요. 아래에서 도시를 골라 숙소를 보세요.'); }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 });
     });
   }
 })();
@@ -411,10 +425,15 @@
   })();
   document.getElementById('foodLocate').addEventListener('click', function () {
     if (!navigator.geolocation) { msg.textContent = '이 브라우저에서는 위치를 사용할 수 없어요. 도시를 골라 보세요.'; return; }
-    msg.textContent = '현재 위치를 확인하는 중이에요…';
+    msg.textContent = '현재 위치를 확인하는 중이에요… 위치 허용 창이 뜨면 [허용]을 눌러 주세요.';
+    var fDone = false;
+    var fFail = function (m) { if (fDone) return; fDone = true; clearTimeout(fSlow); clearTimeout(fHard); msg.textContent = m; };
+    var fSlow = setTimeout(function () { if (!fDone) msg.textContent = '위치 확인이 늦어지고 있어요. 위치 허용 창을 확인하거나 아래에서 도시를 골라 주세요.'; }, 6000);
+    var fHard = setTimeout(function () { fFail('위치를 확인하지 못했어요(시간 초과). 아래에서 도시를 골라 맛집을 보세요.'); }, 20000);
     navigator.geolocation.getCurrentPosition(function (pos) {
+      if (fDone) return; fDone = true; clearTimeout(fSlow); clearTimeout(fHard);
       load().then(function () { render(pos.coords.latitude, pos.coords.longitude, '현재 위치에서'); });
-    }, function () { msg.textContent = '위치 권한이 꺼져 있어요. 아래에서 도시를 골라 맛집을 보세요.'; }, { timeout: 10000, maximumAge: 300000 });
+    }, function (err) { fFail(err && err.code === 1 ? '위치 권한이 꺼져 있어요. 주소창 왼쪽 자물쇠 → 위치 허용 후 다시 누르거나, 아래에서 도시를 골라 맛집을 보세요.' : '현재 위치를 찾지 못했어요. 아래에서 도시를 골라 맛집을 보세요.'); }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 });
   });
   var regionInput = document.getElementById('foodRegionInput'), suggest = document.getElementById('foodSuggest');
   if (regionInput && suggest) {
