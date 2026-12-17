@@ -71,8 +71,21 @@
 
   // 홈 히어로 검색
   var go = $('#hsGo');
-  if (go) go.addEventListener('click', function () { location.href = '/' + $('#hsRegion').value + '/' + $('#hsCat').value; });
+  if (go) go.addEventListener('click', function () { var c = $('#hsCat').value; location.href = '/' + $('#hsRegion').value + (c ? '/' + c : ''); });
   var hsr = $('#hsRegion');
+  // 지역에 실제 페이지가 있는 상황만 보여 주기(없는 조합을 고르면 지역 첫 화면으로 넘어가 조건이 사라지던 문제)
+  var hsc = $('#hsCat');
+  if (hsr && hsc) {
+    var allOpts = Array.prototype.slice.call(hsc.options).map(function (o) { return [o.value, o.text]; });
+    var syncCats = function () {
+      var opt = hsr.options[hsr.selectedIndex]; var ok = ((opt && opt.dataset.cats) || '').split(' ').filter(Boolean);
+      var prev = hsc.value; hsc.innerHTML = '';
+      allOpts.forEach(function (x) { if (ok.indexOf(x[0]) >= 0) hsc.add(new Option(x[1], x[0])); });
+      if (!hsc.options.length) hsc.add(new Option(opt.text + ' 숙소·여행 정보 보기', ''));
+      if (ok.indexOf(prev) >= 0) hsc.value = prev;
+    };
+    hsr.addEventListener('change', syncCats); syncCats();
+  }
   if (hsr) { var syncChips = function () { $$('.situ-chips a[data-situ]').forEach(function (a) { a.href = '/' + hsr.value + '/' + a.dataset.situ; }); }; hsr.addEventListener('change', syncChips); }
 
   // ---- 저장 (이 기기 브라우저에만) ----
