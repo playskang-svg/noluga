@@ -20,6 +20,8 @@ const cleanStay = t => String(t).replace(/^상요_/, '').replace(/_/g, ' ').repl
 const LODGING = (exists('data/affiliate/3ha-lodging.json') ? read('data/affiliate/3ha-lodging.json') : []).map(l => ({ ...l, title: cleanStay(l.title) }));
 // 세시간전 투어·입장권 제휴 상품(마이리얼트립, 상품별 발급 링크)
 const TOURS = exists('data/affiliate/3ha-tours.json') ? read('data/affiliate/3ha-tours.json') : [];
+// 네이버 여행커넥트(브랜드커넥트) 발급 링크: data/affiliate/naver-travel.json items에 실제 발급 링크만 넣는다(빈 배열이면 노출 없음)
+const NAVER_TRAVEL = exists('data/affiliate/naver-travel.json') ? (read('data/affiliate/naver-travel.json').items || []).filter(it => it && it.href) : [];
 // 지역·도시 허브에 붙일 관련 가이드(지식iN 질문 기반 가이드 포함): slug 첫 단어·region·city 로 연결
 const GUIDE_REL = {}; const GUIDE_Q = [];
 if (exists('data/guides')) for (const f of fs.readdirSync('data/guides').filter(f => f.endsWith('.json'))) { const g = read('data/guides/' + f); if (!g || !g.url || !g.h1) continue; if (g.cat) GUIDE_Q.push(g); for (const k of new Set([g.region, g.city, g.url.split('/').pop().split('-')[0]].filter(Boolean))) (GUIDE_REL[k] = GUIDE_REL[k] || []).push(g); }
@@ -479,6 +481,13 @@ function coupangStrip(pos) {
   const items = PREP.filter(isCoupang);
   if (!items.length) return '';
   return `<section class="sec" id="prep"><p class="eyebrow">여행 준비물 · 쿠팡파트너스</p>${secHd('출발 전에 챙기는 여행 준비물')}<div class="prep-grid">${items.map((it, i) => prepCard(it, i, pos)).join('')}</div><p class="disc">${DISCLOSURE} 준비물 사진은 제품 예시 사진이에요.</p></section>`;
+}
+// 네이버 여행커넥트 카드: 글 지역(region)이 맞는 항목 먼저, 없으면 전체 항목. 발급 링크만 사용
+function naverStrip(pos, regionSlug = '') {
+  const items = NAVER_TRAVEL.filter(it => !regionSlug || !it.region || it.region === regionSlug);
+  if (!items.length) return '';
+  const card = it => `<a class="prep-card" href="${esc(it.href)}" target="_blank" rel="sponsored nofollow noopener" data-aff data-pos="${esc(pos)}"><span class="prep-img">${pic(/^https?:\/\//.test(it.img || '') ? it.img : imgOr(it.img || 'img/situ/stay.jpg', '/img/hero/home.jpg'), { alt: it.alt || '', w: 480, h: 300, want: 480, sizes: '(max-width:767px) 100vw, 360px' })}<span class="b-type">${esc(it.tag || '네이버 여행')}</span></span><span class="prep-body"><strong>${esc(it.title)}</strong><span>${esc(it.desc || '')}</span><em>${esc(it.cta || '네이버에서 보기')} ›</em></span></a>`;
+  return `<section class="sec" id="naver-travel"><p class="eyebrow">여행 예약 · 네이버 여행커넥트</p>${secHd('네이버에서 여행 상품 확인하기')}<div class="prep-grid">${items.slice(0, 3).map(card).join('')}</div><p class="disc">${DISCLOSURE}</p></section>`;
 }
 // 본문 상단 컴팩트 쿠팡 CTA 1개(기존 중단·결론 카드 3개와 합쳐 페이지당 최대 4개, 과반복 방지). 발급 링크만 재사용.
 function coupangCta(pos) {
@@ -1155,10 +1164,10 @@ function guideProducts(g) {
     const tours = TOURS.filter(t => t.region === slug && text.includes(t.title.replace(r.name, '').trim()));
     if (!picked.length && !tours.length && !generic) continue;
     const pos = `guide_${g.url.split('/').pop()}`;
-    if (!out.length) out.push(coupangStrip('guide_prep'));
+    if (!out.length) { out.push(coupangStrip('guide_prep')); out.push(naverStrip('guide_naver', slug)); }
     out.push(`<section class="sec guide-aff">${secHd(`${esc(r.name)} 숙소·입장권, 이 글과 함께 보기`)}<div class="hscroll">${[...tours.map(t => `<a class="stay-card" ${affLink(t.affiliate_url, pos + '_tour', { region: slug })}><div class="stay-img">${pic(heroOr(slug), { alt: '', w: 400, h: 250, want: 400, sizes: '(max-width:767px) 72vw, 260px' })}</div><div class="stay-body"><strong>${esc(t.title)}</strong><span class="stay-meta">투어·입장권</span><span class="stay-cta">할인 가격보기 ›</span></div></a>`), ...picked.map((l, k) => `<a class="stay-card" ${affLink(l.affiliate_url, pos + '_stay', { region: slug })}><div class="stay-img">${pic(l.img || heroOr(slug), { alt: l.img ? l.title : '', w: 400, h: 250, want: 400, sizes: '(max-width:767px) 72vw, 260px', defer: k >= 2 })}</div><div class="stay-body"><strong>${esc(l.title)}</strong>${l.area ? `<small class="stay-area">${esc(cut(l.area, 26))}</small>` : ''}<span class="stay-cta">할인 가격보기 ›</span></div></a>`)].join('')}</div>${generic ? `<p class="sec-sub"><a class="more" ${affLink(generic.affiliate_url, pos + '_all', { region: slug })}>${esc(r.name)} 숙소 전체 할인 가격보기 ›</a></p>` : ''}<p class="disc">${DISCLOSURE}</p></section>`);
   }
-  if (!out.length) out.push(coupangStrip('guide_prep'));
+  if (!out.length) { out.push(coupangStrip('guide_prep')); out.push(naverStrip('guide_naver', slug)); }
   return out.join('');
 }
 function colGrid(list) {
@@ -1202,7 +1211,7 @@ if (COLUMNS.length) {
   write('/columns', layout({ title: '여행칼럼 - 요즘 뜨는 국내 핫플, 기간·예약·숙소 정리 | 놀러가', desc: '서울 크리스마스 마켓, 해운대 빛축제, 강릉 크리스마스 축제, 새해 해돋이, 겨울 한라산처럼 요즘 많이 찾는 여행 핫플을 공식 자료로 확인해 정리했어요.', canonical: '/columns', ...(COLUMNS[0].thumb ? { og: '/' + COLUMNS[0].thumb } : {}), body: cIndex, crumbs: [['홈', '/'], ['여행칼럼', '/columns']], jsonld: [crumbLd([['홈', '/'], ['여행칼럼', '/columns']]), { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: COLUMNS.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + c.url, name: c.h1 })) }] }));
 }
 if (GUIDES.length) {
-  const gIndex = `<div class="wrap"><section class="sec"><h1>놀러가 여행 가이드</h1><p class="lead">주제별 가이드와 함께 <a href="/near-food">근처 맛집 지도</a> · <a href="/cctv">실시간 CCTV</a> · <a href="/transport">교통·패키지</a> · <a href="/coupon-guide">쿠폰 이용법</a> · <a href="/regions">전국 지역</a> · <a href="/overseas">해외·유럽 도시</a>도 바로 볼 수 있어요.</p>${coupangCta('guides_top')}<p class="lead">시기·요금·일정처럼 확인이 필요한 주제를 공식 자료로 대조해 정리했어요. 장소 정보는 한국관광공사 데이터를 씁니다.</p></section>${(() => { const ORDER = ['국내 숙소', '국내 코스', '국내 교통', '국내 기타', '해외 숙소', '해외 항공', '해외 투어', '통신', '여권·비자', '수하물', '환전']; const groups = {}; for (const g of GUIDES) (groups[g.cat || '시기·요금 가이드'] = groups[g.cat || '시기·요금 가이드'] || []).push(g); const keys = [...ORDER.filter(k => groups[k]), ...Object.keys(groups).filter(k => !ORDER.includes(k))]; return `<nav class="catnav-chips" aria-label="가이드 분류">${keys.map(k => `<a class="chip" href="#g-${encodeURIComponent(k)}">${esc(k)} <em>${groups[k].length}</em></a>`).join('')}</nav>` + keys.map(k => `<section class="sec" id="g-${encodeURIComponent(k)}">${secHd(`${esc(k)} ${groups[k].length}편`)}<div class="region-grid">${groups[k].map(g => `<a class="region-card" href="${esc(g.url)}"><div><strong>${esc(g.h1)}</strong><span>${esc(cut(g.answer || g.desc || g.lead || '', 80))}</span><em>${esc(g.updated || BUILD_DATE)} 확인</em></div></a>`).join('')}</div></section>`).join(''); })()}${coupangStrip('guides_prep')}</div>`;
+  const gIndex = `<div class="wrap"><section class="sec"><h1>놀러가 여행 가이드</h1><p class="lead">주제별 가이드와 함께 <a href="/near-food">근처 맛집 지도</a> · <a href="/cctv">실시간 CCTV</a> · <a href="/transport">교통·패키지</a> · <a href="/coupon-guide">쿠폰 이용법</a> · <a href="/regions">전국 지역</a> · <a href="/overseas">해외·유럽 도시</a>도 바로 볼 수 있어요.</p>${coupangCta('guides_top')}<p class="lead">시기·요금·일정처럼 확인이 필요한 주제를 공식 자료로 대조해 정리했어요. 장소 정보는 한국관광공사 데이터를 씁니다.</p></section>${(() => { const ORDER = ['국내 숙소', '국내 코스', '국내 교통', '국내 기타', '해외 숙소', '해외 항공', '해외 투어', '통신', '여권·비자', '수하물', '환전']; const groups = {}; for (const g of GUIDES) (groups[g.cat || '시기·요금 가이드'] = groups[g.cat || '시기·요금 가이드'] || []).push(g); const keys = [...ORDER.filter(k => groups[k]), ...Object.keys(groups).filter(k => !ORDER.includes(k))]; return `<nav class="catnav-chips" aria-label="가이드 분류">${keys.map(k => `<a class="chip" href="#g-${encodeURIComponent(k)}">${esc(k)} <em>${groups[k].length}</em></a>`).join('')}</nav>` + keys.map(k => `<section class="sec" id="g-${encodeURIComponent(k)}">${secHd(`${esc(k)} ${groups[k].length}편`)}<div class="region-grid">${groups[k].map(g => `<a class="region-card" href="${esc(g.url)}"><div><strong>${esc(g.h1)}</strong><span>${esc(cut(g.answer || g.desc || g.lead || '', 80))}</span><em>${esc(g.updated || BUILD_DATE)} 확인</em></div></a>`).join('')}</div></section>`).join(''); })()}${coupangStrip('guides_prep')}${naverStrip('guides_naver')}</div>`;
   write('/guides', layout({ title: '여행 가이드 - 시기·요금·일정 공식 자료 정리 | 놀러가', desc: '제주 동백꽃 시기, 수도권 글램핑 요금, 2027 겨울 축제처럼 시기와 요금이 중요한 주제를 공식 자료로 확인해 정리했어요.', canonical: '/guides', body: gIndex, crumbs: [['홈', '/'], ['여행 가이드', '/guides']], jsonld: [crumbLd([['홈', '/'], ['여행 가이드', '/guides']])] }));
 }
 

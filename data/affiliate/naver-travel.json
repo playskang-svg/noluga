@@ -1,0 +1,1 @@
+{"_comment":"네이버 브랜드커넥트 여행 커넥트에서 발급한 링크만 items에 넣는다. 항목: title, desc, href(발급 링크), cta, img, alt, tag, region(선택, 지역 slug와 맞으면 그 글에 먼저 노출). 빈 배열이면 사이트에 노출되지 않는다.","items":[]}
