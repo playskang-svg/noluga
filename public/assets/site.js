@@ -563,3 +563,35 @@
     a.rel = rel.join(' ');
   });
 })();
+
+// 쿠팡 파트너스 배너 상단·중단·하단 전역 (2026-12-25)
+(function () {
+  if (document.querySelector('.cp-banner-wrap')) return;
+  var main = document.querySelector('main');
+  if (!main) return;
+  var style = document.createElement('style');
+  style.textContent = '.cp-banner-wrap{max-width:100%;margin:16px auto;text-align:center;overflow:hidden;box-sizing:border-box;padding:0 8px}'
+    + '.cp-banner-note{font-size:12px;color:#888;margin:0 0 6px}'
+    + '.cp-banner-wrap iframe{border:0;max-width:100%;display:block;margin:0 auto}'
+    + '.cp-banner-mobile{display:none}'
+    + '@media (max-width:767px){.cp-banner-pc{display:none}.cp-banner-mobile{display:block}}';
+  document.head.appendChild(style);
+  function banner(pos, pcId, pcW, pcH) {
+    var wrap = document.createElement('div');
+    wrap.className = 'cp-banner-wrap cp-banner-' + pos;
+    var sub = 'noluga-' + pos;
+    wrap.innerHTML = '<p class="cp-banner-note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'
+      + '<iframe class="cp-banner-pc" src="https://ads-partners.coupang.com/widgets.html?id=' + pcId + '&template=carousel&trackingCode=AF8819972&subId=' + sub + '&width=' + pcW + '&height=' + pcH + '&tsource=" width="' + pcW + '" height="' + pcH + '" scrolling="no" loading="lazy" title="쿠팡 파트너스 배너"></iframe>'
+      + '<iframe class="cp-banner-mobile" src="https://ads-partners.coupang.com/widgets.html?id=1047146&template=carousel&trackingCode=AF8819972&subId=' + sub + '&width=320&height=250&tsource=" width="320" height="250" scrolling="no" loading="lazy" title="쿠팡 파트너스 배너"></iframe>';
+    return wrap;
+  }
+  main.insertBefore(banner('top', 1072185, 728, 90), main.firstChild);
+  main.appendChild(banner('bottom', 1047143, 680, 140));
+  var kids = Array.prototype.slice.call(main.children).filter(function (el) {
+    return !el.classList.contains('cp-banner-wrap');
+  });
+  if (kids.length >= 2) {
+    var mid = kids[Math.floor(kids.length / 2)];
+    main.insertBefore(banner('mid', 1047143, 680, 140), mid);
+  }
+})();
